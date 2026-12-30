@@ -88,7 +88,7 @@ for(const lang of ['en','zh']){
 }
 assert.deepEqual(metadata.zh,metadata.en)
 assert(['自注意力','Query','Key','Value','权重矩阵','🤖'].every(s=>db.articles.zh.preface.includes(s)))
-assert(['A human and a Transformer wrote a book about Transformers— and organized it a little like one.','self-attention','Query','Key','Value','🤖'].every(s=>db.articles.en.preface.includes(s)))
+assert(['Apparently, a human and a Transformer wrote a book about Transformers— and organized it a little like one.','self-attention','Query','Key','Value','🤖'].every(s=>db.articles.en.preface.includes(s)))
 fs.mkdirSync('.book',{recursive:true})
 fs.writeFileSync('.book/db.txt',gzipSync(JSON.stringify(db),{level:9,mtime:0}).toString('base64'))
 const js=await build({stdin:{contents:"import {rankBook,explainLink} from './src/ranking.js';window.rankBook=rankBook;window.explainLink=explainLink;import {gunzipSync,strFromU8,strToU8,zipSync} from 'fflate';window.bin={gunzipSync,strFromU8,strToU8,zipSync}",resolveDir:process.cwd()},bundle:true,minify:true,write:false})
