@@ -274,7 +274,7 @@ function scrollToPart(target){
 }
 function resolve(raw){
  let [_,lang,id,anchor]=raw.split('/')
- if(!raw)raw='home'
+ if(!raw)raw='/en/home'
  if(!raw.startsWith('/')){
    lang=raw==='zh'?'zh':language
    if(raw==='home'||Object.hasOwn(db.articles.en,raw)){id=raw}
