@@ -4,6 +4,8 @@ An interactive guide to language models, from a first neural network to training
 
 ## 阅读和构建
 
+首页 `#/zh/home` 和 `#/en/home` 提供分篇目录、问题索引和按章参考文献。点书名或「全书目录」返回首页。「继续阅读」只在当前浏览器本地保存最近打开的章节编号。
+
 直接打开 `output/The-Book-of-QKV.html` 即可离线阅读。正文、公式、字形、程序、图形和检索数据都在同一份 HTML 中。外部参考资料的原站需要联网。交互图使用本地 JavaScript 计算或读取注明来源的运行记录。完整 Python 程序和测试可下载后在自己的环境执行。
 
 使用 Node.js 24 和 npm，从本目录执行以下命令。

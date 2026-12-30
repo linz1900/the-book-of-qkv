@@ -175,12 +175,64 @@ layer.onclick=()=>closeDrawers(true);
 all('.dismiss').forEach(b=>b.onclick=()=>closeDrawers(true));
 [phone,compact].forEach(m=>m.addEventListener('change',()=>closeDrawers()));
 
+const parts=['theory','engineering','references','questions']
+const partName=part=>part==='questions'?t('问题索引','Problems'):part==='theory'?t('理论篇','Theory'):part==='engineering'?t('工程篇','Engineering'):t('参考文献','References')
+let lastChapter
+try{lastChapter=localStorage.getItem('qkv.lastChapter')}catch{}
+function directory(part){
+ if(!parts.includes(part))part='theory'
+ const groups={theory:[],engineering:[],references:db.catalog,questions:Object.entries(db.topics).map(([anchor,row])=>({...row,anchor,group:[meta[row.id].zh,meta[row.id].en]}))}
+ for(const row of db.catalog)groups[row.id.startsWith('T')?'theory':'engineering'].push(row)
+ by('parts').replaceChildren()
+ for(const id of [...parts.slice(0,2),...(parts.indexOf(part)>1?[part]:[])]){
+  const button=document.createElement('button')
+  button.innerHTML=partName(id)+'<small>'+groups[id].length+'</small>'
+  button.setAttribute('aria-pressed',id===part)
+  button.onclick=()=>go(route('home',id).slice(1))
+  by('parts').append(button)
+ }
+ let group='',n=0,html=''
+ for(const row of groups[part]){
+  const name=row.group[+!zh]
+  if(group!==name){
+   group=name
+   html+='<h3><b>'+String(++n).padStart(2,'0')+'</b>'+safe(name)+'</h3>'
+  }
+  html+='<a href="'+route(row.id,part==='references'?'refs':row.anchor||'')+'"><code>'+(row.anchor||row.id)+'</code>'+safe(row[language])+'</a>'
+ }
+ by('chapters').innerHTML=html
+}
+function showHome(){
+ document.title=t('全书目录','Contents')+' · The Book of QKV'
+ navtargets=[];track='home'
+ const resume=Object.hasOwn(meta,lastChapter)
+ by('resume').textContent=resume?t('继续阅读','Continue')+' · '+lastChapter:t('开始阅读','Start reading')
+ by('resume').href=route(resume?lastChapter:'preface')
+ by('transformer').href=route('T12','fig-nine-1')
+ all('#homeNav a').forEach((a,i)=>a.href=route('home',parts[i]))
+ const shortcuts=[
+  ['book',t('前言','Preface'),route('preface')],
+  ['map',t('符号与阅读说明','Notation and reading guide'),route('guide')],
+  ['fig',t('交互图解','Interactive figures')],
+  ['code',t('问题索引','Problem index'),route('home','questions')],
+  ['book',partName('references'),route('home','references')],
+  ['lock',t('出处与署名','Attribution'),route('credits')]
+ ]
+ by('shortcuts').innerHTML=shortcuts.map(([icon,title,url])=>
+  (url?'<a href="'+url+'">':'<button>')+'<svg class="ic"><use href="#i-'+icon+'"/></svg>'+title+(url?'</a>':'</button>')).join('')
+ by('shortcuts').querySelector('button').onclick=()=>showFinder('figs')
+ directory(resolve(location.hash.slice(1)).anchor)
+}
 function render(id,lang){
  if(lang!==language)notice=''
  key=id;language=lang;zh=lang==='zh'
  document.documentElement.lang=lang
  by('chinese').setAttribute('aria-pressed',zh);by('english').setAttribute('aria-pressed',!zh)
  allLang.forEach(([el,attr,z,e])=>{if(attr)el.setAttribute(attr,t(z,e));else el.textContent=t(z,e)})
+ document.body.classList.toggle('homepage',id==='home')
+ by('home').hidden=id!=='home'
+ document.querySelector('.brand').href=route('home')
+ if(id==='home')return showHome()
  const article=k=>{
   const theory=k.startsWith('T')
   const eyebrow=meta[k]?'<div class="eyebrow"><b>'+(theory?t('第 '+Number(k.slice(1))+' 章','Chapter '+k.slice(1)):k)+'</b><i></i>'+safe(k==='T01'?t('神经网络基础','Neural networks'):meta[k].group[+!zh])+'</div>':''
@@ -222,14 +274,14 @@ function scrollToPart(target){
 }
 function resolve(raw){
  let [_,lang,id,anchor]=raw.split('/')
- if(!raw)raw='preface'
+ if(!raw)raw='home'
  if(!raw.startsWith('/')){
    lang=raw==='zh'?'zh':language
-   if(Object.hasOwn(db.articles.en,raw)){id=raw}
+   if(raw==='home'||Object.hasOwn(db.articles.en,raw)){id=raw}
    else if(Object.hasOwn(db.topics,raw)){id=db.topics[raw].id;anchor=raw}
    else{id=key||'preface';anchor=raw}
  }
- if(!Object.hasOwn(db.articles.en,id))id='preface'
+ if(id!=='home'&&!Object.hasOwn(db.articles.en,id))id='preface'
  if(!['zh','en'].includes(lang))lang='en'
  return {id,lang,anchor:anchor||''}
 }
@@ -261,6 +313,16 @@ async function go(raw,write=true){
  const hash=route(id,anchor,lang)
  if(write&&location.hash!==hash){try{history.pushState(null,'',hash)}catch{location.hash=hash}}
  if(key!==page||lang!==language)render(page,lang)
+ else if(id==='home')directory(anchor)
+ if(id==='home'){
+  if(anchor)by('directory').scrollIntoView({behavior:'instant'})
+  else window.scrollTo(0,0)
+  return
+ }
+ if(meta[id]){
+  lastChapter=id
+  try{localStorage.setItem('qkv.lastChapter',id)}catch{}
+ }
  scrollToPart(anchor||id);update()
 }
 function changeLang(lang){
@@ -269,6 +331,12 @@ function changeLang(lang){
   return go(route(id,anchor,lang).slice(1))
  }
  if(lang===language)return
+ if(key==='home'){
+  const hash=route('home',resolve(location.hash.slice(1)).anchor,lang)
+  history.replaceState(null,'',hash)
+  render('home',lang)
+  return
+ }
  const back=focusSpot(),panels=all('details',text).map(d=>[d.open,all('[role=tab]',d).findIndex(b=>b.getAttribute('aria-selected')==='true')])
  const {id,anchor}=resolve(location.hash.slice(1))
  try{history.replaceState(null,'',route(id,anchor,lang))}catch{}
@@ -381,7 +449,9 @@ function showFinder(which){
  }
  listResults();dialog.showModal();query.focus()
 }
-by('contents').onclick=()=>showFinder('toc')
+by('contents').onclick=()=>{closeDrawers();go('home')}
+by('guideJump').onclick=()=>by('readingGuide').scrollIntoView()
+by('homeFigures').onclick=()=>showFinder('figs')
 by('topsearch').onclick=by('search').onclick=()=>showFinder('search')
 by('figs').onclick=by('figMobile').onclick=()=>showFinder('figs')
 by('closefinder').onclick=()=>dialog.close();query.oninput=listResults
@@ -395,6 +465,7 @@ document.addEventListener('keydown',e=>{
      e.target.closest('input,textarea,select,dialog,figure,.panel,pre,.scroll,[role=tablist],[role=slider],[role=spinbutton],[role=radio]')||
      !window.getSelection()?.isCollapsed)return
   const forward=e.key==='ArrowRight'
+  if(key==='home'){if(forward){e.preventDefault();go('preface')}return}
   const current=track==='preface'?'preface':key
   const next=current==='guide'?(forward?'T01':'preface'):readingOrder[readingOrder.indexOf(current)+(forward?1:-1)]
   if(next){e.preventDefault();go(next)}

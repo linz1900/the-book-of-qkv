@@ -1,12 +1,13 @@
 ---
 import fs from 'node:fs';
+import Home from '../components/Home.astro';
 import Top from '../components/Top.astro';
 import Icons from '../components/Icons.astro';
 import Nav from '../components/Nav.astro';
 import Graph from '../components/Graph.astro';
 const root = process.cwd()+'/';
 const read = (file:string) => fs.readFileSync(root+file,'utf8');
-const css=read('src/type.css')+'@font-face{font-family:NewCM;src:url(data:font/woff2;base64,'+fs.readFileSync(root+'assets/NewCMMath-Book.woff2').toString('base64')+') format("woff2")}'+read('src/reader.css')+read('src/figures/nine.css')+read('src/book.css');
+const css=read('src/type.css')+'@font-face{font-family:NewCM;src:url(data:font/woff2;base64,'+fs.readFileSync(root+'assets/NewCMMath-Book.woff2').toString('base64')+') format("woff2")}'+read('src/reader.css')+read('src/figures/nine.css')+read('src/book.css')+read('src/home.css');
 const js=(read('.book/bin.js')+'\n;\n'+['figures/opening','figures/loss','figures/xor','figures/prop','figures/nine','figures/special/index','figures/plots/index','graph','copy','tabs','code','read'].map(f=>read('src/'+f+'.js')).join('\n;\n')).replace(/<\/script/gi,'<\\/script');
 const notices=fs.readdirSync('licenses').map(f=>read('licenses/'+f)).join('\n')+'\n'+read('assets/Upstream.txt')+'\n'+read('RIGHTS.md')
 ---
@@ -21,7 +22,7 @@ const notices=fs.readdirSync('licenses').map(f=>read('licenses/'+f)).join('\n')+
   <style is:inline set:html={css}></style>
  </head>
  <body>
-  <Icons/><Top/>
+  <Icons/><Top/><Home/>
   <div id="shade" hidden></div>
   <div class="layout frame">
    <Nav/>

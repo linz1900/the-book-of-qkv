@@ -1,0 +1,42 @@
+#home{max-width:1240px;width:88%;margin:var(--height) auto 80px;color:var(--hi)}
+.homepage :is(.layout,#menu,#crumb,#work,#figs,#mapbutton,.meter){display:none!important}
+#homeNav{display:none}
+.homepage #homeNav{display:flex;margin-left:5vw;gap:clamp(12px,2.5vw,40px);color:var(--soft);font-size:14px;font-weight:600}
+.homepage #homeNav a:hover,#homeNav button:hover{color:white}
+.homepage .top{max-width:1500px}
+.homepage #topsearch{display:flex;min-width:178px;border:1px solid var(--edge);border-radius:8px;background:var(--ground);height:37px}
+.homepage #topsearch:after{content:'Search book　　　 /';color:var(--soft)}
+:lang(zh) .homepage #topsearch:after{content:'搜索全书　　　　 /'}
+#home .hero{display:grid;grid-template-columns:1.22fr 1fr;align-items:center;gap:3%;padding:44px 0 38px;border-bottom:1px solid var(--edge)}
+#home .plate{width:100%;color:var(--soft)}
+#home .edition{font:600 12px var(--mono);letter-spacing:.09em;color:var(--iris)}
+#home .edition:before{content:'';display:inline-block;width:7px;height:7px;background:var(--iris);box-shadow:5px 5px var(--mint);margin-right:17px}
+#home h1{font:700 min(6.25vw,87px)/1.14 Georgia,'Times New Roman',serif;letter-spacing:-.047em;margin:22px 0 10px;white-space:nowrap}
+#home em{font-style:normal;color:var(--iris)}
+#home p{font:400 clamp(17px,1.84vw,26px)/1.5 Georgia,'Songti SC',SimSun,serif;color:var(--soft)}
+#home:lang(zh) p{letter-spacing:.08em}
+#home .actions{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+#home .actions a{display:flex;align-items:center;gap:10px;border:1px solid #77749b;padding:14px 20px;border-radius:6px;font-weight:600;font-size:15px;background:var(--rail)}
+#home #resume{background:var(--hi);color:var(--rail)}
+#resume:after{content:'⟶';margin-left:6px}
+#home .actions a:hover{outline:2px solid var(--iris)}
+#home .directory{display:grid;grid-template-columns:minmax(0,2.55fr) minmax(220px,1fr);gap:8%;padding-top:42px}
+#home h2{font:700 26px var(--ui);margin-bottom:22px}
+#home aside h2{font-size:19px;margin:5px 0 14px}
+#parts{display:flex;gap:26px;border-bottom:1px solid var(--edge)}
+#parts button{padding:7px 0 14px;font-size:16px;font-weight:600;color:var(--soft);border-bottom:2px solid transparent}
+#parts [aria-pressed=true]{color:var(--iris);border-color:currentColor}
+#parts small,#chapters b{font:600 12px var(--mono);border-radius:4px;padding:3px 6px;background:#454267;margin-left:8px}
+#chapters h3{margin:32px 0 10px;display:flex;align-items:center;font-size:19px;gap:12px}
+#chapters b{margin:0;background:#25484c;color:var(--mint);font-size:14px}
+#home .directory :is(a,#shortcuts button){display:flex;width:100%;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid var(--edge);font:500 16px/1.45 var(--ui);text-align:left}
+#home .directory :is(a,#shortcuts button):hover{background:#ffffff08;color:var(--mint)}
+#home .directory :is(a,#shortcuts button):after{content:'›';margin-left:auto;color:var(--soft);font:22px/1 var(--ui)}
+#home .directory code{font:14px var(--mono);min-width:40px;color:var(--soft)}
+#home .ic{color:var(--iris);flex-shrink:0}
+@media(max-width:1050px){.homepage #homeNav{display:none}#home .actions a{padding:11px;font-size:14px}}
+@media(max-width:800px){#home .directory{display:flex;flex-direction:column;padding-top:28px}#home aside{margin-top:32px}.homepage #topsearch{min-width:0;border:none;background:none}.homepage #topsearch:after,:lang(zh) .homepage #topsearch:after{display:none}#home .hero{display:flex;flex-direction:column;align-items:stretch;padding:30px 0 16px;gap:22px}#home h1{font-size:11vw;margin:14px 0 8px}#home .plate{max-width:360px;margin:auto}#home .actions{margin-top:20px;gap:8px}#home .actions a{font-size:13px;padding:10px;gap:5px}#home .directory a{gap:8px}#home h2{font-size:23px}}
+#home h1 em{margin-left:.06em}
+#parts{flex-wrap:wrap;row-gap:4px}
+#guideJump{display:none}
+@media(max-width:800px){#guideJump{display:block;float:right;color:var(--iris);padding:6px 0}#parts{column-gap:14px}#parts button{font-size:14px}}
