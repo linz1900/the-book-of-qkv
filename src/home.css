@@ -9,8 +9,6 @@
 :lang(zh) .homepage #topsearch:after{content:'搜索全书　　　　 /'}
 #home .hero{display:grid;grid-template-columns:1.22fr 1fr;align-items:center;gap:3%;padding:44px 0 38px;border-bottom:1px solid var(--edge)}
 #home .plate{width:100%;color:var(--soft)}
-#home .edition{font:600 12px var(--mono);letter-spacing:.09em;color:var(--iris)}
-#home .edition:before{content:'';display:inline-block;width:7px;height:7px;background:var(--iris);box-shadow:5px 5px var(--mint);margin-right:17px}
 #home h1{font:700 min(6.25vw,87px)/1.14 Georgia,'Times New Roman',serif;letter-spacing:-.047em;margin:22px 0 10px;white-space:nowrap}
 #home em{font-style:normal;color:var(--iris)}
 #home p{font:400 clamp(17px,1.84vw,26px)/1.5 Georgia,'Songti SC',SimSun,serif;color:var(--soft)}
