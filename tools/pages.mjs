@@ -29,7 +29,12 @@ export function publish(page, db, encoded) {
   }
   book.files['environment.txt']=files['environment.txt']
   const fonts=[]
-  const web=page.replace(encoded,pack(book).toString('base64'))
+  // Give this chapter its own hashed asset. The offline file already contains it.
+  const script=/<script id="qkv-moe">([\s\S]*?)<\/script>/
+  const body=page.match(script)?.[1]
+  if(!body)throw new Error('Missing T20 MoE script')
+  book.moe=asset(body,'js')
+  const web=page.replace(script,'').replace(encoded,pack(book).toString('base64'))
     .replace(/data:font\/(woff2?);base64,([\w+/=]+)/g,(_,ext,data)=>{
       const path=asset(Buffer.from(data,'base64'),ext)
       fonts.push('<link rel="preload" as="font" crossorigin href="'+path+'">')

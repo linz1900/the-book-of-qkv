@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import {gzipSync} from 'node:zlib'
 import {marked} from 'marked'
-import {build} from 'esbuild'
+import {build,transform} from 'esbuild'
 import assert from 'node:assert/strict'
 import {createHash} from 'node:crypto'
 const read=p=>fs.readFileSync(p,'utf8')
@@ -87,12 +87,15 @@ for(const lang of ['en','zh']){
  if(lang==='zh')assert.deepEqual(figureKeys,db.gallery.en.map(x=>x.id+'/'+x.anchor),'Check figure pairing')
 }
 assert.deepEqual(metadata.zh,metadata.en)
-assert(['理论篇','47 章','工程篇','109 道','Python','241 幅','章节关系图'].every(s=>db.articles.zh.preface.includes(s)))
+assert(['理论篇','47 章','工程篇','109 道','Python',metadata.zh.diagrams+' 幅','章节关系图'].every(s=>db.articles.zh.preface.includes(s)))
 assert(['Apparently, a human and a Transformer wrote a book about Transformers— and organized it a little like one.','self-attention','Query','Key','Value','🤖'].every(s=>db.articles.en.preface.includes(s)))
 fs.mkdirSync('.book',{recursive:true})
 fs.writeFileSync('.book/db.txt',gzipSync(JSON.stringify(db),{level:9,mtime:0}).toString('base64'))
 const js=await build({stdin:{contents:"import {rankBook,explainLink} from './src/ranking.js';window.rankBook=rankBook;window.explainLink=explainLink;import {gunzipSync,strFromU8,strToU8,zipSync} from 'fflate';window.bin={gunzipSync,strFromU8,strToU8,zipSync}",resolveDir:process.cwd()},bundle:true,minify:true,write:false})
 fs.writeFileSync('.book/bin.js',js.outputFiles[0].text)
+// T20 is inline for dev and the standalone reader. Pages extracts this script on publish.
+const moe=await transform(read('src/figures/moe.js'),{minify:true,charset:'utf8',target:'es2020'})
+fs.writeFileSync('.book/moe.js',moe.code)
 fs.writeFileSync('.book/coverage.json',JSON.stringify(metadata,null,2))
 fs.writeFileSync('.book/listings.json',JSON.stringify(Object.fromEntries(Object.entries(files).map(([name,s])=>[name,createHash('sha256').update(s).digest('hex')])),null,2))
 

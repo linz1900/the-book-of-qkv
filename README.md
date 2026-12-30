@@ -29,7 +29,7 @@ npm test
 | `examples/` | 完整 Python 源文件、测试、运行所需数据和署名。正文通过 data-source 引用，只有这一份可执行源。 |
 | `lab/`、`plates/` | 补充实验与 Transformer 样章原始图版，供维护时复核。 |
 | `src/components/`、`src/pages/index.astro` | 页头、目录、图标、右侧关系图和 Astro 入口。 |
-| `src/figures/` | 首章五个定制交互、Transformer 九幅联动图、53 个专题实验和 174 个参数图。 |
+| `src/figures/` | 首章五个定制交互、Transformer 九幅联动图、54 个专题实验和 174 个参数图。 |
 | `src/read.js`、`src/graph.js` | 双语路由、搜索、阅读位置和章节关系图。每次只挂载当前章。 |
 | `tools/pack.mjs`、`tools/offline.mjs` | 资源打包、内容完整性检查、离线导出与关系图连通性验证。 |
 | `verification/` | 验证记录。manuscript-original.sha256 只适用于原书稿，根目录 SHA256SUMS.txt 对应优化前的原始 v4 压缩包。 |

@@ -5694,5 +5694,44 @@
     "随书实现及测试，保留署名与运行记录"
    ]
   ]
+ ],
+ "R702": [
+  "Jacobs, Jordan, Nowlan & Hinton",
+  "Adaptive Mixtures of Local Experts",
+  "1991",
+  "https://doi.org/10.1162/neco.1991.3.1.79",
+  [
+   [
+    "T20",
+    "Neural Computation 3(1), 79–87",
+    "专家输出的加权组合"
+   ]
+  ]
+ ],
+ "R703": [
+  "Shazeer et al.",
+  "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+  "2017",
+  "https://arxiv.org/abs/1701.06538",
+  [
+   [
+    "T20",
+    "ICLR, §2.1",
+    "稀疏门控与 Top-k 掩码"
+   ]
+  ]
+ ],
+ "R704": [
+  "Cesa-Bianchi & Lugosi",
+  "Prediction, Learning, and Games",
+  "2006",
+  "https://doi.org/10.1017/CBO9780511546921",
+  [
+   [
+    "T20",
+    "Cambridge University Press, §9.2, pp. 249–250",
+    "对数损失下的概率混合"
+   ]
+  ]
  ]
 }

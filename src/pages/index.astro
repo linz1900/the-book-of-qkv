@@ -37,6 +37,7 @@ const notices=fs.readdirSync('licenses').map(f=>read('licenses/'+f)).join('\n')+
    <input id="query" type="search" autocomplete="off" aria-label="Search" data-aria="搜索"/><div id="filters"></div><div id="results"></div>
   </dialog>
   <template id="font-license" set:text={notices}></template>
+  <script id="qkv-moe" is:inline set:html={read('.book/moe.js')}></script>
   <script id="db" type="application/octet-stream" is:inline set:html={read(".book/db.txt")}></script>
   <script is:inline set:html={js}></script>
  </body>

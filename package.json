@@ -7,7 +7,7 @@
     "dev": "node tools/pack.mjs && astro dev",
     "preview": "astro preview",
     "check": "node tools/pack.mjs && node src/figures/plots/verify.mjs",
-    "test": "npm run check && node --test tools/graph.test.mjs",
+    "test": "npm run check && node --test tools/graph.test.mjs tools/moe.test.mjs",
     "matrix": "node tools/rank.mjs --matrix=matrix.json"
   },
   "keywords": [],

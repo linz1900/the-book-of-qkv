@@ -122,3 +122,5 @@ figure[data-nine] .n9{margin-top:0}
 @media (pointer:coarse){.k-step button{height:36px;width:34px}#topK{font-size:16px}}
 @media(max-width:350px){.rank-limit{gap:6px}.rank-limit output{font-size:12px}#paths code{min-width:0}#paths button{font-size:13px}}
 
+.story .moe-note math[display=block]{margin:1.05em auto;max-width:100%;font-size:clamp(16px,4.5vw,22px);overflow-x:auto;padding-block:.22em}
+.story .moe-note p+p{margin-top:.85em}.story .moe-note{margin-block:2em}

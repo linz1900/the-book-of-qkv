@@ -15,6 +15,10 @@
     "分别检查被遮住的键和值",
     "Test the hidden key and value separately"
   ],
+  "T20": [
+    "一个词元会交给哪些专家？",
+    "Which experts process this token?"
+  ],
   "T24": [
     "冻结主路，沿旁路加入低秩更新",
     "A low-rank update alongside a frozen projection"

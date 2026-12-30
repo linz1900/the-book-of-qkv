@@ -223,7 +223,10 @@ function showHome(){
  by('shortcuts').querySelector('button').onclick=()=>showFinder('figs')
  directory(resolve(location.hash.slice(1)).anchor)
 }
+let moeDemo
 function render(id,lang){
+ const moeState=id===key && moeDemo ? moeDemo.state() : {}
+ moeDemo=undefined
  if(lang!==language)notice=''
  key=id;language=lang;zh=lang==='zh'
  document.documentElement.lang=lang
@@ -245,7 +248,14 @@ function render(id,lang){
  if(key==='T12')window.mountNine(all('figure[data-nine]>div',text),lang)
  for(const f of all('figure[data-special],figure[data-plot]',text)){
   const el=f.lastElementChild;el.dataset.number=f.dataset.number
-  if(f.dataset.special)window.mountSpecial(f.dataset.special,el,zh)
+  if(f.dataset.special==='T20'){
+   // Skip stale imports after a chapter change. Keep a readable fallback on network failure.
+   const draw=()=>{if(el.isConnected)moeDemo=window.QKVMoe.mount(el,zh,moeState)}
+   if(window.QKVMoe)draw()
+   else import(/* @vite-ignore */ './'+db.moe).then(draw).catch(err=>{
+    if(el.isConnected)console.warn('T20 MoE',err)
+   })
+  }else if(f.dataset.special)window.mountSpecial(f.dataset.special,el,zh)
   else window.mountPlot(f.dataset.plot,el,zh)
  }
  navigate();track=key;graph();rail.scrollTop=0
