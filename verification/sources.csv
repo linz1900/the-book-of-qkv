@@ -1,0 +1,160 @@
+﻿url,author,title,year_or_version,cited_in,recommended_in,source_ids
+https://www.deeplearningbook.org/contents/mlp.html,"Goodfellow, Bengio & Courville",Deep Learning,2016,T01,,R001
+https://d2l.ai/chapter_multilayer-perceptrons/mlp.html,Zhang et al.,Dive into Deep Learning,online,T01,,R002
+https://arxiv.org/pdf/1606.08415,Hendrycks & Gimpel,Gaussian Error Linear Units,2016,T01,,R003
+https://arxiv.org/pdf/1702.03118,"Elfwing, Uchibe & Doya",Sigmoid-Weighted Linear Units for Neural Network Function Approximation in Reinforcement Learning,2017,T01,,R004
+https://docs.pytorch.org/docs/2.9/tensor_view.html,PyTorch,Tensor Views,2.9,T02,,R006
+https://docs.pytorch.org/docs/2.9/generated/torch.Tensor.view.html,PyTorch,Tensor.view,2.9,T02,,R007
+https://docs.pytorch.org/docs/2.9/notes/broadcasting.html,PyTorch,Broadcasting semantics,2.9,T02 Q33,Q70,R216 R501
+https://docs.pytorch.org/docs/2.9/generated/torch.Tensor.expand.html,PyTorch,Tensor.expand,2.9,T02,,R502
+https://docs.pytorch.org/docs/2.9/generated/torch.matmul.html,PyTorch,torch.matmul,2.9,T02,,R008
+https://docs.pytorch.org/docs/2.9/generated/torch.einsum.html,PyTorch,torch.einsum,2.9,T02,,R009
+https://docs.pytorch.org/docs/2.9/generated/torch.gather.html,PyTorch,torch.gather,2.9,T02,,R010
+https://docs.pytorch.org/docs/2.9/generated/torch.Tensor.scatter_add_.html,PyTorch,Tensor.scatter_add_,2.9,T02,,R011
+https://docs.pytorch.org/docs/2.9/generated/torch.Tensor.scatter_add.html,PyTorch,Tensor.scatter_add,2.9,T02,,R516
+https://docs.pytorch.org/docs/2.9/generated/torch.where.html,PyTorch,torch.where,2.9,T02,,R504
+https://docs.pytorch.org/docs/2.9/generated/torch.Tensor.masked_fill_.html,PyTorch,Tensor.masked_fill_,2.9,T02,,R012
+https://d2l.ai/chapter_linear-classification/softmax-regression.html,Zhang et al.,Dive into Deep Learning,online,T03,,R013
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.CrossEntropyLoss.html,PyTorch,CrossEntropyLoss,2.9,T03 Q06,Q68 Q09,R015
+https://d2l.ai/chapter_mdl-information-theory/mdl-information-theory.html,Zhang et al.,Dive into Deep Learning,online,T03,,R014
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.kl_div.html,PyTorch,torch.nn.functional.kl_div,2.9,T03,,R503
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.BCEWithLogitsLoss.html,PyTorch,BCEWithLogitsLoss,2.9,T03,,R016
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.KLDivLoss.html,PyTorch,KLDivLoss,2.9,,T03,R017
+https://d2l.ai/chapter_multilayer-perceptrons/backprop.html,Zhang et al.,Dive into Deep Learning,online,T04,,R018
+https://docs.pytorch.org/docs/2.9/generated/torch.autograd.backward.html,PyTorch,torch.autograd.backward,2.9,T04,,R507
+https://docs.pytorch.org/docs/2.9/notes/autograd.html,PyTorch,Autograd mechanics,2.9,T04 T13,,R019
+https://docs.pytorch.org/docs/2.9/generated/torch.clone.html,PyTorch,torch.clone,2.9,T04,,R505
+https://docs.pytorch.org/docs/2.9/generated/torch.Tensor.detach.html,PyTorch,Tensor.detach,2.9,T04,,R506
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.Dropout.html,PyTorch,Dropout,2.9,T04 T08 T13 Q21,,R034
+https://arxiv.org/pdf/1512.03385,He et al.,Deep Residual Learning for Image Recognition,2016,T05 T31,,R020
+https://proceedings.mlr.press/v9/glorot10a/glorot10a.pdf,Glorot & Bengio,Understanding the Difficulty of Training Deep Feedforward Neural Networks,2010,T05,,R021
+https://arxiv.org/pdf/1502.01852,He et al.,Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification,2015,T05,,R508
+https://docs.pytorch.org/docs/2.9/nn.init.html,PyTorch,torch.nn.init,2.9,T05,,R022
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.BatchNorm1d.html,PyTorch,BatchNorm1d,2.9,T05 T07,,R023
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.LayerNorm.html,PyTorch,LayerNorm,2.9,T05,,R024
+https://arxiv.org/pdf/1910.07467,Zhang & Sennrich,Root Mean Square Layer Normalization,2019,T05 Q25,,R025
+https://docs.pytorch.org/docs/2.9/generated/torch.optim.SGD.html,PyTorch,torch.optim.SGD,2.9,T06,,R509
+https://arxiv.org/pdf/1412.6980,Kingma & Ba,Adam: A Method for Stochastic Optimization,2015,T06 T44,,R026
+https://web.stanford.edu/~boyd/papers/pdf/prox_algs.pdf,Neal Parikh & Stephen Boyd,Proximal Algorithms,2014,T06,,R515
+https://arxiv.org/pdf/1711.05101,Loshchilov & Hutter,Decoupled Weight Decay Regularization,2019,T06,,R027
+https://docs.pytorch.org/docs/2.9/generated/torch.optim.lr_scheduler.CosineAnnealingLR.html,PyTorch,CosineAnnealingLR,2.9,T06,,R028
+https://huggingface.co/blog/gradient_accumulation,Hugging Face,Fixing Gradient Accumulation,2024,T07,,R031
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html,PyTorch,clip_grad_norm_,2.9,T07 Q07,,R415 R510
+https://docs.pytorch.org/docs/2.9/tensor_attributes.html,PyTorch,Tensor Attributes,2.9,T07,,R512
+https://docs.pytorch.org/docs/2.9/amp.html,PyTorch,Automatic Mixed Precision package,2.9,T07,,R511
+https://docs.pytorch.org/docs/2.9/notes/amp_examples.html,PyTorch,Automatic Mixed Precision examples,2.9,T07 Q43,Q74 Q44,R030
+https://scikit-learn.org/stable/common_pitfalls.html,scikit-learn,Common pitfalls and recommended practices,1.10,T08,,R033
+https://arxiv.org/pdf/2305.10429,Xie et al.,DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining,2023,T09,Q65,R036
+https://aclanthology.org/2022.acl-long.577.pdf,Lee et al.,Deduplicating Training Data Makes Language Models Better,2022,T09,Q66,R037
+https://aclanthology.org/P16-1162.pdf,"Sennrich, Haddow & Birch",Neural Machine Translation of Rare Words with Subword Units,2016,T10,,R039
+https://aclanthology.org/E17-2025.pdf,Press & Wolf,Using the Output Embedding to Improve Language Models,2017,T10,,R040
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.Embedding.html,PyTorch,Embedding,2.9,T10,,R513
+https://d2l.ai/chapter_recurrent-neural-networks/language-model.html,Zhang et al.,Dive into Deep Learning,online,T11,,R041
+https://arxiv.org/pdf/1610.09038,Lamb et al.,Professor Forcing: A New Algorithm for Training Recurrent Networks,2016,T11,,R514
+https://arxiv.org/pdf/1706.03762,Vaswani et al.,Attention Is All You Need,2017,T11 T12 T13 T33 Q15 Q16 Q24 Q35,Q27,R044
+https://huggingface.co/docs/transformers/en/perplexity,Hugging Face,Perplexity of fixed-length models,online,T11 Q42,,R042
+https://arxiv.org/pdf/2203.15556,Hoffmann et al.,Training Compute-Optimal Large Language Models,2022,T11,,R043
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.LSTMCell.html,PyTorch,LSTMCell,2.9,T12,,R046
+https://arxiv.org/pdf/2302.13971,Touvron et al.,LLaMA,2023,T12,,R045
+https://arxiv.org/pdf/2104.09864,Su et al.,RoFormer,2021,T12 T13 T14 Q29 Q30 Q35,Q71 Q75 Q76 Q77 Q79 Q83,R047
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.Softmax.html,PyTorch,Softmax,2.9,T13,Q18,R052
+https://aclanthology.org/2020.emnlp-main.574/,Kobayashi et al.,Attention is Not Only a Weight,2020,T13,,R049
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.functional.scaled_dot_product_attention.html,PyTorch,Scaled dot product attention,2.9,T13 Q15 Q22,Q17 Q81,R050
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.MultiheadAttention.html,PyTorch,MultiheadAttention,2.9,T13 Q57,,R051
+https://arxiv.org/pdf/2108.12409,"Press, Smith & Lewis","Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",2022,T14 Q32 Q35,,R054
+https://arxiv.org/pdf/2306.15595,Chen et al.,Extending Context Window of Large Language Models via Position Interpolation,2023,T14 Q31,Q05,R055
+https://arxiv.org/pdf/1904.09751,Holtzman et al.,The Curious Case of Neural Text Degeneration,2020,T15 Q38,,R056
+https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf,"Leviathan, Kalman & Matias",Fast Inference from Transformers via Speculative Decoding,2023,T15 Q91,,R057
+https://arxiv.org/pdf/1610.02424,Vijayakumar et al.,Diverse Beam Search: Decoding Diverse Solutions from Neural Sequence Models,2016,T16 Q90,,R060
+https://aclanthology.org/D17-1227.pdf,"Huang, Zhao & Ma",When to Finish? Optimal Beam Search for Neural Text Generation (modulo beam size),2017,T16,Q40,R058
+https://arxiv.org/pdf/2307.09702,Willard & Louf,Efficient Guided Generation for Large Language Models,2023,T16,Q41 Q93,R059
+https://huggingface.co/docs/transformers/en/cache_explanation,Hugging Face,How caching works,online,T17 Q13,K02 K01 Q85,R062
+https://aclanthology.org/2023.emnlp-main.298.pdf,Ainslie et al.,GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints,2023,T17 Q20,Q79,R063
+https://arxiv.org/pdf/2405.04434,DeepSeek-AI,DeepSeek-V2,2024,T17,,R064
+https://arxiv.org/pdf/2004.05150,"Beltagy, Peters & Cohan",Longformer: The Long-Document Transformer,2020,T18,Q89,R065
+https://aclanthology.org/2024.tacl-1.9.pdf,Liu et al.,Lost in the Middle: How Language Models Use Long Contexts,2024,T18,,R066
+https://arxiv.org/pdf/2412.18004,Wallat et al.,Correctness is not Faithfulness in RAG Attributions,2024,T19,,R068
+https://arxiv.org/pdf/2005.11401,Lewis et al.,Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks,2020,T19,,R069
+https://arxiv.org/pdf/2005.14165,Brown et al.,Language Models are Few-Shot Learners,2020,T19,,R070
+https://arxiv.org/pdf/2401.04088,Jiang et al.,Mixtral of Experts,2024,T20,,R072
+https://arxiv.org/pdf/2101.03961,"Fedus, Zoph & Shazeer",Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity,2022,T20,,R073
+https://arxiv.org/pdf/2111.00396,"Gu, Goel & Ré",Efficiently Modeling Long Sequences with Structured State Spaces,2022,T21,,R075
+https://arxiv.org/pdf/2312.00752,Gu & Dao,Mamba: Linear-Time Sequence Modeling with Selective State Spaces,2023,T21,,R076
+https://github.com/state-spaces/mamba/blob/main/mamba_ssm/modules/mamba_simple.py,Tri Dao & Albert Gu,Mamba · Reference implementation,2023,T21,,R601
+https://arxiv.org/pdf/2311.12424,Yang et al.,Looped Transformers Are Better at Learning Learning Algorithms,2024,T22,,R077
+https://arxiv.org/pdf/1807.03819,Dehghani et al.,Universal Transformers,2019,T22,,R078
+https://arxiv.org/pdf/2406.14971v1,Siriwardhana et al.,Domain Adaptation of Llama3-70B-Instruct through Continual Pre-Training and Model Merging: A Comprehensive Evaluation,2024,T23,,R080
+https://arxiv.org/pdf/2203.02155,Ouyang et al.,Training Language Models to Follow Instructions with Human Feedback,2022,T23 T25 T28,,R081
+https://huggingface.co/docs/trl/v0.23.1/en/sft_trainer,Hugging Face,TRL SFT Trainer,0.23.1,T23,,R082
+https://arxiv.org/pdf/2106.09685,Hu et al.,LoRA: Low-Rank Adaptation of Large Language Models,2022,T24 Q104,,R084
+https://huggingface.co/docs/peft/v0.17.0/package_reference/lora,Hugging Face,PEFT LoRA,0.17.0,T24,,R086
+https://arxiv.org/pdf/2305.14314,Dettmers et al.,QLoRA: Efficient Finetuning of Quantized LLMs,2023,T24 T40,,R085
+https://arxiv.org/pdf/2305.18290,Rafailov et al.,Direct Preference Optimization: Your Language Model Is Secretly a Reward Model,2023,T25 T26,,R090
+https://arxiv.org/pdf/2009.01325,Stiennon et al.,Learning to Summarize from Human Feedback,2020,T25,,R089
+https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html,OpenAI,Spinning Up: Intro to Policy Optimization,online,T27,,R092
+https://arxiv.org/pdf/1506.02438,Schulman et al.,High-Dimensional Continuous Control Using Generalized Advantage Estimation,2016,T27,,R093
+https://gymnasium.farama.org/tutorials/gymnasium_basics/handling_time_limits/,Farama Foundation,Gymnasium: Handling Time Limits,online,T27,,R094
+https://arxiv.org/pdf/1707.06347,Schulman et al.,Proximal Policy Optimization Algorithms,2017,T28,,R095
+https://arxiv.org/pdf/2402.03300,Shao et al.,DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models,2024,T29,,R097
+https://docs.pytorch.org/docs/2.9/generated/torch.std.html,PyTorch,torch.std,2.9,T29,,R098
+https://arxiv.org/pdf/2503.20783,Liu et al.,Understanding R1-Zero-Like Training: A Critical Perspective,2025,T29,,R099
+https://arxiv.org/pdf/2411.15124,Lambert et al.,Tülu 3: Pushing Frontiers in Open Language Model Post-Training,2024,T30,,R100
+https://arxiv.org/pdf/2107.03374,Chen et al.,Evaluating Large Language Models Trained on Code,2021,T30,,R101
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.Conv2d.html,PyTorch,Conv2d,2.9,T31,,R102
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.MaxPool2d.html,PyTorch,MaxPool2d,2.9,T31,,R103
+https://distill.pub/2019/computing-receptive-fields/,"Araujo, Norris & Sim",Computing Receptive Fields of Convolutional Neural Networks,2019,T31,,R104
+https://arxiv.org/pdf/1505.04597,"Ronneberger, Fischer & Brox",U-Net: Convolutional Networks for Biomedical Image Segmentation,2015,T31,,R105
+https://arxiv.org/pdf/2010.11929,Dosovitskiy et al.,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,2021,T31 Q51,Q96,R106
+https://arxiv.org/pdf/1612.00593,Qi et al.,PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation,2017,T31 Q100,,R107
+https://arxiv.org/pdf/2002.05709,Chen et al.,A Simple Framework for Contrastive Learning of Visual Representations,2020,T32,Q103,R108
+https://arxiv.org/pdf/2111.06377,He et al.,Masked Autoencoders Are Scalable Vision Learners,2022,T32 Q98,,R109
+https://arxiv.org/pdf/2103.00020,Radford et al.,Learning Transferable Visual Models From Natural Language Supervision,2021,T32 Q52,Q97,R110
+https://arxiv.org/pdf/2304.08485,H. Liu et al.,Visual Instruction Tuning,2023,T33 Q56,Q53 Q54 Q95,R112
+https://arxiv.org/pdf/2301.12597,J. Li et al.,BLIP-2,2023,T33 Q58,Q59,R113
+https://docs.pytorch.org/docs/2.9/generated/torch.stft.html,PyTorch,torch.stft,2.9,T34,,R115
+https://ffmpeg.org/doxygen/trunk/structAVFrame.html,FFmpeg,AVFrame,trunk,T34,,R116
+https://arxiv.org/pdf/1312.6114,D. P. Kingma and M. Welling,Auto-Encoding Variational Bayes,2014,T35,,R118
+https://arxiv.org/pdf/1406.2661,I. Goodfellow et al.,Generative Adversarial Nets,2014,T36,,R119
+https://arxiv.org/pdf/2006.11239,"J. Ho, A. Jain and P. Abbeel",Denoising Diffusion Probabilistic Models,2020,T37,,R121
+https://arxiv.org/pdf/2207.12598,J. Ho and T. Salimans,Classifier-Free Diffusion Guidance,2022,T37,,R122
+https://arxiv.org/pdf/1606.07947,Y. Kim and A. M. Rush,Sequence-Level Knowledge Distillation,2016,T38,,R124
+https://arxiv.org/pdf/1503.02531,"G. Hinton, O. Vinyals and J. Dean",Distilling the Knowledge in a Neural Network,2015,T38,,R123
+https://docs.pytorch.org/tutorials/intermediate/pruning_tutorial.html,PyTorch,Pruning Tutorial,online,T39,,R125
+https://docs.pytorch.org/docs/2.9/sparse.html,PyTorch,torch.sparse,2.9,T39,,R126
+https://arxiv.org/pdf/2210.17323,E. Frantar et al.,GPTQ,2023,T40,,R128
+https://arxiv.org/abs/2306.00978,J. Lin et al.,AWQ,2023,T40,,R129
+https://docs.pytorch.org/docs/2.9/torch_cuda_memory.html,PyTorch,Understanding CUDA Memory Usage,2.9,T41,,R131
+https://docs.pytorch.org/docs/2.9/checkpoint.html,PyTorch,torch.utils.checkpoint,2.9,T41 Q26,,R132
+https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html,NVIDIA,CUDA C++ Best Practices Guide,13.5,T42,,R134
+https://triton-lang.org/main/getting-started/tutorials/01-vector-add.html,Triton,Vector Addition,main,T42,,R135
+https://arxiv.org/pdf/2205.14135,T. Dao et al.,FlashAttention,2022,T42,,R136
+https://docs.pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html,PyTorch,DistributedDataParallel,2.9,T43,Q73,R137
+https://raw.githubusercontent.com/pytorch/pytorch/v2.9.0/torch/utils/data/distributed.py,PyTorch contributors,DistributedSampler in PyTorch 2.9.0,2025,T43,Q72,R701
+https://arxiv.org/pdf/1910.02054,S. Rajbhandari et al.,ZeRO,2020,T43 Q45,,R138
+https://arxiv.org/pdf/2104.04473,D. Narayanan et al.,Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM,2021,T43,,R139
+https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html,PyTorch,Saving and Loading Models,online,T44,Q03 Q08 Q48 Q49,R140
+https://docs.python.org/3/library/os.html,Python Software Foundation,os,3,T44 Q47,,R141
+https://www.usenix.org/system/files/osdi22-yu.pdf,G.-I. Yu et al.,Orca,2022,T45,K03,R143
+https://arxiv.org/pdf/2309.06180,W. Kwon et al.,Efficient Memory Management for Large Language Model Serving with PagedAttention,2023,T45 Q36 Q87,Q37,R144
+https://scikit-learn.org/stable/modules/calibration.html,scikit-learn,Probability calibration,stable,T46,,R146
+https://proceedings.mlr.press/v70/guo17a/guo17a.pdf,C. Guo et al.,On Calibration of Modern Neural Networks,2017,T46,,R147
+https://arxiv.org/pdf/2311.04850,S. Yang et al.,Rethinking Benchmark and Contamination for Language Models with Rephrased Samples,2023,T47,,R148
+https://arxiv.org/pdf/2306.05685,L. Zheng et al.,Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,2023,T47,,R149
+https://aclanthology.org/W04-3250.pdf,P. Koehn,Statistical Significance Tests for Machine Translation Evaluation,2004,T47,,R150
+https://www.rfc-editor.org/rfc/rfc9110.html,"Fielding, Nottingham & Reschke",HTTP Semantics,"RFC 9110, 2022",Q04,,R408
+https://huggingface.co/docs/transformers/v4.57.3/en/main_classes/model,Hugging Face,Models · resize_token_embeddings,4.57.3,Q02,,R411
+https://arxiv.org/pdf/1911.02150,Shazeer,Fast Transformer Decoding: One Write-Head is All You Need,2019,Q19,,R401
+https://proceedings.mlr.press/v119/xiong20b/xiong20b.pdf,Xiong et al.,On Layer Normalization in the Transformer Architecture,2020,Q28,,R409
+https://arxiv.org/pdf/2002.05202,Shazeer,GLU Variants Improve Transformer,2020,Q23,,R402
+https://arxiv.org/pdf/2309.00071,Peng et al.,YaRN,2024,Q31 Q82,,R211
+https://arxiv.org/pdf/2403.13298,Heo et al.,Rotary Position Embedding for Vision Transformer,2024,Q34,,R219
+https://docs.pytorch.org/docs/2.9/fsdp.html,PyTorch,FullyShardedDataParallel,2.9,Q46,,R403
+https://huggingface.co/docs/transformers/v4.57.3/en/main_classes/text_generation,Hugging Face,Transformers · Generation,4.57.3,Q01,Q11,R273
+https://docs.pytorch.org/docs/2.9/notes/randomness.html,PyTorch,Reproducibility,2.9,Q14,,R405
+https://arxiv.org/pdf/2306.17806,Sanchez et al.,Stay on topic with Classifier-Free Guidance,2023,Q92,,R416
+https://arxiv.org/pdf/2007.14966,S. Basu et al.,Mirostat: A Neural Text Decoding Algorithm that Directly Controls Perplexity,ICLR 2021,Q94,,R300
+https://arxiv.org/pdf/2310.06825,Jiang et al.,Mistral 7B,2023,K04,,R306
+https://arxiv.org/pdf/2303.15343,Zhai et al.,Sigmoid Loss for Language Image Pre-Training,2023,Q55,,R326
+https://docs.python.org/3.12/library/functions.html#zip,Python Software Foundation,Built-in Functions · zip,3.12,V01,,R412
+https://numpy.org/doc/2.3/user/basics.indexing.html,NumPy,Indexing on ndarrays,2.3,Q61,,R404
+https://docs.python.org/3/library/multiprocessing.html,Python Software Foundation,multiprocessing — Process-based parallelism,3,Q64,,R367

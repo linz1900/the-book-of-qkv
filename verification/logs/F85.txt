@@ -1,0 +1,3 @@
+PASS 13ec0ca792473295ff1b6634df0688fdeea5f79f36f89ae77c686ebec073449f
+torch.Size([2, 3, 4]) tensor([[False,  True, False],
+        [False, False, False]])

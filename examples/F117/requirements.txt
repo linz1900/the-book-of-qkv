@@ -1,0 +1,15 @@
+# Install a PyTorch build for your device first. See ../environment.txt for the CPU environment.
+torch>=2.5,<3
+numpy>=1.26,<3
+pytest>=8,<10
+requests>=2.31,<3
+transformers==4.57.3
+tokenizers>=0.22,<0.23
+datasets==3.6.0
+accelerate>=1.1,<2
+safetensors>=0.5
+tqdm>=4.66
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
+Pygments>=2.18

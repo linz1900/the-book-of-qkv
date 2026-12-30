@@ -1,0 +1,5 @@
+4 True True False
+5 False False True
+6 False False True
+training boundary 2.8164965809277263 four days 68.941135705822
+training boundary 2.8164965809277263 four days 7.535533905932738

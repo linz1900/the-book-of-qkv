@@ -1,0 +1,3 @@
+PASS d17b1884f35a4f5bba172812b1071b3386725e056fe7312940d7983ad47b92a1
+per-rank sum tensor([[-2.,  6.],
+        [-2.,  6.]])

@@ -1,0 +1,214 @@
+{
+  "T04": [
+    "同一个输出，两条反向路径",
+    "One output, two gradient paths"
+  ],
+  "T05": [
+    "残差项与分支梯度相加",
+    "Adding the shortcut and branch gradients"
+  ],
+  "T13": [
+    "因果掩码改变了哪一个分母",
+    "Which denominator does the causal mask change?"
+  ],
+  "Q15": [
+    "分别检查被遮住的键和值",
+    "Test the hidden key and value separately"
+  ],
+  "T24": [
+    "冻结主路，沿旁路加入低秩更新",
+    "A low-rank update alongside a frozen projection"
+  ],
+  "T31": [
+    "移动卷积核，追踪亮度台阶",
+    "Slide a kernel across a brightness step"
+  ],
+  "T42": [
+    "第 129 个分数如何改变前 128 项",
+    "How score 129 changes the other 128 terms"
+  ],
+  "T37": [
+    "同一条前向轨迹中的十六次加噪",
+    "Sixteen noise steps along one forward trajectory"
+  ],
+  "T34": [
+    "窗口 3 落在哪一帧？",
+    "Where does audio window 3 land?"
+  ],
+  "Q22": [
+    "因果掩码从哪一列开始？",
+    "Where does the causal mask start?"
+  ],
+  "Q34": [
+    "六个通道，三个独立旋转平面",
+    "Six channels in three rotation planes"
+  ],
+  "Q35": [
+    "找回前一个符号",
+    "Recovering the previous symbol"
+  ],
+  "Q38": [
+    "越过阈值的第一项",
+    "The first token to reach the threshold"
+  ],
+  "Q85": [
+    "第 100 次访问前后",
+    "On the hundredth access"
+  ],
+  "Q98": [
+    "将图块放回原坐标",
+    "Put each patch back in place"
+  ],
+  "Q100": [
+    "重复点会移动质心吗？",
+    "Does a duplicate move the centroid?"
+  ],
+  "T03": [
+    "概率翻倍，损失减少多少",
+    "How far does the loss fall when probability doubles?"
+  ],
+  "T09": [
+    "同一份语料，三种抽样单位",
+    "Three sampling units for the same corpus"
+  ],
+  "T15": [
+    "每一次调用都从首字符算起",
+    "How much of the prefix is read again?"
+  ],
+  "T18": [
+    "从位置 0 到位置 6 的路径",
+    "Paths from position 0 to position 6"
+  ],
+  "T22": [
+    "改动一个偏置后，哪几次调用能读到它",
+    "Which calls see the changed bias?"
+  ],
+  "T23": [
+    "旧域与新域的损失沿不同方向移动",
+    "Two validation losses, one update"
+  ],
+  "T25": [
+    "奖励能否区分质量和单位",
+    "Can the reward separate mass from units?"
+  ],
+  "T26": [
+    "偏好分差从哪里来",
+    "Where does the DPO margin come from?"
+  ],
+  "T27": [
+    "终点以后的 99 应该传多远",
+    "Should a padded reward flow backward?"
+  ],
+  "T28": [
+    "两个比率相乘后，哪一步的变化消失了",
+    "What does a product of ratios hide?"
+  ],
+  "T29": [
+    "同一条回答，换一个比较组",
+    "One answer against different baselines"
+  ],
+  "T30": [
+    "相差万分之一的两次提交",
+    "Two submissions one ten-thousandth apart"
+  ],
+  "T36": [
+    "改变偏置，观察判别边界的平移",
+    "Moving a discriminator’s boundary"
+  ],
+  "Q04": [
+    "从偏移 4 接着写，还是重写？",
+    "Resume at offset 4 or start again?"
+  ],
+  "Q20": [
+    "六个查询头各自读哪一组值？",
+    "Which values do the six query heads read?"
+  ],
+  "Q29": [
+    "单位向量旋转后，哪个通道变化？",
+    "Where does the rotated basis vector land?"
+  ],
+  "Q01": [
+    "续写从哪一列开始？",
+    "Where does the continuation start?"
+  ],
+  "K04": [
+    "沿绝对位置读出环形缓存",
+    "Reading a ring by absolute position"
+  ],
+  "Q37": [
+    "同一批请求需要多少缓存？",
+    "How much memory does this batch need?"
+  ],
+  "Q51": [
+    "第二个图块的左上角在哪里？",
+    "Which pixel starts the second patch?"
+  ],
+  "V01": [
+    "真零和缺测分别落在哪一组？",
+    "Where do a real zero and a missing entry land?"
+  ],
+  "Q09": [
+    "损失都相同，梯度落在哪一格？",
+    "Equal losses, different gradient locations"
+  ],
+  "Q17": [
+    "屏蔽一列和屏蔽一行有什么差别？",
+    "Blocking a column versus blocking a row"
+  ],
+  "Q26": [
+    "七层网络在哪里切开？",
+    "Where should seven layers be split?"
+  ],
+  "Q42": [
+    "为什么两份困惑度不能直接平均？",
+    "Why do the two perplexities not average?"
+  ],
+  "Q88": [
+    "一次通过校准，换个查询还成立吗？",
+    "Does pruning pass on a different query?"
+  ],
+  "T16": [
+    "保留哪条路？",
+    "Which path survives?"
+  ],
+  "T19": [
+    "Blue 站，R7 在几号站台？",
+    "Which platform for R7 at Blue?"
+  ],
+  "T33": [
+    "两张图，三种接法",
+    "Two images, three interfaces"
+  ],
+  "T44": [
+    "微批之间断电",
+    "Power loss between microbatches"
+  ],
+  "Q23": [
+    "前缀会跟着末词变吗？",
+    "Can a suffix change the prefix?"
+  ],
+  "Q30": [
+    "续写时的两个起点",
+    "Two offsets for continuation"
+  ],
+  "Q32": [
+    "第 4 行读取六个键",
+    "Row 4 reads six keys"
+  ],
+  "Q57": [
+    "图块能改写哪一行？",
+    "Which rows can the patches change?"
+  ],
+  "Q84": [
+    "两个半字节拼成一个字节",
+    "Pack two nibbles per byte"
+  ],
+  "Q94": [
+    "点选一个允许抽取的词",
+    "Choose an eligible token"
+  ],
+  "reverse": [
+    "从噪声到条纹的 64 步",
+    "From noise to a stripe in 64 steps"
+  ]
+}

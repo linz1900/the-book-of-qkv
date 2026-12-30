@@ -1,0 +1,2 @@
+2.9.1+cpu
+[tensor([[0.1000, 0.1857]], dtype=torch.float64), tensor([[0.1000, 0.2000]], dtype=torch.float64)] direct / compensated MSE 0.03451466666666664 0.0009146666666666718

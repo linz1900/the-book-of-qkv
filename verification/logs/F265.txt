@@ -1,0 +1,2 @@
+PASS 151be02d9edb29160395007438e93380b157a373a82350716ae1cafd3ac81587
+{'q1': {'prompt': 'Compute 2 + 3.', 'raw': '5', 'gold': '5', 'correct': True}, 'q2': {'prompt': 'Compute 7 + 5.', 'raw': '2', 'gold': '12', 'correct': False}} 0.5

@@ -1,0 +1,12 @@
+All example directories match the previous package, byte for byte. All plates unchanged.
+Directory-level Python digests against test history 391
+Citation occurrences per edition Counter({'cited': 264, 'local': 38})
+Distinct cited external URLs 158
+Reference records Counter({'cited': 211, 'companion': 109, 'attribution': 100, 'background': 43, 'local': 33})
+zh 156 nodes, 277 labs, 1118 exact Python texts, 452 named test listings, 9 plates. All inline links and backlinks valid. File names found in visible text 0 MathML 3378
+zh 1280 four link round trips, copy-to-clipboard byte check, no page overflow, pass
+zh 390 four link round trips, copy-to-clipboard byte check, no page overflow, pass
+en 156 nodes, 277 labs, 1118 exact Python texts, 452 named test listings, 9 plates. All inline links and backlinks valid. File names found in visible text 0 MathML 3331
+en 1280 four link round trips, copy-to-clipboard byte check, no page overflow, pass
+en 390 four link round trips, copy-to-clipboard byte check, no page overflow, pass
+PASS

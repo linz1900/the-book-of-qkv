@@ -1,0 +1,23 @@
+PASS 3ae1fe61e429dae1f837bf6b571bf10c61058c81a0e96fac303911ef03c54fde
+classification
+tensor([[1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]], dtype=torch.int32)
+translation source
+tensor([[1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]], dtype=torch.int32)
+translation target
+tensor([[1, 0, 0, 0],
+        [1, 1, 0, 0],
+        [1, 1, 1, 0],
+        [1, 1, 1, 1]], dtype=torch.int32)
+translation cross
+tensor([[1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]], dtype=torch.int32)
+continuation
+tensor([[1, 0, 0],
+        [1, 1, 0],
+        [1, 1, 1]], dtype=torch.int32)

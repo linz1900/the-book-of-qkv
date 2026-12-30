@@ -1,0 +1,2 @@
+PASS 99ca2937bd089ca932c6b5bd033df34e2cd0605ddfab37fd779a7c3adbb928e9
+{('old', 'web'): (90, 1), ('old', 'manual'): (4, 1), ('new', 'web'): (4, 0.75), ('new', 'manual'): (2, 0)} [('new', 'manual')] 0.97 0.6875

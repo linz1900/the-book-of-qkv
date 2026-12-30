@@ -1,0 +1,7 @@
+PASS f38432b8acce04ac8cb8bce13a6dda3dc73018b9d36c1f1898fded1ebeff54e2
+cpu cache False {'ttft_ms': 0.4631795, 'tokens_s': 1343.7419585442167, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache True {'ttft_ms': 0.2215295, 'tokens_s': 3481.7698880872113, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache True {'ttft_ms': 0.1832165, 'tokens_s': 8213.58820097521, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache False {'ttft_ms': 0.18569999999999998, 'tokens_s': 2869.835816394003, 'peak_gpu_bytes': None, 'first_correct': 5}
+TTFT change (ms) -0.12206675000000003
+throughput ratio 2.7756359829465596

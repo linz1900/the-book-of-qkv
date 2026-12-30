@@ -1,0 +1,9 @@
+torch.float32 sequential max abs forward 0.0 backward 0.0
+torch.float32 custom positions max abs forward 0.0 backward 0.0
+torch.float64 sequential max abs forward 0.0 backward 0.0
+torch.float64 custom positions max abs forward 0.0 backward 0.0
+Trial 1 ms per forward 3.2559900999785896
+Trial 2 ms per forward 0.7121685000129219
+Trial 3 ms per forward 0.9388557999955083
+Trial 4 ms per forward 0.9237080000275455
+Trial 5 ms per forward 0.7069174999742245

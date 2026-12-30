@@ -1,0 +1,2 @@
+PASS eb6b75893bd144fa1976118da747f900e5e1cb1e9ed5ecf4aa129a3eb29d0308
+{'base': [0, 3], 'adapter': [3, 2], 'api_cases': 4}

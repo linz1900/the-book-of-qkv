@@ -1,0 +1,7 @@
+PASS 13eef520dff2ce2072aa8e07030d35abfcdeb329fe4bf34c2b7530f4aaf464e2
+......s...........ss....                                                 [100%]
+=========================== short test summary info ============================
+SKIPPED [1] test_public.py:106: 需要 CUDA
+SKIPPED [1] test_retained.py:322: CUDA memory accounting
+SKIPPED [1] test_retained.py:328: CUDA memory accounting
+21 passed, 3 skipped in 4.92s

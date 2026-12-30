@@ -1,0 +1,2 @@
+PASS 6e4f2273b38da06cef588451c6ca13a801eb2908fff6babd33324eb6b9ad2747
+{'hard': 1, 'easy': 9} {'h1': -1, 'h2': 1, 'e1': -1, 'e2': 1}

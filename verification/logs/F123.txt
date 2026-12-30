@@ -1,0 +1,2 @@
+PASS d7eb3518373b09ab11f00fff7e07572674118f933a8589b3b9e9b982cdc970d9
+[((True, False, False, 5), (True, True, True, 2)), ((True, True, True, 1), (False, True, False, 1)), ((True, True, True, 2), (True, True, True, 2))] Counter({1: 1, -1: 1, 0: 1})

@@ -1,0 +1,2 @@
+PASS 6281b62e76ae227ee0e6dc56b488fd6636682fd96589282c4e849d71e20a0342
+[{'id': 1, 'raw': 'FINAL=4', 'parsed': 4, 'status': 'correct'}, {'id': 2, 'raw': 'FINAL=5', 'parsed': 5, 'status': 'wrong'}, {'id': 3, 'raw': 'four', 'parsed': None, 'status': 'parse_error'}, {'id': 4, 'raw': 'FINAL=4', 'parsed': 4, 'status': 'checker_error', 'reason': 'TimeoutError'}] 2 0.5 0.5

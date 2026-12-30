@@ -1,0 +1,2 @@
+PASS 9987f5c3ba64a3a26adb0df088130be275ccd3bd038b2574a8ebdf6c181c8de2
+{'prompt': 'A bag weighs 3 kg. Repeat its mass with units.', 'human': ('3 kg', '3'), 'new': ['It weighs 3 kg', 'It weighs 3'], 'scores': [0.5, 0.0], 'before': [0.5, 0.5], 'after': [0.562176525592804, 0.4378235340118408]}

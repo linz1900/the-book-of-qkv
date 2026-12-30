@@ -1,0 +1,139 @@
+Adapter acceptance: False
+PASS: artifact checks, held-out continuations, KV parity, interleaved requests and WSGI
+Adapter acceptance: False
+PASS: artifact checks, held-out continuations, KV parity, interleaved requests and WSGI
+Rejected: vocab.json
+Rejected: base.pt
+Rejected: decision.json
+{
+  "before": {
+    ">": {
+      "pairs": [
+        {
+          "pred": "70123456",
+          "gold": "70123456"
+        },
+        {
+          "pred": "01234567",
+          "gold": "01234567"
+        }
+      ],
+      "correct": 16,
+      "total": 16
+    },
+    "<": {
+      "pairs": [
+        {
+          "pred": "70123456",
+          "gold": "54321076"
+        },
+        {
+          "pred": "01234567",
+          "gold": "65432107"
+        }
+      ],
+      "correct": 4,
+      "total": 16
+    }
+  },
+  "ablation": {
+    "head_only": {
+      "parameters": 136,
+      "last_training_nll": 0.5474077463150024,
+      "metrics": {
+        ">": {
+          "pairs": [
+            {
+              "pred": "76701232",
+              "gold": "70123456"
+            },
+            {
+              "pred": "67670123",
+              "gold": "01234567"
+            }
+          ],
+          "correct": 1,
+          "total": 16
+        },
+        "<": {
+          "pairs": [
+            {
+              "pred": "76701232",
+              "gold": "54321076"
+            },
+            {
+              "pred": "67670123",
+              "gold": "65432107"
+            }
+          ],
+          "correct": 3,
+          "total": 16
+        }
+      }
+    },
+    "expanded": {
+      "parameters": 712,
+      "last_training_nll": 0.0038069412112236023,
+      "metrics": {
+        ">": {
+          "pairs": [
+            {
+              "pred": "54567012",
+              "gold": "70123456"
+            },
+            {
+              "pred": "34343434",
+              "gold": "01234567"
+            }
+          ],
+          "correct": 0,
+          "total": 16
+        },
+        "<": {
+          "pairs": [
+            {
+              "pred": "54545654",
+              "gold": "54321076"
+            },
+            {
+              "pred": "65432323",
+              "gold": "65432107"
+            }
+          ],
+          "correct": 7,
+          "total": 16
+        }
+      }
+    }
+  },
+  "after": {
+    ">": {
+      "pairs": [
+        {
+          "pred": "54567012",
+          "gold": "70123456"
+        },
+        {
+          "pred": "34343434",
+          "gold": "01234567"
+        }
+      ],
+      "correct": 0,
+      "total": 16
+    },
+    "<": {
+      "pairs": [
+        {
+          "pred": "54545654",
+          "gold": "54321076"
+        },
+        {
+          "pred": "65432323",
+          "gold": "65432107"
+        }
+      ],
+      "correct": 7,
+      "total": 16
+    }
+  }
+}

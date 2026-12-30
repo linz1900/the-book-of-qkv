@@ -1,0 +1,12 @@
+I like tea -> . 0.99912
+We like tea -> too 0.99958
+Checks passed. 2.9.1+cpu 1496 parameters
+cross attention: 2 heads x 1 target x 3 source -> 我
+cross attention: 2 heads x 2 target x 3 source -> 喜欢
+cross attention: 2 heads x 3 target x 3 source -> 茶
+translation: I like tea -> 我 喜欢 茶
+I like tea -> . 0.99912
+We like tea -> too 0.99958
+mean |difference| at tea: 0.1267263200134039
+mean |difference| at tea: 5.575000137090683
+All pairs, prefixes and saved traces verified.

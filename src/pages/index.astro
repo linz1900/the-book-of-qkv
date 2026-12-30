@@ -1,0 +1,42 @@
+---
+import fs from 'node:fs';
+import Top from '../components/Top.astro';
+import Icons from '../components/Icons.astro';
+import Nav from '../components/Nav.astro';
+import Graph from '../components/Graph.astro';
+const root = process.cwd()+'/';
+const read = (file:string) => fs.readFileSync(root+file,'utf8');
+const css=read('src/type.css')+'@font-face{font-family:NewCM;src:url(data:font/woff2;base64,'+fs.readFileSync(root+'assets/NewCMMath-Book.woff2').toString('base64')+') format("woff2")}'+read('src/reader.css')+read('src/figures/nine.css')+read('src/book.css');
+const js=(read('.book/bin.js')+'\n;\n'+['figures/opening','figures/loss','figures/xor','figures/prop','figures/nine','figures/special/index','figures/plots/index','graph','copy','tabs','code','read'].map(f=>read('src/'+f+'.js')).join('\n;\n')).replace(/<\/script/gi,'<\\/script');
+const notices=fs.readdirSync('licenses').map(f=>read('licenses/'+f)).join('\n')+'\n'+read('assets/Upstream.txt')+'\n'+read('RIGHTS.md')
+---
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f1e3b"/><meta name="color-scheme" content="dark"/>
+  <meta name="description" content="An interactive book about how language models learn, generate text and run in production. Explore theory and engineering through Python, in English or Chinese."/>
+  <title>Preface · The Book of QKV</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' fill='%23232241' rx='4'/%3E%3Cpath d='M12 6H4v20h8' fill='none' stroke='%23bca9ff' stroke-width='4'/%3E%3Cpath d='M20 6h8v20h-8' fill='none' stroke='%238ce5ca' stroke-width='4'/%3E%3Cpath d='M10 14h5v5h-5zm7 0h5v5h-5z' fill='%23ffd477'/%3E%3C/svg%3E"/>
+  <style is:inline set:html={css}></style>
+ </head>
+ <body>
+  <Icons/><Top/>
+  <div id="shade" hidden></div>
+  <div class="layout frame">
+   <Nav/>
+   <main>
+    <div id="text"><noscript>This interactive edition requires JavaScript. 请启用 JavaScript 阅读本书。</noscript></div>
+    <footer id="foot"></footer>
+   </main>
+   <Graph/>
+  </div>
+  <dialog id="finder" aria-labelledby="search_title">
+   <div class="findbar"><h2 id="search_title">Search</h2><button id="closefinder" data-aria="关闭" aria-label="Close"><svg class="ic"><use href="#i-close"/></svg></button></div>
+   <input id="query" type="search" autocomplete="off" aria-label="Search" data-aria="搜索"/><div id="filters"></div><div id="results"></div>
+  </dialog>
+  <template id="font-license" set:text={notices}></template>
+  <script id="db" type="application/octet-stream" is:inline set:html={read(".book/db.txt")}></script>
+  <script is:inline set:html={js}></script>
+ </body>
+</html>

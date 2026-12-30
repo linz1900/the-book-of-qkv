@@ -1,0 +1,626 @@
+{
+  "T01": [
+    "神经网络",
+    "Neural nets"
+  ],
+  "T02": [
+    "张量布局",
+    "Tensor layout"
+  ],
+  "T03": [
+    "概率与损失",
+    "Probability"
+  ],
+  "T04": [
+    "反向传播",
+    "Backprop"
+  ],
+  "T05": [
+    "残差与尺度",
+    "Residuals"
+  ],
+  "T06": [
+    "优化器",
+    "Optimizers"
+  ],
+  "T07": [
+    "混合精度",
+    "Mixed prec."
+  ],
+  "T08": [
+    "实验对照",
+    "Controls"
+  ],
+  "T09": [
+    "语料分布",
+    "Corpus mix"
+  ],
+  "T10": [
+    "词元与嵌入",
+    "Embeddings"
+  ],
+  "T11": [
+    "自回归建模",
+    "Next token"
+  ],
+  "T12": [
+    "解码器",
+    "Decoder"
+  ],
+  "T13": [
+    "自注意力",
+    "Attention"
+  ],
+  "T14": [
+    "位置编码",
+    "Position"
+  ],
+  "T15": [
+    "采样",
+    "Sampling"
+  ],
+  "T16": [
+    "搜索与约束",
+    "Search"
+  ],
+  "T17": [
+    "键值缓存",
+    "KV cache"
+  ],
+  "T18": [
+    "长上下文",
+    "Long context"
+  ],
+  "T19": [
+    "检索增强",
+    "Retrieval"
+  ],
+  "T20": [
+    "混合专家",
+    "MoE"
+  ],
+  "T21": [
+    "状态空间",
+    "SSM"
+  ],
+  "T22": [
+    "动态深度",
+    "Dynamic depth"
+  ],
+  "T23": [
+    "监督微调",
+    "SFT"
+  ],
+  "T24": [
+    "低秩适配",
+    "LoRA"
+  ],
+  "T25": [
+    "偏好与奖励",
+    "RLHF"
+  ],
+  "T26": [
+    "离线偏好",
+    "DPO"
+  ],
+  "T27": [
+    "策略梯度",
+    "Policy grad"
+  ],
+  "T28": [
+    "近端策略",
+    "PPO"
+  ],
+  "T29": [
+    "组内优势",
+    "GRPO"
+  ],
+  "T30": [
+    "验证器",
+    "Verifiers"
+  ],
+  "T31": [
+    "视觉词元",
+    "Vision"
+  ],
+  "T32": [
+    "对比学习",
+    "CLIP"
+  ],
+  "T33": [
+    "图文接入",
+    "Vision to text"
+  ],
+  "T34": [
+    "音视频对齐",
+    "A/V sync"
+  ],
+  "T35": [
+    "变分推断",
+    "VAE"
+  ],
+  "T36": [
+    "对抗生成",
+    "GAN"
+  ],
+  "T37": [
+    "扩散模型",
+    "Diffusion"
+  ],
+  "T38": [
+    "知识蒸馏",
+    "Distillation"
+  ],
+  "T39": [
+    "剪枝",
+    "Pruning"
+  ],
+  "T40": [
+    "低比特量化",
+    "Quantization"
+  ],
+  "T41": [
+    "激活重算",
+    "Recompute"
+  ],
+  "T42": [
+    "算子融合",
+    "GPU kernels"
+  ],
+  "T43": [
+    "分布式训练",
+    "Distributed"
+  ],
+  "T44": [
+    "断点与恢复",
+    "Recovery"
+  ],
+  "T45": [
+    "推理服务",
+    "Serving"
+  ],
+  "T46": [
+    "概率校准",
+    "Calibration"
+  ],
+  "T47": [
+    "模型评估",
+    "Evaluation"
+  ],
+  "K01": [
+    "缓存重排",
+    "Cache reorder"
+  ],
+  "K02": [
+    "逐词解码",
+    "Incremental"
+  ],
+  "K03": [
+    "请求移除",
+    "Compaction"
+  ],
+  "K04": [
+    "窗口偏移",
+    "Window offset"
+  ],
+  "V01": [
+    "词元池化",
+    "Token pooling"
+  ],
+  "Q01": [
+    "变长生成",
+    "Padded decode"
+  ],
+  "Q02": [
+    "扩充词表",
+    "Vocab growth"
+  ],
+  "Q03": [
+    "分片核对",
+    "Shard checks"
+  ],
+  "Q04": [
+    "断点下载",
+    "Resume files"
+  ],
+  "Q05": [
+    "权重迁移",
+    "Weight reuse"
+  ],
+  "Q06": [
+    "回答对齐",
+    "Answer shift"
+  ],
+  "Q07": [
+    "梯度裁剪",
+    "Grad clipping"
+  ],
+  "Q08": [
+    "更新断点",
+    "Step recovery"
+  ],
+  "Q09": [
+    "填充与损失",
+    "Padded loss"
+  ],
+  "Q10": [
+    "在线装包",
+    "Packing"
+  ],
+  "Q11": [
+    "停止词",
+    "Stop strings"
+  ],
+  "Q12": [
+    "长度分批",
+    "Bucketing"
+  ],
+  "Q13": [
+    "截断与复用",
+    "Cache reuse"
+  ],
+  "Q14": [
+    "复现生成",
+    "Determinism"
+  ],
+  "Q15": [
+    "可见性与值",
+    "Masked sum"
+  ],
+  "Q16": [
+    "多头拆分",
+    "Split heads"
+  ],
+  "Q17": [
+    "合并掩码",
+    "Mask merge"
+  ],
+  "Q18": [
+    "稳定归一化",
+    "Softmax"
+  ],
+  "Q19": [
+    "多查询",
+    "MQA"
+  ],
+  "Q20": [
+    "分组查询",
+    "GQA"
+  ],
+  "Q21": [
+    "两处随机丢弃",
+    "Dropout"
+  ],
+  "Q22": [
+    "注意力后端",
+    "Backends"
+  ],
+  "Q23": [
+    "解码块",
+    "Decoder block"
+  ],
+  "Q24": [
+    "编码与解码",
+    "Enc–dec"
+  ],
+  "Q25": [
+    "均方根尺度",
+    "RMSNorm"
+  ],
+  "Q26": [
+    "重算与梯度",
+    "Checkpointing"
+  ],
+  "Q27": [
+    "自定头宽",
+    "Head width"
+  ],
+  "Q28": [
+    "归一化次序",
+    "Norm order"
+  ],
+  "Q29": [
+    "旋转位置",
+    "RoPE"
+  ],
+  "Q30": [
+    "旋转与缓存",
+    "RoPE offset"
+  ],
+  "Q31": [
+    "长度扩展",
+    "RoPE growth"
+  ],
+  "Q32": [
+    "距离偏置",
+    "ALiBi"
+  ],
+  "Q33": [
+    "旋转轴",
+    "RoPE axes"
+  ],
+  "Q34": [
+    "二维位置",
+    "2D RoPE"
+  ],
+  "Q35": [
+    "编码对照",
+    "PE controls"
+  ],
+  "Q36": [
+    "分页追加",
+    "KV pages"
+  ],
+  "Q37": [
+    "单卡容量",
+    "KV capacity"
+  ],
+  "Q38": [
+    "采样顺序",
+    "Top-k & p"
+  ],
+  "Q39": [
+    "重复惩罚",
+    "Repetition"
+  ],
+  "Q40": [
+    "束搜索终止",
+    "Beam stopping"
+  ],
+  "Q41": [
+    "约束生成",
+    "Constraints"
+  ],
+  "Q42": [
+    "困惑度",
+    "Perplexity"
+  ],
+  "Q43": [
+    "溢出跳步",
+    "Overflow"
+  ],
+  "Q44": [
+    "累积中断",
+    "Mid-step"
+  ],
+  "Q45": [
+    "状态分片",
+    "ZeRO-2"
+  ],
+  "Q46": [
+    "线性层分片",
+    "FSDP"
+  ],
+  "Q47": [
+    "原子保存",
+    "Atomic save"
+  ],
+  "Q48": [
+    "恢复一致性",
+    "Next step"
+  ],
+  "Q49": [
+    "有效断点",
+    "Valid snapshot"
+  ],
+  "Q50": [
+    "分布式日志",
+    "Metrics"
+  ],
+  "Q51": [
+    "切分图块",
+    "Patchify"
+  ],
+  "Q52": [
+    "跨卡配对",
+    "Pair offsets"
+  ],
+  "Q53": [
+    "视觉投影",
+    "Projection"
+  ],
+  "Q54": [
+    "图文标签",
+    "Image labels"
+  ],
+  "Q55": [
+    "多个正例",
+    "Multi-positive"
+  ],
+  "Q56": [
+    "插入图片",
+    "Image tokens"
+  ],
+  "Q57": [
+    "跨模态读取",
+    "Cross-attn"
+  ],
+  "Q58": [
+    "查询压缩",
+    "Query pooling"
+  ],
+  "Q59": [
+    "迭代读取",
+    "Latent reads"
+  ],
+  "Q60": [
+    "图片边界",
+    "Image spans"
+  ],
+  "Q61": [
+    "视频采帧",
+    "Sample frames"
+  ],
+  "Q62": [
+    "逐帧装包",
+    "Frame packing"
+  ],
+  "Q63": [
+    "音频池化",
+    "Audio pooling"
+  ],
+  "Q64": [
+    "解码故障",
+    "Decode faults"
+  ],
+  "Q65": [
+    "来源配比",
+    "Data mixing"
+  ],
+  "Q66": [
+    "在线去重",
+    "Deduplication"
+  ],
+  "Q67": [
+    "来源筛选",
+    "Filtering"
+  ],
+  "Q68": [
+    "文档隔离",
+    "Document mask"
+  ],
+  "Q69": [
+    "过滤复核",
+    "Filter audit"
+  ],
+  "Q70": [
+    "掩码泄漏",
+    "Mask leak"
+  ],
+  "Q71": [
+    "续写位置",
+    "Chunk offset"
+  ],
+  "Q72": [
+    "预取恢复",
+    "Prefetch"
+  ],
+  "Q73": [
+    "通信顺序",
+    "Collectives"
+  ],
+  "Q74": [
+    "首个坏数",
+    "First NaN"
+  ],
+  "Q75": [
+    "部分旋转",
+    "Partial RoPE"
+  ],
+  "Q76": [
+    "旋转精度",
+    "RoPE precision"
+  ],
+  "Q77": [
+    "扩充旋转表",
+    "Table growth"
+  ],
+  "Q78": [
+    "旋转梯度",
+    "RoPE gradient"
+  ],
+  "Q79": [
+    "旋转与分组",
+    "RoPE + GQA"
+  ],
+  "Q80": [
+    "旋转表复用",
+    "Table sharing"
+  ],
+  "Q81": [
+    "前缀位置",
+    "Prefix LM"
+  ],
+  "Q82": [
+    "位置缩放",
+    "RoPE scaling"
+  ],
+  "Q83": [
+    "旋转测速",
+    "RoPE timing"
+  ],
+  "Q84": [
+    "缓存量化",
+    "Quantized KV"
+  ],
+  "Q85": [
+    "缓存预算",
+    "KV budget"
+  ],
+  "Q86": [
+    "缓存淘汰",
+    "KV eviction"
+  ],
+  "Q87": [
+    "前缀共享",
+    "Shared pages"
+  ],
+  "Q88": [
+    "缓存裁剪",
+    "KV pruning"
+  ],
+  "Q89": [
+    "稀疏可见集",
+    "Sparse keys"
+  ],
+  "Q90": [
+    "多样化束搜索",
+    "Diverse beams"
+  ],
+  "Q91": [
+    "草稿拒绝",
+    "Speculation"
+  ],
+  "Q92": [
+    "条件引导",
+    "Guidance"
+  ],
+  "Q93": [
+    "词内续写",
+    "Word prefix"
+  ],
+  "Q94": [
+    "动态阈值",
+    "Adaptive cut"
+  ],
+  "Q95": [
+    "多图组批",
+    "Multi-image"
+  ],
+  "Q96": [
+    "多尺度融合",
+    "Multi-scale"
+  ],
+  "Q97": [
+    "图文双任务",
+    "Joint training"
+  ],
+  "Q98": [
+    "遮挡重建",
+    "Masked patches"
+  ],
+  "Q99": [
+    "时间对齐",
+    "A/V alignment"
+  ],
+  "Q100": [
+    "点云顺序",
+    "Point clouds"
+  ],
+  "Q101": [
+    "视频方向",
+    "Time order"
+  ],
+  "Q102": [
+    "模态预算",
+    "Token budget"
+  ],
+  "Q103": [
+    "难负例",
+    "Hard negatives"
+  ],
+  "Q104": [
+    "多模态适配",
+    "Adapters"
+  ]
+}

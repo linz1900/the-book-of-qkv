@@ -1,0 +1,4 @@
+PASS baa9fc410211015ff6702bc9ede89553a04f4887718e4e9571224811ea0bb7c1
+tensor([[3.2500, 6.5000],
+        [7.2000, 8.2000],
+        [5.8000, 5.2000]], grad_fn=<IndexAddBackward0>)

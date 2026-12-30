@@ -1,0 +1,4 @@
+dot3=0 v3=99 w=[0.5, 0.5, 0.0] early=4 late=2.666667 deleted=4
+dot3=0 v3=-99 w=[0.5, 0.5, 0.0] early=4 late=2.666667 deleted=4
+dot3=1 v3=99 w=[0.5, 0.5, 0.0] early=4 late=1.986041 deleted=4
+bias weights=[0.3333333432674408, 0.6666666865348816] result=7

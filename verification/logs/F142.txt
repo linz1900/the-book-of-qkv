@@ -1,0 +1,2 @@
+PASS 5848fa7df8905053bd84e180154e2e267ea9072523b2ec28c77634107ebadb63
+7 {1: 'A', 4: 'B'} Counter({'ties': 2, 'duplicates': 1, 'conflicts': 1, 'all_tie': 1})

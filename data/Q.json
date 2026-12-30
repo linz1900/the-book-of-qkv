@@ -1,0 +1,1311 @@
+{
+  "T01": {
+    "sum": 2,
+    "coordinates": 1
+  },
+  "T02": {
+    "coordinates": 2,
+    "affine": 1,
+    "shape": 2
+  },
+  "T03": {
+    "mean": 2,
+    "slope": 2
+  },
+  "T04": {
+    "slope": 3,
+    "loss": 3,
+    "nonlinear": 2,
+    "affine": 2,
+    "xor": 1
+  },
+  "T05": {
+    "gradient": 3,
+    "backprop": 2,
+    "nonlinear": 2,
+    "tensorAxes": 2,
+    "slope": 1,
+    "activation": 2
+  },
+  "T06": {
+    "gradient": 3,
+    "backprop": 2,
+    "loss": 2
+  },
+  "T07": {
+    "gradient": 3,
+    "step": 3,
+    "denominator": 2,
+    "optimizer": 2,
+    "schedule": 1,
+    "backprop": 2
+  },
+  "T08": {
+    "loss": 2,
+    "step": 2,
+    "prob": 1,
+    "gradient": 1
+  },
+  "T09": {
+    "prob": 2,
+    "leakage": 2,
+    "controls": 2,
+    "denominator": 2,
+    "loss": 1
+  },
+  "T10": {
+    "gather": 3,
+    "gradient": 2,
+    "softmax": 2,
+    "tensorAxes": 2,
+    "corpus": 1
+  },
+  "T11": {
+    "logprob": 3,
+    "loss": 2,
+    "denominator": 2,
+    "vocab": 2,
+    "corpus": 2,
+    "tokenizer": 1
+  },
+  "T12": {
+    "embedding": 3,
+    "nextToken": 3,
+    "residual": 2,
+    "norm": 2,
+    "causal": 2,
+    "softmax": 2,
+    "tensorAxes": 1
+  },
+  "T13": {
+    "softmax": 3,
+    "tensorAxes": 3,
+    "decoder": 2,
+    "attention": 2,
+    "broadcast": 1,
+    "causal": 2
+  },
+  "T14": {
+    "attention": 3,
+    "projection": 2,
+    "heads": 2,
+    "causal": 1,
+    "embedding": 1,
+    "attentionMask": 1
+  },
+  "T15": {
+    "nextToken": 3,
+    "prob": 3,
+    "logits": 2,
+    "softmax": 2,
+    "causal": 1
+  },
+  "T16": {
+    "logprob": 3,
+    "candidates": 2,
+    "tokenizer": 2,
+    "sampling": 1,
+    "nextToken": 1,
+    "termination": 2
+  },
+  "T17": {
+    "decoder": 3,
+    "causal": 3,
+    "heads": 2,
+    "attention": 2,
+    "position": 2,
+    "nextToken": 1,
+    "decoderStep": 2,
+    "projection": 2,
+    "attentionMask": 2
+  },
+  "T18": {
+    "attention": 3,
+    "attentionMask": 2,
+    "kvCache": 1,
+    "position": 2,
+    "distance": 1,
+    "weightedSum": 1,
+    "causal": 2,
+    "window": 2
+  },
+  "T19": {
+    "context": 3,
+    "coverage": 1,
+    "controls": 2,
+    "nextToken": 2,
+    "evaluation": 1,
+    "prob": 2
+  },
+  "T20": {
+    "ffn": 3,
+    "softmax": 2,
+    "weightedSum": 2,
+    "gradient": 1,
+    "communicate": 2,
+    "sparse": 1,
+    "block": 2
+  },
+  "T21": {
+    "affine": 2,
+    "nonlinear": 1,
+    "causal": 1,
+    "kvCache": 1,
+    "stateUpdate": 1,
+    "recurrent": 1,
+    "decoderStep": 2,
+    "context": 1
+  },
+  "T22": {
+    "block": 2,
+    "gradient": 3,
+    "graph": 2,
+    "residual": 2,
+    "recurrent": 2,
+    "stateUpdate": 1
+  },
+  "T23": {
+    "nextToken": 3,
+    "labels": 3,
+    "lossMask": 2,
+    "mixture": 2,
+    "controls": 2,
+    "step": 1,
+    "optimizerState": 1
+  },
+  "T24": {
+    "finetune": 3,
+    "affine": 2,
+    "gradient": 2,
+    "tensorAxes": 2,
+    "optimizer": 2,
+    "quant": 1,
+    "optimizerState": 2,
+    "scale": 1,
+    "stopGradient": 2
+  },
+  "T25": {
+    "finetune": 3,
+    "prob": 2,
+    "loss": 2,
+    "causal": 2,
+    "leakage": 1,
+    "padding": 2,
+    "gradient": 1
+  },
+  "T26": {
+    "preference": 3,
+    "logprob": 3,
+    "answerMask": 2,
+    "reward": 2,
+    "gradient": 1,
+    "freeze": 2,
+    "klDivergence": 2,
+    "policy": 2
+  },
+  "T27": {
+    "gradient": 3,
+    "logprob": 3,
+    "reward": 2,
+    "sampling": 2,
+    "nextToken": 2,
+    "stopGradient": 1
+  },
+  "T28": {
+    "policy": 3,
+    "advantage": 3,
+    "reward": 2,
+    "logprob": 2,
+    "reference": 2,
+    "value": 1,
+    "klDivergence": 2,
+    "sampling": 2,
+    "stopGradient": 2
+  },
+  "T29": {
+    "advantage": 3,
+    "policy": 2,
+    "ratio": 2,
+    "clip": 2,
+    "reward": 2,
+    "denominator": 1,
+    "reference": 2,
+    "klDivergence": 2
+  },
+  "T30": {
+    "group": 3,
+    "relative": 3,
+    "evaluation": 2,
+    "reward": 2,
+    "prob": 1,
+    "advantage": 2
+  },
+  "T31": {
+    "tensorAxes": 3,
+    "residual": 2,
+    "gradient": 2,
+    "attention": 2,
+    "position": 1,
+    "padding": 1
+  },
+  "T32": {
+    "vision": 3,
+    "loss": 3,
+    "denominator": 2,
+    "softmax": 2,
+    "patches": 2,
+    "temperature": 2
+  },
+  "T33": {
+    "patches": 3,
+    "attention": 3,
+    "answerMask": 1,
+    "vision": 2,
+    "crossAttention": 2,
+    "causal": 2,
+    "contrast": 1,
+    "attentionMask": 2
+  },
+  "T34": {
+    "mean": 2,
+    "denominator": 2
+  },
+  "T35": {
+    "prob": 2,
+    "loss": 2,
+    "gradient": 2,
+    "logprob": 2,
+    "vision": 1,
+    "noise": 2,
+    "reconstruction": 2,
+    "klDivergence": 3
+  },
+  "T36": {
+    "gradient": 2,
+    "backprop": 2,
+    "prob": 2,
+    "loss": 2,
+    "freeze": 1,
+    "generation": 2,
+    "stopGradient": 2
+  },
+  "T37": {
+    "noise": 3,
+    "prob": 1,
+    "loss": 1,
+    "reconstruction": 3,
+    "generation": 2
+  },
+  "T38": {
+    "softmax": 3,
+    "loss": 3,
+    "gradient": 2,
+    "controls": 2,
+    "prob": 1,
+    "logits": 3,
+    "temperature": 2,
+    "distribution": 2,
+    "logprob": 2,
+    "klDivergence": 3
+  },
+  "T39": {
+    "affine": 2,
+    "tensorAxes": 2,
+    "layout": 2,
+    "controls": 2,
+    "kernel": 1,
+    "ffn": 3,
+    "memory": 2,
+    "timing": 1,
+    "sparse": 2
+  },
+  "T40": {
+    "precision": 3,
+    "affine": 2,
+    "controls": 2,
+    "perplexity": 1,
+    "activation": 2,
+    "rounding": 2
+  },
+  "T41": {
+    "graph": 3,
+    "optimizer": 3,
+    "precision": 2,
+    "backprop": 2,
+    "attention": 2,
+    "optimizerState": 2,
+    "gradient": 2,
+    "attentionMask": 1
+  },
+  "T42": {
+    "attention": 3,
+    "softmax": 3,
+    "stride": 2,
+    "memory": 2,
+    "weightedSum": 2,
+    "stability": 2
+  },
+  "T43": {
+    "gradient": 3,
+    "denominator": 3,
+    "memory": 2,
+    "optimizer": 2,
+    "gradientAccum": 1,
+    "optimizerState": 2
+  },
+  "T44": {
+    "optimizer": 3,
+    "step": 3,
+    "gradientAccum": 2,
+    "rng": 2,
+    "shard": 2,
+    "vocab": 1,
+    "optimizerState": 2
+  },
+  "T45": {
+    "kvCache": 3,
+    "decoderStep": 3,
+    "timing": 2,
+    "onlineSoftmax": 2,
+    "kvBudget": 1,
+    "kvLifetime": 3,
+    "refcount": 2,
+    "kvOwnership": 2
+  },
+  "T46": {
+    "prob": 3,
+    "evaluation": 2,
+    "logits": 2,
+    "loss": 2,
+    "controls": 1,
+    "logprob": 2
+  },
+  "T47": {
+    "controls": 3,
+    "leakage": 3,
+    "dedup": 2,
+    "evaluation": 2,
+    "verifier": 1,
+    "recordID": 2
+  },
+  "Q04": {
+    "integrity": 3,
+    "atomic": 2,
+    "bytes": 1,
+    "concurrency": 1
+  },
+  "Q03": {
+    "modelCheckpoint": 3,
+    "integrity": 2,
+    "verify": 2,
+    "shape": 1,
+    "shard": 2,
+    "precision": 1
+  },
+  "Q05": {
+    "modelCheckpoint": 3,
+    "embedding": 2,
+    "position": 2,
+    "vocab": 2,
+    "shape": 1,
+    "scaling": 1,
+    "resize": 2,
+    "sharing": 2,
+    "rope": 1
+  },
+  "Q02": {
+    "vocab": 3,
+    "embedding": 3,
+    "tokenizer": 2,
+    "visualTokens": 1,
+    "sharing": 2
+  },
+  "Q65": {
+    "mixture": 3,
+    "corpus": 2,
+    "prob": 2,
+    "replay": 1,
+    "rng": 1,
+    "cursor": 1
+  },
+  "Q66": {
+    "dedup": 3,
+    "corpus": 2,
+    "textNormalization": 2
+  },
+  "Q67": {
+    "mixture": 3,
+    "corpus": 2,
+    "exhausted": 1,
+    "textNormalization": 1
+  },
+  "Q69": {
+    "corpus": 3,
+    "audit": 2,
+    "recordID": 2
+  },
+  "Q68": {
+    "packing": 3,
+    "labels": 2,
+    "causal": 2,
+    "attentionMask": 2,
+    "nextToken": 2,
+    "shifted": 2,
+    "padding": 2
+  },
+  "Q09": {
+    "labels": 3,
+    "loss": 2,
+    "shape": 1,
+    "denominator": 1,
+    "lossMask": 2,
+    "padding": 2
+  },
+  "Q10": {
+    "packing": 3,
+    "corpus": 2,
+    "padding": 1,
+    "boundary": 1
+  },
+  "Q06": {
+    "answerMask": 3,
+    "nextToken": 2,
+    "labels": 2,
+    "finetune": 2,
+    "tokenizer": 1,
+    "lossMask": 2
+  },
+  "Q42": {
+    "perplexity": 3,
+    "logprob": 2,
+    "denominator": 2,
+    "boundary": 2,
+    "shifted": 2,
+    "validCount": 2,
+    "packing": 2
+  },
+  "Q15": {
+    "attention": 3,
+    "softmax": 2,
+    "weightedSum": 2,
+    "attentionMask": 3,
+    "broadcast": 2,
+    "stability": 1,
+    "causal": 2,
+    "maskedSoftmax": 2,
+    "padding": 2,
+    "fullyMasked": 2,
+    "denominator": 2,
+    "maskSemantics": 2
+  },
+  "Q18": {
+    "softmax": 3,
+    "prob": 2,
+    "tensorAxes": 2,
+    "precision": 1,
+    "temperature": 1,
+    "stability": 2,
+    "broadcast": 1
+  },
+  "Q17": {
+    "attentionMask": 3,
+    "causal": 3,
+    "broadcast": 2,
+    "padding": 3,
+    "fullyMasked": 2,
+    "maskSemantics": 2
+  },
+  "Q70": {
+    "attentionMask": 3,
+    "broadcast": 3,
+    "causal": 2,
+    "maskedSoftmax": 2,
+    "heads": 2,
+    "fullyMasked": 2,
+    "padding": 2
+  },
+  "Q16": {
+    "heads": 3,
+    "tensorAxes": 2,
+    "projection": 2,
+    "attention": 2,
+    "stride": 1,
+    "layout": 2,
+    "attentionMask": 2
+  },
+  "Q27": {
+    "heads": 3,
+    "projection": 3,
+    "splitHeads": 2,
+    "mergeHeads": 2,
+    "residual": 1,
+    "attentionMask": 1,
+    "broadcast": 2
+  },
+  "Q19": {
+    "heads": 3,
+    "projection": 2,
+    "grouped": 1,
+    "broadcast": 2,
+    "attention": 1,
+    "attentionMask": 1
+  },
+  "Q20": {
+    "grouped": 3,
+    "sharedKV": 2,
+    "heads": 2,
+    "tensorAxes": 1,
+    "maskedSoftmax": 1,
+    "causal": 2
+  },
+  "Q21": {
+    "dropout": 2,
+    "weightedSum": 2,
+    "attention": 2,
+    "projection": 2,
+    "controls": 1,
+    "rowSum": 2,
+    "attentionMask": 1,
+    "residual": 2
+  },
+  "Q22": {
+    "attentionMask": 3,
+    "causal": 2,
+    "attention": 2,
+    "kernel": 2,
+    "maskedSoftmax": 2,
+    "cacheOffset": 1,
+    "fullyMasked": 2,
+    "broadcast": 1,
+    "bias": 1
+  },
+  "Q25": {
+    "norm": 3,
+    "tensorAxes": 2,
+    "broadcast": 2,
+    "signal": 1,
+    "precision": 2
+  },
+  "Q28": {
+    "residual": 3,
+    "norm": 3,
+    "backprop": 2,
+    "gradient": 2,
+    "rms": 1,
+    "block": 2
+  },
+  "Q23": {
+    "decoder": 3,
+    "causal": 2,
+    "residual": 2,
+    "attentionMask": 2,
+    "ffn": 2,
+    "norm": 1,
+    "attention": 2
+  },
+  "Q24": {
+    "decoder": 3,
+    "causal": 2,
+    "attention": 2,
+    "attentionMask": 2,
+    "padding": 2,
+    "broadcast": 2
+  },
+  "Q29": {
+    "rope": 3,
+    "position": 2,
+    "distance": 2,
+    "heads": 1,
+    "tensorAxes": 1,
+    "channelPairs": 2
+  },
+  "Q30": {
+    "rope": 3,
+    "cacheOffset": 2,
+    "kvCache": 2,
+    "rotate": 2,
+    "decoderStep": 1,
+    "distance": 2
+  },
+  "Q71": {
+    "cacheOffset": 3,
+    "rotate": 2,
+    "kvCache": 2,
+    "padding": 2,
+    "absolute": 2,
+    "rope": 2
+  },
+  "Q31": {
+    "rope": 3,
+    "scaling": 3,
+    "context": 2,
+    "position": 1,
+    "ropeTable": 2,
+    "rotate": 2
+  },
+  "Q32": {
+    "distance": 3,
+    "attentionMask": 2,
+    "causal": 2,
+    "softmax": 2,
+    "position": 1,
+    "heads": 2
+  },
+  "Q33": {
+    "rope": 3,
+    "broadcast": 3,
+    "tensorAxes": 2,
+    "rotate": 2,
+    "heads": 2
+  },
+  "Q34": {
+    "grid": 3,
+    "rope": 3,
+    "channelPairs": 2,
+    "coordinates": 2,
+    "patches": 1,
+    "patchOrder": 2,
+    "spatialCoords": 2
+  },
+  "Q35": {
+    "position": 3,
+    "controls": 3,
+    "evaluation": 2,
+    "causal": 1,
+    "rope": 1,
+    "bias": 1,
+    "distance": 2,
+    "absolute": 1
+  },
+  "Q81": {
+    "causal": 3,
+    "attentionMask": 2,
+    "rope": 2,
+    "position": 2,
+    "distance": 1
+  },
+  "Q75": {
+    "channelPairs": 3,
+    "rope": 2,
+    "rotate": 2,
+    "width": 1,
+    "ropeTable": 2
+  },
+  "Q76": {
+    "precision": 3,
+    "rope": 2,
+    "position": 2,
+    "ropeTable": 1,
+    "rounding": 2,
+    "rotate": 2
+  },
+  "Q77": {
+    "ropeTable": 3,
+    "position": 2,
+    "rope": 2,
+    "absolute": 1,
+    "gather": 1
+  },
+  "Q78": {
+    "gradient": 3,
+    "backprop": 2,
+    "rotate": 2,
+    "signal": 2,
+    "rope": 2
+  },
+  "Q79": {
+    "grouped": 3,
+    "rope": 3,
+    "mapHeads": 2,
+    "channelPairs": 2,
+    "sharedKV": 2,
+    "attentionMask": 1
+  },
+  "Q80": {
+    "ropeTable": 3,
+    "gather": 2,
+    "rope": 2,
+    "timing": 1,
+    "serving": 1,
+    "concurrency": 2
+  },
+  "Q82": {
+    "scaling": 3,
+    "rope": 3,
+    "context": 2,
+    "perplexity": 2,
+    "shortParity": 1,
+    "distance": 2,
+    "kvReuse": 2
+  },
+  "Q83": {
+    "timing": 3,
+    "rotate": 2,
+    "channelPairs": 2,
+    "rope": 2,
+    "benchmark": 2,
+    "controls": 2
+  },
+  "Q07": {
+    "gradientAccum": 3,
+    "reduce": 3,
+    "step": 2,
+    "precision": 2,
+    "clipGradient": 2,
+    "parallel": 2,
+    "denominator": 2
+  },
+  "Q26": {
+    "recompute": 3,
+    "activation": 2,
+    "backprop": 2,
+    "gradient": 2,
+    "graph": 1,
+    "memory": 2
+  },
+  "Q43": {
+    "overflow": 3,
+    "precision": 3,
+    "step": 2,
+    "optimizer": 2,
+    "clipGradient": 2,
+    "lossScale": 2,
+    "optimizerState": 2
+  },
+  "Q74": {
+    "overflow": 3,
+    "precision": 2,
+    "gradient": 2,
+    "unscale": 2,
+    "graph": 1,
+    "hooks": 1,
+    "lossScale": 2
+  },
+  "Q45": {
+    "shard": 3,
+    "optimizer": 3,
+    "reduce": 2,
+    "gradient": 2,
+    "optimizerState": 3,
+    "communicate": 1
+  },
+  "Q46": {
+    "shard": 3,
+    "communicate": 2,
+    "affine": 2,
+    "tensorAxes": 1,
+    "denominator": 1,
+    "ownership": 2,
+    "gradient": 2,
+    "parallel": 2
+  },
+  "Q73": {
+    "communicate": 3,
+    "parallel": 2,
+    "reduce": 2,
+    "collectiveOrder": 2
+  },
+  "Q50": {
+    "denominator": 3,
+    "parallel": 2,
+    "reduce": 2,
+    "timing": 1,
+    "aggregate": 2,
+    "validCount": 2
+  },
+  "Q08": {
+    "trainingResume": 3,
+    "step": 3,
+    "rng": 2,
+    "optimizer": 2,
+    "skipStep": 1,
+    "stepOrder": 2,
+    "optimizerState": 2,
+    "lossScale": 1
+  },
+  "Q44": {
+    "gradientAccum": 3,
+    "trainingResume": 3,
+    "denominator": 2,
+    "step": 2,
+    "optimizer": 1,
+    "optimizerState": 2,
+    "validCount": 2
+  },
+  "Q47": {
+    "atomic": 3,
+    "integrity": 2,
+    "trainingResume": 2,
+    "manifest": 1,
+    "modelCheckpoint": 2
+  },
+  "Q48": {
+    "trainingResume": 3,
+    "replay": 2,
+    "optimizer": 2,
+    "rng": 2,
+    "cursor": 2,
+    "commit": 1,
+    "optimizerState": 2,
+    "snapshotCopy": 1
+  },
+  "Q49": {
+    "integrity": 3,
+    "trainingResume": 2,
+    "manifest": 2,
+    "verify": 2,
+    "modelCheckpoint": 2,
+    "publish": 2
+  },
+  "Q72": {
+    "trainingResume": 3,
+    "cursor": 3,
+    "replay": 2,
+    "modelCheckpoint": 2,
+    "step": 2,
+    "atomic": 1,
+    "committed": 2
+  },
+  "Q01": {
+    "batching": 3,
+    "decoderStep": 3,
+    "padding": 2,
+    "tokenizer": 2,
+    "attentionMask": 2,
+    "nextToken": 2,
+    "tokenBudget": 1
+  },
+  "Q12": {
+    "batching": 3,
+    "padding": 3,
+    "batchSlots": 2,
+    "tokenizer": 1,
+    "validLength": 2
+  },
+  "Q11": {
+    "sampling": 3,
+    "beam": 2,
+    "tokenizer": 2,
+    "prefix": 2,
+    "candidates": 2,
+    "decoderStep": 1,
+    "truncate": 2,
+    "logits": 2,
+    "repeat": 2
+  },
+  "Q13": {
+    "kvCache": 3,
+    "kvReuse": 3,
+    "decoderStep": 3,
+    "cacheOffset": 2,
+    "prompt": 2,
+    "attentionMask": 1,
+    "append": 2,
+    "pendingToken": 3,
+    "validLength": 1
+  },
+  "Q14": {
+    "rng": 3,
+    "sampling": 3,
+    "batchDecode": 2,
+    "controls": 2,
+    "beam": 1,
+    "padding": 2,
+    "truncate": 1,
+    "temperature": 1
+  },
+  "Q38": {
+    "sampling": 3,
+    "candidates": 3,
+    "temperature": 2,
+    "softmax": 2,
+    "logits": 2,
+    "prob": 1,
+    "precision": 2,
+    "stability": 2
+  },
+  "Q39": {
+    "logits": 3,
+    "sampling": 1,
+    "vocab": 2,
+    "repeat": 2
+  },
+  "Q40": {
+    "beam": 3,
+    "logprob": 3,
+    "search": 2,
+    "termination": 2,
+    "lengthPenalty": 2
+  },
+  "Q90": {
+    "beam": 3,
+    "search": 2,
+    "lengthPenalty": 2,
+    "logprob": 2,
+    "termination": 2,
+    "reorder": 2
+  },
+  "Q41": {
+    "constraints": 3,
+    "prefix": 3,
+    "search": 2,
+    "tokenizer": 1,
+    "vocab": 1,
+    "grammar": 2
+  },
+  "Q93": {
+    "tokenizer": 3,
+    "prefix": 3,
+    "constraints": 3,
+    "allowed": 2,
+    "sampling": 2,
+    "temperature": 1,
+    "vocab": 2
+  },
+  "Q91": {
+    "speculate": 3,
+    "distribution": 3,
+    "sampling": 2,
+    "prob": 2,
+    "temperature": 2,
+    "accept": 2,
+    "residualMass": 2,
+    "logprob": 2
+  },
+  "Q92": {
+    "logits": 3,
+    "sampling": 3,
+    "truncate": 2,
+    "temperature": 2,
+    "distribution": 2,
+    "guidance": 3,
+    "candidates": 2,
+    "stability": 2
+  },
+  "Q94": {
+    "logprob": 3,
+    "perplexity": 3,
+    "sampling": 3,
+    "candidates": 2,
+    "distribution": 2,
+    "logits": 2
+  },
+  "K02": {
+    "kvCache": 3,
+    "decoderStep": 3,
+    "causal": 2,
+    "projection": 2,
+    "weightedSum": 2,
+    "validCount": 2
+  },
+  "K01": {
+    "kvCache": 3,
+    "batchSlots": 3,
+    "batching": 2,
+    "append": 1,
+    "kvLayers": 2,
+    "reorder": 2
+  },
+  "K03": {
+    "batchSlots": 3,
+    "batching": 3,
+    "reorder": 2,
+    "termination": 2,
+    "decoderStep": 1,
+    "batchDecode": 2
+  },
+  "K04": {
+    "window": 3,
+    "cacheOffset": 3,
+    "position": 2,
+    "kvCache": 1,
+    "append": 2
+  },
+  "Q36": {
+    "kvPage": 3,
+    "kvCache": 3,
+    "append": 2,
+    "kvBudget": 2,
+    "kvLifetime": 3,
+    "kvCommit": 2,
+    "kvOwnership": 2
+  },
+  "Q37": {
+    "kvBudget": 3,
+    "kvCache": 3,
+    "bytes": 3,
+    "grouped": 2,
+    "padding": 2,
+    "kvLayers": 2,
+    "precision": 1,
+    "sharedKV": 2
+  },
+  "Q84": {
+    "quant": 3,
+    "scale": 3,
+    "kvCache": 3,
+    "bytes": 2,
+    "append": 2,
+    "attention": 2,
+    "int4Packing": 2,
+    "precision": 2,
+    "attentionMask": 2
+  },
+  "Q85": {
+    "kvBudget": 3,
+    "bytes": 3,
+    "kvLayers": 3,
+    "kvCache": 2,
+    "append": 2,
+    "capacity": 2
+  },
+  "Q86": {
+    "kvCache": 3,
+    "window": 1,
+    "absolute": 2,
+    "cacheOffset": 1,
+    "append": 2,
+    "visible": 2,
+    "attentionMask": 2
+  },
+  "Q87": {
+    "prefixSharing": 3,
+    "kvReuse": 2,
+    "kvCache": 2,
+    "release": 3,
+    "kvBudget": 2,
+    "kvLifetime": 3,
+    "append": 2,
+    "refcount": 3,
+    "kvPage": 1,
+    "kvOwnership": 3
+  },
+  "Q88": {
+    "kvCache": 3,
+    "attention": 3,
+    "weightedSum": 2,
+    "eviction": 2,
+    "pruning": 2,
+    "lowRank": 2,
+    "denominator": 2,
+    "append": 2,
+    "attentionMask": 1
+  },
+  "Q89": {
+    "sparse": 3,
+    "window": 3,
+    "kvCache": 3,
+    "attentionMask": 2,
+    "attention": 2,
+    "absolute": 2,
+    "denominator": 2,
+    "append": 2,
+    "causal": 2
+  },
+  "Q52": {
+    "contrast": 3,
+    "pairs": 3,
+    "similarity": 2,
+    "communicate": 2,
+    "loss": 2,
+    "denominator": 2,
+    "temperature": 1,
+    "shard": 2
+  },
+  "Q55": {
+    "pairs": 3,
+    "contrast": 3,
+    "similarity": 2,
+    "loss": 2,
+    "gradient": 2,
+    "denominator": 2,
+    "softmax": 2
+  },
+  "Q97": {
+    "contrast": 3,
+    "lossMask": 3,
+    "denominator": 3,
+    "labels": 2,
+    "validCount": 2,
+    "precision": 1,
+    "lossScale": 1,
+    "temperature": 1,
+    "pairs": 2
+  },
+  "Q103": {
+    "contrast": 3,
+    "retrieval": 3,
+    "similarity": 3,
+    "positiveIndex": 2,
+    "pairs": 2,
+    "temperature": 2,
+    "denominator": 2
+  },
+  "Q51": {
+    "patches": 3,
+    "grid": 3,
+    "tensorAxes": 3,
+    "affine": 2,
+    "position": 1,
+    "layout": 2
+  },
+  "Q53": {
+    "connector": 3,
+    "affine": 2,
+    "tensorAxes": 2,
+    "patches": 2,
+    "nonlinear": 1,
+    "visualTokens": 3,
+    "vision": 2,
+    "patchOrder": 2
+  },
+  "Q54": {
+    "insert": 3,
+    "visualTokens": 3,
+    "lossMask": 3,
+    "labels": 2,
+    "attentionMask": 2,
+    "answerMask": 1
+  },
+  "V01": {
+    "mean": 3,
+    "pooling": 2,
+    "denominator": 2,
+    "padding": 2
+  },
+  "Q95": {
+    "expand": 3,
+    "insert": 3,
+    "visualTokens": 3,
+    "visualProjection": 2,
+    "embedding": 2,
+    "padding": 2,
+    "causal": 2,
+    "attentionMask": 2
+  },
+  "Q96": {
+    "grid": 3,
+    "patches": 3,
+    "pooling": 3,
+    "visualTokens": 2,
+    "patchOrder": 2,
+    "padding": 2
+  },
+  "Q98": {
+    "patchOrder": 3,
+    "patches": 3,
+    "grid": 2,
+    "reconstruction": 2,
+    "gather": 2,
+    "maskedReconstruction": 3
+  },
+  "Q100": {
+    "pooling": 3,
+    "tensorAxes": 2,
+    "mean": 2,
+    "validCount": 2,
+    "padding": 2,
+    "spatialCoords": 3
+  },
+  "Q56": {
+    "insert": 3,
+    "expand": 3,
+    "decoder": 3,
+    "causal": 3,
+    "patches": 2,
+    "visualProjection": 2,
+    "shifted": 2,
+    "lossMask": 2
+  },
+  "Q57": {
+    "crossAttention": 3,
+    "connector": 3,
+    "sourceKeys": 2,
+    "attentionMask": 2,
+    "residual": 2,
+    "padding": 2
+  },
+  "Q58": {
+    "crossAttention": 3,
+    "patches": 3,
+    "maskedSoftmax": 2,
+    "pooling": 2,
+    "visualTokens": 2,
+    "precision": 1,
+    "attentionMask": 2
+  },
+  "Q59": {
+    "queryPool": 3,
+    "crossAttention": 3,
+    "latents": 2,
+    "residual": 2,
+    "sourceKeys": 2,
+    "maskedSoftmax": 2,
+    "attentionMask": 2
+  },
+  "Q60": {
+    "visualTokens": 3,
+    "packing": 2,
+    "boundary": 2,
+    "order": 2
+  },
+  "Q102": {
+    "visualTokens": 2,
+    "pooling": 3,
+    "validCount": 2,
+    "tokenBudget": 2,
+    "denominator": 1
+  },
+  "Q104": {
+    "adapter": 3,
+    "lowRank": 3,
+    "freeze": 3,
+    "gradient": 2,
+    "connector": 1,
+    "optimizer": 1
+  },
+  "Q61": {
+    "videoFrames": 3,
+    "time": 1,
+    "frames": 2,
+    "padding": 2,
+    "rng": 1
+  },
+  "Q62": {
+    "packing": 3,
+    "videoFrames": 3,
+    "visualTokens": 2,
+    "boundary": 2,
+    "attentionMask": 2,
+    "causal": 2
+  },
+  "Q63": {
+    "audioFrames": 3,
+    "pooling": 3,
+    "validCount": 3,
+    "mean": 2,
+    "time": 1,
+    "padding": 2
+  },
+  "Q64": {
+    "videoFrames": 3,
+    "frameMask": 2
+  },
+  "Q99": {
+    "alignment": 3,
+    "time": 3,
+    "audioFrames": 2,
+    "videoFrames": 2,
+    "crossAttention": 2,
+    "frameMask": 2,
+    "attentionMask": 2
+  },
+  "Q101": {
+    "videoFrames": 3,
+    "conv": 3,
+    "frameMask": 2,
+    "time": 2,
+    "pooling": 1,
+    "attentionMask": 1
+  }
+}

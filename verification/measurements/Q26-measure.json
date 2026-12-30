@@ -1,0 +1,17 @@
+{
+  "device": "cpu",
+  "torch": "2.9.1+cpu",
+  "matched_steps": 5,
+  "warmup": 2,
+  "measured": 3,
+  "plain": {
+    "median_ms": 20.677434999925026,
+    "peak_allocated_bytes": null
+  },
+  "checkpointed": {
+    "median_ms": 31.017962000078114,
+    "peak_allocated_bytes": null
+  },
+  "saving": null,
+  "meets_30_percent": null
+}

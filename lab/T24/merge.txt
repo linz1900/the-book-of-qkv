@@ -1,0 +1,4 @@
+unmerged target MSE 0.008248735219240189 max error wrt unmerged 0.0
+merged target MSE 0.008248737081885338 max error wrt unmerged 3.5762786865234375e-07
+requantized target MSE 0.010105217806994915 max error wrt unmerged 0.13778752088546753
+twice target MSE 0.026457730680704117 max error wrt unmerged 0.2816978096961975

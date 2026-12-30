@@ -1,0 +1,3 @@
+PASS 9b6b20d1b74ca5488444e8b998c23939dcbf90001f4f47b05bccbb53b4e1ce9f
+[[ 5. 10.]
+ [ 0.  0.]]

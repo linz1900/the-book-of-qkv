@@ -1,0 +1,11 @@
+node_modules/
+.astro/
+.book/
+dist/
+output/
+matrix.json
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+.env

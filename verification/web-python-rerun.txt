@@ -1,0 +1,959 @@
+[Q15] python -m pytest -p no:cacheprovider -q -rs
+..................................................                       [100%]
+50 passed in 5.74s
+[Q87] python -m pytest -p no:cacheprovider -q -rs
+.........                                                                [100%]
+9 passed in 3.40s
+[Q35] python -m pytest -p no:cacheprovider -q -rs
+...........                                                              [100%]
+11 passed in 2.85s
+[Q34] python -m pytest -p no:cacheprovider -q -rs
+.........                                                                [100%]
+9 passed in 0.09s
+[Q98] python -m pytest -p no:cacheprovider -q -rs
+...........                                                              [100%]
+11 passed in 0.30s
+[T34] python check.py
+([10, 15, 0], 0)
+([10, 0], 15)
+([0, 25, 0], 0)
+1.0 [0, 0, 0]
+1.001 [0, 30, 60]
+[model] python tiny_transformer.py --load
+I like tea -> . 0.99912
+We like tea -> too 0.99958
+Checks passed. 2.9.1+cpu 1496 parameters
+[model] python interventions.py
+RNN -0.6741436761583508 -0.5505728129179853
+['I', 'like', 'tea'] x [ 0.92048192  1.41496563  0.19870953  1.49684262  0.14333753  0.21329556
+ -0.63054073  0.83297962] u-x [ 0.06532961  0.83721352 -0.68861388  1.11320376  0.70573522  0.25387765
+  0.85881674  0.46898919] u [ 0.98581153  2.25217915 -0.48990434  2.61004639  0.84907275  0.46717322
+  0.22827601  1.30196881] h [ 0.90338099  2.37044692 -0.77249515  2.54472184  0.60253197  0.34919879
+ -0.09547269  1.48617625]
+head one [0.43155234 0.26290727 0.07799986] [0.3926191  0.33168803 0.27569287] [ 0.98554456 -1.90032578  0.18918251] [ 0.38694362 -0.63031531  0.05215627]
+second query [0.17972232 0.10987939 0.06935177] [0.51745364 0.48254636 0.        ] [0.35360147 0.32974762 0.31665091]
+saved heads (printed table) ['0.132869012', '-0.067539429']
+terms [ 0.13286899 -0.06753944] 0.9858114645832383 0.9991187182692632
+['We', 'like', 'tea'] x [ 0.92048192  1.41496563  0.19870953  1.49684262  0.14333753  0.21329556
+ -0.63054073  0.83297962] u-x [ 0.15132523  0.65819359 -0.83983766  0.98941112  0.67716779  0.1397201
+  0.87930936  0.50286609] u [ 1.07180715  2.07315922 -0.64112812  2.48625374  0.82050532  0.35301566
+  0.24876863  1.33584571] h [ 0.95819688  2.1486094  -0.92120075  2.48822069  0.44616377  0.17579453
+  0.00249735  1.59038413]
+head one [0.04062329 0.26290727 0.07799986] [0.30422787 0.37995809 0.31581404] [ 1.42960703 -1.90032578  0.18918251] [ 0.4349263  -0.72204416  0.05974649]
+second query [0.04982449 0.10987939 0.06935177] [0.48499079 0.51500921 0.        ] [0.32450527 0.34459048 0.33090425]
+saved heads (printed table) ['0.216723488', '-0.065398173']
+terms [ 0.21672352 -0.06539819] 1.0718072528771563 0.9995783803004785
+I I 0.39261910042208503 0.386943619491723 -0.1912154259712317
+I We 0.39261910042208503 0.5612910275399826 -0.016868017922972114
+We I 0.304227868652011 0.29983012166221107 -0.3624675429489495
+We We 0.304227868652011 0.4349263008814656 -0.22737136372969494
+1 4 [0.25 0.25 0.5 ] 4.0
+1 10 [0.25 0.25 0.5 ] 7.0
+2 4 [0.16666667 0.16666667 0.66666667] 4.0
+2 10 [0.16666667 0.16666667 0.66666667] 8.0
+[model] python compare_paths.py
+cross attention: 2 heads x 1 target x 3 source -> 我
+cross attention: 2 heads x 2 target x 3 source -> 喜欢
+cross attention: 2 heads x 3 target x 3 source -> 茶
+translation: I like tea -> 我 喜欢 茶
+I like tea -> . 0.99912
+We like tea -> too 0.99958
+mean |difference| at tea: 0.1267264187335968
+mean |difference| at tea: 5.575000271201134
+All pairs, prefixes and saved traces verified.
+[K01] python -m pytest -p no:cacheprovider -q -rs
+...                                                                      [100%]
+3 passed in 0.02s
+[K02] python -m pytest -p no:cacheprovider -q -rs
+....                                                                     [100%]
+4 passed in 0.04s
+[K03] python -m pytest -p no:cacheprovider -q -rs
+...                                                                      [100%]
+3 passed in 0.02s
+[K04] python -m pytest -p no:cacheprovider -q -rs
+......                                                                   [100%]
+6 passed in 0.01s
+[V01] python -m pytest -p no:cacheprovider -q -rs
+...                                                                      [100%]
+3 passed in 0.02s
+[F01] python examples/F01.py
+5.0
+[F02] python examples/F02.py
+13
+[[13, 6, 3], [13, 6, 7]]
+[F03] python examples/F03.py
+[[13, 10], [6, 2]]
+[F04] python examples/F04.py
+2.0 4.0
+[F05] python examples/F05.py
+4.5 1.6 1.62
+[F06] python examples/F06.py
+([2, -2], [2, 0], 5)
+[F07] python examples/F07.py
+[4, 0] 2 [4, 0] [[12, 4], [0, 0]]
+[F08] python examples/F08.py
+12.0
+[F09] python examples/F09.py
+0 0 0.0
+0 1 1.0
+1 0 1.0
+1 1 0.0
+[F09] python examples/F09_lab.py
+598 matching updates
+[F10] python examples/F10.py
+[0.25, 0.5, 0.25] 0.6931471805599453 [0.25, -0.5, 0.25]
+[F100] python checks.py
+tensor([1, 4]) tensor([2, 5])
+[F101] python checks.py
+before [] sent [(0, 'r'), (1, 'a')] after [0, 1]
+before [0, 1] sent [(2, 'i')] after [0, 1, 2]
+before [0, 1, 2] sent [(3, 'n')] after [0, 1, 2, 3]
+[F102] python checks.py
+14 5
+[F103] python checks.py
+['s|', 'rain|']
+[F104] python checks.py
+tensor([[0.7619, 0.1905, 0.0476],
+        [0.5714, 0.2857, 0.1429],
+        [0.4531, 0.3204, 0.2265]], dtype=torch.float64)
+[F105] python checks.py
+tensor([0.3333, 0.6667, 0.0000, 0.0000], dtype=torch.float64)
+[F106] python checks.py
+0.1 [0] tensor([1., 0., 0., 0.], dtype=torch.float64)
+0.5 [0] tensor([1., 0., 0., 0.], dtype=torch.float64)
+0.75 [0, 1] tensor([0.6667, 0.3333, 0.0000, 0.0000], dtype=torch.float64)
+0.76 [0, 1, 2] tensor([0.5714, 0.2857, 0.1429, 0.0000], dtype=torch.float64)
+1.0 [0, 1, 2, 3] tensor([0.5000, 0.2500, 0.1250, 0.1250], dtype=torch.float64)
+[F107] python checks.py
+[0, 1, 1, 0, 1] [1, 0, 0, 1, 1, 1, 0, 0, 3, 0, 0, 0]
+[F108] python checks.py
+['A', '雨', '后', '🌤', 'B']
+[F109] python checks.py
+(12, 12, 24, 4)
+[F11] python examples/F11.py
+[0, 1, 2, 3] [1, 2, 3, 4] [[0, 0], [1, -1], [2, -2], [3, -3]]
+[F110] python checks.py
+(4.0, 4.0) (8.0, 16.0)
+[F111] python checks.py
+CUDA unavailable
+[F112] python checks.py
+[F113] python checks.py
+cpu {False: (0.004816588500034413, None), True: (0.008610227499957546, None)}
+[F114] python checks.py
+tensor([6.5504e+04,        inf, 5.9605e-08, 0.0000e+00, 0.0000e+00, 1.0000e+00]) tensor([0.0000e+00,        inf, 0.0000e+00, 1.0000e-08, 0.0000e+00, 1.0002e-04])
+[F115] python checks.py
+tensor([1.0000, 1.0010,    inf]) tensor([1.0000e+00, 1.0000e+00, 7.0144e+04])
+[F116] python checks.py
+cpu {'x': torch.float32, 'weight': torch.float32, 'logits': torch.bfloat16, 'labels': torch.int64, 'loss': torch.float32, 'grad': torch.float32}
+[F117] python checks.py
+9.99999993922529e-09 0.0 9.997165761888027e-09
+[F118] python checks.py
+[0.34390076994895935, 1.4639008045196533] [1.2549636363983154, 0.5091678500175476] [0.7084444761276245, 0.6819868087768555]
+[F119] python checks.py
+[('<bos>', None), ('<user>', None), ('Extract', None), ('fault', None), ('from', None), ('log', None), ('<assistant>', None), ('request', 'request'), ('timeout', 'timeout'), ('<end>', '<end>')]
+[F12] python examples/F12.py
+(2, 120.02499739637572) (2, 9.797958971132712)
+[F120] python checks.py
+0 control bos
+1 role user
+2 text Name
+3 control eot
+4 role assistant
+5 text Ada
+6 control eot
+7 role user
+8 text assistant
+9 control eot
+10 role assistant
+[F121] python checks.py
+[(2, 21), (21, 22), (22, 3)]
+[F122] python checks.py
+2 3.3424625396728516
+[F123] python checks.py
+[((True, False, False, 5), (True, True, True, 2)), ((True, True, True, 1), (False, True, False, 1)), ((True, True, True, 2), (True, True, True, 2))] Counter({1: 1, -1: 1, 0: 1})
+[F124] python checks.py
+(72, 72, 152, False) (72, 24, 52, True)
+[F125] python checks.py
+[[ 5. 10.]
+ [ 0.  0.]]
+[F126] python checks.py
+tensor([ 2.5561, -2.6968,  0.1434], dtype=torch.float64,
+       grad_fn=<SelectBackward0>)
+[F127] python checks.py
+(48, 48)
+[F128] python checks.py
+16.0
+[F129] python checks.py
+(3.0, 0.0, 0.808003842830658) (2.9836783409118652, 0.7852181196212769, 0.8014098405838013)
+[F13] python checks.py
+[F130] python checks.py
+['0.q_proj.A', '0.q_proj.B', '0.v_proj.A', '0.v_proj.B', '1.q_proj.A', '1.q_proj.B', '1.v_proj.A', '1.v_proj.B']
+[F131] python checks.py
+0.0 0.16970562934875488
+[F132] python checks.py
+tensor([1., 3., 1., 1., 1., 1., 3., 3.])
+[F133] python checks.py
+tensor([[10., 14.]])
+[F134] python checks.py
+tensor([-2.9126,  0.2396,  1.4849])
+[F135] python checks.py
+[-127    0    2  127] [-63.5   0.    1.   63.5]
+[F136] python checks.py
+[192, 96, 80, 72]
+[F137] python checks.py
+[ 0  6  7  8  9 15] [-1.        -0.09105    0.         0.0795803  0.1609302  1.       ] 3.573200216666668e-07 0.00117312925170068
+[F138] python checks.py
+tensor([[0.0000, 0.0398, 1.5000]]) tensor([[0.4000, 1.1398]], grad_fn=<AddBackward0>)
+[F139] python checks.py
+cpu [(2048, None, 0.0008360545616596937, True), (2432, None, 0.005139442160725594, True), (768, None, 0.008248736150562763, True)]
+[F14] python checks.py
+[F140] python checks.py
+{'prompt': 'A bag weighs 3 kg. Repeat its mass with units.', 'human': ('3 kg', '3'), 'new': ['It weighs 3 kg', 'It weighs 3'], 'scores': [0.5, 0.0], 'before': [0.5, 0.5], 'after': [0.562176525592804, 0.4378235340118408]}
+[F141] python checks.py
+{'prompt': '2 + 2?', 'chosen': '4', 'rejected': '5'}
+[F142] python checks.py
+7 {1: 'A', 4: 'B'} Counter({'ties': 2, 'duplicates': 1, 'conflicts': 1, 'all_tie': 1})
+[F143] python checks.py
+[('A', 0)] 0.1
+[F144] python checks.py
+tensor([5., 5.])
+[F145] python checks.py
+tensor([ 0.5000, -0.5000]) tensor(0.3133) tensor(0.7311)
+[F146] python checks.py
+(0.8807970779778823, 0.1269280110429725, 2.0869280110429727) (0.8807970779778823, 0.1269280110429725, 11.686928011042973)
+[F147] python checks.py
+{'short': (2, 0.4, 2), 'long': (1, 0.4, 0)}
+[F148] python checks.py
+0.4740769863128662 0.622459352016449 tensor([[-0.1888,  0.1888]])
+[F149] python checks.py
+tensor([-0.9163, -0.3567])
+[F15] python checks.py
+[F150] python checks.py
+0.6931471824645996 tensor([-0.2000,  0.2000]) tensor([0.5987, 0.4013]) 0.6163437366485596
+[F151] python checks.py
+[(0.5981388693815918, 0.04501660026875221, 0.8826747340949408), (0.1269280110429725, 0.11920292202211755, 0.8857131039579482), (4.539889921686465e-05, 0.00022698934351217197, 0.8808066106182968)]
+[F152] python checks.py
+({'win': 1, 'tie': 1, 'loss': 1}, 0.3333333333333333, 0.5)
+[F153] python checks.py
+[(('2+2?',), '4', 0), (('2+2?', '4'), '<eos>', 1)]
+[F154] python checks.py
+tensor([0.5000, 0.5000]) tensor([0.7311, 0.2689])
+[F155] python checks.py
+tensor([[1., 2., 4., 0.],
+        [3., 6., 0., 0.]], dtype=torch.float64)
+[F156] python checks.py
+('2+2=5', 0) 1.046875
+[F157] python checks.py
+(1.0, -0.5, 0.7310585975646973) (0.0, -0.0, 0.5) (-1.0, 0.5, 0.2689414322376251)
+[F158] python checks.py
+[-0.375, 0.5, 2.0]
+[F159] python checks.py
+(1, tensor([0., 0.]), tensor([0., 0.]), tensor([ 0.2000, -0.2000])) (0, tensor([ 0.2000, -0.2000]), tensor([0., 0.]), tensor([ 0.3576, -0.3576]))
+[F16] python checks.py
+[F160] python checks.py
+tensor([1., 1.]) tensor([1.5000, 0.6667])
+[F161] python checks.py
+tensor([0.6000, 1.0000, 1.2000], grad_fn=<MinimumBackward0>) tensor([-0.8000, -1.0000, -1.5000], grad_fn=<MinimumBackward0>)
+[F162] python checks.py
+tensor([3., 1.]) 2.5 0.625
+[F163] python checks.py
+0.0 tensor([-0., 0., 4.]) tensor([4., 4., 4.])
+1.0 tensor([-0.6931,  0.6931,  3.3069]) tensor([3.3069, 4.0000, 3.3069])
+2.0 tensor([-1.3863,  1.3863,  2.6137]) tensor([2.6137, 4.0000, 2.6137])
+[F164] python checks.py
+{'raw': 0.53125, 'target': 0.5279418230056763, 'kl_ref': 0.02041095495223999, 'passes': [{'approx_kl': 0.0, 'clipfrac': 0.0, 'max_move': 0.0}, {'approx_kl': 0.028199709951877594, 'clipfrac': 1.0, 'max_move': 0.2353065013885498}], 'p_first': 0.6176532506942749, 'value': 0.5279418230056763}
+[F165] python checks.py
+{'hard': 1, 'easy': 9} {'h1': -1, 'h2': 1, 'e1': -1, 'e2': 1}
+[F166] python checks.py
+tensor([[-1.2247,  0.0000,  1.2247],
+        [-1.2247,  0.0000,  1.2247]], dtype=torch.float64) tensor([[-1.0000,  0.0000,  1.0000],
+        [-1.0000,  0.0000,  1.0000]], dtype=torch.float64)
+[F167] python checks.py
+tensor([0., 0.]) tensor([0.0945, 0.1931]) tensor([-0.0500,  0.0500])
+[F168] python checks.py
+0.0 0.5 tensor([[-0.5000,  0.0000,  0.0000],
+        [ 0.1667,  0.1667,  0.1667]])
+[F169] python checks.py
+0.0 tensor([-0.5000,  0.5000], dtype=torch.float64) tensor([0.7311, 0.2689], dtype=torch.float64) 0.19999999999999996 tensor([0., 0.], dtype=torch.float64)
+[F17] python checks.py
+[F170] python checks.py
+('2.31', 'correct')
+[F171] python checks.py
+[{'id': 1, 'raw': 'FINAL=4', 'parsed': 4, 'status': 'correct'}, {'id': 2, 'raw': 'FINAL=5', 'parsed': 5, 'status': 'wrong'}, {'id': 3, 'raw': 'four', 'parsed': None, 'status': 'parse_error'}, {'id': 4, 'raw': 'FINAL=4', 'parsed': 4, 'status': 'checker_error', 'reason': 'TimeoutError'}] 2 0.5 0.5
+[F172] python checks.py
+42 4 false positives removed
+7 4 false positives removed
+-3 4 false positives removed
+[F173] python checks.py
+tensor([[1., 0.],
+        [1., 1.],
+        [0., 0.]]) 1 tensor([[0.2350, 0.1684, 0.1989, 0.1989, 0.1989],
+        [0.2000, 0.2000, 0.2000, 0.2000, 0.2000],
+        [0.2000, 0.2000, 0.2000, 0.2000, 0.2000]])
+[F174] python checks.py
+{1: (0.5, 0.5), 2: (0.75, 0.8333333333333334), 4: (1.0, 1.0)}
+[F175] python checks.py
+3072 6144
+[F176] python checks.py
+tensor([2.6894, 0.0000, 0.0000, 0.0000]) tensor([2.6894, 5.0000, 7.3106, 8.8080])
+[F177] python checks.py
+1 [0, 0, 0, 0]
+2 [0, 0, 1, 1]
+4 [0, 1, 2, 3]
+[F178] python checks.py
+(160, 60)
+[F179] python checks.py
+60 40
+[F18] python checks.py
+[F180] python checks.py
+[(1.0, 1.0), (1.0, 0.5)]
+[F181] python checks.py
+[[0.   0.  ]
+ [1.   0.01]
+ [8.   0.08]] [[0.     0.    ]
+ [0.25   0.0025]
+ [2.     0.02  ]]
+[F182] python checks.py
+[[6], [4, 5, 6], [2, 3, 4, 5, 6], [0, 1, 2, 3, 4, 5, 6]]
+[F183] python checks.py
+[(0, 0), (2, 0), (2, 2), (4, 2), (4, 4), (6, 4), (6, 6)]
+[F184] python checks.py
+[[1.         1.         1.        ]
+ [1.         0.         1.        ]
+ [0.66666667 0.         0.66666667]
+ [0.5        0.         0.5       ]]
+[F185] python checks.py
+64 192
+[F186] python checks.py
+tensor([[0, 1],
+        [1, 2],
+        [0, 1]]) tensor([[0.7311, 0.2689],
+        [0.5000, 0.5000],
+        [0.7311, 0.2689]])
+[F187] python checks.py
+tensor([[3.2500, 6.5000],
+        [7.2000, 8.2000],
+        [5.8000, 5.2000]], grad_fn=<IndexAddBackward0>)
+[F188] python checks.py
+[0, 0, 1, 1, None] [(2, 0), (3, 0), (4, 1), (4, 0)] Counter({'first': 2, 'fallback': 2, 'dropped': 1})
+[F189] python checks.py
+(tensor([1., 0.]), tensor(-0.), tensor(0.), tensor(1.3433, grad_fn=<MulBackward0>)) (tensor([0.5000, 0.5000]), tensor(1.), tensor(2.), tensor(1.))
+[F19] python checks.py
+[F190] python checks.py
+[(2.0, 6.0), (1.0, 3.0), (1.5, 4.5)]
+[F191] python checks.py
+[12.   6.   9.  -1.5]
+[F192] python checks.py
+[5.    4.5   3.25  1.625] [5.    0.5   1.25  0.625]
+[F193] python checks.py
+[1.7999999999999998, 0.5, 2.1] [ 2.   -3.6   3.6   2.08  3.    1.    6.3 ]
+[F194] python checks.py
+198 542 3 3
+[F195] python checks.py
+RMS changes [0.45153680443763733, 0.4817233085632324, 0.5228153467178345] [0.45153680443763733, 1.1717458963394165, 1.180083155632019]
+[F196] python checks.py
+full and truncated gradient norms 6.086545049109052 2.0790166431560726
+[F197] python checks.py
+depth, CE, accuracy, flip rate, batch ms
+(1, 0.18818399310112, 0.9375, None, 0.680628)
+(2, 0.04404223710298538, 0.984375, 0.046875, 1.988493)
+(3, 0.11955710500478745, 0.96875, 0.046875, 1.770995)
+(4, 0.5292571783065796, 0.921875, 0.046875, 3.141085)
+(5, 1.2366163730621338, 0.921875, 0.0, 5.823166)
+[F198] python checks.py
+accuracy, rounds, CPU ms (1.0, [4, 4, 4, 4], 0.46335) (0.75, [1, 2, 4, 1], 0.744535)
+[F199] python checks.py
+tensor([[0., 6., 0.],
+        [0., 6., 0.]])
+[F20] python checks.py
+[F200] python checks.py
+[-1, 1, 3] [-1, 1, 3, 5] tensor([[4., 6., 6., 4.],
+        [6., 9., 9., 6.],
+        [4., 6., 6., 4.]])
+[F201] python checks.py
+0 [9.0, 1.0, 2.25]
+1 [9.0, 1.0, 2.25]
+2 [0.0, 0.0, 0.0]
+[F202] python checks.py
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        [0, 0, 1, 1, 2, 1, 2, 1, 1, 0, 0],
+        [0, 0, 1, 1, 2, 1, 2, 1, 1, 0, 0],
+        [0, 0, 2, 2, 4, 2, 4, 2, 2, 0, 0],
+        [0, 0, 1, 1, 2, 1, 2, 1, 1, 0, 0],
+        [0, 0, 2, 2, 4, 2, 4, 2, 2, 0, 0],
+        [0, 0, 1, 1, 2, 1, 2, 1, 1, 0, 0],
+        [0, 0, 1, 1, 2, 1, 2, 1, 1, 0, 0],
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]], dtype=torch.int32)
+[F203] python checks.py
+torch.Size([2, 8, 3, 4])
+[F204] python checks.py
+torch.Size([2, 5, 8]) torch.Size([2, 5, 8]) tensor([[-0.8147, -0.9953, -0.9193],
+        [-0.3188, -0.3530, -1.0453]], grad_fn=<AddmmBackward0>)
+[F205] python checks.py
+tensor([1, 2, 0, 0, 1, 2]) tensor([4, 5, 3, 2, 0, 1]) tensor([[4.1660, 3.3328],
+        [5.8324, 4.9992]]) tensor([[5.7266, 4.5813],
+        [8.0172, 6.8719]])
+[F206] python checks.py
+tensor([0.5514, 0.5514, 0.5514, 0.5514])
+[F207] python checks.py
+tensor([2, 0, 0, 2]) tensor([1, 0, 3, 2])
+[F208] python checks.py
+0.25 tensor([[ 1.0000, -0.0681],
+        [ 0.0000,  1.0000]]) 0.004639528691768646
+0.5 tensor([[ 1.0000, -0.0192],
+        [ 0.0000,  1.0368]]) 0.0008602078887633979
+0.75 tensor([[ 0.8226, -0.0822],
+        [ 0.0000,  0.8710]]) 0.018283827230334282
+[F209] python checks.py
+tensor([[ 0.0784, -0.1116]]) 0.5078125
+tensor([[9.9919e-01, 2.2018e-05]]) 0.984375
+[F21] python checks.py
+[F210] python checks.py
+tensor([-0.1619,  0.7313, -0.4804]) tensor([0.9629, 0.9098, 0.9802])
+[F211] python checks.py
+tensor([1, 1, 2]) tensor([2, 1, 2])
+[F212] python checks.py
+tensor([[0.5000, 0.5000, 0.0000],
+        [0.0000, 0.0000, 1.0000]]) tensor([[1., 0.],
+        [1., 0.],
+        [0., 1.]])
+[F213] python checks.py
+('cat', tensor([0.4472, 0.8944])) ('dog', tensor([1., 0.]))
+[F214] python checks.py
+0 tensor([[0.5000, 0.5000],
+        [0.5000, 0.5000]], dtype=torch.float64) 0.10000000000000002
+1 tensor([[0.2000, 0.2000],
+        [0.2000, 0.2000]], dtype=torch.float64) 0.009999999999999998
+2 tensor([[0.1000, 0.3000],
+        [0.3000, 0.1000]], dtype=torch.float64) 7.125940794232773e-33
+[F215] python checks.py
+tensor([[1., 0.],
+        [1., 0.]]) tensor([[0.8071, 0.1929],
+        [0.8071, 0.1929]]) tensor(0.1507)
+[F216] python checks.py
+2.0 1.0 0.5
+[F217] python checks.py
+KL 3.7646543979644775 reconstruction tensor([[[0.9966, 0.0036],
+         [0.9970, 0.0044]],
+
+        [[0.0030, 0.9969],
+         [0.0024, 0.9959]]]) prior tensor([[[0.8887, 0.1125],
+         [0.8899, 0.1183]],
+
+        [[0.0867, 0.9113],
+         [0.0782, 0.9005]]])
+KL 0.051495298743247986 reconstruction tensor([[[0.5701, 0.4392],
+         [0.5665, 0.4299]],
+
+        [[0.4453, 0.5624],
+         [0.4430, 0.5547]]]) prior tensor([[[0.6925, 0.3171],
+         [0.6881, 0.3075]],
+
+        [[0.3197, 0.6856],
+         [0.3188, 0.6804]]])
+[F218] python checks.py
+missed real points 4
+[F219] python checks.py
+flat scorer gradient tensor([[0.]])
+[F22] python checks.py
+[F220] python checks.py
+(True, 0.5332940816879272) (True, 0.44799861311912537)
+[F221] python checks.py
+[163, 0, 72, 0] covered 2 outliers 765
+[F222] python checks.py
+tensor([[  0,   0,   0,   0,   0,   0,   0,   0,   0,  56,  42,   0,   0,   0,
+           0,   0,  27,  88,  21,  39,  44,   0,   0,   0,   0,   0, 121,  62,
+         119, 173,   0,   0,  59, 198, 255,   0,   0, 200,   0, 131],
+        [  0,   0,   0, 255, 255,   0,   0,   0,  22,  66,   0, 198, 219,  55,
+           0, 115,   0,   0,  45, 250, 250,  25,   0, 177,  72,  82,   7, 235,
+         255, 105,  64,  17, 255,   0,   0, 147, 168,   0, 238,   0],
+        [  0,   0,   0, 255, 255,   0,   0,   0,   0,  32, 156, 230, 232,  11,
+         178,  44,   0,   0, 159, 103, 255,   0, 232,   4,   0,  22,  69,  80,
+         255, 103, 255, 134, 155, 121, 255, 129,  33, 255,  94,  94],
+        [  0,   0,   0, 255, 255,   0,   0,   0,   0,   5,   0, 255,  77,  69,
+           0,  37,   0,   0,   0, 255, 108,   0,  72,  59,   2,   0,   0, 144,
+         255,   0, 255, 160,  76, 219,  44, 205, 255,   0, 196,   0],
+        [  0,   0,   0, 255, 255,   0,   0,   0,   0,  72,  95, 255, 255,   0,
+           0,  25,  80,  67, 173, 243, 255,   0,  25,   0,  22, 120, 125, 255,
+         215,   0, 252, 227,  49, 183, 173, 197, 186, 193, 248, 204],
+        [  0,   0,   0, 255, 255,   0,   0,   0,   0, 201,  40, 255, 245,   4,
+          77,   0,   0, 139,  18, 210, 159,  42, 122,  85,  69, 156, 139, 125,
+         127, 107, 238,   0,  45,  84, 255,  95, 110,   0, 137, 178],
+        [  0,   0,   0, 255, 255,   0,   0,   0,   0,   0,  60, 215,  45,   0,
+          46, 108,   0,  27,  91, 181,  61,  60, 120, 190,   0,  28, 255, 255,
+          20, 156, 138, 255,  77,   0, 229, 169,  93, 194, 227, 255],
+        [  0,   0,   0,   0,   0,   0,   0,   0,  62,  92,   0,   0,  59,  41,
+          24, 132, 126, 123,  28,   0,   8,   0,   0, 113,   8, 143,  72,   0,
+         102,  55,   0, 138, 104,  59,  81,   0, 136, 173, 153, 171]],
+       dtype=torch.uint8)
+[F223] python checks.py
+tensor([1.4199, 0.4960], dtype=torch.float64) tensor([1.4218, 0.4939], dtype=torch.float64) tensor([1.4152, 0.4955], dtype=torch.float64)
+[F224] python checks.py
+tensor([[ 1.0354, -0.3763, -1.0070,  0.2247],
+        [ 0.4827, -0.5686, -0.8360, -0.5811]], grad_fn=<SelectBackward0>) tensor([[ 0.7640, -0.1531, -0.2694,  0.1249],
+        [ 0.2985, -0.2056, -0.2528, -0.2084]], grad_fn=<SelectBackward0>)
+[F225] python checks.py
+1.1433467864990234 0.1649567186832428
+[F226] python checks.py
+tensor([[[ 1.0000, -1.0000],
+         [ 1.0000, -1.0000]],
+
+        [[ 1.0000, -1.0000],
+         [ 1.0000, -1.0000]],
+
+        [[ 1.0000, -1.0000],
+         [ 1.0000, -1.0000]],
+
+        [[-1.0000,  1.0000],
+         [-1.0000,  1.0000]]])
+[F227] python checks.py
+0.3566749691963196 0.74603271484375 1.067920207977295
+[F228] python checks.py
+1.0 0.4790427088737488 0.4790427088737488
+2.0 0.1581149399280548 0.6324597597122192
+4.0 0.043737635016441345 0.6998021602630615
+[F229] python checks.py
+0.0 1.0033800601959229
+0.25 0.777658224105835
+1.0 0.10049283504486084
+[F23] python checks.py
+[F230] python checks.py
+teacher {'acc': 1.0, 'ce': 0.24966776371002197, 'median_us': 20.69867499812972, 'iqr_us': 4.707415009761465}
+hard {'acc': 0.9375, 'ce': 0.4053918123245239, 'median_us': 7.938906999697792, 'iqr_us': 0.6345089987007667}
+distilled {'acc': 0.9765625, 'ce': 0.3610990643501282, 'median_us': 7.228137500533194, 'iqr_us': 0.7726377493781914}
+[F231] python checks.py
+tensor([[ 0.0000, -0.7100, -0.0000,  0.8900, -0.0000,  0.3900]]) tensor([[-0.0100, -0.7200, -0.0100,  0.8800, -0.0100,  0.3800]])
+[F232] python checks.py
+max error vs masked / original 0.0 0.35497650504112244
+[F233] python checks.py
+/tmp/tmps7u70kyn/F233/solution.py:7: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  csr = x.to_sparse_csr()
+raw / serialized bytes {'dense': (4096, 5673), 'COO': (10240, 12133), 'CSR': (6408, 12641)} {'dense': (4096, 5673), 'COO': (20, 1957), 'CSR': (276, 2465)}
+[F234] python checks.py
+/tmp/tmpnbyx6gcn/F234/solution.py:10: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  sparse = w.to_sparse_csr()
+rows batch density nnz dense_us csr_us speedup
+64 1 0.5 8182 3.51 15.92 0.22
+64 1 0.02 332 2.77 9.68 0.29
+512 1 0.5 65527 13.05 109.0 0.12
+512 1 0.02 2701 15.52 15.74 0.99
+512 64 0.5 65527 192.18 600.42 0.32
+512 64 0.02 2701 266.06 43.03 6.18
+[F235] python checks.py
+step / reconstruction / clipped / MSE 0.007874015748031496 (tensor([-1.0000,  0.4016, -0.5984,  0.8031]), 1, 2.2500038146972656) 0.03937007874015748 (tensor([-4.0157,  0.3937, -0.5906,  0.7874]), 0, 0.00013392047549132258)
+[F236] python checks.py
+[tensor([[0.1000, 0.1857]], dtype=torch.float64), tensor([[0.1000, 0.2000]], dtype=torch.float64)] direct / compensated MSE 0.03451466666666664 0.0009146666666666718
+[F237] python checks.py
+[(0.0, 0.26233944296836853), (0.25, 0.0936872661113739), (0.5, 0.0044312505051493645), (0.75, 0.0016557670896872878), (1.0, 0.007465925067663193)]
+[F238] python checks.py
+FP32 {'payload': 256, 'file': 1833, 'ppl': 4.52281379699707, 'batch_us': 7.527168001615792}
+1.0 {'payload': 96, 'file': 1893, 'ppl': 4.648169040679932, 'batch_us': 39.47176499423222}
+0.8 {'payload': 96, 'file': 1893, 'ppl': 4.168832302093506, 'batch_us': 25.28119994167355}
+[F239] python checks.py
+host ranges ms {'fetch': [0.150317, 15.366687999999998, 0.017515999999999622], 'copy': [2.736423, 0.3044399999999987, 0.03046600000000035], 'compute': [7.110547999999999, 1.2250300000000025, 3.6667969999999985]}
+CUDA stream gaps ms unavailable
+[F24] python checks.py
+[F240] python checks.py
+CPU wall ms per product 0.1510033000158728
+[F241] python checks.py
+CUDA effective GB/s unavailable
+[F242] python checks.py
+CPU index check
+[F243] python checks.py
+CPU index check only
+[F244] python checks.py
+CPU mask check
+[F245] python checks.py
+CPU arithmetic check only
+[F246] python checks.py
+last probability / incorrect sum 0.5369250855654837 0.014437652836301856
+[F247] python checks.py
+largest tile / full score bytes 2048 16512
+[F248] python checks.py
+per-rank sum tensor([[-2.,  6.],
+        [-2.,  6.]])
+[F249] python checks.py
+full / DDP [gradient, weight] tensor([-15.0000,   2.5000]) tensor([[-15.0000,   2.5000],
+        [-15.0000,   2.5000]])
+[F25] python checks.py
+tensor([[ 0.0180,  0.0177, -0.9993,  0.0013],
+        [ 0.1192,  0.1050, -0.9640,  0.0707],
+        [ 0.5000,  0.2500,  0.0000,  1.0000],
+        [ 0.8808,  0.1050,  0.9640,  0.0707],
+        [ 0.9820,  0.0177,  0.9993,  0.0013]], dtype=torch.float64)
+[F250] python checks.py
+padded / dropped [[0, 2, 4], [1, 3, 0]] [[0, 2], [1, 3]]
+[F251] python checks.py
+0 0 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (0, 1, 2, 3, 4, 5, 6, 7)}
+0 1 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (0, 1, 2, 3, 4, 5, 6, 7)}
+0 2 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (0, 1, 2, 3, 4, 5, 6, 7)}
+0 3 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (0, 1, 2, 3, 4, 5, 6, 7)}
+1 0 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (0, 1)}
+1 1 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (2, 3)}
+1 2 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (4, 5)}
+1 3 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1, 2, 3, 4, 5, 6, 7), 'optimizer': (6, 7)}
+2 0 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (0, 1), 'optimizer': (0, 1)}
+2 1 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (2, 3), 'optimizer': (2, 3)}
+2 2 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (4, 5), 'optimizer': (4, 5)}
+2 3 {'parameters': (0, 1, 2, 3, 4, 5, 6, 7), 'gradients': (6, 7), 'optimizer': (6, 7)}
+3 0 {'parameters': (0, 1), 'gradients': (0, 1), 'optimizer': (0, 1)}
+3 1 {'parameters': (2, 3), 'gradients': (2, 3), 'optimizer': (2, 3)}
+3 2 {'parameters': (4, 5), 'gradients': (4, 5), 'optimizer': (4, 5)}
+3 3 {'parameters': (6, 7), 'gradients': (6, 7), 'optimizer': (6, 7)}
+[F252] python checks.py
+reshard [('start', 10), ('F0', 18), ('free0', 10), ('F1', 22), ('free1', 10), ('B1', 22), ('free1', 10), ('B0', 18), ('free0', 10)]
+keep [('start', 10), ('F0', 18), ('F1', 30), ('B1', 30), ('free1', 18), ('B0', 18), ('free0', 10)]
+[F253] python checks.py
+[torch.Size([2, 7, 3]), torch.Size([2, 7, 2])]
+[F254] python checks.py
+1 0.75
+3 0.5
+9 0.25
+27 0.1
+stage 0 ['F0', 'F1', 'F2', '.', '.', '.', '.', '.', '.', 'B0', 'B1', 'B2']
+stage 1 ['.', 'F0', 'F1', 'F2', '.', '.', '.', '.', 'B0', 'B1', 'B2', '.']
+stage 2 ['.', '.', 'F0', 'F1', 'F2', '.', '.', 'B0', 'B1', 'B2', '.', '.']
+stage 3 ['.', '.', '.', 'F0', 'F1', 'F2', 'B0', 'B1', 'B2', '.', '.', '.']
+[F255] python checks.py
+{'choices': [{'text': 'green red'}], 'usage': {'prompt_tokens': 2, 'completion_tokens': 2}} (400, {'error': 'context overflow'})
+[F256] python checks.py
+{'A': 0, 'B': 0, 'C': 3} [(0, ('A', 'B')), (1, ('A',)), (2, ('A',)), (3, ('A',)), (4, ('C',)), (5, ('C',))] {'A': 0, 'B': 0, 'C': 0} [(0, ('A', 'B')), (1, ('A', 'C')), (2, ('A', 'C')), (3, ('A',))]
+[F257] python checks.py
+[1.57873273 0.52788773] [1.57873273 0.52788773]
+[F258] python checks.py
+[1, 2, 3, 0, 1, 2, 3, 0, 1]
+[F259] python checks.py
+Local TTFT and gaps (ms) 0.148024 [0.002834, 0.000721]
+[F26] python checks.py
+[F260] python checks.py
+clients, output tokens/s, P95 ms (1, 647831.5429756696, 0.408166) (4, 418138.42486555345, 2.971769)
+throughput change (%) -35.45568606540399
+[F261] python checks.py
+([[99, 0], [1, 0]], 0.99, 0.0) ([[97, 2], [0, 1]], 0.98, 1.0)
+[F262] python checks.py
+[(0.9, 1, 0, 1.0, 0.3333333333333333), (0.7, 2, 1, 0.6666666666666666, 0.6666666666666666), (0.4, 2, 2, 0.5, 0.6666666666666666), (0.2, 3, 2, 0.6, 1.0)]
+[F263] python checks.py
+[(0, None, None), (0, None, None), (0, None, None), (0, None, None), (0, None, None), (2, 0.55, 0.5), (0, None, None), (0, None, None), (5, 0.8, 0.6), (1, 1.0, 1.0)]
+[F264] python checks.py
+T, test NLL before and after 3.64095690650735 1.048587351573742 0.6383869792539103
+[F265] python checks.py
+{'q1': {'prompt': 'Compute 2 + 3.', 'raw': '5', 'gold': '5', 'correct': True}, 'q2': {'prompt': 'Compute 7 + 5.', 'raw': '2', 'gold': '12', 'correct': False}} 0.5
+[F266] python checks.py
+[{'id': 'exact', 'query': 'Which city is the capital of France?', 'text': 'WHICH city is the capital of France!', 'score': 1.0}, {'id': 'near', 'query': 'Which city is the capital of France?', 'text': 'What city is the capital of France?', 'score': 0.75}, {'id': 'other', 'query': 'Which city is the capital of France?', 'text': 'Which city is the capital of Italy?', 'score': 0.75}] Counter({'TP': 2, 'FN': 1, 'FP': 1, 'TN': 1})
+[F267] python checks.py
+[('A', 'A', 0, True), ('C', 'A', 1, False), ('B', 'A', 2, False)] [('A', 'A', 0, True), ('C', 'C', 0, True), ('B', 'B', 0, True)]
+[F268] python checks.py
+('Box has 3 red balls. Box has 2 blue balls. How many balls are in Box?', 'Box has 3 red balls. Box has 2 blue balls. Shelf has 7 red balls. How many balls are in Box?', 5, 5, 12) Counter({(True, False): 2, (True, True): 1})
+[F269] python checks.py
+{('old', 'web'): (90, 1), ('old', 'manual'): (4, 1), ('new', 'web'): (4, 0.75), ('new', 'manual'): (2, 0)} [('new', 'manual')] 0.97 0.6875
+[F27] python checks.py
+tensor([[-2.0000, -0.0455, -0.0852, -0.2384, -0.0908],
+        [-1.5000, -0.1002, -0.1275, -0.2736, -0.0413],
+        [-1.0000, -0.1587, -0.0833, -0.2689,  0.0723],
+        [-0.5000, -0.1543,  0.1325, -0.1888,  0.2600],
+        [ 0.0000,  0.0000,  0.5000,  0.0000,  0.5000],
+        [ 0.5000,  0.3457,  0.8675,  0.3112,  0.7400],
+        [ 1.0000,  0.8413,  1.0833,  0.7311,  0.9277],
+        [ 1.5000,  1.3998,  1.1275,  1.2264,  1.0413],
+        [ 2.0000,  1.9545,  1.0852,  1.7616,  1.0908]], dtype=torch.float64)
+[F270] python checks.py
+B - A in percentage points, 95% interval 1.0 (-7.0, 9.0)
+[F271] python checks.py
+{'d1': 't1'} {'id': 't4', 'text': 'ab?cabca', 'tokens': [1, 2, 0, 3, 1, 2, 3, 1]} {'id': 'q1', 'text': 'bca?c', 'tokens': [2, 3, 1, 0, 3]}
+[F272] python checks.py
+{'python': '3.12.16', 'torch': '2.9.1+cpu', 'machine': 'x86_64', 'device': 'cpu', 'threads': 1} [(1, 1.3752543926239014), (15, 0.47101670503616333), (30, 0.19135452806949615), (45, 0.18061093986034393), (60, 0.15008170902729034)]
+[F273] python checks.py
+step, next IDs and pre-update loss 13 ([4, 2, 0], 0.31729063391685486)
+step, next IDs and pre-update loss 14 ([4, 3, 0], 0.47101670503616333)
+[F274] python checks.py
+target, retained out of 3 [0, 3] [3, 2]
+[F275] python checks.py
+['ca', 'ca', 'c', 'cc', 'bca', 'ca']
+[F276] python checks.py
+cpu cache False {'ttft_ms': 0.3108995, 'tokens_s': 1064.4187561761235, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache True {'ttft_ms': 0.354931, 'tokens_s': 1244.3187129513824, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache True {'ttft_ms': 0.2925665, 'tokens_s': 2691.7049056994833, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache False {'ttft_ms': 0.6149635, 'tokens_s': 1131.5288818680665, 'peak_gpu_bytes': None, 'first_correct': 5}
+TTFT change (ms) -0.13918274999999997
+throughput ratio 1.7924032205779121
+[F277] python checks.py
+{'base': [0, 3], 'adapter': [3, 2], 'api_cases': 4}
+[F28] python checks.py
+[F29] python checks.py
+[0.22763772308826447, 0.12263481318950653, 0.0460648387670517, 0.023240093141794205] [0.6829131245613098, 0.7358088493347168, 0.5527780652046204, 0.5577622056007385] [0.31896311044692993, 0.20438851416110992, 0.14960207045078278, 0.1149427518248558]
+[F30] python checks.py
+[F31] python checks.py
+[F32] python checks.py
+[F33] python checks.py
+[F34] python checks.py
+[F35] python checks.py
+[F36] python checks.py
+[F37] python checks.py
+[F38] python checks.py
+[F39] python checks.py
+tensor([0.6931, 0.6931, 0.6931], dtype=torch.float64) tensor([-0.5000, -0.5000,  0.5000], dtype=torch.float64) tensor([6.9315e-01, 1.0000e+03, 1.0000e+03], dtype=torch.float64)
+[F40] python checks.py
+0.23954476622188453 0.2395447662218847 0.6995012992341304
+[F41] python checks.py
+tensor([0.1000, 0.8000, 0.1000]) tensor([-0.0500,  0.1000, -0.0500])
+[F42] python checks.py
+0.368064207168497
+0.5108256237659905
+[F43] python checks.py
+0 1 1.0397207736968994
+0 3 1.2130075693130493
+0 3 1.2130075693130493
+3 1 1.0397207736968994
+3 3 1.2130075693130493
+3 3 1.2130075693130493
+20 1 1.0397207736968994
+20 3 1.2130075693130493
+20 3 1.2130075693130493
+[F44] python checks.py
+[0.7, -0.1, 7.0]
+[F45] python checks.py
+0.0 [(2.0, 0.8), (0.6000000000000001, 0.74), (2.48, 0.492)]
+0.5 [(2.0, 0.8), (1.1, 0.6900000000000001), (1.8800000000000001, 0.502)]
+[F46] python checks.py
+tensor([-0.0100, -0.0100], dtype=torch.float64) tensor([ 0.1000, 10.0000], dtype=torch.float64) tensor([1.0000e-02, 1.0000e+02], dtype=torch.float64)
+tensor([-0.0095, -0.0200], dtype=torch.float64) tensor([-1.0000e-02,  1.9000e+01], dtype=torch.float64) tensor([1.9900e-02, 1.9900e+02], dtype=torch.float64)
+tensor([-0.0128, -0.0226], dtype=torch.float64) tensor([0.0910, 7.1000], dtype=torch.float64) tensor([2.9701e-02, 2.9701e+02], dtype=torch.float64)
+[F47] python checks.py
+3.1622771601684567 0.999999995
+4.249591212766984 0.9999999949999929
+4.950234895322141 0.9999999949999996
+5.441616027916844 0.9999999949999946
+5.797139790575197 0.9999999949999984
+[F48] python checks.py
+tensor([ 0.0700,  1.9700, -2.0300, -0.0300], dtype=torch.float64) tensor([ 0.0500,  1.9500, -2.0100, -0.0300], dtype=torch.float64) tensor([ 0.0680,  1.9300, -1.9900, -0.0300], dtype=torch.float64)
+[F49] python checks.py
+(1.9000000025, 0.039999999999999994, 0.00016000000000000018) (1.96, 0.0, 0.0)
+(1.8098798443045645, 0.17400000004999996, 0.0020642400013800018) (1.8463863186954068, 0.09999999999999998, 0.0010000000000000009)
+(1.7721549258600848, 0.09279759693109128, 0.002469250425689593) (1.813976816243889, -0.010000000000000007, 0.0019990000000000016)
+[F50] python checks.py
+[([0, 1, 2, 3], [0, 1, 4, 9]), ([4, 5, 6, 7], [16, 25, 36, 49]), ([8, 9], [64, 81])] [([1, 5, 8, 9], [1, 25, 64, 81]), ([4, 2, 0, 7], [16, 4, 0, 49]), ([6, 3], [36, 9])]
+[F51] python checks.py
+('start', 2.0, None)
+('cleared', 2.0, None)
+('backward', 2.0, 2.0)
+('backward', 2.0, 4.0)
+('before step', 2.0, 4.0)
+('after step', 1.6, 4.0)
+('end', 1.6, None)
+[F52] python checks.py
+0.0 0.0 10.0
+0.02 0.2 8.100000000000001
+0.1 1.0 2.5
+0.2 2.0 0.0
+0.4 4.0 10.0
+0.5 5.0 22.5
+[F53] python checks.py
+1 0.02
+2 0.04
+3 0.06
+4 0.08
+5 0.1
+6 0.1
+7 0.1
+8 0.1
+9 0.1
+10 0.1
+[F54] python checks.py
+[(3, 0.11), (6, 0.09535533905932737), (9, 0.060000000000000005), (12, 0.02464466094067263), (15, 0.01)]
+[F55] python checks.py
+CPU threads 1
+batch, std, seconds (min/median/max), samples/s 8 2.1148016264082634 (0.027240400999289704, 0.030964999999923748, 0.05074355299984745) 33070
+batch, std, seconds (min/median/max), samples/s 64 0.867195458272239 (0.0017739590002747718, 0.004685518000769662, 0.006269907999012503) 218546
+[F56] python checks.py
+(-2.0, 0.2) (-2.0, 0.2) (-2.5, 0.25)
+[F57] python checks.py
+tensor([-1.2000e-08, -1.6000e-08], dtype=torch.float64) tensor([-0.0600, -0.0800], dtype=torch.float64)
+[F58] python checks.py
+(1.3862943649291992, 0.7071067690849304, 0.7071067690849304) (0.04142218828201294, 0.028988700360059738, 0.02898860163986683) tensor([0, 1, 2, 3])
+[F59] python checks.py
+0 line [0.28108024 0.20874592] degree 8 [0.28108024 0.20874592]
+20 line [0.1839691  0.14267779] degree 8 [0.03386061 0.0816696 ]
+80 line [0.18336415 0.14484563] degree 8 [0.00843287 0.0358339 ]
+99 line [0.18336411 0.14485308] degree 8 [0.00595736 0.03465552]
+160 line [0.1833641 0.1448571] degree 8 [0.00259248 0.03995741]
+300 line [0.1833641 0.1448573] degree 8 [0.00155743 0.0512493 ]
+[F60] python checks.py
+(4, 2, 4.0, 2.0)
+[F61] python checks.py
+[(8, np.float64(1.0)), (10, np.float64(1.0)), (11, np.float64(1.0))]
+[(0, np.float64(0.5)), (0, np.float64(0.5)), (0, np.float64(0.5))]
+[F62] python checks.py
+0 0.74375 0.74375 0.0
+1 0.71875 0.7125 -0.006249999999999978
+2 0.65625 0.675 0.018750000000000044
+3 0.7 0.69375 -0.006249999999999978
+4 0.64375 0.65 0.006249999999999978
+5 0.7 0.7125 0.012500000000000067
+6 0.7125 0.73125 0.018749999999999933
+7 0.63125 0.6125 -0.018749999999999933
+mean and sample SD in percentage points 0.31250000000000167 1.3363062095621203
+[F63] python checks.py
+['北京', ' ', 'AI', '！'] ['北', '京', ' ', 'A', 'I', '！'] [229, 140, 151, 228, 186, 172, 32, 65, 73, 239, 188, 129]
+[F64] python checks.py
+[(b'l', b'o'), (b'lo', b'w')] [Counter({(b'l', b'o'): 3, (b'o', b'w'): 3, (b'w', b'e'): 1, (b'e', b'r'): 1, (b'n', b'e'): 1, (b'e', b'w'): 1}), Counter({(b'lo', b'w'): 3, (b'w', b'e'): 1, (b'e', b'r'): 1, (b'n', b'e'): 1, (b'e', b'w'): 1})]
+[F65] python checks.py
+'' []
+'  slow,  北京！\n' [32, 32, 115, 257, 44, 32, 32, 229, 140, 151, 228, 186, 172, 239, 188, 129, 10]
+'low\tlow' [257, 9, 257]
+'慢🙂' [230, 133, 162, 240, 159, 153, 130]
+[F66] python checks.py
+[([1, 7, 8, 2, 0], [True, True, True, True, False]), ([1, 3, 4, 5, 2], [True, True, True, True, True])]
+[F67] python checks.py
+tensor([[2, 0, 3, 2],
+        [1, 3, 0, 2]]) tensor([[[ 1.0000,  2.0000],
+         [-2.0000,  4.0000],
+         [ 1.0000,  2.1000],
+         [ 1.0000,  2.0000]],
+
+        [[ 0.0000,  1.0000],
+         [ 1.0000,  2.1000],
+         [-2.0000,  4.0000],
+         [ 1.0000,  2.0000]]])
+[F68] python checks.py
+tensor([[0., 0.],
+        [5., 6.],
+        [4., 1.],
+        [0., 0.]]) tensor([[0.0000, 0.0000],
+        [5.0000, 6.0000],
+        [2.0000, 0.5000],
+        [0.0000, 0.0000]])
+[F69] python checks.py
+tensor([ 0.7616,  0.3634, -0.6741]) tensor([-0.7616, -0.3634,  0.6741])
+[F70] python checks.py
+0.25 tensor([[0.4500, 0.2109],
+        [0.3125, 0.1514],
+        [0.2781, 0.1356]])
+0.75 tensor([[0.9500, 0.3699],
+        [0.9125, 0.3612],
+        [0.8844, 0.3543]])
+[F71] python checks.py
+tensor([2, 3, 4]) tensor([1, 2, 1, 1, 1]) [2, 3, 4]
+[F72] python checks.py
+classification
+tensor([[1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]], dtype=torch.int32)
+translation source
+tensor([[1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]], dtype=torch.int32)
+translation target
+tensor([[1, 0, 0, 0],
+        [1, 1, 0, 0],
+        [1, 1, 1, 0],
+        [1, 1, 1, 1]], dtype=torch.int32)
+translation cross
+tensor([[1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1],
+        [1, 1, 1]], dtype=torch.int32)
+continuation
+tensor([[1, 0, 0],
+        [1, 1, 0],
+        [1, 1, 1]], dtype=torch.int32)
+[F73] python checks.py
+[(1, 3), (1, 3, 8), (1, 3, 8), (1, 3, 8), (1, 3, 11)] tensor([ 0.4748,  0.7908,  0.1228,  0.1754, -0.4564,  0.3842,  0.1914,  0.6270,
+        -0.0910, -0.3607,  0.4749])
+[F74] python checks.py
+['I', 'like', 'tea', '.']
+[F75] python checks.py
+tensor([[1.0000, 0.0000, 0.0000],
+        [0.3333, 0.6667, 0.0000],
+        [0.5000, 0.2500, 0.2500]]) tensor([[4.0000, 0.0000],
+        [1.3333, 5.3333],
+        [3.0000, 3.0000]]) tensor([[ 6.0000, -2.0000],
+        [ 2.0000,  4.6667],
+        [ 4.0000,  2.0000]])
+[F76] python checks.py
+4 2.0065839290618896 1.0032919645309448 0.5016459822654724
+16 3.997515916824341 0.9993789792060852 0.2498447448015213
+64 8.05150318145752 1.00643789768219 0.12580473721027374
+256 15.974356651306152 0.9983972907066345 0.06239983066916466
+[F77] python checks.py
+tensor([[0.8000, 0.0000],
+        [0.0000, 1.6000]]) tensor([0.8000, 1.6000]) tensor([0.8000, 1.6000])
+[F78] python checks.py
+tensor([0.4000, 0.6000, 0.0000]) tensor([0.2000, 0.3000, 0.0000]) tensor([0.4000, 0.6000, 0.0000])
+[F79] python checks.py
+/tmp/tmpxtsczz2z/F79/checks.py:24: UserWarning: Anomaly Detection has been enabled. This mode will increase the runtime and should only be enabled for debugging.
+  with torch.autograd.detect_anomaly():
+tensor([[0.0000, 0.0000, 0.0000],
+        [0.3302, 0.6698, 0.0000]]) tensor([[0.0000],
+        [2.3395]])
+[F80] python checks.py
+tensor([[[[1.0000, 0.0000, 0.0000],
+          [0.6698, 0.3302, 0.0000],
+          [0.0000, 0.3302, 0.6698]],
+
+         [[1.0000, 0.0000, 0.0000],
+          [0.1956, 0.8044, 0.0000],
+          [0.0000, 0.0558, 0.9442]]]]) tensor([[[0.0000, 2.0000, 3.0000, 1.0000],
+         [0.0000, 1.6698, 0.5867, 1.8044],
+         [0.6698, 0.3302, 0.9442, 2.9442]]])
+[F81] python checks.py
+tensor([[0.0012, 0.9988, 0.0000],
+        [0.2120, 0.7880, 0.0000]]) tensor([[-1.3611, -0.4934,  1.3316,  0.4787],
+        [-1.4538,  0.4884,  0.0651,  0.3287]])
+[F82] python checks.py
+tensor([[0.8022, 0.7967],
+        [0.2321, 1.7225],
+        [0.5989, 1.2033]]) tensor([[0.8022, 0.7967],
+        [0.2321, 1.7225],
+        [0.5989, 1.2033]]) tensor([[0.8701, 0.5197],
+        [0.5618, 1.7527],
+        [0.8701, 0.5197]]) tensor([[1.1653, 0.4420],
+        [0.6978, 0.8022],
+        [0.9353, 0.6801]])
+[F83] python checks.py
+tensor([[[2., 1.],
+         [1., 5.],
+         [1., 3.]]])
+[F84] python checks.py
+0.5403023058681398 0.5403023058681398 -0.41614683654714235
+[F85] python checks.py
+torch.Size([2, 3, 4]) tensor([[False,  True, False],
+        [False, False, False]])
+[F86] python checks.py
+tensor([[ 0.5000, -2.0000],
+        [ 1.0000, -2.0000],
+        [ 1.5000, -2.0000]])
+[F87] python checks.py
+40 2048 [1920, 2304, 3072]
+[F88] python checks.py
+tensor([0., 0., 0.]) tensor([0.0790, 0.0982, 0.1173]) tensor([0.0790, 0.0982, 0.1173])
+[F89] python checks.py
+8 32
+[F90] python checks.py
+tensor([[[[ 0.7487,  0.3759],
+          [ 0.3691,  0.4900],
+          [ 0.9732, -0.1640]],
+
+         [[ 1.0974, -0.5662],
+          [ 0.9940, -0.6850],
+          [ 0.9907, -0.6358]]]])
+[F91] python checks.py
+torch.Size([2, 3, 4])
+[F92] python checks.py
+20 10
+[F93] python checks.py
+tensor([[1, 2, 3, 4]]) torch.Size([1, 4, 9])
+[F94] python checks.py
+[(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (30, 31), (31, 32), (32, 33)]
+[F95] python checks.py
+[(0, [1], 2), (1, [1, 2], 3), (2, [1, 2, 3], 4)] tensor([[0.0013, 0.0013, 0.0013]]) tensor([[8.0013, 8.0013]])
+[F96] python checks.py
+step, tokens, nats/token [(0, 4, 10.499650955200195), (25, 4, 0.002223013434559107), (50, 4, 0.000785139505751431)] [(0, 18, 13.7166166305542), (25, 18, 0.16506987810134888), (50, 18, 0.15680961310863495)]
+[F97] python checks.py
+4.852030263919617 5 2.6390158215457884
+[F98] python checks.py
+rain| [1, 2, 3, 4]
+[F99] python checks.py
+rain| [3, 4, 0]
+Failed directories []

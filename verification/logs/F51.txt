@@ -1,0 +1,8 @@
+PASS e0c567c07e5d184324225702d351e6f79ca42f90c325cc2ff330a06fab40a4d6
+('start', 2.0, None)
+('cleared', 2.0, None)
+('backward', 2.0, 2.0)
+('backward', 2.0, 4.0)
+('before step', 2.0, 4.0)
+('after step', 1.6, 4.0)
+('end', 1.6, None)

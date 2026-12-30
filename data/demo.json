@@ -1,0 +1,5 @@
+{
+ "Q15": "dot3=0 v3=99 w=[0.5, 0.5, 0.0] early=4 late=2.666667 deleted=4\ndot3=0 v3=-99 w=[0.5, 0.5, 0.0] early=4 late=2.666667 deleted=4\ndot3=1 v3=99 w=[0.5, 0.5, 0.0] early=4 late=1.986041 deleted=4\nbias weights=[0.3333333432674408, 0.6666666865348816] result=7",
+ "Q66": "[[('text', 'Red Cat')], [('text', 'red cats'), ('image', b'red cat')]]\n[('text', 'GPU Rack'), ('image', b'\\x89PNG\\r\\n\\x1a\\n')]\n[('text', 'GPU Racks')]",
+ "T34": "([10, 15, 0], 0)\n([10, 0], 15)\n([0, 25, 0], 0)\n1.0 [0, 0, 0]\n1.001 [0, 30, 60]"
+}

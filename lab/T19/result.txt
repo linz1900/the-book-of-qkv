@@ -1,0 +1,5 @@
+('3', None, False, True) ('3', None, False, True) ('P-3', None, False, True)
+('3', 17, True, True) ('3', 17, True, True) ('P-3', 17, True, True)
+('3', 17, True, True) ('3', 17, True, True) ('P-3', 17, True, True)
+('8', 17, True, False) ('3', 17, False, True) ('P-8', 17, True, False)
+('3', 17, False, True) ('3', 17, False, True) ('P-3', 17, False, True)

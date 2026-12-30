@@ -1,0 +1,6 @@
+PASS 65a53ebaa06c74bbb8c0f031d9975fc216bdb516d5cb8b7647379793adf56252
+0 0 0.0
+0 1 1.0
+1 0 1.0
+1 1 0.0
+598 matching updates

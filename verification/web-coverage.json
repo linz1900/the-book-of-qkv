@@ -1,0 +1,20 @@
+{
+  "en": {
+    "nodes": 156,
+    "tests": 452,
+    "answers": 457,
+    "refs": 302,
+    "diagrams": 241,
+    "files": 1118,
+    "followUps": 277
+  },
+  "zh": {
+    "nodes": 156,
+    "tests": 452,
+    "answers": 457,
+    "refs": 302,
+    "diagrams": 241,
+    "files": 1118,
+    "followUps": 277
+  }
+}

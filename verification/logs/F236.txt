@@ -1,0 +1,2 @@
+PASS f842fcc0fc0699c0842c04e1376aed30d2b6368ad9f82cf21a072b60f4186e81
+[tensor([[0.1000, 0.1857]], dtype=torch.float64), tensor([[0.1000, 0.2000]], dtype=torch.float64)] direct / compensated MSE 0.03451466666666664 0.0009146666666666718

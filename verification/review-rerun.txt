@@ -1,0 +1,68 @@
+[Q15] python -m pytest -p no:cacheprovider -q -rs
+..................................................                       [100%]
+50 passed in 4.40s
+[Q35] python -m pytest -p no:cacheprovider -q -rs
+...........                                                              [100%]
+11 passed in 2.63s
+[Q87] python -m pytest -p no:cacheprovider -q -rs
+.........                                                                [100%]
+9 passed in 1.99s
+[F227] python checks.py
+0.3566749691963196 0.74603271484375 1.067920207977295
+[F228] python checks.py
+1.0 0.4790427088737488 0.4790427088737488
+2.0 0.1581149399280548 0.6324597597122192
+4.0 0.043737635016441345 0.6998021602630615
+[F229] python checks.py
+0.0 1.0033800601959229
+0.25 0.777658224105835
+1.0 0.10049283504486084
+[F230] python checks.py
+teacher {'acc': 1.0, 'ce': 0.24966776371002197, 'median_us': 20.232139995641774, 'iqr_us': 3.505895001580939}
+hard {'acc': 0.9375, 'ce': 0.4053918123245239, 'median_us': 10.019886000009137, 'iqr_us': 1.9222505011384798}
+distilled {'acc': 0.9765625, 'ce': 0.3610990643501282, 'median_us': 8.77153999681468, 'iqr_us': 3.7946275028843957}
+[Q02] python -m pytest -p no:cacheprovider -q -rs
+......................                                                   [100%]
+22 passed in 9.58s
+[Q04] python -m pytest -p no:cacheprovider -q -rs
+.........................................................                [100%]
+57 passed in 0.33s
+[Q11] python -m pytest -p no:cacheprovider -q -rs
+..............................................                           [100%]
+46 passed in 2.55s
+[Q47] python -m pytest -p no:cacheprovider -q -rs
+...                                                                      [100%]
+3 passed in 0.06s
+[Q58] python -m pytest -p no:cacheprovider -q -rs
+.....                                                                    [100%]
+5 passed in 2.13s
+[Q68] python -m pytest -p no:cacheprovider -q -rs
+...                                                                      [100%]
+3 passed in 2.10s
+[Q70] python -m pytest -p no:cacheprovider -q -rs
+...                                                                      [100%]
+3 passed in 1.67s
+[Q72] python -m pytest -p no:cacheprovider -q -rs
+.....                                                                    [100%]
+5 passed in 0.03s
+[Q75] python -m pytest -p no:cacheprovider -q -rs
+...............s.................                                        [100%]
+=========================== short test summary info ============================
+SKIPPED [1] test_private.py:254: CUDA not available
+32 passed, 1 skipped in 3.22s
+[Q78] python -m pytest -p no:cacheprovider -q -rs
+.................                                                        [100%]
+17 passed in 3.98s
+[Q80] python -m pytest -p no:cacheprovider -q -rs
+.....................                                                    [100%]
+21 passed in 3.35s
+[Q82] python -m pytest -p no:cacheprovider -q -rs
+..............                                                           [100%]
+14 passed in 4.70s
+[Q84] python -m pytest -p no:cacheprovider -q -rs
+..........................................                               [100%]
+42 passed in 2.41s
+[Q94] python -m pytest -p no:cacheprovider -q -rs
+..........................................                               [100%]
+42 passed in 2.41s
+Failed directories []

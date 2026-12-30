@@ -1,0 +1,2 @@
+PASS 37597db9a5dfd5dd68df8a33fbcf248697e2f3ff9abc17cbcf3b6f955885943b
+tensor([[0.0000, 0.0398, 1.5000]]) tensor([[0.4000, 1.1398]], grad_fn=<AddBackward0>)

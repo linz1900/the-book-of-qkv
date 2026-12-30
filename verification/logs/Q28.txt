@@ -1,0 +1,7 @@
+PASS f3268ca45cd41ef20eb2ac2ffdb75a227f05bf60b60ae06e6f166bad5060a5fa
+........ssssss.......................................................... [ 77%]
+.....................                                                    [100%]
+=========================== short test summary info ============================
+SKIPPED [3] test_private.py:138: CUDA not available
+SKIPPED [3] test_private.py:158: CUDA not available
+87 passed, 6 skipped, 3 warnings in 12.13s

@@ -1,0 +1,2 @@
+PASS 2380cf6d8e084274fdd30e859e21327806fe9c2c13bc7c2398b4285b73862704
+[{'id': 'exact', 'query': 'Which city is the capital of France?', 'text': 'WHICH city is the capital of France!', 'score': 1.0}, {'id': 'near', 'query': 'Which city is the capital of France?', 'text': 'What city is the capital of France?', 'score': 0.75}, {'id': 'other', 'query': 'Which city is the capital of France?', 'text': 'Which city is the capital of Italy?', 'score': 0.75}] Counter({'TP': 2, 'FN': 1, 'FP': 1, 'TN': 1})

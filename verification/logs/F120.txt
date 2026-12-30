@@ -1,0 +1,12 @@
+PASS a12320ed87143a4be977c9c2f90f683916c3d7388e8872124f10b55dfdb48721
+0 control bos
+1 role user
+2 text Name
+3 control eot
+4 role assistant
+5 text Ada
+6 control eot
+7 role user
+8 text assistant
+9 control eot
+10 role assistant

@@ -1,0 +1,20 @@
+# CPython 3.12.16 Linux CPU, torch installed from the PyTorch CPU wheel index.
+torch==2.9.1+cpu
+numpy==2.3.5
+scipy==1.17.0
+scikit-learn==1.8.0
+transformers==4.57.3
+accelerate==1.16.0
+datasets==3.6.0
+safetensors==0.8.0
+requests==2.34.2
+pytest==9.2.0
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+psutil==7.2.2
+typst==0.15.2
+pymupdf==1.26.6
+pandas==2.2.3
+pillow==13.0.0
+matplotlib==3.10.8
+tqdm==4.70.2

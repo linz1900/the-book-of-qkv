@@ -1,0 +1,2 @@
+PASS 530748b919490390d6ac2608cebc997d6498133f9e26fe6f99bb38f64bc31884
+tensor([[1, 2, 3, 4]]) torch.Size([1, 4, 9])

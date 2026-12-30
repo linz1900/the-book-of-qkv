@@ -1,0 +1,2 @@
+PASS cb8623eeefd0c9d27990ea9c68625f6ae277a0fec70cfc74c74a42b6df2af86a
+tensor([[10., 14.]])

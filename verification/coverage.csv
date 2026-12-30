@@ -1,0 +1,157 @@
+﻿id,zh,en,path_zh,path_en,follow_ups,run_ids,python_files,test_files,sources,pytest_passed,pytest_skipped,excluded
+T01,从线性预测到神经网络,From linear predictions to neural networks,content/zh/T01.md,content/en/T01.md,F01 F02 F03 F04 F05 F24 F25 F26 F27,F01 F02 F03 F04 F05 F24 F25 F26 F27,13,0,R001 R002 R005 R003 R004,,,
+T02,张量的形状、运算与内存,"Shapes, strides and tensor operations",content/zh/T02.md,content/en/T02.md,F13 F14 F15 F16 F17 F18 F19 F20,F13 F14 F15 F16 F17 F18 F19 F20,16,0,R006 R007 R501 R502 R008 R009 R010 R011 R516 R504 R012,,,
+T03,概率、信息量与损失函数,"Probability, information and loss",content/zh/T03.md,content/en/T03.md,F10 F39 F40 F41 F42 F43,F10 F39 F40 F41 F42 F43,11,0,R013 R015 R014 R503 R016 R017,,,
+T04,计算图、反向传播与自动求导,Computation graphs and reverse-mode differentiation,content/zh/T04.md,content/en/T04.md,F06 F07 F08 F09 F21 F22 F23 F38,F06 F07 F08 F09 F21 F22 F23 F38,13,0,R018 R507 R019 R505 R506 R034,,,
+T05,深层网络里的信号与梯度,Signals and gradients in deep networks,content/zh/T05.md,content/en/T05.md,F28 F29 F30 F31 F32 F33 F34 F35 F36,F28 F29 F30 F31 F32 F33 F34 F35 F36,18,0,R020 R021 R508 R022 R023 R024 R025,,,
+T06,优化器、正则项与学习率,"Optimizers, penalties and learning rates",content/zh/T06.md,content/en/T06.md,F44 F45 F46 F47 F48 F49 F52 F53 F54,F44 F45 F46 F47 F48 F49 F52 F53 F54,18,0,R509 R026 R029 R515 R027 R028,,,
+T07,一次有效更新与混合精度,Effective updates and mixed precision,content/zh/T07.md,content/en/T07.md,F50 F51 F55 F56 F57 F114 F115 F116 F117,F50 F51 F55 F56 F57 F114 F115 F116 F117,18,0,R031 R023 R510 R512 R511 R030 R032,,,
+T08,泛化、数据泄漏与实验对照,"Generalization, leakage and controlled comparisons",content/zh/T08.md,content/en/T08.md,F12 F37 F58 F59 F60 F61 F62,F12 F37 F58 F59 F60 F61 F62,13,0,R033 R035 R034,,,
+T09,语料如何塑造训练分布,How a corpus becomes a training distribution,content/zh/T09.md,content/en/T09.md,F271,F271,2,0,R036 R037 R038,,,
+T10,分词、词嵌入与词表输出,"Tokenization, embeddings and vocabulary scores",content/zh/T10.md,content/en/T10.md,F63 F64 F65 F66 F67 F68 F88,F63 F64 F65 F66 F67 F68 F88,14,0,R039 R040 R513,,,
+T11,自回归语言建模与预训练,Autoregressive modeling and pretraining,content/zh/T11.md,content/en/T11.md,F11 F94 F95 F96 F97 F272,F11 F94 F95 F96 F97 F272,11,0,R041 R514 R044 R042 R043,,,
+T12,Transformer 从输入到下一词,Following a sentence through a Transformer,content/zh/T12.md,content/en/T12.md,F69 F70 F71 F72 F73 F74 F85 F86 F87 F89 F90 F91 F92 F93,F69 F70 F71 F72 F73 F74 F85 F86 F87 F89 F90 F91 F92 F93 model,31,0,R048 R046 R044 R045 R047,,,
+T13,自注意力的计算过程,How self-attention works,content/zh/T13.md,content/en/T13.md,F75 F76 F77 F78 F79 F80 F81,F75 F76 F77 F78 F79 F80 F81,14,0,R044 R052 R053 R049 R050 R019 R051 R034 R047 R048,,,
+T14,位置编码与长度外推,Position encodings and length extrapolation,content/zh/T14.md,content/en/T14.md,F82 F83 F84 F180 F181,F82 F83 F84 F180 F181,10,0,R047 R054 R055,,,
+T15,生成分布、采样与推测解码,"Generation, sampling and speculative decoding",content/zh/T15.md,content/en/T15.md,F98 F104 F105 F106 F107 F108 F258,F98 F104 F105 F106 F107 F108 F258,14,0,R056 R057,,,
+T16,序列搜索与约束生成,Sequence search and constrained generation,content/zh/T16.md,content/en/T16.md,,T16,3,2,R060 R058 R059 R061,6,0,0
+T17,增量推理与键值缓存,Incremental inference and key–value caches,content/zh/T17.md,content/en/T17.md,F100 F101 F102 F103 F175 F176 F177 F178 F179,F100 F101 F102 F103 F175 F176 F177 F178 F179,18,0,R062 R063 R064,,,
+T18,长上下文与稀疏注意力,Long context and sparse attention,content/zh/T18.md,content/en/T18.md,F182 F183 F184,F182 F183 F184,6,0,R065 R066 R067,,,
+T19,上下文学习与检索增强生成,In-context learning and retrieval-augmented generation,content/zh/T19.md,content/en/T19.md,,T19,3,2,R068 R069 R070 R071,7,0,0
+T20,混合专家与稀疏路由,Mixtures of experts and sparse routing,content/zh/T20.md,content/en/T20.md,F185 F186 F187 F188 F189,F185 F186 F187 F188 F189,10,0,R072 R073 R074,,,
+T21,状态空间模型与 Mamba,State space models and selective updates,content/zh/T21.md,content/en/T21.md,F190 F191 F192 F193,F190 F191 F192 F193,8,0,R075 R076 R601,,,
+T22,循环 Transformer 与动态深度,Recurrent depth and early exit,content/zh/T22.md,content/en/T22.md,F194 F195 F196 F197 F198,F194 F195 F196 F197 F198,10,0,R077 R078 R079,,,
+T23,继续预训练与监督微调,Continued pretraining and supervised fine-tuning,content/zh/T23.md,content/en/T23.md,F118 F119 F120 F121 F122 F123,F118 F119 F120 F121 F122 F123,12,0,R083 R080 R081 R082,,,
+T24,低秩适配、LoRA 与 QLoRA,"Low-rank adaptation, LoRA and QLoRA",content/zh/T24.md,content/en/T24.md,F124 F125 F126 F127 F128 F129 F130 F131 F132 F133 F134 F138 F139 F274,F124 F125 F126 F127 F128 F129 F130 F131 F132 F133 F134 F138 F139 F274,28,0,R084 R086 R085 R087 R088,,,
+T25,RLHF 全貌、偏好数据与奖励模型,"Human preferences, reward models and RLHF",content/zh/T25.md,content/en/T25.md,F140 F141 F142 F143 F144 F145 F146 F147,F140 F141 F142 F143 F144 F145 F146 F147,16,0,R081 R090 R089,,,
+T26,DPO 与离线偏好优化,Direct preference optimization,content/zh/T26.md,content/en/T26.md,F148 F149 F150 F151 F152,F148 F149 F150 F151 F152,10,0,R090 R091,,,
+T27,策略梯度与信用分配,Policy gradients and credit assignment,content/zh/T27.md,content/en/T27.md,F153 F154 F155 F156 F157 F158,F153 F154 F155 F156 F157 F158,12,0,R092 R093 R094,,,
+T28,PPO 如何更新语言模型,Proximal policy optimization for language models,content/zh/T28.md,content/en/T28.md,F159 F160 F161 F162 F163 F164,F159 F160 F161 F162 F163 F164,12,0,R095 R081 R096,,,
+T29,GRPO 与组内相对优势,Group relative policy optimization,content/zh/T29.md,content/en/T29.md,F165 F166 F167 F168 F169,F165 F166 F167 F168 F169,10,0,R097 R098 R099,,,
+T30,可验证奖励与验证器误差,Verifiable rewards and verifier errors,content/zh/T30.md,content/en/T30.md,F170 F171 F172 F173 F174,F170 F171 F172 F173 F174,10,0,R100 R101,,,
+T31,从卷积和残差网络到视觉 Transformer,From convolutional networks to vision transformers,content/zh/T31.md,content/en/T31.md,F199 F200 F201 F202 F203 F204,F199 F200 F201 F202 F203 F204,12,0,R102 R103 R104 R020 R105 R106 R107,,,
+T32,自监督表示、对比学习与 CLIP,"Self-supervision, contrastive learning and CLIP",content/zh/T32.md,content/en/T32.md,F205 F206 F207 F208 F209 F210 F211 F212 F213,F205 F206 F207 F208 F209 F210 F211 F212 F213,18,0,R108 R109 R111 R110,,,
+T33,视觉特征怎样接入语言模型,Connecting visual features to a language model,content/zh/T33.md,content/en/T33.md,,T33,2,1,R112 R113 R114 R044,3,0,0
+T34,音视频采样与跨模态时间对齐,Matching audio windows to video frames,content/zh/T34.md,content/en/T34.md,,T34,1,0,R115 R116 R117,,,
+T35,自编码器与变分推断,Autoencoders and variational inference,content/zh/T35.md,content/en/T35.md,F214 F215 F216 F217,F214 F215 F216 F217,8,0,R118,,,
+T36,对抗生成与训练动态,Adversarial generation and training dynamics,content/zh/T36.md,content/en/T36.md,F218 F219 F220 F221,F218 F219 F220 F221,8,0,R119 R120,,,
+T37,扩散模型与逐步去噪,Diffusion and reverse sampling,content/zh/T37.md,content/en/T37.md,F222 F223 F224 F225 F226,F222 F223 F224 F225 F226,10,0,R121 R122,,,
+T38,知识蒸馏,Knowledge distillation,content/zh/T38.md,content/en/T38.md,F227 F228 F229 F230,F227 F228 F229 F230,8,0,R124 R123,,,
+T39,剪枝、稀疏结构与加速条件,"Pruning, sparse formats and execution cost",content/zh/T39.md,content/en/T39.md,F231 F232 F233 F234,F231 F232 F233 F234,8,0,R125 R126 R127,,,
+T40,低比特表示与训练后量化,Low-bit representations and post-training quantization,content/zh/T40.md,content/en/T40.md,F135 F136 F137 F235 F236 F237 F238,F135 F136 F137 F235 F236 F237 F238,14,0,R085 R128 R130 R129,,,
+T41,训练显存与激活重算,Training memory and activation recomputation,content/zh/T41.md,content/en/T41.md,F109 F110 F111 F112 F113,F109 F110 F111 F112 F113,10,0,R131 R132 R133,,,
+T42,GPU 执行、算子融合与 FlashAttention,"GPU execution, fusion and FlashAttention",content/zh/T42.md,content/en/T42.md,F239 F240 F241 F242 F243 F244 F245 F246 F247,F239 F240 F241 F242 F243 F244 F245 F246 F247,18,0,R134 R135 R136,,,
+T43,分布式训练与并行策略,Distributed training and parallelism,content/zh/T43.md,content/en/T43.md,F248 F249 F250 F251 F252 F253 F254,F248 F249 F250 F251 F252 F253 F254,14,0,R137 R701 R138 R139,,,
+T44,模型文件、断点与精确恢复,"Model files, checkpoints and exact resumption",content/zh/T44.md,content/en/T44.md,F99 F273 F277,F99 F273 F277,6,0,R140 R026 R142 R141,,,
+T45,推理服务、批处理与调度,"Inference services, batching and scheduling",content/zh/T45.md,content/en/T45.md,F255 F256 F257 F259 F260 F275 F276,F255 F256 F257 F259 F260 F275 F276,14,0,R143 R144 R145,,,
+T46,分类决策与概率校准,Classification decisions and probability calibration,content/zh/T46.md,content/en/T46.md,F261 F262 F263 F264,F261 F262 F263 F264,8,0,R146 R147,,,
+T47,大模型评估、污染与鲁棒性,"Evaluation, contamination and robustness",content/zh/T47.md,content/en/T47.md,F265 F266 F267 F268 F269 F270,F265 F266 F267 F268 F269 F270,12,0,R148 R149 R150,,,
+Q04,模型下载中断后，哪些字节能继续用？,Resuming a model download at the right byte,content/zh/Q04.md,content/en/Q04.md,,Q04,6,4,R408 R151 R152,57,0,0
+Q03,分片都在，怎样证明权重加载完整？,Matching checkpoint tensors to their shards,content/zh/Q03.md,content/en/Q03.md,,Q03,4,3,R153 R154 R140,22,0,0
+Q05,改过模型配置后，哪些权重还能复用？,Adapting a checkpoint after a configuration change,content/zh/Q05.md,content/en/Q05.md,,Q05,6,5,R155 R156 R055,15,0,0
+Q02,加入多模态标记后如何保留既有词向量？,Extending a vocabulary without moving old embeddings,content/zh/Q02.md,content/en/Q02.md,,Q02,6,5,R411 R157 R158,22,0,0
+Q65,数据源会耗尽，怎样按阶段权重继续抽样？,Sampling from finite sources on a schedule,content/zh/Q65.md,content/en/Q65.md,,Q65,5,4,R159 R160 R036,5,0,0
+Q66,如何对分批到达的训练样本去重？,Removing duplicates across batches,content/zh/Q66.md,content/en/Q66.md,,Q66,5,3,R161 R162 R037,3,0,0
+Q67,按词汇多样性筛选后，怎样保持来源比例？,Preserving source ratios after lexical filtering,content/zh/Q67.md,content/en/Q67.md,,Q67,3,2,R163 R164,2,0,0
+Q69,不记录原文，怎样复核数据过滤决定？,Auditing filter decisions without logging content,content/zh/Q69.md,content/en/Q69.md,,Q69,4,3,R165 R166,3,0,0
+Q68,多篇文档共用一行，怎样阻止跨篇预测？,Preventing cross-document prediction in a packed row,content/zh/Q68.md,content/en/Q68.md,,Q68,4,3,R167 R168 R015,3,0,0
+Q09,补齐变长序列时，哪些位置参与训练？,Dynamic padding and supervision,content/zh/Q09.md,content/en/Q09.md,,Q09,3,2,R169 R170 R015,46,0,0
+Q10,怎样在线打包短句而不丢掉尾块？,Online packing without losing the tail,content/zh/Q10.md,content/en/Q10.md,,Q10,5,4,R171 R172,34,0,0
+Q06,微调时第一条回答应该由哪个位置预测？,Supervising the first answer token,content/zh/Q06.md,content/en/Q06.md,,Q06,5,4,R015 R173 R174,11,0,0
+Q42,多篇文档打包后，困惑度应如何汇总？,Perplexity across packed documents,content/zh/Q42.md,content/en/Q42.md,,Q42,5,4,R042 R175 R176,25,0,0
+Q15,如何让注意力只汇总可见位置的值？,Reading only the visible values,content/zh/Q15.md,content/en/Q15.md,,Q15,9,7,R044 R050 R177 R178,50,0,0
+Q18,大幅度分数如何稳定转换成概率？,Stable probabilities and log probabilities,content/zh/Q18.md,content/en/Q18.md,,Q18,6,5,R179 R180 R052,6,0,0
+Q17,因果掩码和填充掩码如何合并？,Combining causal and padding masks,content/zh/Q17.md,content/en/Q17.md,,Q17,5,4,R181 R182 R050,33,3,0
+Q70,注意力掩码形状正确，为什么仍会泄漏？,A broadcast that silently switches batch and head,content/zh/Q70.md,content/en/Q70.md,,Q70,3,2,R183 R184 R216,3,0,0
+Q16,如何拆分多头，又保持原来的序列顺序？,Splitting heads without reordering tokens,content/zh/Q16.md,content/en/Q16.md,,Q16,8,7,R044 R185 R186,30,0,0
+Q27,头宽独立指定后，投影层要怎么改？,Choosing a head width independently,content/zh/Q27.md,content/en/Q27.md,,Q27,6,5,R187 R188 R044,46,0,0
+Q19,多查询头怎样共用一份键和值？,Sharing keys and values across query heads,content/zh/Q19.md,content/en/Q19.md,,Q19,6,5,R401 R189 R190,25,0,0
+Q20,分组查询怎样把每个头接到正确的键值组？,Mapping query heads to contiguous KV groups,content/zh/Q20.md,content/en/Q20.md,,Q20,6,5,R063 R191 R192,14,0,0
+Q21,两处 dropout 分别改变了哪一步计算？,Two dropout sites in one attention layer,content/zh/Q21.md,content/en/Q21.md,,Q21,5,4,R034 R193 R194,18,0,0
+Q22,切换注意力后端，怎样保持同一可见范围？,Preserving visibility when attention backends change,content/zh/Q22.md,content/en/Q22.md,,Q22,8,7,R050 R195 R196,52,1,0
+Q25,RMSNorm 应沿哪些维度调整特征尺度？,Normalizing only the specified trailing axes,content/zh/Q25.md,content/en/Q25.md,,Q25,7,6,R025 R197 R198,60,0,0
+Q28,归一化的位置怎样影响残差与梯度？,Comparing normalization positions,content/zh/Q28.md,content/en/Q28.md,,Q28,7,6,R409 R199 R200,87,6,0
+Q23,怎样搭一个不会读取未来的解码器块？,A decoder block that cannot read the future,content/zh/Q23.md,content/en/Q23.md,,Q23,7,6,R402 R201 R202,40,0,0
+Q24,解码器怎样读原文又不泄漏未来译文？,Reading a source sequence without leaking target tokens,content/zh/Q24.md,content/en/Q24.md,,Q24,7,6,R044 R203 R204,32,0,0
+Q29,怎样把词元位置编码进查询和键？,Which channels form a rotary pair?,content/zh/Q29.md,content/en/Q29.md,,Q29,7,6,R047 R205 R206,10,0,0
+Q30,已有历史缓存时，新词应该从哪里开始旋转？,Continuing a rotation after a cached prefix,content/zh/Q30.md,content/en/Q30.md,,Q30,7,6,R047 R207 R208,31,0,0
+Q71,分段续写时，RoPE 的位置从哪里接上？,Carrying rotary positions across chunks,content/zh/Q71.md,content/en/Q71.md,,Q71,3,2,R209 R210 R047,3,0,0
+Q31,扩展上下文时怎样保留短句的旋转结果？,Extending a window without changing short requests,content/zh/Q31.md,content/en/Q31.md,,Q31,5,4,R055 R211 R212 R213,22,0,0
+Q32,如何让 ALiBi 降低远处词元的权重？,The sign of a distance penalty,content/zh/Q32.md,content/en/Q32.md,,Q32,8,7,R054 R214 R215,31,0,1
+Q33,怎样定位 RoPE 中位置轴与头轴的错位？,When a position index lands on the head axis,content/zh/Q33.md,content/en/Q33.md,,Q33,6,4,R216 R217 R218,20,0,0
+Q34,图像的行列坐标如何分别参与旋转？,Rotating rows and columns independently,content/zh/Q34.md,content/en/Q34.md,,Q34,3,2,R219 R220,9,0,0
+Q35,如何公平比较四种位置编码？,Comparing four ways to encode position,content/zh/Q35.md,content/en/Q35.md,,Q35,3,2,R044 R047 R054 R221 R222,11,0,0
+Q81,双向前缀和因果续写如何共享位置编号？,Continuous positions across a bidirectional prefix,content/zh/Q81.md,content/en/Q81.md,,Q81,5,4,R223 R224 R050,7,0,0
+Q75,每层只旋转部分通道，哪些缓存能共用？,Sharing rotary tables across layers,content/zh/Q75.md,content/en/Q75.md,,Q75,6,5,R225 R226 R047,32,1,0
+Q76,怎样避免半精度把相邻位置合并？,Preserving neighboring positions in half precision,content/zh/Q76.md,content/en/Q76.md,,Q76,5,4,R227 R228 R047,15,0,0
+Q77,长对话超出旋转表后，如何增量扩容？,Extending a rotary cache without changing its prefix,content/zh/Q77.md,content/en/Q77.md,,Q77,6,5,R229 R230 R047,27,0,0
+Q78,如何定位穿过 RoPE 的异常梯度？,Tracing gradients through rotary embeddings,content/zh/Q78.md,content/en/Q78.md,,Q78,6,5,R231 R232 R233,17,0,0
+Q79,共享键值时，RoPE 应在分组前还是分组后做？,Rotating shared keys before expanding query groups,content/zh/Q79.md,content/en/Q79.md,,Q79,6,5,R234 R235 R063 R047,15,0,0
+Q80,怎样让并发请求复用同一张旋转表？,Sharing a rotary table across concurrent lookups,content/zh/Q80.md,content/en/Q80.md,,Q80,8,7,R236 R237 R238,21,0,0
+Q82,上下文扩展后，RoPE 应该怎样缩放？,Comparing rotary scaling rules on the same targets,content/zh/Q82.md,content/en/Q82.md,,Q82,6,5,R211 R239 R240 R241,14,0,0
+Q83,怎样确认 RoPE 加速测试测的是同一件事？,Benchmarking equivalent rotary implementations,content/zh/Q83.md,content/en/Q83.md,,Q83,5,4,R242 R243 R047,10,0,0
+Q07,多卡累积梯度时，在哪一步裁剪？,Clipping a synchronized update,content/zh/Q07.md,content/en/Q07.md,,Q07,4,3,R415 R244 R245,6,0,0
+Q26,如何靠重算激活降显存并核对梯度？,Recomputing activations and checking gradients,content/zh/Q26.md,content/en/Q26.md,,Q26,6,4,R132 R246 R247 R248,21,3,0
+Q43,混合精度训练遇到溢出时应跳过哪些操作？,Skipping an entire optimizer update on overflow,content/zh/Q43.md,content/en/Q43.md,,Q43,4,3,R030 R249 R250,3,0,0
+Q74,混合精度训练中，第一处坏数在哪里？,Locating the first nonfinite value in mixed precision,content/zh/Q74.md,content/en/Q74.md,,Q74,5,4,R251 R252 R030,4,0,0
+Q45,ZeRO-2 怎样让每个参数只更新一次？,Assigning each Adam update to exactly one rank,content/zh/Q45.md,content/en/Q45.md,,Q45,4,3,R138 R253 R254,3,0,0
+Q46,FSDP 如何把分片还原成同一个线性层？,Reconstructing a linear layer from parameter shards,content/zh/Q46.md,content/en/Q46.md,,Q46,4,3,R403 R255 R256,4,0,0
+Q73,多卡训练卡住，最早是哪次通信没对上？,Finding the first unmatched collective,content/zh/Q73.md,content/en/Q73.md,,Q73,4,3,R257 R258 R137,4,0,0
+Q50,多卡日志乱序又重发，怎样算全局指标？,Global metrics under late and repeated reports,content/zh/Q50.md,content/en/Q50.md,,Q50,3,2,R259 R260,3,0,0
+Q08,训练中断时，最后一次有效更新是哪一步？,Recovering the last completed training step,content/zh/Q08.md,content/en/Q08.md,,Q08,6,5,R261 R262 R140,28,3,0
+Q44,梯度还没累积完就中断，怎样接着训练？,Resuming in the middle of a gradient accumulation window,content/zh/Q44.md,content/en/Q44.md,,Q44,4,3,R263 R264 R030,3,0,0
+Q47,保存中途崩溃，读者会读到半份检查点吗？,Publishing an entire checkpoint in one rename,content/zh/Q47.md,content/en/Q47.md,,Q47,4,3,R141 R265 R266,3,0,0
+Q48,如何保证恢复后下一步训练不走样？,Recovering the same next training step,content/zh/Q48.md,content/en/Q48.md,,Q48,4,3,R267 R268 R140,4,0,0
+Q49,怎样找到最近一个真正能恢复的检查点？,Falling back to the newest usable checkpoint,content/zh/Q49.md,content/en/Q49.md,,Q49,4,3,R269 R270 R140,3,0,0
+Q72,数据已经预取，恢复训练该从哪一批开始？,Resuming after the last committed batch,content/zh/Q72.md,content/en/Q72.md,,Q72,4,3,R271 R272 R701,5,0,0
+Q01,如何让长短不同的提示词一起生成？,Generating from uneven prompts,content/zh/Q01.md,content/en/Q01.md,,Q01,4,3,R273 R274,3,0,0
+Q12,按长度组批后，结果如何交还原请求？,Returning length-sorted batches to their callers,content/zh/Q12.md,content/en/Q12.md,,Q12,5,4,R275 R276,5,0,0
+Q11,怎样在流式生成中完整隐藏停止词？,Keeping stop sequences out of a stream,content/zh/Q11.md,content/en/Q11.md,,Q11,6,5,R277 R278 R273,46,0,0
+Q13,多轮对话截断后，旧缓存还能用吗？,Reusing a conversation cache after truncation,content/zh/Q13.md,content/en/Q13.md,,Q13,7,5,R062 R279 R280 R281,15,0,0
+Q14,设置相同种子后，如何定位生成差异？,Locating the first difference between generation runs,content/zh/Q14.md,content/en/Q14.md,,Q14,4,3,R405 R282 R283,4,0,0
+Q38,温度、Top-k 和 Top-p 应按什么顺序使用？,"Temperature, top-k and the boundary of the nucleus",content/zh/Q38.md,content/en/Q38.md,,Q38,8,7,R056 R284 R285,27,0,0
+Q39,重复惩罚怎样处理负分和多次出现的词？,Penalizing repeated tokens with signed logits,content/zh/Q39.md,content/en/Q39.md,,Q39,4,3,R286 R287,4,0,0
+Q40,用了长度惩罚，束搜索何时能提前结束？,A safe stopping bound for length-normalized beam search,content/zh/Q40.md,content/en/Q40.md,,Q40,4,3,R288 R289 R058,6,0,0
+Q90,怎样让不同束组探索不同的续写？,Encouraging different continuations across beam groups,content/zh/Q90.md,content/en/Q90.md,,Q90,6,5,R060 R290 R291,29,0,0
+Q41,怎样让模型只生成符合格式的编号？,Decoding an identifier under a whole-string constraint,content/zh/Q41.md,content/en/Q41.md,,Q41,4,3,R292 R293 R059,3,0,0
+Q93,提示词停在半个单词时如何续写？,Completing a prompt that ends inside a token,content/zh/Q93.md,content/en/Q93.md,,Q93,6,5,R294 R295 R059,31,0,0
+Q91,推测采样拒绝草稿后该从哪里补抽？,Sampling the residual after rejecting a draft,content/zh/Q91.md,content/en/Q91.md,,Q91,5,4,R057 R296 R297,29,0,0
+Q92,怎样放大提示词对采样结果的影响？,Amplifying a conditioning signal before sampling,content/zh/Q92.md,content/en/Q92.md,,Q92,6,5,R416 R298 R299,33,0,0
+Q94,如何根据上一步采样更新下一步的阈值？,Updating a surprise threshold after each draw,content/zh/Q94.md,content/en/Q94.md,,Q94,9,7,R300 R301 R302,42,0,0
+K02,逐词解码能省掉哪些重复计算？,Counting projections during incremental decoding,content/zh/K02.md,content/en/K02.md,,K02,4,3,R303 R062,4,0,0
+K01,批次换序时怎样保持各层缓存对齐？,Reordering a multilayer cache,content/zh/K01.md,content/en/K01.md,,K01,4,3,R304 R062,3,0,0
+K03,批内请求提前结束时，怎样安全移除？,Removing finished requests from a batch,content/zh/K03.md,content/en/K03.md,,K03,4,3,R305 R143,3,0,0
+K04,窗口滑动后，新词的位置从哪里算？,Absolute positions in a sliding window,content/zh/K04.md,content/en/K04.md,,K04,3,2,R306 R307,6,0,0
+Q36,序列跨页增长时如何追加和回收 KV？,Appending and reclaiming pages in a KV cache,content/zh/Q36.md,content/en/Q36.md,,Q36,4,3,R144 R308 R309,9,0,0
+Q37,一张显卡还能容纳多少条序列？,Estimating how many sequences fit in a KV budget,content/zh/Q37.md,content/en/Q37.md,,Q37,5,4,R310 R311 R144,4,0,0
+Q84,量化后的 KV 如何追加、解码和核算空间？,Packing and restoring quantized key and value caches,content/zh/Q84.md,content/en/Q84.md,,Q84,9,8,R312 R313,42,0,0
+Q85,如何给多层 KV 缓存分配统一预算？,Allocating a global cache budget across layers,content/zh/Q85.md,content/en/Q85.md,,Q85,5,4,R314 R315 R062,15,0,0
+Q86,输入无限延长时，缓存应该淘汰谁？,Evicting entries from a bounded stream,content/zh/Q86.md,content/en/Q86.md,,Q86,7,6,R316 R317,12,0,0
+Q87,分支共享前缀时，什么时候才能释放缓存？,Releasing a shared prefix after a fork,content/zh/Q87.md,content/en/Q87.md,,Q87,5,4,R144 R318 R319,9,0,0
+Q88,删减 KV 后，怎样判断输出还可信？,Testing the error of a lossy cache,content/zh/Q88.md,content/en/Q88.md,,Q88,7,6,R320 R321,24,0,0
+Q89,稀疏注意力如何避免重复读取同一位置？,Counting each sparse attention position once,content/zh/Q89.md,content/en/Q89.md,,Q89,6,5,R322 R323 R065,17,0,0
+Q52,各卡样本数不同，CLIP 正例该指向哪一列？,Global positive indices for uneven CLIP batches,content/zh/Q52.md,content/en/Q52.md,,Q52,4,3,R110 R324 R325,4,0,0
+Q55,一张图有多个正确标题，损失怎么计算？,Independent image–text decisions with multiple positives,content/zh/Q55.md,content/en/Q55.md,,Q55,4,3,R326 R327 R328,5,0,0
+Q97,图文配对和图注生成怎样共用一次训练？,Balancing retrieval against caption generation,content/zh/Q97.md,content/en/Q97.md,,Q97,6,5,R329 R330 R110,24,0,0
+Q103,检索训练选出的难负例，都进入损失了吗？,Which negatives actually reach the retrieval loss?,content/zh/Q103.md,content/en/Q103.md,,Q103,6,5,R331 R332 R108,15,0,0
+Q51,怎样把一张图按固定次序切成视觉词元？,Projecting image patches in row-major order,content/zh/Q51.md,content/en/Q51.md,,Q51,4,3,R106 R333 R334,3,0,0
+Q53,怎样改变视觉特征的宽度而不打乱图块？,Changing feature width without mixing patches,content/zh/Q53.md,content/en/Q53.md,,Q53,4,3,R335 R336 R112,3,0,0
+Q54,图像占位符展开后，文本标签怎么对齐？,Keeping text supervision aligned when an image expands,content/zh/Q54.md,content/en/Q54.md,,Q54,3,2,R337 R338 R112,2,0,0
+V01,词元池化时，如何区分真实的零与填充？,Pooling tokens without losing real zeros,content/zh/V01.md,content/en/V01.md,,V01,3,2,R412 R339,3,0,0
+Q95,一行里有多张图，怎样展开并重新组批？,Expanding interleaved images without losing a real zero,content/zh/Q95.md,content/en/Q95.md,,Q95,6,5,R340 R341 R112,20,1,0
+Q96,不同分辨率的图块，哪些位置可以融合？,Matching grids at different resolutions,content/zh/Q96.md,content/en/Q96.md,,Q96,6,5,R342 R343 R106,41,1,0
+Q98,遮住图块后，怎样把预测放回原位置？,Restoring masked patches to their original coordinates,content/zh/Q98.md,content/en/Q98.md,,Q98,3,2,R109 R344,11,0,0
+Q100,点云换个存储顺序，编码结果应该变吗？,What should survive a permutation of a point cloud?,content/zh/Q100.md,content/en/Q100.md,,Q100,5,4,R107 R345 R346,14,0,0
+Q56,怎样让解码器在一段文字中读到图片？,A causal decoder that reads image patches,content/zh/Q56.md,content/en/Q56.md,,Q56,5,4,R112 R347 R348,4,0,0
+Q57,怎样让文本读取图片，又不增加文本长度？,Reading visual features without extending the text,content/zh/Q57.md,content/en/Q57.md,,Q57,5,4,R051 R349 R350,5,0,0
+Q58,如何用可学习查询把图块压成固定长度？,Compressing a variable patch grid with learned queries,content/zh/Q58.md,content/en/Q58.md,,Q58,5,4,R113 R351 R352,5,0,0
+Q59,同一组潜向量怎样反复读取变长输入？,Reusing a visual source across latent updates,content/zh/Q59.md,content/en/Q59.md,,Q59,4,3,R353 R354 R113,3,0,0
+Q60,多张图合成一条序列后，如何找回每张图？,Preserving image boundaries in a single token stream,content/zh/Q60.md,content/en/Q60.md,,Q60,4,3,R355 R356,4,0,0
+Q102,有限的词元预算怎样分给多种模态？,Allocating a fixed number of multimodal tokens,content/zh/Q102.md,content/en/Q102.md,,Q102,5,4,R357 R358,21,0,0
+Q104,怎样让不同模态各自微调同一套主干？,Giving each modality its own low-rank update,content/zh/Q104.md,content/en/Q104.md,,Q104,6,5,R084 R359 R360,16,0,0
+Q61,视频帧数不够时，如何返回固定长度的样本？,Returning a fixed frame count for a short clip,content/zh/Q61.md,content/en/Q61.md,,Q61,4,3,R404 R361 R362,3,0,0
+Q62,固定容量装包时怎样避免拆开一帧？,Packing video tokens without splitting frames,content/zh/Q62.md,content/en/Q62.md,,Q62,4,3,R363 R364,3,0,0
+Q63,音频帧数不能整除目标长度，尾帧放哪里？,Assigning every audio frame to exactly one output slot,content/zh/Q63.md,content/en/Q63.md,,Q63,4,3,R365 R366,3,0,0
+Q64,解码器报错或卡住时，如何保住其余视频帧？,Isolating a stalled or corrupt frame decoder,content/zh/Q64.md,content/en/Q64.md,,Q64,5,4,R367 R368 R369,10,0,0
+Q99,音频和视频采样频率不同，怎样对齐？,Reading between two clocks,content/zh/Q99.md,content/en/Q99.md,,Q99,6,5,R370 R371,18,0,0
+Q101,同一段视频倒放，模型如何识别运动方向？,Can a temporal encoder distinguish a clip from its reverse?,content/zh/Q101.md,content/en/Q101.md,,Q101,5,4,R372 R373,7,0,0

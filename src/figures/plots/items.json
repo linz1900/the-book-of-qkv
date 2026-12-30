@@ -1,0 +1,1220 @@
+[
+ {
+  "id": "F03",
+  "key": "T01",
+  "section": "1.1",
+  "zh": "改动一行输入，观察两列输出",
+  "en": "One input row, two predictions"
+ },
+ {
+  "id": "F04",
+  "key": "T01",
+  "section": "1.2",
+  "zh": "总误差相同时，平方项如何变化？",
+  "en": "Hold absolute error constant"
+ },
+ {
+  "id": "F07",
+  "key": "T04",
+  "section": "4.2",
+  "zh": "哪条路径还有梯度？",
+  "en": "Which path carries the gradient?"
+ },
+ {
+  "id": "F08",
+  "key": "T04",
+  "section": "4.3",
+  "zh": "比较中心差分和手算梯度",
+  "en": "Compare centered differences with the derivative"
+ },
+ {
+  "id": "F09",
+  "key": "T04",
+  "section": "4.4",
+  "zh": "按代码顺序训练异或网络",
+  "en": "Train XOR in the same sample order"
+ },
+ {
+  "id": "F101",
+  "key": "T17",
+  "section": "17.1",
+  "zh": "输出与已处理前缀",
+  "en": "Predictions and consumed prefix"
+ },
+ {
+  "id": "F106",
+  "key": "T15",
+  "section": "15.2",
+  "zh": "在哪一步达到门槛",
+  "en": "Crossing the cumulative cutoff"
+ },
+ {
+  "id": "F109",
+  "key": "T41",
+  "section": "41.1",
+  "zh": "训练状态的逻辑字节",
+  "en": "Logical training-state bytes"
+ },
+ {
+  "id": "F11",
+  "key": "T11",
+  "section": "11.1",
+  "zh": "向前移动一个位置",
+  "en": "Shift targets one token"
+ },
+ {
+  "id": "F110",
+  "key": "T41",
+  "section": "41.1",
+  "zh": "同一长度下的一次项和二次项",
+  "en": "Linear and quadratic storage"
+ },
+ {
+  "id": "F115",
+  "key": "T07",
+  "section": "7.3",
+  "zh": "舍入后还剩几份",
+  "en": "Surviving increments after rounding"
+ },
+ {
+  "id": "F125",
+  "key": "T24",
+  "section": "24.1",
+  "zh": "沿一个方向更新两个分量",
+  "en": "Two coordinates along a single direction"
+ },
+ {
+  "id": "F126",
+  "key": "T24",
+  "section": "24.2",
+  "zh": "主干与低秩支路",
+  "en": "A frozen path and a low-rank branch"
+ },
+ {
+  "id": "F127",
+  "key": "T24",
+  "section": "24.2",
+  "zh": "何时不再节省参数？",
+  "en": "When do the adapters stop saving weights?"
+ },
+ {
+  "id": "F128",
+  "key": "T24",
+  "section": "24.2",
+  "zh": "放大的是哪一项？",
+  "en": "Which contribution scales with alpha?"
+ },
+ {
+  "id": "F13",
+  "key": "T02",
+  "section": "2.1",
+  "zh": "带起点偏移的视图",
+  "en": "A view with nonzero offset"
+ },
+ {
+  "id": "F136",
+  "key": "T40",
+  "section": "40.1",
+  "zh": "四位权重和分组尺度",
+  "en": "Four-bit codes plus group scales"
+ },
+ {
+  "id": "F145",
+  "key": "T25",
+  "section": "25.3",
+  "zh": "两侧各移动半步",
+  "en": "Both scores move"
+ },
+ {
+  "id": "F148",
+  "key": "T26",
+  "section": "26.1",
+  "zh": "相对分差与偏好损失",
+  "en": "Relative margin and preference loss"
+ },
+ {
+  "id": "F150",
+  "key": "T26",
+  "section": "26.3",
+  "zh": "参考分支需要截断梯度",
+  "en": "Stop the gradient through the reference"
+ },
+ {
+  "id": "F151",
+  "key": "T26",
+  "section": "26.3",
+  "zh": "改变 β 时，损失斜率怎样变化？",
+  "en": "How beta changes the loss slope"
+ },
+ {
+  "id": "F155",
+  "key": "T27",
+  "section": "27.1",
+  "zh": "奖励怎样回到第一步",
+  "en": "How terminal reward reaches step one"
+ },
+ {
+  "id": "F16",
+  "key": "T02",
+  "section": "2.3",
+  "zh": "共享一行还是复制",
+  "en": "Sharing a row versus copying it"
+ },
+ {
+  "id": "F161",
+  "key": "T28",
+  "section": "28.2",
+  "zh": "同一截断区间，两种优势符号",
+  "en": "One clip range, two advantage signs"
+ },
+ {
+  "id": "F166",
+  "key": "T29",
+  "section": "29.1",
+  "zh": "组内中心化与缩放",
+  "en": "Center and scale within one group"
+ },
+ {
+  "id": "F167",
+  "key": "T29",
+  "section": "29.2",
+  "zh": "组内中心化与缩放",
+  "en": "Center and scale within one group"
+ },
+ {
+  "id": "F174",
+  "key": "T30",
+  "section": "30.3",
+  "zh": "先按题计算，再对两题平均",
+  "en": "Compute within each problem, then average"
+ },
+ {
+  "id": "F175",
+  "key": "T17",
+  "section": "17.3",
+  "zh": "八个查询头如何分组",
+  "en": "Who shares keys and values?"
+ },
+ {
+  "id": "F177",
+  "key": "T17",
+  "section": "17.3",
+  "zh": "查询头共用哪些键值",
+  "en": "Sharing KV across query heads"
+ },
+ {
+  "id": "F181",
+  "key": "T14",
+  "section": "14.3",
+  "zh": "展开相位差",
+  "en": "Unwrapped phase differences"
+ },
+ {
+  "id": "F182",
+  "key": "T18",
+  "section": "18.1",
+  "zh": "堆叠后能看多远",
+  "en": "Reach after stacking layers"
+ },
+ {
+  "id": "F185",
+  "key": "T20",
+  "section": "20.1",
+  "zh": "一行经过多少参数",
+  "en": "Parameters used by one row"
+ },
+ {
+  "id": "F188",
+  "key": "T20",
+  "section": "20.3",
+  "zh": "先到的词先占位",
+  "en": "First arrivals take capacity"
+ },
+ {
+  "id": "F190",
+  "key": "T21",
+  "section": "21.1",
+  "zh": "递推与脉冲响应",
+  "en": "Recurrence and impulse response"
+ },
+ {
+  "id": "F191",
+  "key": "T21",
+  "section": "21.1",
+  "zh": "递推与脉冲响应",
+  "en": "Recurrence and impulse response"
+ },
+ {
+  "id": "F192",
+  "key": "T21",
+  "section": "21.2",
+  "zh": "改变一个标记后，差异能传多远",
+  "en": "How long one marker matters"
+ },
+ {
+  "id": "F194",
+  "key": "T22",
+  "section": "22.1",
+  "zh": "相同的计算深度，不同的参数量",
+  "en": "Equal depth, different parameter counts"
+ },
+ {
+  "id": "F202",
+  "key": "T31",
+  "section": "31.2",
+  "zh": "沿输入追踪两层卷积",
+  "en": "Trace two convolutions back to input"
+ },
+ {
+  "id": "F204",
+  "key": "T31",
+  "section": "31.4",
+  "zh": "一张图怎样变成一串词",
+  "en": "From an image to a token sequence"
+ },
+ {
+  "id": "F21",
+  "key": "T04",
+  "section": "4.1",
+  "zh": "两条回传路径",
+  "en": "Two backward paths"
+ },
+ {
+  "id": "F212",
+  "key": "T32",
+  "section": "32.3",
+  "zh": "两个方向的目标分布",
+  "en": "Targets in each direction"
+ },
+ {
+  "id": "F214",
+  "key": "T35",
+  "section": "35.1",
+  "zh": "保留能量最大的方向",
+  "en": "Retain the highest-energy direction"
+ },
+ {
+  "id": "F223",
+  "key": "T37",
+  "section": "37.1",
+  "zh": "同一份噪声在不同时间的权重",
+  "en": "One noise draw at different signal levels"
+ },
+ {
+  "id": "F228",
+  "key": "T38",
+  "section": "38.2",
+  "zh": "修正因子对梯度的影响",
+  "en": "Effect of the correction factor"
+ },
+ {
+  "id": "F233",
+  "key": "T39",
+  "section": "39.2",
+  "zh": "索引也要占空间",
+  "en": "Indices also take space"
+ },
+ {
+  "id": "F24",
+  "key": "T01",
+  "section": "1.3",
+  "zh": "把异或拆成两路",
+  "en": "Split XOR into two paths"
+ },
+ {
+  "id": "F241",
+  "key": "T42",
+  "section": "42.1",
+  "zh": "单次加法的带宽上界",
+  "en": "Bandwidth ceiling for addition"
+ },
+ {
+  "id": "F246",
+  "key": "T42",
+  "section": "42.3",
+  "zh": "换参考最大值时同步缩放分母",
+  "en": "Rescale the running denominator"
+ },
+ {
+  "id": "F247",
+  "key": "T42",
+  "section": "42.3",
+  "zh": "最大的临时分数块",
+  "en": "Largest temporary score tile"
+ },
+ {
+  "id": "F249",
+  "key": "T43",
+  "section": "43.1",
+  "zh": "两个等大批次的局部梯度",
+  "en": "Gradients on two equal batches"
+ },
+ {
+  "id": "F25",
+  "key": "T01",
+  "section": "1.4",
+  "zh": "输出和局部梯度",
+  "en": "Output and local derivative"
+ },
+ {
+  "id": "F251",
+  "key": "T43",
+  "section": "43.2",
+  "zh": "八个参数的常驻状态",
+  "en": "Resident state for eight parameters"
+ },
+ {
+  "id": "F254",
+  "key": "T43",
+  "section": "43.3",
+  "zh": "每个阶段有多少空闲时间",
+  "en": "Idle share of a stage"
+ },
+ {
+  "id": "F256",
+  "key": "T45",
+  "section": "45.2",
+  "zh": "B 完成后谁能入场",
+  "en": "Admission after B finishes"
+ },
+ {
+  "id": "F257",
+  "key": "T45",
+  "section": "45.2",
+  "zh": "页是怎样分配的？",
+  "en": "When does a new page open?"
+ },
+ {
+  "id": "F259",
+  "key": "T45",
+  "section": "45.3",
+  "zh": "从到达时刻读出延迟",
+  "en": "From arrivals to delays"
+ },
+ {
+  "id": "F26",
+  "key": "T01",
+  "section": "1.4",
+  "zh": "输出和局部梯度",
+  "en": "Output and local derivative"
+ },
+ {
+  "id": "F261",
+  "key": "T46",
+  "section": "46.1",
+  "zh": "总准确率怎样掩盖漏报",
+  "en": "A missed positive behind high accuracy"
+ },
+ {
+  "id": "F262",
+  "key": "T46",
+  "section": "46.1",
+  "zh": "阈值沿着六个样本移动",
+  "en": "Move a threshold across six scores"
+ },
+ {
+  "id": "F263",
+  "key": "T46",
+  "section": "46.2",
+  "zh": "一个分箱的偏差",
+  "en": "One calibration bin"
+ },
+ {
+  "id": "F267",
+  "key": "T47",
+  "section": "47.2",
+  "zh": "答题位置固定，内容在变",
+  "en": "Same slot, different content"
+ },
+ {
+  "id": "F270",
+  "key": "T47",
+  "section": "47.3",
+  "zh": "另一组 100 题，按 B 减 A 计",
+  "en": "A separate 100-item set, B minus A"
+ },
+ {
+  "id": "F30",
+  "key": "T05",
+  "section": "5.3",
+  "zh": "单位上游梯度经过多层",
+  "en": "A unit gradient through repeated layers"
+ },
+ {
+  "id": "F42",
+  "key": "T03",
+  "section": "3.3",
+  "zh": "同一对分布，交换方向",
+  "en": "Swap the direction of KL"
+ },
+ {
+  "id": "F47",
+  "key": "T06",
+  "section": "6.2",
+  "zh": "恒定正梯度下的步长倍数",
+  "en": "Step multiplier under constant positive gradients"
+ },
+ {
+  "id": "F49",
+  "key": "T06",
+  "section": "6.3",
+  "zh": "零数据梯度下的第一步",
+  "en": "First step with zero data gradient"
+ },
+ {
+  "id": "F50",
+  "key": "T07",
+  "section": "7.1",
+  "zh": "小批次如何合成一次更新",
+  "en": "From microbatches to updates"
+ },
+ {
+  "id": "F56",
+  "key": "T07",
+  "section": "7.2",
+  "zh": "按目标数加权",
+  "en": "Weight by valid targets"
+ },
+ {
+  "id": "F60",
+  "key": "T08",
+  "section": "8.3",
+  "zh": "保留最好的参数快照",
+  "en": "Retain the best snapshot"
+ },
+ {
+  "id": "F63",
+  "key": "T10",
+  "section": "10.1",
+  "zh": "同一前缀的三种长度",
+  "en": "Three lengths of one prefix"
+ },
+ {
+  "id": "F71",
+  "key": "T12",
+  "section": "12.2",
+  "zh": "已知前缀内，哪些行能并行？",
+  "en": "Which rows can run together?"
+ },
+ {
+  "id": "F72",
+  "key": "T12",
+  "section": "12.2",
+  "zh": "解码器自注意力",
+  "en": "Decoder self-attention"
+ },
+ {
+  "id": "F73",
+  "key": "T12",
+  "section": "12.3",
+  "zh": "三行输入走过两个解码器块",
+  "en": "Three rows through two decoder blocks"
+ },
+ {
+  "id": "F75",
+  "key": "T13",
+  "section": "13.1–13.4",
+  "zh": "单独修改查询、键或值",
+  "en": "Change the query, a key or a value"
+ },
+ {
+  "id": "F76",
+  "key": "T13",
+  "section": "13.5",
+  "zh": "固定相对分数，改变头宽",
+  "en": "Fix relative scores and vary head width"
+ },
+ {
+  "id": "F77",
+  "key": "T13",
+  "section": "13.6",
+  "zh": "最高权重与最大贡献",
+  "en": "Largest weight and largest contribution"
+ },
+ {
+  "id": "F78",
+  "key": "T13",
+  "section": "13.7–13.9",
+  "zh": "先遮挡，再归一化",
+  "en": "Mask before normalization"
+ },
+ {
+  "id": "F79",
+  "key": "T13",
+  "section": "13.8",
+  "zh": "整行不可读时的返回约定",
+  "en": "The fully masked row"
+ },
+ {
+  "id": "F80",
+  "key": "T13",
+  "section": "13.10–13.11",
+  "zh": "每个头有自己的分母",
+  "en": "Each head normalizes separately"
+ },
+ {
+  "id": "F81",
+  "key": "T13",
+  "section": "13.12",
+  "zh": "一个词从图像里读到了什么？",
+  "en": "A text query reads image patches"
+ },
+ {
+  "id": "F84",
+  "key": "T14",
+  "section": "14.2",
+  "zh": "两根指针一起转",
+  "en": "Rotate both pointers together"
+ },
+ {
+  "id": "F88",
+  "key": "T10",
+  "section": "10.3",
+  "zh": "两条路径共用一张表",
+  "en": "Sharing one table across two paths"
+ },
+ {
+  "id": "F90",
+  "key": "T12",
+  "section": "12.3",
+  "zh": "点一行，看看它能读到谁",
+  "en": "Select a row to see what it reads"
+ },
+ {
+  "id": "F91",
+  "key": "T12",
+  "section": "12.5",
+  "zh": "走过一个解码器块",
+  "en": "Walk a decoder block"
+ },
+ {
+  "id": "F97",
+  "key": "T11",
+  "section": "11.4",
+  "zh": "按移位后的有效标签加权",
+  "en": "Weight by valid shifted targets"
+ },
+ {
+  "id": "K01",
+  "key": "K01",
+  "section": null,
+  "zh": "回退后交换两行",
+  "en": "Swap both rows after rollback"
+ },
+ {
+  "id": "K02",
+  "key": "K02",
+  "section": null,
+  "zh": "投影次数比较",
+  "en": "Projection count"
+ },
+ {
+  "id": "K03",
+  "key": "K03",
+  "section": null,
+  "zh": "请求和缓存使用同一个索引",
+  "en": "Reorder requests and KV together"
+ },
+ {
+  "id": "Q02",
+  "key": "Q02",
+  "section": null,
+  "zh": "旧编号不能移动",
+  "en": "Preserve all old IDs"
+ },
+ {
+  "id": "Q03",
+  "key": "Q03",
+  "section": null,
+  "zh": "按张量计算纯权重大小",
+  "en": "Raw parameter storage"
+ },
+ {
+  "id": "Q05",
+  "key": "Q05",
+  "section": null,
+  "zh": "对齐两端后做线性插值",
+  "en": "Interpolate with fixed endpoints"
+ },
+ {
+  "id": "Q06",
+  "key": "Q06",
+  "section": null,
+  "zh": "第一项回答由谁预测？",
+  "en": "Who predicts the first answer token?"
+ },
+ {
+  "id": "Q07",
+  "key": "Q07",
+  "section": null,
+  "zh": "先累积，再按范数裁剪",
+  "en": "Clip the averaged gradient"
+ },
+ {
+  "id": "Q08",
+  "key": "Q08",
+  "section": null,
+  "zh": "每秒处理多少个有效词元？",
+  "en": "Useful throughput"
+ },
+ {
+  "id": "Q09",
+  "key": "Q09",
+  "section": null,
+  "zh": "词元为零，标签需要屏蔽吗？",
+  "en": "Does token zero need a mask?"
+ },
+ {
+  "id": "Q10",
+  "key": "Q10",
+  "section": null,
+  "zh": "每块能放多少实际内容？",
+  "en": "How much of each block is content?"
+ },
+ {
+  "id": "Q101",
+  "key": "Q101",
+  "section": null,
+  "zh": "倒放会改变运动方向",
+  "en": "Reversing the clip changes motion"
+ },
+ {
+  "id": "Q102",
+  "key": "Q102",
+  "section": null,
+  "zh": "每个非空模态先分一个位置",
+  "en": "Reserve one slot per active modality"
+ },
+ {
+  "id": "Q103",
+  "key": "Q103",
+  "section": null,
+  "zh": "两条正确图注都排在第二名",
+  "en": "Both positives rank second"
+ },
+ {
+  "id": "Q104",
+  "key": "Q104",
+  "section": null,
+  "zh": "混合两条低秩分支",
+  "en": "Mix the adapter outputs"
+ },
+ {
+  "id": "Q11",
+  "key": "Q11",
+  "section": null,
+  "zh": "等待停止序列的后半段",
+  "en": "Hold back a possible stop prefix"
+ },
+ {
+  "id": "Q12",
+  "key": "Q12",
+  "section": null,
+  "zh": "先按长度组批，再还原顺序",
+  "en": "Batch by length and restore request order"
+ },
+ {
+  "id": "Q13",
+  "key": "Q13",
+  "section": null,
+  "zh": "截短上下文时为什么要重建？",
+  "en": "Why rebuild after truncation?"
+ },
+ {
+  "id": "Q14",
+  "key": "Q14",
+  "section": null,
+  "zh": "相同种子重放同一串抽样",
+  "en": "Repeat a seeded draw"
+ },
+ {
+  "id": "Q16",
+  "key": "Q16",
+  "section": null,
+  "zh": "各头分别计算，沿特征轴拼接",
+  "en": "Compute separately, concatenate features"
+ },
+ {
+  "id": "Q17",
+  "key": "Q17",
+  "section": null,
+  "zh": "因果约束与填充约束取并集",
+  "en": "Combine causal and padding exclusions"
+ },
+ {
+  "id": "Q18",
+  "key": "Q18",
+  "section": null,
+  "zh": "同时平移两项，概率会变吗？",
+  "en": "Does a shared offset change softmax?"
+ },
+ {
+  "id": "Q19",
+  "key": "Q19",
+  "section": null,
+  "zh": "同一组键值，不同的查询",
+  "en": "Two queries share the same keys and values"
+ },
+ {
+  "id": "Q21",
+  "key": "Q21",
+  "section": null,
+  "zh": "两次丢弃的保留率均为一半",
+  "en": "Two independent masks at p = 0.5"
+ },
+ {
+  "id": "Q24",
+  "key": "Q24",
+  "section": null,
+  "zh": "原文和译文各有一张可见表",
+  "en": "Source and target use different masks"
+ },
+ {
+  "id": "Q25",
+  "key": "Q25",
+  "section": null,
+  "zh": "均方根与增益分开看",
+  "en": "Separate RMS and gain"
+ },
+ {
+  "id": "Q26",
+  "key": "Q26",
+  "section": null,
+  "zh": "四次连续平方",
+  "en": "Four successive squarings"
+ },
+ {
+  "id": "Q27",
+  "key": "Q27",
+  "section": null,
+  "zh": "拼接后需要多宽的输出投影？",
+  "en": "How wide is the output projection?"
+ },
+ {
+  "id": "Q28",
+  "key": "Q28",
+  "section": null,
+  "zh": "在三种位置插入归一化",
+  "en": "Move normalization around the residual"
+ },
+ {
+  "id": "Q31",
+  "key": "Q31",
+  "section": null,
+  "zh": "越过训练窗口后，频率如何变？",
+  "en": "Frequencies beyond the training window"
+ },
+ {
+  "id": "Q33",
+  "key": "Q33",
+  "section": null,
+  "zh": "位置表如何广播到两个头？",
+  "en": "Broadcast angles to two heads"
+ },
+ {
+  "id": "Q36",
+  "key": "Q36",
+  "section": null,
+  "zh": "从逻辑位置找到物理页和槽位",
+  "en": "Translate a logical position"
+ },
+ {
+  "id": "Q39",
+  "key": "Q39",
+  "section": null,
+  "zh": "三个策略独立应用",
+  "en": "Three alternative penalties"
+ },
+ {
+  "id": "Q40",
+  "key": "Q40",
+  "section": null,
+  "zh": "比较长度归一化后的分数",
+  "en": "Length-normalized path scores"
+ },
+ {
+  "id": "Q41",
+  "key": "Q41",
+  "section": null,
+  "zh": "先按格式屏蔽，再选最大值",
+  "en": "Mask before taking the maximum"
+ },
+ {
+  "id": "Q42",
+  "key": "Q42",
+  "section": null,
+  "zh": "忽略项如何影响困惑度？",
+  "en": "Which tokens count toward perplexity?"
+ },
+ {
+  "id": "Q43",
+  "key": "Q43",
+  "section": null,
+  "zh": "反缩放和裁剪的顺序",
+  "en": "Unscale before clipping"
+ },
+ {
+  "id": "Q44",
+  "key": "Q44",
+  "section": null,
+  "zh": "中断后能否凑齐四批梯度？",
+  "en": "Can the restored accumulator finish its group?"
+ },
+ {
+  "id": "Q45",
+  "key": "Q45",
+  "section": null,
+  "zh": "先归约，再做第一次 Adam 更新",
+  "en": "Average before the first Adam step"
+ },
+ {
+  "id": "Q46",
+  "key": "Q46",
+  "section": null,
+  "zh": "拼回矩阵后再投影",
+  "en": "Gather the rows before projection"
+ },
+ {
+  "id": "Q47",
+  "key": "Q47",
+  "section": null,
+  "zh": "未发布的候选版本不可见",
+  "en": "A staged file is not a committed version"
+ },
+ {
+  "id": "Q48",
+  "key": "Q48",
+  "section": null,
+  "zh": "哪些状态属于同一次更新？",
+  "en": "Which states share one update?"
+ },
+ {
+  "id": "Q49",
+  "key": "Q49",
+  "section": null,
+  "zh": "从最近的兼容版本恢复",
+  "en": "Recover the newest compatible checkpoint"
+ },
+ {
+  "id": "Q50",
+  "key": "Q50",
+  "section": null,
+  "zh": "样本数分别为 1 和 9",
+  "en": "Uneven batches of 1 and 9"
+ },
+ {
+  "id": "Q52",
+  "key": "Q52",
+  "section": null,
+  "zh": "正例的列号从哪里开始？",
+  "en": "Where do the positive columns begin?"
+ },
+ {
+  "id": "Q53",
+  "key": "Q53",
+  "section": null,
+  "zh": "门控改变投影强度",
+  "en": "Gates scale the projection"
+ },
+ {
+  "id": "Q54",
+  "key": "Q54",
+  "section": null,
+  "zh": "图块不计损失，仍可被读取",
+  "en": "Ignored for loss, visible in attention"
+ },
+ {
+  "id": "Q55",
+  "key": "Q55",
+  "section": null,
+  "zh": "同一张图有几条正确图注？",
+  "en": "How many captions match the image?"
+ },
+ {
+  "id": "Q56",
+  "key": "Q56",
+  "section": null,
+  "zh": "把视觉向量插入文本",
+  "en": "Insert the visual vector"
+ },
+ {
+  "id": "Q58",
+  "key": "Q58",
+  "section": null,
+  "zh": "同一张图，两条查询各读到什么？",
+  "en": "Two queries over the same patches"
+ },
+ {
+  "id": "Q59",
+  "key": "Q59",
+  "section": null,
+  "zh": "潜向量如何逐轮更新？",
+  "en": "How do latent states evolve?"
+ },
+ {
+  "id": "Q60",
+  "key": "Q60",
+  "section": null,
+  "zh": "两张图各有一对起止标记",
+  "en": "Two images and their delimiters"
+ },
+ {
+  "id": "Q61",
+  "key": "Q61",
+  "section": null,
+  "zh": "短视频中哪些帧是补位？",
+  "en": "Which frames are padding?"
+ },
+ {
+  "id": "Q62",
+  "key": "Q62",
+  "section": null,
+  "zh": "按原顺序装入完整帧",
+  "en": "Keep frames intact"
+ },
+ {
+  "id": "Q63",
+  "key": "Q63",
+  "section": null,
+  "zh": "五帧不能整除时怎么分组？",
+  "en": "Pool five frames without dropping the tail"
+ },
+ {
+  "id": "Q64",
+  "key": "Q64",
+  "section": null,
+  "zh": "保留占位行以免错配",
+  "en": "Preserve row alignment"
+ },
+ {
+  "id": "Q65",
+  "key": "Q65",
+  "section": null,
+  "zh": "按累计权重选择数据源",
+  "en": "Choose by cumulative mass"
+ },
+ {
+  "id": "Q66",
+  "key": "Q66",
+  "section": null,
+  "zh": "保留第一批的历史",
+  "en": "Retain batch history"
+ },
+ {
+  "id": "Q67",
+  "key": "Q67",
+  "section": null,
+  "zh": "阈值包含等号",
+  "en": "Inclusive threshold"
+ },
+ {
+  "id": "Q68",
+  "key": "Q68",
+  "section": null,
+  "zh": "拼接文档后谁能看见谁？",
+  "en": "Visibility across a document boundary"
+ },
+ {
+  "id": "Q69",
+  "key": "Q69",
+  "section": null,
+  "zh": "优先处理隔离规则",
+  "en": "Quarantine has priority"
+ },
+ {
+  "id": "Q70",
+  "key": "Q70",
+  "section": null,
+  "zh": "改变未来，检查前两行",
+  "en": "Change the future and watch the first two rows"
+ },
+ {
+  "id": "Q71",
+  "key": "Q71",
+  "section": null,
+  "zh": "接缝处的方向能否对齐？",
+  "en": "Do the rotations agree across the split?"
+ },
+ {
+  "id": "Q72",
+  "key": "Q72",
+  "section": null,
+  "zh": "恢复从提交游标开始",
+  "en": "Restart at the committed cursor"
+ },
+ {
+  "id": "Q73",
+  "key": "Q73",
+  "section": null,
+  "zh": "找出首个分歧",
+  "en": "First mismatched collective"
+ },
+ {
+  "id": "Q74",
+  "key": "Q74",
+  "section": null,
+  "zh": "这一轮能否安全更新？",
+  "en": "Can this step update the weight?"
+ },
+ {
+  "id": "Q75",
+  "key": "Q75",
+  "section": null,
+  "zh": "哪些通道会改变？",
+  "en": "Which channels rotate?"
+ },
+ {
+  "id": "Q76",
+  "key": "Q76",
+  "section": null,
+  "zh": "半精度会把两个角度合并吗？",
+  "en": "Can FP16 merge neighboring angles?"
+ },
+ {
+  "id": "Q77",
+  "key": "Q77",
+  "section": null,
+  "zh": "位置命中和按需扩容",
+  "en": "Cache hits and table growth"
+ },
+ {
+  "id": "Q78",
+  "key": "Q78",
+  "section": null,
+  "zh": "反向传播把梯度转回去",
+  "en": "Rotate the gradient back"
+ },
+ {
+  "id": "Q79",
+  "key": "Q79",
+  "section": null,
+  "zh": "旋转后，每两个头仍共用一个键",
+  "en": "A rotated key is still shared by two heads"
+ },
+ {
+  "id": "Q80",
+  "key": "Q80",
+  "section": null,
+  "zh": "重复编号也要按原序返回",
+  "en": "Preserve repeated indices and order"
+ },
+ {
+  "id": "Q81",
+  "key": "Q81",
+  "section": null,
+  "zh": "前缀边界只改变可见性",
+  "en": "Only visibility changes at the prefix boundary"
+ },
+ {
+  "id": "Q82",
+  "key": "Q82",
+  "section": null,
+  "zh": "缩放对两组角度的影响",
+  "en": "Scaling changes the two angles differently"
+ },
+ {
+  "id": "Q83",
+  "key": "Q83",
+  "section": null,
+  "zh": "先核对输出，再计算吞吐量",
+  "en": "Check the output before measuring throughput"
+ },
+ {
+  "id": "Q86",
+  "key": "Q86",
+  "section": null,
+  "zh": "同一份日志，三种淘汰选择",
+  "en": "Three eviction policies on one trace"
+ },
+ {
+  "id": "Q87",
+  "key": "Q87",
+  "section": null,
+  "zh": "最后一个引用消失前保留公共前缀",
+  "en": "Retain a prefix while referenced"
+ },
+ {
+  "id": "Q88",
+  "key": "Q88",
+  "section": null,
+  "zh": "小权重也可能有很大贡献",
+  "en": "A small weight can still matter"
+ },
+ {
+  "id": "Q89",
+  "key": "Q89",
+  "section": null,
+  "zh": "保留前两个位置并合并窗口与步长",
+  "en": "Keep two global slots, a window and strided keys"
+ },
+ {
+  "id": "Q90",
+  "key": "Q90",
+  "section": null,
+  "zh": "第一组选中 0，第二组会改选吗？",
+  "en": "Does the second group change its pick?"
+ },
+ {
+  "id": "Q91",
+  "key": "Q91",
+  "section": null,
+  "zh": "草稿给出候选 0",
+  "en": "Draft proposes token 0"
+ },
+ {
+  "id": "Q92",
+  "key": "Q92",
+  "section": null,
+  "zh": "改变条件引导强度",
+  "en": "Change guidance strength"
+ },
+ {
+  "id": "Q93",
+  "key": "Q93",
+  "section": null,
+  "zh": "空格也属于前缀",
+  "en": "Leading space belongs to the prefix"
+ },
+ {
+  "id": "Q95",
+  "key": "Q95",
+  "section": null,
+  "zh": "零号词也占一个位置",
+  "en": "Token zero occupies a real slot"
+ },
+ {
+  "id": "Q96",
+  "key": "Q96",
+  "section": null,
+  "zh": "同一位置在不同尺度上如何对齐？",
+  "en": "Align and fuse matching regions"
+ },
+ {
+  "id": "Q97",
+  "key": "Q97",
+  "section": null,
+  "zh": "固定每词损失，改变分母",
+  "en": "Change the denominator at fixed token loss"
+ },
+ {
+  "id": "Q99",
+  "key": "Q99",
+  "section": null,
+  "zh": "把最后一帧推迟一毫秒",
+  "en": "Delay the last frame by one millisecond"
+ },
+ {
+  "id": "F01",
+  "key": "T01",
+  "section": "1.1",
+  "zh": "在哪些窗口里能求平均？",
+  "en": "Which windows have a mean?"
+ },
+ {
+  "id": "F02",
+  "key": "T01",
+  "section": "1.1",
+  "zh": "一个数字怎样影响最后的总和",
+  "en": "How one input changes a total"
+ }
+]

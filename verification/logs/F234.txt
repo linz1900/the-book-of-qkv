@@ -1,0 +1,10 @@
+PASS 3faab0f511622be704586fb56d33ad3adfb6e8ac266eb2410eb05bb7acb875c7
+rows batch density nnz dense_us csr_us speedup
+examples/F234/solution.py:10: UserWarning: Sparse CSR tensor support is in beta state. If you miss a functionality in the sparse tensor support, please submit a feature request to https://github.com/pytorch/pytorch/issues. (Triggered internally at /pytorch/aten/src/ATen/SparseCsrTensorImpl.cpp:53.)
+  sparse = w.to_sparse_csr()
+64 1 0.5 8182 5.11 23.87 0.21
+64 1 0.02 332 9.82 10.2 0.96
+512 1 0.5 65527 19.85 94.11 0.21
+512 1 0.02 2701 20.14 15.27 1.32
+512 64 0.5 65527 235.81 707.98 0.33
+512 64 0.02 2701 248.48 52.77 4.71

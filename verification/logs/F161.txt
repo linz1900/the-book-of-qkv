@@ -1,0 +1,2 @@
+PASS 0c2f2692ee18de0cc137bc08161d9c2846f70072c3535cefebe28ee1788e9923
+tensor([0.6000, 1.0000, 1.2000], grad_fn=<MinimumBackward0>) tensor([-0.8000, -1.0000, -1.5000], grad_fn=<MinimumBackward0>)

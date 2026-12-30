@@ -1,0 +1,5 @@
+PASS 7dbb8db4e9a102ff5c16fd56ffcf073519432f56a527feaf1190d67aa33b2620
+...............s.................                                        [100%]
+=========================== short test summary info ============================
+SKIPPED [1] test_private.py:254: CUDA not available
+32 passed, 1 skipped in 2.72s

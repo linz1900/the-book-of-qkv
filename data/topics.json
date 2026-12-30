@@ -1,0 +1,1664 @@
+{
+ "F01": {
+  "zh": "传感器在三个时间段内分别上报 [2, 4, 9]、[] 和 [−2, 2]。均值函数要区分缺测和实测为零，应该分别返回什么？如果用 if result 来统计有效时段，会漏掉哪一段？",
+  "id": "T01",
+  "en": "A sensor reports [2, 4, 9], [] and [−2, 2] in three time windows. What should the mean function return for each window to distinguish a missing measurement from a mean of zero? Which valid window would a check of the form “if result” miss?",
+  "section": "1.1"
+ },
+ "F02": {
+  "zh": "两张收据分别是 13 元和 6 元。两套价目表都能对上，咖啡单价、牛奶单价和每单固定费分别为 (4, 1, 2) 和 (1, 2, 5)。只买一份牛奶能分清这两套报价吗？如果店里规定每单必须有咖啡，你会怎么点？",
+  "id": "T01",
+  "en": "Two price lists fit the same receipts for 13 and 6. The prices per measure of coffee and milk, followed by the flat fee, are (4, 1, 2) and (1, 2, 5). Would one measure of milk alone distinguish the lists? What would you order if the café required every drink to contain coffee?",
+  "section": "1.1"
+ },
+ "F03": {
+  "zh": "两行订单分别为 (2, 3) 和 (1, 0)。每份咖啡 4 元，每份奶 1 元，另收 2 元固定费。每份原料都要处理 2 分钟。若每行对应一笔订单，第一列是价格，第二列是耗时，输出矩阵是什么？",
+  "id": "T01",
+  "en": "Two orders contain (2, 3) and (1, 0) measures of coffee and milk. Coffee costs 4 per measure and milk costs 1, with a fee of 2 per order. Each measure takes two minutes to prepare. What matrix has one row per order and columns for price and time?",
+  "section": "1.1"
+ },
+ "F04": {
+  "zh": "两个样本的目标值都是 3，预测值分别为 5 和 1。把带符号误差、绝对误差和平方误差分别取平均，哪个结果会掩盖预测偏差？",
+  "id": "T01",
+  "en": "Two predictions, 5 and 1, both have a target of 3. What are the mean signed, absolute and squared errors, and which measure hides the misses?",
+  "section": "1.2"
+ },
+ "F05": {
+  "zh": "模型的预测值为 2w，目标为 5，损失为 (2w − 5)²/2。从 w = 1 出发，以学习率 0.1 做一步梯度下降，权重和损失各怎样变化？",
+  "id": "T01",
+  "en": "A model predicts 2w for a target of 5 and incurs loss (2w − 5)²/2. Starting at w = 1, how do the weight and loss change after one gradient descent step at learning rate 0.1?",
+  "section": "1.2"
+ },
+ "F24": {
+  "zh": "将两层仿射变换串起来，对 00、01、10、11 各输出一个数。两条对角线上的输出和有什么关系，能否拟合异或？改为对两个相反的输入差分别做 ReLU 再求和呢？",
+  "id": "T01",
+  "en": "Two affine layers in series give scalar outputs for 00, 01, 10 and 11. How are the sums across opposite corners related, and can the layers fit XOR? What if you sum the ReLUs of the two opposite input differences?",
+  "section": "1.3"
+ },
+ "F25": {
+  "zh": "在输入为 0 和 4 时，Sigmoid 和 tanh 的导数各是多少？在零点斜率较大的函数，到了 4 附近还对输入更敏感吗？",
+  "id": "T01",
+  "en": "What are the derivatives of sigmoid and tanh at 0 and 4? Is the function with the steeper slope at zero still more sensitive to its input near 4?",
+  "section": "1.4"
+ },
+ "F26": {
+  "zh": "一个 PyTorch ReLU 单元的权重为 (1, 1)，偏置为 −5。对输入 (1, 2) 和 (2, 2) 的输出之和反传，权重梯度是多少？单独换用 (8, 2) 或 (5, 0) 呢？",
+  "id": "T01",
+  "en": "A PyTorch ReLU unit has weights (1, 1) and bias −5. What weight gradient comes from summing its outputs for (1, 2) and (2, 2)? What if the only input is (8, 2) or (5, 0)?",
+  "section": "1.4"
+ },
+ "F27": {
+  "zh": "GELU 和 SiLU 分别把 x 乘以标准正态分布的累积分布函数和 Sigmoid 函数在 x 处的值。它们在 0 和 −2 处的斜率各有什么特点？两者都单调递增吗？",
+  "id": "T01",
+  "en": "GELU multiplies x by the standard normal CDF at x, and SiLU multiplies x by sigmoid(x). Compare their slopes at 0 and −2. Is either activation increasing everywhere?",
+  "section": "1.4"
+ },
+ "F13": {
+  "zh": "把 0 到 23 按行排成 2×3×4 的张量，每个矩阵去掉首行再转置。视图原点和索引 (1, 2, 1) 的存储偏移各是多少？能否访问 (1, 4, 0)？",
+  "id": "T02",
+  "en": "Arrange 0 through 23 in a row-major 2×3×4 tensor, drop each matrix’s first row and transpose each matrix. What are the storage offsets of the view’s origin and index (1, 2, 1)? Is (1, 4, 0) valid?",
+  "section": "2.1"
+ },
+ "F14": {
+  "zh": "把 0 到 23 按行排成连续的 2×3×4 张量，再用 transpose 交换后两轴。数据指针和步幅各怎样变化？调用 contiguous 后，第一个矩阵的首行是什么？",
+  "id": "T02",
+  "en": "A contiguous 2×3×4 tensor holds 0 through 23 in row-major order. How does transposing the last two axes affect the data pointer and strides? What is the first row of the first matrix after calling contiguous()?",
+  "section": "2.2"
+ },
+ "F15": {
+  "zh": "把 0 到 7 按行排成 2×4 矩阵，分别取第 0、2 列和第 0、1 列。哪个切片能用 view(−1) 展平？另一个用 reshape(−1) 会得到什么，是否仍共享存储？",
+  "id": "T02",
+  "en": "From a row-major 2×4 matrix holding 0 through 7, take columns 0 and 2 in one slice and 0 and 1 in another. Which slice allows view(-1)? What does reshape(-1) return for the other, and does it share storage?",
+  "section": "2.2"
+ },
+ "F16": {
+  "zh": "用 expand 或 repeat 将 float32 偏置 (1, 2, 3) 扩成两行，加到同一 2×3 矩阵上。结果是否相同？偏置各占多少字节，能否整块原地加 1？",
+  "id": "T02",
+  "en": "Use expand and repeat to make two rows from the float32 bias (1, 2, 3). Do both give the same sum with a 2×3 matrix? How many bytes does each bias occupy, and can you increment it in place?",
+  "section": "2.3"
+ },
+ "F17": {
+  "zh": "A 和 B 的形状分别为 (2, 3, 4) 和 (2, 4, 5)。若在 A 的批次轴后插入长度为 1 的轴再做矩阵乘法，结果形状怎样变？批次索引 (1, 1) 和 (1, 0) 各配对了谁？",
+  "id": "T02",
+  "en": "A and B have shapes (2, 3, 4) and (2, 4, 5). How does inserting a singleton axis after A’s batch axis change the shape of A @ B? Which matrices pair up at batch indices (1, 1) and (1, 0)?",
+  "section": "2.3"
+ },
+ "F18": {
+  "zh": "两批数据各有 3 个头，每头有 2 个查询和 5 个键，向量均为四维。用 einsum 按批次、按头计算查询与键的点积，结果形状是什么？输出下标漏写批次轴会怎样？",
+  "id": "T02",
+  "en": "Each of two batches has three heads, each with two queries and five keys of width four. What shape should einsum produce for pairwise dot products within each batch and head? What happens if the output omits the batch index?",
+  "section": "2.3"
+ },
+ "F19": {
+  "zh": "从一行 (10, 20, 30) 按零起始索引 (2, 2) 取值，再按原索引累加到全零行。末列得到多少？若对取出值之和反传，原行末列的梯度是多少？",
+  "id": "T02",
+  "en": "Gather from (10, 20, 30) at zero-based indices (2, 2), then scatter-add into a row of zeros at those indices. What lands in the last column? What gradient does the original last entry receive from the sum of the gathered values?",
+  "section": "2.4"
+ },
+ "F20": {
+  "zh": "把 0 到 5 按行排成 2×3 张量，用布尔掩码取出偶数。结果形状是什么，把它全改成 99 会影响原张量吗？若掩码全为假，结果有多长？",
+  "id": "T02",
+  "en": "Use a Boolean mask to select even numbers from a row-major 2×3 tensor holding 0 through 5. What shape results, and does filling the selection with 99 change the source? How long is the selection with an all-false mask?",
+  "section": "2.4"
+ },
+ "F10": {
+  "zh": "三类分数为 (0, ln 2, 0)，正确答案是中间一类。Softmax 概率和交叉熵对各分数的梯度分别是多少？梯度之和与分数整体平移有何关系？",
+  "id": "T03",
+  "en": "The middle class is correct for logits (0, ln 2, 0). What are the softmax probabilities and cross-entropy gradients with respect to the logits? What does the gradient sum say about shifting all logits equally?",
+  "section": "3.1"
+ },
+ "F39": {
+  "zh": "目标为 (1, 1, 0)，分数全为 0。对 BCEWithLogits 各项求和，只将第二类正例权重从 1 调到 3，哪些分数的梯度会变？分数换成 (0, −1000, 1000) 后损失还有限吗？",
+  "id": "T03",
+  "en": "For targets (1, 1, 0) and zero logits, sum the binary cross-entropies computed from logits. Which gradients change when only the second positive weight rises from 1 to 3? Is the loss finite at logits (0, −1000, 1000)?",
+  "section": "3.3"
+ },
+ "F40": {
+  "zh": "三类分数为 (2, 0, 0)，第一类正确。直接将分数传给 PyTorch 的 cross_entropy 或先做 Softmax 再传入，损失各是多少？计算在哪一步出现差异？",
+  "id": "T03",
+  "en": "The first class is correct for logits (2, 0, 0). What loss does PyTorch’s cross_entropy return for the raw logits and for their softmax probabilities? Where do the calculations diverge?",
+  "section": "3.2"
+ },
+ "F41": {
+  "zh": "预测概率为 (0.05, 0.9, 0.05)，中间类正确。给独热标签混入 30% 的均匀分布后，中间类的目标概率和交叉熵对其分数的梯度各是多少？下降一步怎样调整该分数？",
+  "id": "T03",
+  "en": "A model predicts (0.05, 0.9, 0.05) and the middle class is correct. After mixing 30% uniform probability into the one-hot target, what are the middle-class target and cross-entropy gradient for its logit? Which way will gradient descent move that logit?",
+  "section": "3.2"
+ },
+ "F42": {
+  "zh": "令 P = (0.9, 0.1)，Q = (0.5, 0.5)。用自然对数计算两个方向的 KL 散度，各由哪个分布提供平均权重？若将整批样本复制一遍，按样本平均的散度会变吗？",
+  "id": "T03",
+  "en": "Let P = (0.9, 0.1) and Q = (0.5, 0.5). Using natural logs, what are the two KL divergences, and which distribution weights each average? Does duplicating the entire batch change either per-example mean?",
+  "section": "3.3"
+ },
+ "F43": {
+  "zh": "标签 0、1 对应分数 (0, 0)、(ln 3, 0)。类别权重从 (1, 3) 变为 (10, 30)，再加 3 或 20 个忽略位置。加权交叉熵的分母是什么，均值和忽略位置的梯度怎样变？",
+  "id": "T03",
+  "en": "Targets 0 and 1 have logits (0, 0) and (ln 3, 0). Scale class weights from (1, 3) to (10, 30) and append 3 or 20 ignored positions. What denominator gives the weighted mean cross-entropy, and how do the mean and ignored positions’ gradients change?",
+  "section": "3.4"
+ },
+ "F06": {
+  "zh": "输入 (a, b) 经两路 ReLU 得到 h₁ = ReLU(a − b)、h₂ = ReLU(b − a)，输出为 2h₁ − h₂ + 1。把 (3, 1) 换成 (1, 3)，哪一路激活，输出怎样变？",
+  "id": "T04",
+  "en": "For input (a, b), let h₁ = ReLU(a − b) and h₂ = ReLU(b − a). Which unit activates for (3, 1) and for (1, 3), and how does the output 2h₁ − h₂ + 1 change?",
+  "section": "4.2"
+ },
+ "F07": {
+  "zh": "输入为 (3, 1)，第一层权重两行为 (1, −1) 和 (−1, 1)，无偏置。两路 ReLU 的读出权重为 (2, −1)。若损失对输出的导数为 2，第一层的权重梯度是多少？",
+  "id": "T04",
+  "en": "Input (3, 1) passes through a bias-free layer with weight rows (1, −1) and (−1, 1), then ReLU and a linear readout with weights (2, −1). If the loss derivative at the output is 2, what are the first-layer weight gradients?",
+  "section": "4.2"
+ },
+ "F08": {
+  "zh": "令 p = 2ReLU(3w − 1) + 1，损失为 (p − 3)²/2。在 w = 1 两侧各取 0.00001 的扰动，中心差分给出多大斜率？两次取值是否跨过 ReLU 拐点？",
+  "id": "T04",
+  "en": "Let p = 2ReLU(3w − 1) + 1 and loss be (p − 3)²/2. What slope does a central difference with step 0.00001 estimate at w = 1? Do the probes straddle the ReLU kink?",
+  "section": "4.3"
+ },
+ "F09": {
+  "zh": "按 00、01、10、11 的顺序循环训练异或网络，每条样本更新一次，共 1,200 次。第 602 次后暂停，除参数外还要记住什么，才能逐步复现连续训练？跳过一条会怎样？",
+  "id": "T04",
+  "en": "An XOR network cycles through 00, 01, 10 and 11 for 1,200 single-example updates. If training pauses after update 602, what must you track besides the parameters to reproduce every remaining step? What if you skip one example?",
+  "section": "4.4"
+ },
+ "F21": {
+  "zh": "令 w = 2，对 w² + 3w 重新计算并反传两次，中间不清梯度。每次之后 w.grad 是多少？清空后只对线性项中的 w 调用 detach，再反传一次会怎样？",
+  "id": "T04",
+  "en": "At w = 2, evaluate w² + 3w twice, backpropagating each time without clearing gradients. What is w.grad after each pass? What does another pass give after clearing it and detaching w only in the linear term?",
+  "section": "4.1"
+ },
+ "F22": {
+  "zh": "令 x = 3，a = x.clone()，b = x.detach()，c = b.clone()。对 a² 反传后将 b 改为 8，谁会变？再让 c 独立求导，对 2c 反传，x 和 c 的梯度各是多少？",
+  "id": "T04",
+  "en": "For x = 3, set a = x.clone(), b = x.detach() and c = b.clone(). After backpropagating through a², which values change when you set b to 8? If c now tracks gradients independently, what gradients do x and c hold after backpropagating through 2c?",
+  "section": "4.5"
+ },
+ "F23": {
+  "zh": "在 no_grad 或 inference_mode 下生成 (3, 3)，退出后送入可训练的单输出线性层。求输出对权重的梯度时，哪种输入能直接用，另一种如何处理？",
+  "id": "T04",
+  "en": "Generate (3, 3) under no_grad and inference_mode separately. Outside those contexts, feed each result to a trainable linear layer with one output. Which input works directly when differentiating the output with respect to the weights, and how would you handle the other?",
+  "section": "4.5"
+ },
+ "F38": {
+  "zh": "输入 x = 2 需要梯度，输出为 3 倍的 Dropout(x)，丢弃率为 1。训练和评估时分别开关梯度记录，四种情况下输出和 x 的梯度各是多少？",
+  "id": "T04",
+  "en": "Input x = 2 requires gradients. The output is three times Dropout(x), with drop probability 1. What output and input gradient do you get in training and evaluation, each with gradient recording on and off?",
+  "section": "4.5"
+ },
+ "F28": {
+  "zh": "两个无偏置 ReLU 单元权重均为 (1, 1)，输入 (1, 2)，输出的加权和为 p。读出权重取 (1, 1) 或 (1, 2) 时，以步长 0.01 对 (p − 1)²/2 做一步下降，隐藏权重还相同吗？",
+  "id": "T05",
+  "en": "Two bias-free ReLU units with weights (1, 1) receive (1, 2). Their weighted sum p incurs loss (p − 1)²/2. With readout weights (1, 1) or (1, 2), do the hidden weights stay identical after one descent step of size 0.01?",
+  "section": "5.2"
+ },
+ "F29": {
+  "zh": "ReLU 层有 64 个输入、128 个输出。固定标准正态输入和种子，采用单位增益的 Xavier 或按输入宽度缩放的 Kaiming 正态初始化，权重和首层输出的方差各相差几倍？",
+  "id": "T05",
+  "en": "A ReLU layer has 64 inputs and 128 outputs. For fixed standard normal inputs and seed, compare Xavier normal initialization at unit gain with Kaiming normal initialization scaled by fan-in. By what factors do the weight and first-layer output variances differ?",
+  "section": "5.2"
+ },
+ "F30": {
+  "zh": "四层网络每层都将输入乘以同一个常数，输出端梯度范数记作 1。常数取 0.5 或 2 时，梯度范数怎样逐层传回输入？若中间一层改乘 0 呢？",
+  "id": "T05",
+  "en": "Four layers each multiply their input by the same constant. Taking the output gradient norm as 1, trace the norms backward for factors of 0.5 and 2. What changes if a middle layer multiplies by zero?",
+  "section": "5.3"
+ },
+ "F31": {
+  "zh": "线性层计算 2a − b，输入有 (1, 0)、(0, 1) 和 (−1, 2)。在它前面插入两层权重为单位矩阵、偏置为零的线性层，能保持原预测吗？若输入先经过 ReLU 呢？",
+  "id": "T05",
+  "en": "A layer computes 2a − b for (1, 0), (0, 1) and (−1, 2). Do two extra layers with identity weights and zero biases preserve its predictions? What if the inputs also pass through ReLU first?",
+  "section": "5.1"
+ },
+ "F32": {
+  "zh": "令 x = (−2, 3)，W 为全零矩阵。给 y = x + Wx 传回梯度 (4, 5)，x 的梯度是多少，W 能否收到非零梯度？若相加后再接 ReLU，输入梯度会怎样？",
+  "id": "T05",
+  "en": "Let x = (−2, 3) and W be a zero matrix. Given upstream gradient (4, 5) for y = x + Wx, what gradient reaches x, and can W receive a nonzero gradient? How does adding ReLU after the sum affect the input gradient?",
+  "section": "5.3"
+ },
+ "F33": {
+  "zh": "单通道 BatchNorm 不做仿射变换。把一批样本从 (2, 4) 换成 (2, 0)，训练时首个输出如何变化？评估时，用保存的统计量和用当前批次的统计量有何区别？",
+  "id": "T05",
+  "en": "Single-channel BatchNorm has no affine transform. How does the first training output change when the batch goes from (2, 4) to (2, 0)? In evaluation, how do stored statistics and current batch statistics differ in their effect?",
+  "section": "5.4"
+ },
+ "F34": {
+  "zh": "把 0 到 23 依次排成两条序列，每条有 3 个四维词向量。只给第一条的第二个向量各分量加 100，逐词和整条序列做 LayerNorm 时，哪些序列的首词输出会变？",
+  "id": "T05",
+  "en": "Arrange 0 through 23 in order as two sequences of three four-dimensional tokens. Add 100 to every component of the second token in the first sequence. Which first-token outputs change under per-token LayerNorm and under whole-sequence LayerNorm?",
+  "section": "5.4"
+ },
+ "F35": {
+  "zh": "LayerNorm 和 RMSNorm 使用相同的稳定项，都不做仿射变换。给 (1, 2, 3) 各项加 10，哪种归一化的结果不变？若从原向量各项减去 2，两种结果还不同吗？",
+  "id": "T05",
+  "en": "LayerNorm and RMSNorm use the same epsilon and no affine transform. Which output stays fixed when you add 10 to all entries of (1, 2, 3)? Do the two methods agree if you subtract 2 from the original entries instead?",
+  "section": "5.4"
+ },
+ "F36": {
+  "zh": "令 x = (1, 2, 6)，W 为零矩阵，LN 表示 LayerNorm。对 x + W·LN(x) 和 LN(x + Wx) 分别求和反传，输入梯度有何差别？若后者只取第一项呢？",
+  "id": "T05",
+  "en": "Let x = (1, 2, 6), W be zero and LN denote LayerNorm. Compare input gradients for the sums of x + W·LN(x) and LN(x + Wx). What if you differentiate just the first coordinate of the second expression?",
+  "section": "5.4"
+ },
+ "F44": {
+  "zh": "三个参数初值为 (1, 0, 7)，前两个的梯度为 3 和 1，第三个未参与计算。以学习率 0.1 手写一步普通 SGD，与 PyTorch 对照，参数各变为多少？更新会清空梯度吗？",
+  "id": "T06",
+  "en": "Parameters start at (1, 0, 7) with gradients 3 and 1 for the first two and none for the unused third. What values should a manual SGD step and PyTorch give at learning rate 0.1? Does the step clear gradients?",
+  "section": "6.1"
+ },
+ "F45": {
+  "zh": "参数从 1 开始，两步梯度为 2 和 −1。SGD 学习率为 0.1，动量系数为 0.8，无阻尼。第二步的动量缓冲值是多少，有无动量时参数分别朝哪个方向走？",
+  "id": "T06",
+  "en": "A parameter starts at 1 and receives gradients 2 and −1. SGD uses learning rate 0.1, momentum 0.8 and no dampening. What does the buffer hold at step two, and which way does the parameter move with and without momentum?",
+  "section": "6.1"
+ },
+ "F46": {
+  "zh": "Adam 的两个权重和矩估计初值全为零，学习率为 0.01，β 为 (0.9, 0.99)，ε 为 10⁻⁸。依次给出梯度 (1, 100) 和 (−1, 100)，每步后两个权重各是多少？",
+  "id": "T06",
+  "en": "Adam starts with zero weights and moments, learning rate 0.01, β values (0.9, 0.99) and ε = 10⁻⁸. For successive gradients (1, 100) and (−1, 100), where does each weight land after each step?",
+  "section": "6.2"
+ },
+ "F47": {
+  "zh": "Adam 的矩估计从零开始，β 为 (0.9, 0.999)，ε 为 10⁻⁸，连续五步梯度均为 2。做与不做偏差修正时，首步位移各是学习率的几倍？修正后的倍率怎样变？",
+  "id": "T06",
+  "en": "Adam starts with zero moments, β values (0.9, 0.999) and ε = 10⁻⁸ for five steps with constant gradient 2. What multiple of the learning rate is the first step with and without bias correction? How does the corrected multiplier evolve?",
+  "section": "6.2"
+ },
+ "F48": {
+  "zh": "权重 0.1 和 2 的数据梯度均为 0.3，学习率为 0.1。与普通梯度下降相比，给每个权重加上 0.2 倍绝对值或 0.1 倍平方作为惩罚，一步各会多减多少？",
+  "id": "T06",
+  "en": "Weights 0.1 and 2 both have data gradient 0.3. At learning rate 0.1, how much extra does one gradient descent step subtract from each weight if you penalize it by 0.2 times its absolute value or 0.1 times its square?",
+  "section": "6.3"
+ },
+ "F49": {
+  "zh": "权重 w 初值为 2，数据梯度为零，学习率为 0.1。给 Adam 的损失加上 0.1w²，或用衰减系数为 0.2 的 AdamW，首步后权重各是多少？哪种做法会改变矩估计？",
+  "id": "T06",
+  "en": "Start w at 2 with zero data gradient and learning rate 0.1. Compare Adam with 0.1w² added to the loss and AdamW with decay 0.2. What is w after the first step, and which method changes the moment estimates?",
+  "section": "6.3"
+ },
+ "F52": {
+  "zh": "用 wx 预测 2x，两个输入为 1 和 3，损失取均方误差的一半。每次都从 w = 0 开始，学习率分别取 0.2、0.4 和 0.5，做一步梯度下降后损失各是多少？",
+  "id": "T06",
+  "en": "Use wx to predict 2x for inputs 1 and 3, with half the mean squared error as loss. Starting each trial at w = 0, what loss follows one gradient descent step at learning rates 0.2, 0.4 and 0.5?",
+  "section": "6.4"
+ },
+ "F53": {
+  "zh": "普通 SGD 的梯度恒为 1，基准学习率为 0.1。首步按 20% 的倍率更新，此后每次更新完线性调高倍率，调 4 次到 100% 后保持。第 1、5、10 步的位移各是多少？",
+  "id": "T06",
+  "en": "Plain SGD has unit gradient and base learning rate 0.1. Start at 20% of that rate, raise the factor linearly after each update to reach 100% in four increments, then hold. How far does the parameter move on steps 1, 5 and 10?",
+  "section": "6.4"
+ },
+ "F54": {
+  "zh": "五次参数更新的学习率按余弦从 0.11 降到 0.01。若从每次反传都更新改为累积三次再更新，应该在哪几次反传后使用这五个学习率？调度器应随什么计数推进？",
+  "id": "T06",
+  "en": "A cosine schedule takes the learning rate from 0.11 to 0.01 over five updates. If you switch from updating every backward pass to accumulating three passes, which passes use the five rates? What should advance the schedule?",
+  "section": "6.4"
+ },
+ "F50": {
+  "zh": "把编号 0 到 9 各与自己的平方配成样本，打乱后每 4 条一批。怎样检查一轮中编号与数据仍然对应？固定洗牌顺序再开启 drop_last，哪些批次会变？",
+  "id": "T07",
+  "en": "Pair each ID from 0 through 9 with its square, shuffle and batch by fours. How can you check that each ID still matches its value across an epoch? Holding the shuffle fixed, which batches change when you enable drop_last?",
+  "section": "7.1"
+ },
+ "F51": {
+  "zh": "参数 w 从 2 开始，梯度已清空。对 w²/2 做两次反传，再用学习率 0.1 做一步 SGD。若不再清梯度、两次反传间清一次或更新前才清一次，w 各变为多少？",
+  "id": "T07",
+  "en": "Start w at 2 with gradients cleared. Backpropagate twice through w²/2, then take one SGD step at learning rate 0.1. Where does w land if you accumulate both gradients, clear between passes or clear just before the step?",
+  "section": "7.1"
+ },
+ "F55": {
+  "zh": "固定线性模型的权重，用同一批 1,024 条样本计算均方误差，分别每 8 条或 64 条分批。怎样检查平均梯度与整批一致，并比较首个梯度分量的批间波动和每秒处理量？",
+  "id": "T07",
+  "en": "Hold a linear model’s weights fixed and compute mean squared error on 1,024 examples in batches of 8 or 64. How would you check the mean gradient against the full batch and compare first-component variability and throughput?",
+  "section": "7.1"
+ },
+ "F56": {
+  "zh": "两批目标分别是 (1, 1, 1, 1) 和 (4, 4)，每项损失为 (w − y)²/2。在 w = 0 处，两批平均梯度直接取平均与按样本数加权各得多少？哪种与整批一致？",
+  "id": "T07",
+  "en": "Two batches have targets (1, 1, 1, 1) and (4, 4), with loss (w − y)²/2 per example. At w = 0, compare the simple and size-weighted averages of batch gradients. Which gives the full-batch gradient?",
+  "section": "7.2"
+ },
+ "F57": {
+  "zh": "两批梯度分别为 (6, 8) 和 (−1.2, −1.6)，范数上限为 1。先分别裁剪再平均，或先平均再裁剪，从零出发做一步学习率为 0.1 的 SGD，参数各到哪里？",
+  "id": "T07",
+  "en": "Two batches give gradients (6, 8) and (−1.2, −1.6). Clip to a maximum norm of 1 before averaging or after averaging. Starting from zero, where does one SGD step at learning rate 0.1 land in each case?",
+  "section": "7.2"
+ },
+ "F114": {
+  "zh": "把 FP32 数值 70000、10⁻⁸ 和 1.0001 转为 FP16，再转回 FP32。三个结果分别是什么？怎样区分溢出、归零和普通舍入？",
+  "id": "T07",
+  "en": "Convert the FP32 values 70000, 10⁻⁸ and 1.0001 to FP16 and back. What does each become, and how can you distinguish overflow, rounding to zero and ordinary rounding?",
+  "section": "7.3"
+ },
+ "F115": {
+  "zh": "分别用 FP16 和 BF16 存储 1、1 + 2⁻¹⁰ 和 70000。两种格式都能区分前两个数吗？读回第三个数时各得到什么？",
+  "id": "T07",
+  "en": "Store 1, 1 + 2⁻¹⁰ and 70000 in both FP16 and BF16. Can each format distinguish the first two numbers? What does each return for the third?",
+  "section": "7.3"
+ },
+ "F116": {
+  "zh": "在 PyTorch 的 CPU 上，用 FP32 线性层和整数类别标签计算交叉熵。开启 BF16 自动混合精度后，权重、打分、损失、标签和权重梯度各是什么类型？",
+  "id": "T07",
+  "en": "A PyTorch CPU classifier uses an FP32 linear layer, integer class labels and cross-entropy. With BF16 autocast enabled, what are the dtypes of the weights, logits, loss, labels and weight gradients?",
+  "section": "7.3"
+ },
+ "F117": {
+  "zh": "令 x=1，先转 FP16 再转回 FP32，乘以 10⁻⁸ 得到损失。反传前把损失放大 4096 倍再还原梯度有何效果？若系数也先转 FP16 呢？",
+  "id": "T07",
+  "en": "Cast x=1 through FP16 back to FP32, then multiply by 10⁻⁸ for the loss. How does scaling the loss by 4096 and unscaling the gradient affect the result? What if the coefficient also passes through FP16 first?",
+  "section": "7.4"
+ },
+ "F12": {
+  "zh": "时间序列的前三项 1、2、3 用于训练，第四项留作验证。若第四项从 100 换成 10，怎样估计均值和标准差才不会泄漏未来信息？前后两个验证值标准化后之比是多少？",
+  "id": "T08",
+  "en": "Train on readings 1, 2 and 3. If the held-out fourth reading changes from 100 to 10, how should you estimate the mean and standard deviation to avoid leakage? What is the ratio of the two standardized readings?",
+  "section": "8.1"
+ },
+ "F37": {
+  "zh": "训练时，50,000 个值为 3 的输入经过丢弃率为 0.25 的 PyTorch Dropout。输出可能取哪些值？输出的均值和平方均值各约为多少，哪个统计量保留了原值？",
+  "id": "T08",
+  "en": "During training, PyTorch dropout with probability 0.25 receives 50,000 copies of 3. What values can it return? What are the approximate mean and mean square, and which retains its original value?",
+  "section": "8.3"
+ },
+ "F58": {
+  "zh": "将 (±1, ±1) 的四种组合各标为一类，用零初值线性分类器和交叉熵反复训练这四条样本。把 SGD 学习率从 1 改为 0，怎样从预测、梯度和参数位移判断训练停在哪里？",
+  "id": "T08",
+  "en": "Assign each corner (±1, ±1) its own class. Repeatedly train a zero-initialized linear classifier on those four examples with cross-entropy. When the SGD learning rate changes from 1 to 0, how can predictions, gradients and parameter changes locate the stall?",
+  "section": "8.2"
+ },
+ "F59": {
+  "zh": "拟合带噪二次曲线，直线的训练、验证误差停在 (0.18, 0.14) 附近。八次多项式的两项误差从第 99 步的 (0.006, 0.035) 变为第 300 步的 (0.002, 0.051)。各说明什么？",
+  "id": "T08",
+  "en": "On noisy quadratic data, a line’s training and validation errors plateau near 0.18 and 0.14. From steps 99 to 300, an eighth-degree polynomial’s training error falls from 0.006 to 0.002 while validation error rises from 0.035 to 0.051. What does each pattern suggest?",
+  "section": "8.3"
+ },
+ "F60": {
+  "zh": "权重从 0 开始，每步加 1，验证损失依次为 0.8、0.5、0.7、0.9、0.1。连续两次未改善就早停。停止时和恢复最佳快照后权重各是多少，怎样识别快照仍在跟着模型变？",
+  "id": "T08",
+  "en": "A weight starts at 0 and rises by 1 per step. Validation losses are 0.8, 0.5, 0.7, 0.9 and 0.1, with patience set to two. What weights should you see at stopping and after restoration if the snapshot is independent?",
+  "section": "8.3"
+ },
+ "F61": {
+  "zh": "用户 0 到 11 各有四条记录，偶数标 0、奇数标 1。查表器记住老用户标签，新用户猜 0。三折验证随机分行后若验证集全是老用户，与每折留出连续四位用户相比，准确率各是多少？",
+  "id": "T08",
+  "en": "Users 0–11 each have four records labeled by ID parity. A lookup table memorizes users and predicts 0 for newcomers. In three-fold validation, what accuracy results if row splits leave all validation users familiar, versus holding out four consecutive users per fold?",
+  "section": "8.1"
+ },
+ "F62": {
+  "zh": "八个种子下各做一对实验，只改正则项。每对的 160 条验证样本中，答对数量之差依次为 0、−1、3、−1、1、2、3、−3。准确率提升的均值和样本标准差各是多少个百分点？",
+  "id": "T08",
+  "en": "Across eight seeds, paired runs differ only in regularization. On 160 validation examples per pair, the changes in correct counts are 0, −1, 3, −1, 1, 2, 3 and −3. What are the mean and sample standard deviation in percentage points?",
+  "section": "8.4"
+ },
+ "F271": {
+  "zh": "训练集七条，评估集六条。训练记录 t1 为“abcabcab”，d1 为“ ABCABCAB ”，其他记录互异。忽略大小写和首尾空白后，清单应记录什么，各集保留几条？评估集再出现同文怎么办？",
+  "id": "T09",
+  "en": "There are seven training and six evaluation records. Training rows t1 and d1 contain “abcabcab” and “ ABCABCAB ”. All other texts are distinct. After trimming and ignoring case, what should the manifest record and how many rows remain in each split? What if the same text also appears in evaluation?",
+  "section": "9.1"
+ },
+ "F63": {
+  "zh": "把“北京”、连续英文字母和连续空白各作一个词元，其他字符逐个切分。“北京 AI！”有多少词元、Unicode 码点和 UTF-8 字节？还原时哪些细节容易丢失？",
+  "id": "T10",
+  "en": "Treat “北京”, runs of English letters and runs of whitespace as single tokens, splitting other characters individually. How many tokens, Unicode code points and UTF-8 bytes are in “北京 AI！”? What details must survive reconstruction?",
+  "section": "10.1"
+ },
+ "F64": {
+  "zh": "把 low、low、lower、new 拆成字母，BPE 合并词内最高频相邻对，并列取字典序最小者。首轮合并谁，之后 o、w 还相邻几次？在 aaa 里，aa 能数到几次、合并几次？",
+  "id": "T10",
+  "en": "Starting from letters in low, low, lower and new, BPE merges the most frequent within-word pair, breaking ties lexicographically. Which pair wins first, and how many o–w pairs remain? In aaa, how many aa pairs can you count and how many can you merge?",
+  "section": "10.1"
+ },
+ "F65": {
+  "zh": "字节级 BPE 只有两条规则，先将 l 和 o 合为编号 256，再将 256 和 w 合为 257。编码 slow 时末项是什么？把 ow 连写一百次，编码时能否把它合成一个词元？",
+  "id": "T10",
+  "en": "Byte-level BPE merges only l and o into ID 256, then 256 and w into 257. Which ID ends slow? If ow repeats a hundred times, can the encoder merge each ow into one token?",
+  "section": "10.1"
+ },
+ "F66": {
+  "zh": "两行正文为 (7, 8) 和 (3, 4, 5, 6)，各限 5 格，必须保留 BOS 和 EOS，超长截尾，不足右填 PAD。两行怎样排列，哪些位置无效？上限缩到 2 呢？",
+  "id": "T10",
+  "en": "Pack (7, 8) and (3, 4, 5, 6) into five slots each, preserving BOS and EOS, truncating from the end and padding on the right with PAD. How do the rows and validity masks look? What if only two slots remain?",
+  "section": "10.2"
+ },
+ "F67": {
+  "zh": "旧编号 0、1、2、3 依次改成 2、0、3、1。输入 (0, 1, 2, 0) 应怎样改写，嵌入表各行怎样搬才能查到原向量？按新编号的顺序直接读取旧表行可以吗？",
+  "id": "T10",
+  "en": "Old IDs 0, 1, 2 and 3 become 2, 0, 3 and 1. How should you rewrite (0, 1, 2, 0) and move embedding rows to preserve every lookup? Would gathering old rows in the new ID order work?",
+  "section": "10.2"
+ },
+ "F68": {
+  "zh": "嵌入表中编号 2 出现两次，分别传回 (1, 2) 和 (3, −1)。普通反传与开启按频次缩放时，第 2 行的梯度各是多少？只出现一次的非填充行会受影响吗？",
+  "id": "T10",
+  "en": "Two occurrences of embedding ID 2 receive gradients (1, 2) and (3, −1). What gradient reaches row 2 with and without frequency scaling? Does scaling affect a non-padding row used just once?",
+  "section": "10.3"
+ },
+ "F88": {
+  "zh": "五词词表的输入嵌入与输出层共享权重，输入为 (1, 2, 1)，目标为 (2, 1, 3)。对全词表交叉熵反传时，编号 4 能收到梯度吗？怎样拆开两份权重验证梯度来自哪里？",
+  "id": "T10",
+  "en": "A model with five vocabulary entries ties input embeddings to output weights and receives inputs (1, 2, 1) with targets (2, 1, 3). Can full-vocabulary cross-entropy give row 4 a gradient? How could you untie the weights to trace its source?",
+  "section": "10.3"
+ },
+ "F11": {
+  "zh": "词元序列为 (0, 1, 2, 3, 4)，编号 i 的嵌入为 (i, −i)。怎样错开输入和标签来预测下一词？从零计数的位置 2 应读到哪个向量，预测哪个编号？",
+  "id": "T11",
+  "en": "Token i has embedding (i, −i). How would you align inputs and next-token labels for (0, 1, 2, 3, 4)? At zero-based position 2, which vector goes in and which ID is the target?",
+  "section": "11.1"
+ },
+ "F94": {
+  "zh": "三份文档各有 8、3、4 个词元，从各自开头按步长 3 取完整三词窗口，每个输入须有下一词标签。每批两个窗口，保留尾批。各文档有几个窗口，共有多少对相邻词，尾批有几个样本？",
+  "id": "T11",
+  "en": "Three documents have 8, 3 and 4 tokens. Use three-token windows at stride 3 within documents, requiring next-token labels and keeping partial batches. With batch size two, how many windows per document, adjacent pairs overall and examples in the last batch?",
+  "section": "11.2"
+ },
+ "F95": {
+  "zh": "序列为 [1,2,3,4]，词表有五项。四行分数分别给 2、3、4、0 打 8 分，其余为 0。预测下一词时，移位一次和误移两次的逐项交叉熵有何区别？",
+  "id": "T11",
+  "en": "For [1,2,3,4] and a five-token vocabulary, successive rows give tokens 2, 3, 4 and 0 a logit of 8 each, with all others zero. How do the individual cross-entropies differ after one next-token shift versus two?",
+  "section": "11.1"
+ },
+ "F96": {
+  "zh": "逐字符预测下一位，每句末尾都加结束符。只训练 rain，与等频训练 rain、rain!、snow、snow! 相比，两组的平均交叉熵都能趋近零吗？",
+  "id": "T11",
+  "en": "A character model predicts the next character including a final stop symbol. Can mean cross-entropy approach zero both on “rain” alone and on an equal mix of “rain”, “rain!”, “snow” and “snow!”?",
+  "section": "11.3"
+ },
+ "F97": {
+  "zh": "移位后，两批有效目标的预测概率分别为 (½,½,½) 和 (¼,¼)。合并后的困惑度是多少？再加入一批标签全部忽略的样本会怎样？",
+  "id": "T11",
+  "en": "After shifting, two batches assign probabilities (½,½,½) and (¼,¼) to their valid targets. What is the combined perplexity? What happens if every label in a third batch is ignored?",
+  "section": "11.4"
+ },
+ "F272": {
+  "zh": "预训练 60 步后要把基线交给另一台机器复现。除权重外还应记录什么？怎样用 abc 和 bca 两个输入检验本地重载，这项检验能否证明跨机器复现？",
+  "id": "T11",
+  "en": "After 60 pretraining steps, what should you record besides weights so someone can reproduce the baseline on another machine? How would “abc” and “bca” test a local reload, and what would that establish about cross-machine reproducibility?",
+  "section": "11.4"
+ },
+ "F69": {
+  "zh": "RNN 从 h = 0 开始，每读一个 x 就令 h = tanh(x + 0.5h)。将 (1, 0, −1) 正读和倒读，最终状态各是多少？若正读两项后暂停，怎样接着读才能复现原结果？",
+  "id": "T12",
+  "en": "An RNN starts at h = 0 and updates h to tanh(x + 0.5h) for each x. What final states result from reading (1, 0, −1) forward and backward? How should you resume after the first two inputs to match the forward run?",
+  "section": "12.1"
+ },
+ "F70": {
+  "zh": "LSTM 的记忆 c 从 1 开始，每步先乘遗忘门值再加 0.2，读出为 0.5tanh(c)。遗忘门分别固定在 0.25 和 0.75 时，第三步的记忆和读出各是多少？",
+  "id": "T12",
+  "en": "An LSTM starts with memory c = 1. Each step multiplies c by the forget gate, adds 0.2 and outputs 0.5tanh(c). With the gate fixed at 0.25 or 0.75, what are the memory and output at step three?",
+  "section": "12.1"
+ },
+ "F71": {
+  "zh": "因果注意力一次处理 (1, 2, 3)，怎样用各前缀的末行分数核对并行计算？若从 (1, 2) 开始，每次重算全部上下文并贪心生成一个词，连续三次调用的输入长度各是多少？",
+  "id": "T12",
+  "en": "Causal attention processes (1, 2, 3) in parallel. How can the final score row of each prefix check that computation? Starting from (1, 2), what input lengths do three greedy generation calls use if each recomputes the full context?",
+  "section": "12.2"
+ },
+ "F72": {
+  "zh": "源句为 I、like、tea，翻译时目标输入为 BOS、我、喜欢、茶。编码器首词能看到哪些源词？解码器第二行能看到哪些目标词，第一行的交叉注意力又能看到哪些源词？",
+  "id": "T12",
+  "en": "The source is “I like tea” and the translation decoder receives BOS, 我, 喜欢, 茶. Which source tokens can the first encoder position see? Which target tokens can decoder row two see, and which source tokens can its first cross-attention row see?",
+  "section": "12.2"
+ },
+ "F73": {
+  "zh": "词表大小为 11 的因果解码器读入 (1, 2, 3)，每个位置都输出分数。分别改成 (1, 2, 4) 和 (5, 2, 3)，怎样检查模型既没偷看未来，又确实用了上文？",
+  "id": "T12",
+  "en": "A causal decoder with vocabulary size 11 scores each position of (1, 2, 3). How would you use (1, 2, 4) and (5, 2, 3) to check both that future tokens stay hidden and that earlier context matters?",
+  "section": "12.3"
+ },
+ "F74": {
+  "zh": "提示词编号为 (1, 2, 3)，三个位置预测下一词时得分最高的编号依次为 2、3、4，其中 4 是句点。贪心生成一步该读哪一行，追加什么？先做 Softmax 会改变选择吗？",
+  "id": "T12",
+  "en": "For prompt IDs (1, 2, 3), the highest-scoring next tokens at successive positions are 2, 3 and 4, where ID 4 is a period. Which row should one greedy step read and what should it append? Would softmax change the choice?",
+  "section": "12.6"
+ },
+ "F85": {
+  "zh": "两条序列各有三个四维词向量，共用一个逐词前馈层。整批计算、展成六行计算和逐词调用的结果应怎样对应？只给第一条的第二个向量各项加 1，哪些位置的输出可能变化？",
+  "id": "T12",
+  "en": "Two sequences of three four-dimensional tokens share a position-wise feedforward layer. How should batched, six-row and token-by-token results compare? Which outputs can change if you add 1 to every component of the second token in the first sequence?",
+  "section": "12.5"
+ },
+ "F86": {
+  "zh": "GLU 把内容向量 (2, −4) 与门分数经过 Sigmoid 后的结果逐项相乘。第二个门分数固定为 0，第一个依次取 −ln 3、0 和 ln 3，三次输出各是什么？",
+  "id": "T12",
+  "en": "A GLU multiplies the content vector (2, −4) elementwise by the sigmoid of the gate logits. Keep the second logit at 0 and vary the first over −ln 3, 0 and ln 3. What are the three output vectors?",
+  "section": "12.5"
+ },
+ "F87": {
+  "zh": "无偏置 MLP 的宽度为 16、64、16。换成两个升维投影和一个降维投影的无偏置 SwiGLU，输入输出宽度不变，隐藏宽度取 8 的倍数。最多取多宽才不超原参数量？",
+  "id": "T12",
+  "en": "A bias-free MLP has widths 16, 64 and 16. Replace it with bias-free SwiGLU using two up projections and one down projection, keeping input and output widths fixed. What is the largest hidden width divisible by 8 within the original parameter budget?",
+  "section": "12.5"
+ },
+ "F89": {
+  "zh": "模型宽度和注意力头数分别取 (16, 2)、(256, 8) 和 (17, 2)。若各头等宽，哪些配置可用，每头多宽？通过这项检查能否保证模型装得进设备？",
+  "id": "T12",
+  "en": "Model width and head count are (16, 2), (256, 8) or (17, 2). Which configurations permit equal-width heads, and how wide is each head? Does passing this check guarantee that the model fits in device memory?",
+  "section": "12.3"
+ },
+ "F90": {
+  "zh": "三个词的查询、键和值各有四维，分成两个头做因果注意力。拼接前各头首行应读到什么？分别给末词或首词各分量加 10，怎样用其余行的变化检查信息传递方向？",
+  "id": "T12",
+  "en": "Split four-dimensional queries, keys and values for three tokens into two causal heads. What should each head return at the first position? If you add 10 to every component of the last or first token separately, which other rows can change?",
+  "section": "12.3"
+ },
+ "F91": {
+  "zh": "一个前置归一化块先做注意力再做前馈，两条支路各有残差连接。若其中一路恒定返回零，另一路应收到什么输入？若两路都返回零，整个块的输出和输入梯度应是什么？",
+  "id": "T12",
+  "en": "A pre-norm block applies attention then a feedforward layer, each with a residual connection. If one branch always returns zero, what input reaches the other? If both return zero, what are the block output and input gradient?",
+  "section": "12.5"
+ },
+ "F92": {
+  "zh": "两个串联的块各含 10 个参数张量。给第一块注意力输出矩阵的一项加 3 后，怎样用固定输入分别测试整网和第二块，再结合参数张量计数判断是否误用了同一个块？",
+  "id": "T12",
+  "en": "Two successive blocks each contain 10 parameter tensors. Add 3 to one entry of the first block’s attention output matrix. How could fixed-input tests of the network and the second block, together with a parameter count, reveal accidental reuse of one block?",
+  "section": "12.7"
+ },
+ "F93": {
+  "zh": "单个样本 rain 编码为 (1, 2, 3, 4)，解码器各位置输出 16 维隐藏向量。无偏置输出层与九词嵌入表共享权重。分数张量的形状是什么，怎样逐项核对每个词的分数？",
+  "id": "T12",
+  "en": "A single example, rain, encodes as (1, 2, 3, 4). Each decoder state has width 16, and a bias-free output layer shares the nine-token embedding table. What shape should the logits have, and how can you check each entry?",
+  "section": "12.6"
+ },
+ "F75": {
+  "zh": "注意力末行的分数为 (ln 2, 0, 0)，三个值向量为 (4, 0)、(0, 8)、(4, 4)。固定查询和键，只给第一个值向量加 (2, −2)，末行权重和输出分别怎样变？",
+  "id": "T13",
+  "en": "The last attention row has scores (ln 2, 0, 0) and values (4, 0), (0, 8) and (4, 4). Keep queries and keys fixed and add (2, −2) to the first value. How do the last row’s weights and output change?",
+  "section": "13.1–13.4"
+ },
+ "F76": {
+  "zh": "查询和键的各分量独立服从标准正态分布。单头宽度 d 从 4 增至 256 时，原始点积、点积除以 √d 和点积除以 d 的标准差各怎样变化？",
+  "id": "T13",
+  "en": "All query and key components are independent standard normal variables. As head width d grows from 4 to 256, how do the standard deviations of the raw dot product, the dot product divided by √d and the dot product divided by d change?",
+  "section": "13.5"
+ },
+ "F77": {
+  "zh": "注意力权重为 (0.8, 0.2)，对应值向量为 (1, 0) 和 (0, 8)。哪一项对输出的贡献向量更长？若把第二个值向量换成 (−4, 0)，加权和是多少？",
+  "id": "T13",
+  "en": "Attention weights (0.8, 0.2) apply to values (1, 0) and (0, 8). Which weighted vector is longer? What is the weighted sum if the second value becomes (−4, 0)?",
+  "section": "13.6"
+ },
+ "F78": {
+  "zh": "分数为 (ln 2, ln 3, ln 5)，第三项不可见。在 Softmax 前遮挡或之后清零，权重和各是多少？分数换成 (0, 0, 1000)，用 float32 事后归一化还能补救吗？",
+  "id": "T13",
+  "en": "Mask the third logit in (ln 2, ln 3, ln 5). What total weight remains if you mask before softmax or zero the entry afterward? With float32 logits (0, 0, 1000), can renormalizing afterward recover the visible weights?",
+  "section": "13.7–13.9"
+ },
+ "F79": {
+  "zh": "首行分数全为负无穷，第二行只看见值 1 和 3，分数为 0 和 1/√2。直接做 Softmax 有何风险？若空行输出零，两行各输出多少，对输出总和反传时首个查询的梯度是多少？",
+  "id": "T13",
+  "en": "Row one has only −∞ logits, and row two sees values 1 and 3 with logits 0 and 1/√2. If empty rows return zero, what are the outputs and the gradient of their sum with respect to the first query? Why might ordinary softmax fail?",
+  "section": "13.8"
+ },
+ "F80": {
+  "zh": "两个头处理三个词，都只能看当前词和前一词，首词的两路值向量为 (0, 2) 和 (3, 1)。首行拼接结果是什么？末行两头可见的词和分给前一词的权重是否都必须相同？",
+  "id": "T13",
+  "en": "Two heads on three tokens see only the current and previous tokens, with first-token values (0, 2) and (3, 1). What is the first concatenated output? At the end, must both heads agree on visibility and on the previous token’s weight?",
+  "section": "13.10–13.11"
+ },
+ "F81": {
+  "zh": "两个目标查询通过交叉注意力读取三个源位置，值向量为四维，末列被遮住。将源特征和掩码一起按 (2, 0, 1) 重排，权重表与输出各是什么形状，哪些数会换位置？",
+  "id": "T13",
+  "en": "Two target queries attend to three source positions with four-dimensional values and the last column masked. Reorder source features and mask together by (2, 0, 1). What shapes do the weight table and output have, and which entries move?",
+  "section": "13.12"
+ },
+ "F82": {
+  "zh": "双向注意力的 Q、K、V 都为 (1, 0)、(0, 2)、(1, 1)。按 (2, 0, 1) 重排词元再恢复输出行序，能找回原结果吗？若各位置固定加 (0, 0)、(0.5, 0)、(0, −1) 呢？",
+  "id": "T14",
+  "en": "Bidirectional attention uses (1, 0), (0, 2) and (1, 1) as queries, keys and values. Do results match after permuting tokens by (2, 0, 1) and restoring output order? What if positions add fixed vectors (0, 0), (0.5, 0) and (0, −1)?",
+  "section": "14.1"
+ },
+ "F83": {
+  "zh": "序列 (1, 0, 1) 中，编号 1 的词向量是 (2, 1)，首尾位置向量分别为 (0, 0) 和 (−1, 2)。相加后首尾输入各是多少？若单独处理末词，应从哪个位置偏移开始？",
+  "id": "T14",
+  "en": "In (1, 0, 1), ID 1 has embedding (2, 1) and the first and last position vectors are (0, 0) and (−1, 2). What inputs result from adding the embeddings? Which offset reproduces the last input when processing that token alone?",
+  "section": "14.1"
+ },
+ "F84": {
+  "zh": "查询和键最初都是 (1, 0)，RoPE 在位置 p 将向量旋转 p 弧度。两者的位置依次取 (2, 3)、(5, 6) 和 (5, 7)，三次点积各是多少？哪种移动会改变点积？",
+  "id": "T14",
+  "en": "Both query and key start at (1, 0), and RoPE rotates each by p radians at position p. What dot products result from position pairs (2, 3), (5, 6) and (5, 7)? Which move changes the score?",
+  "section": "14.2"
+ },
+ "F180": {
+  "zh": "八条记录须全部编码，检索器只读最后四条。将目标放在每个位置各试一次，位置表容量从 4 增到 8，运行成功率和成功运行中的命中率如何变化？若窗口也扩到 8 呢？",
+  "id": "T14",
+  "en": "A reader must encode eight records but searches only the last four. Testing each target position once, how do completion rate and hit rate on completed runs change as position capacity grows from 4 to 8? What if the window also reaches 8?",
+  "section": "14.3"
+ },
+ "F181": {
+  "zh": "RoPE 的两个角频率为 1 和 0.01。位置 3 与 11 的相位差各是多少？把位置都除以 4 后，第一对同向单位向量旋转后的点积变大还是变小？",
+  "id": "T14",
+  "en": "RoPE angular frequencies are 1 and 0.01. What are the phase differences between positions 3 and 11? After dividing positions by 4, does the first rotated pair of initially aligned unit vectors have a larger or smaller dot product?",
+  "section": "14.3"
+ },
+ "F98": {
+  "zh": "无缓存的字符模型从 r 开始，贪心选出 a、i、n 和结束符。每次前向要送入多长的前缀？若提示已以结束符收尾呢？",
+  "id": "T15",
+  "en": "Starting from r, an uncached character model greedily selects a, i, n and a stop symbol. How long is each input prefix? What if the prompt already ends with that symbol?",
+  "section": "15.1"
+ },
+ "F104": {
+  "zh": "三个候选词的分数为 ln 4、ln 2、ln 1。温度分别取 0.5、1、2 时，最高概率各是多少？贪心选择会随之改变吗？",
+  "id": "T15",
+  "en": "Three candidates have logits ln 4, ln 2 and ln 1. What is the largest probability at temperatures 0.5, 1 and 2? Does the greedy choice change?",
+  "section": "15.1"
+ },
+ "F105": {
+  "zh": "词表权重按原顺序为 (2,4,1,1)。只留前两名时，完整抽样分布是什么？若分数改为 (1,2,1,1)，并列时按下标从小到大选，留下哪两项？",
+  "id": "T15",
+  "en": "Vocabulary weights are (2,4,1,1). What is the full sampling distribution after top-2 selection? If the scores become (1,2,1,1) and lower indices win ties, which two entries survive?",
+  "section": "15.2"
+ },
+ "F106": {
+  "zh": "四个候选词的概率为 (½,¼,⅛,⅛)，同分按原序。Top-p 的阈值从 0.75 提至 0.76，会多选哪几项？新的抽样分布是什么？",
+  "id": "T15",
+  "en": "Candidate probabilities are (½,¼,⅛,⅛), with ties resolved in input order. Which entries, if any, join the nucleus when p rises from 0.75 to 0.76? What is the new sampling distribution?",
+  "section": "15.2"
+ },
+ "F107": {
+  "zh": "用种子 107 初始化独立随机数生成器，抽五次后暂停。其间全局生成器又取了 100 个数。要精确重放接下来的 12 次抽样，应保存并核对什么？",
+  "id": "T15",
+  "en": "A private random generator seeded with 107 pauses after five draws. The global generator then draws 100 numbers. What should you save and compare to replay the next 12 private draws exactly?",
+  "section": "15.2"
+ },
+ "F108": {
+  "zh": "“雨”的三个 UTF-8 字节依次到达。解码器每次该输出什么？若第二个字节后流就结束了，严格模式和替换模式各该如何收尾？",
+  "id": "T15",
+  "en": "The three UTF-8 bytes for 雨 arrive one at a time. What should the decoder emit after each byte? If the stream ends after byte two, how should strict and replacement modes finish?",
+  "section": "15.2"
+ },
+ "F258": {
+  "zh": "目标模型按 0→1→2→3→0 循环贪心生成。从 0 开始做一轮推测解码，若输出预算充足，草稿 [1,3,0] 与 [1,2,3] 各应返回哪些新词元？",
+  "id": "T15",
+  "en": "A greedy target model cycles through 0→1→2→3→0. Starting from 0 with ample output budget, which new tokens should one speculative decoding round return for drafts [1,3,0] and [1,2,3]?",
+  "section": "15.3"
+ },
+ "F100": {
+  "zh": "长度为 2 和 5 的提示右补齐到五列。批量预填充后，各该读哪一列的分数来预测下一词？列号从 0 起，如何用单条推理核对？",
+  "id": "T17",
+  "en": "Prompts of lengths 2 and 5 are right-padded to five columns. After batched prefill, which zero-based column supplies each next-token prediction? How could separate runs verify the choice?",
+  "section": "17.1"
+ },
+ "F101": {
+  "zh": "缓存已存入位置 0、1 的 ra，前缀依次扩为 rai、rain、rain!!。各步应提交哪些字符和位置？怎样区分连续的同一字符与重复写入？",
+  "id": "T17",
+  "en": "The cache holds ra at positions 0 and 1. As the prefix grows to rai, rain and rain!!, which character-position pairs should each step submit? How can the cache distinguish repeated text from a duplicate write?",
+  "section": "17.1"
+ },
+ "F102": {
+  "zh": "两层模型每层有两个头，每头的键和值各八维。依次处理长度 2、3、4、5 的同一句前缀，启用缓存前后首层各投影多少个位置？最终共缓存多少个数？",
+  "id": "T17",
+  "en": "A two-layer model has two heads per layer with eight-dimensional keys and values. For successive prefix lengths 2, 3, 4 and 5, how many positions does the first layer project with and without caching? How many scalars remain cached?",
+  "section": "17.2"
+ },
+ "F103": {
+  "zh": "两行各从一个词元出发，分别在第 1、4 步生成结束符。填充与结束共用编号时，如何统计含提示和结束符的有效长度？若另用 8 填充且只生成两步呢？",
+  "id": "T17",
+  "en": "Two one-token prompts reach EOS at steps 1 and 4. What lengths, including prompts and EOS, should you record if padding shares the EOS ID? What if padding uses ID 8 and generation stops after two steps?",
+  "section": "17.2"
+ },
+ "F175": {
+  "zh": "两条序列共用三层模型，每层四个头，每头的键和值各四维。FP16 缓存预留 16 格，已用 8 格。当前、再写一格、清空视图时，有效数据和底层存储各占多少字节？",
+  "id": "T17",
+  "en": "Two sequences use three layers with four heads each and four-dimensional keys and values. An FP16 cache reserves 16 positions and uses 8. How many bytes are live and allocated now, after one more position and with an empty view?",
+  "section": "17.3"
+ },
+ "F176": {
+  "zh": "四头标量查询为 (−1,0,1,2)，各键值头的键为 (0,1)，值为 (2,4)。给首个值头第二项加 10，独立多头与共享键值的 MQA 各头输出怎样变化？",
+  "id": "T17",
+  "en": "Four scalar queries are (−1,0,1,2), and each KV head has keys (0,1) and values (2,4). Add 10 to the first head’s second value. How do individual outputs change under independent multi-head attention and shared-KV MQA?",
+  "section": "17.3"
+ },
+ "F177": {
+  "zh": "四个查询头按顺序等分给 1、2 或 4 组键值，各头对应哪个组号？怎样用显式复制键值核对 GQA 输出？若指定三组呢？",
+  "id": "T17",
+  "en": "Assign four consecutive query heads evenly to 1, 2 or 4 KV groups. Which group serves each head? How could explicit KV replication verify the GQA output, and what happens with three groups?",
+  "section": "17.3"
+ },
+ "F178": {
+  "zh": "五个位置各有一份三维潜在向量，线性恢复出两头的二维键和二维值。用 FP32 分别缓存完整键值或潜在向量要多少字节？查询全为零时，如何核对两路注意力输出？",
+  "id": "T17",
+  "en": "Each of five positions has a three-dimensional latent vector that projects linearly to two heads of two-dimensional keys and values. How many FP32 bytes does each cache require? How can a zero query check both attention outputs?",
+  "section": "17.4"
+ },
+ "F179": {
+  "zh": "MLA 的五个位置各缓存三维内容和四头共享的二维旋转位置键，均用 FP32。两部分各占多少字节？若查询和键的位置都平移 7，或去掉位置项，得分会怎样？",
+  "id": "T17",
+  "en": "At five positions MLA caches a three-dimensional content vector and a two-dimensional rotary key shared across four heads, all in FP32. How large is each cache? How does shifting query and key positions by 7 or removing positional terms affect scores?",
+  "section": "17.4"
+ },
+ "F182": {
+  "zh": "七个位置使用包含自身的因果滑动窗口，宽度为 3。从输入到第三层，末位每层能接收多少个原始位置的信息？改为宽度 1 并堆叠九层呢？",
+  "id": "T18",
+  "en": "Seven positions use a causal sliding window of width 3 including the current token. From input through layer three, how many original positions can influence the last token at each depth? What about nine layers of width 1?",
+  "section": "18.1"
+ },
+ "F183": {
+  "zh": "七个位置各自只能读自身及前两项。将注意力表从左上角起切成 2×2 块，边缘允许不足一块，跳过全被遮住的块后要计算几块？改用 1×1 块呢？",
+  "id": "T18",
+  "en": "Each of seven positions can read itself and the previous two. Tile the attention matrix from the top left in 2×2 blocks, allowing partial edges. After skipping fully masked blocks, how many remain at this size and at 1×1?",
+  "section": "18.2"
+ },
+ "F184": {
+  "zh": "在 12 条记录中把同一目标键逐个移到每个位置，每次只读首尾各两条。将位置等分为前、中、后三段，各段精确命中率是多少？全文检索的结果呢？",
+  "id": "T18",
+  "en": "Move a target key through all 12 record positions, reading only the first and last two records each time. What exact-match rates do the first, middle and final thirds achieve? How would a full search compare?",
+  "section": "18.3"
+ },
+ "F185": {
+  "zh": "MoE 有 4×4 路由器、一个共享专家和四个候选专家，专家均为 4→6→4，全无偏置。两个词元排名相反，各选前二。单词元、整批和整个模型各涉及多少不同参数？",
+  "id": "T20",
+  "en": "A bias-free MoE has a 4×4 router, one shared expert and four routed experts, each mapping 4→6→4. Two tokens rank experts in opposite orders and select their top two. How many distinct parameters per token, across both and in total?",
+  "section": "20.1"
+ },
+ "F186": {
+  "zh": "路由器取前两名做 softmax，同分时下标小的优先。分数为 (2,1,1)、(1000,999,0)、(−1,3,3) 时，各选谁，权重是多少？",
+  "id": "T20",
+  "en": "A router applies softmax to the top two scores, breaking ties by lower index. Which experts and weights does it select for (2,1,1), (1000,999,0) and (−1,3,3)?",
+  "section": "20.2"
+ },
+ "F187": {
+  "zh": "三个词元各送两位专家，结果乱序返回。首词元 x=[1,2] 的输出为 x 和 4x，权重为 0.25 和 0.75。合并结果及其分量和对 x 的梯度是多少？",
+  "id": "T20",
+  "en": "Two experts per token return results out of order for three tokens. For the first token x=[1,2], they return x and 4x with weights 0.25 and 0.75. What is the combined output and the gradient of its sum with respect to x?",
+  "section": "20.2"
+ },
+ "F188": {
+  "zh": "两个专家各有两个名额。按到达顺序，前四个词元首选专家 0，最后一个首选专家 1。首选满员就丢弃，或立即改投另一位，分别会丢掉哪些词元？",
+  "id": "T20",
+  "en": "Each of two experts has two slots. The first four tokens prefer expert 0 and the fifth prefers expert 1. In arrival order, which tokens drop if a full expert triggers immediate rejection or a retry with the other expert?",
+  "section": "20.3"
+ },
+ "F189": {
+  "zh": "四个词元的目标都是 1，两位专家分别预测 1 和 −1。如果均衡路由让四个词元从全选第一位变成各选两次，路由熵和任务均方误差如何变化？",
+  "id": "T20",
+  "en": "Four tokens all have target 1. Two experts predict 1 and −1. How do routing entropy in bits and task mean squared error change if balancing moves two tokens from the first expert to the second, starting with all four on the first?",
+  "section": "20.3"
+ },
+ "F190": {
+  "zh": "状态从 0 开始，每步先减半再加当前输入，输出为新状态的三倍。依次输入 2、0、1，在第二步后暂停。该保存什么值，恢复后最后一步输出多少？",
+  "id": "T21",
+  "en": "The state starts at 0. Each step halves it, adds the input and outputs three times the new state. For inputs 2, 0, 1, what should you save after step two, and what is the final output after resuming?",
+  "section": "21.1"
+ },
+ "F191": {
+  "zh": "每步令 h=0.5h+2x，输出 3h。初态为 0 时，输入 [1,0,0,0] 得到怎样的卷积核？初态改成 4，首个输出还要补上多少？",
+  "id": "T21",
+  "en": "Each step updates h to 0.5h+2x and outputs 3h. Starting from 0, what convolution kernel does the impulse [1,0,0,0] reveal? How much must you add to the first output if h starts at 4?",
+  "section": "21.1"
+ },
+ "F192": {
+  "zh": "从 h=0 起按 h←(h+exp(m)x)/(1+exp(m)) 处理 [10,0,2,0]。m 仅第二步取 ±ln9，其余为 0。两次状态差如何变化？",
+  "id": "T21",
+  "en": "Starting at h=0, update h to (h+exp(m)x)/(1+exp(m)) for inputs [10,0,2,0]. The marker m is zero except at step two. How does the gap between states evolve when that marker is −ln9 versus ln9?",
+  "section": "21.2"
+ },
+ "F193": {
+  "zh": "七步递推分成 3、3、1 三块，第二块误把初态 h 从 1.8 清零。该块先输出 0.6h+1，下一步将状态设为 3。哪些输出会错，只查末状态能发现吗？",
+  "id": "T21",
+  "en": "A seven-step recurrence runs in chunks of 3, 3 and 1. The second chunk starts at 0 instead of 1.8, outputs 0.6h+1, then sets h to 3. Which outputs change, and would checking the final state catch the error?",
+  "section": "21.3"
+ },
+ "F194": {
+  "zh": "一个 Transformer 块有 172 个参数，输入输出层共 26 个。复用同一块三次或串联三份等值副本，参数总数各是多少？怎样用一次偏置修改验证是否共享？",
+  "id": "T22",
+  "en": "A Transformer block has 172 parameters, with 26 more in the input and output layers. How many parameters do three calls to one block and three identical copies each require? How could one bias edit reveal sharing?",
+  "section": "22.1"
+ },
+ "F195": {
+  "zh": "同一块以嵌入 e 为初态运行三轮。一路每轮只传上轮状态，另一路从第二轮起再加 e。最早哪轮可能出现差异，怎样用状态变化的均方根衡量？",
+  "id": "T22",
+  "en": "Two runs of the same block start at embedding e and last three rounds. One passes only the previous state, the other adds e back from round two. When can they first differ, and how would you measure the RMS change in state?",
+  "section": "22.1"
+ },
+ "F196": {
+  "zh": "同一块连用三次，只在最后计算均方误差。怎样用三份等值独立副本的梯度核对共享梯度？若在第二轮后调用 detach，前向结果和各轮梯度会怎样？",
+  "id": "T22",
+  "en": "A block runs three times with mean squared error computed only at the end. How can three identical independent copies verify its shared gradient? What happens to the output and each round’s gradient if you detach after round two?",
+  "section": "22.2"
+ },
+ "F197": {
+  "zh": "固定模型权重，让同一批 64 个留出样本分别跑一到五轮。如果第四轮和第五轮的预测类别完全相同，能否断定第五轮的交叉熵没有变差？",
+  "id": "T22",
+  "en": "With weights frozen, run the same 64 held-out examples for one to five rounds. If every predicted class stays the same from round four to five, can you rule out an increase in cross-entropy?",
+  "section": "22.3"
+ },
+ "F198": {
+  "zh": "从 [0,0,0,−1.75] 每轮加 [1.5,−0.625,0.125,0.5]，目标为增量符号。每轮后绝对值达 1 即停，最多四轮。各跑几轮，谁判错？",
+  "id": "T22",
+  "en": "Scores start at [0,0,0,−1.75] and gain [1.5,−0.625,0.125,0.5] per round, with each increment’s sign as its target. Stop each score after a round when its magnitude reaches 1 or after four rounds. When does each stop, and which signs are wrong?",
+  "section": "22.4"
+ },
+ "F118": {
+  "zh": "初始分数 (0.8,−0.8)，用计数 (1,9) 或 (4,6) 对平均交叉熵做八步梯度下降，步长 0.4。新旧集 (2,8)、(9,1) 的损失如何权衡？",
+  "id": "T23",
+  "en": "From logits (0.8,−0.8), take eight gradient steps of size 0.4 on mean cross-entropy with counts (1,9) or (4,6). What trade-off appears on new and old evaluation counts (2,8) and (9,1)?",
+  "section": "23.1"
+ },
+ "F119": {
+  "zh": "预训练用“Log fault request timeout”，微调回答“request timeout”。按空格分词，加首尾标记。全文监督和仅监督回答各预测哪些词元？",
+  "id": "T23",
+  "en": "Pretraining uses “Log fault request timeout” and the supervised reply is “request timeout”. Split on spaces and add start and end markers. Which tokens are prediction targets under full-text and reply-only supervision?",
+  "section": "23.2"
+ },
+ "F120": {
+  "zh": "用户、助手、用户依次说 Name、Ada、assistant。起始符后每轮写角色、正文和轮末符。开启生成提示时哪些 assistant 是角色，关闭时删哪一项？",
+  "id": "T23",
+  "en": "User, assistant and user say Name, Ada and assistant. Begin with a start marker and encode each turn as role, text and end marker. With a generation prompt, which occurrences of assistant mark roles, and what disappears when the prompt is disabled?",
+  "section": "23.2"
+ },
+ "F121": {
+  "zh": "用户、助手、轮末标记为 1、2、3。输入 [1,10,3,2,20,3,1,11,3,2,21,22,3]，只监督末次回复及结束符，保留哪些预测对？",
+  "id": "T23",
+  "en": "User, assistant and turn-end markers are 1, 2 and 3. Given [1,10,3,2,20,3,1,11,3,2,21,22,3], which adjacent tokens form prediction pairs if only the final reply and its end marker are supervised?",
+  "section": "23.2"
+ },
+ "F122": {
+  "zh": "AdamW 已用两个有效目标更新一次。下一批截断后仅第零列有标签，其余全忽略。移位预测下一词时，损失、权重、优化器步数和学习率调度器该怎样处理？",
+  "id": "T23",
+  "en": "AdamW has completed one update on two valid targets. After truncation the next batch has labels only in column zero. With next-token shifting, what should happen to the loss, weights, optimizer step count and learning-rate schedule?",
+  "section": "23.3"
+ },
+ "F123": {
+  "zh": "三题要求只答数字，标准答案为 17、8、42。微调前答“ID 17”“8”“42”，微调后答“17”“9”“42”。严格匹配总分和逐题的格式、数值判断有何不同？",
+  "id": "T23",
+  "en": "Three questions require bare numbers 17, 8 and 42. Fine-tuning changes “ID 17”, “8”, “42” to “17”, “9”, “42”. What does the exact-match total tell you compared with checking format and numerical accuracy per question?",
+  "section": "23.3"
+ },
+ "F124": {
+  "zh": "无偏置 FP32 网络宽度为 4→3→2，Adam 每个矩阵另存四字节计数器。全量训练与冻结首层各更新一次，权重、梯度和优化器状态各占多少字节？",
+  "id": "T24",
+  "en": "Two bias-free FP32 layers map 4→3→2. Adam keeps a four-byte counter per weight matrix. After one update, how many bytes do weights, gradients and optimizer state use with both layers trainable versus the first frozen?",
+  "section": "24.1"
+ },
+ "F125": {
+  "zh": "先用行向量 A=(2,−1,0) 降维，再用列向量 B=(1,2)ᵀ 升维。合成矩阵是什么？输入 (3,1,1) 和 (0,0,9) 分别得到什么输出？",
+  "id": "T24",
+  "en": "Apply row vector A=(2,−1,0), then column vector B=(1,2)ᵀ. What matrix represents the composition, and what outputs does it give for (3,1,1) and (0,0,9)?",
+  "section": "24.1"
+ },
+ "F126": {
+  "zh": "给带偏置的线性层 W 接入秩为 2、α=6 的 LoRA，A 随机初始化，B 初值为零。初始输出应如何变化？B 更新后可用哪个单层核对结果？",
+  "id": "T24",
+  "en": "Add a rank-2 LoRA branch with α=6, random A and zero B to a biased linear layer with weight W. What happens to the initial output? Which single layer could verify the result after B changes?",
+  "section": "24.2"
+ },
+ "F127": {
+  "zh": "一个无偏置线性层从 8 维映到 4 维。冻结原权重，分别训练秩为 1、2、4 的 LoRA。各需多少个可训练参数，何时超过全量训练？",
+  "id": "T24",
+  "en": "A bias-free linear layer maps eight inputs to four outputs. Freeze its weights and train LoRA at ranks 1, 2 and 4. How many trainable parameters does each rank require, and when does it exceed full fine-tuning?",
+  "section": "24.2"
+ },
+ "F128": {
+  "zh": "主干输出为 10，秩为 2 的 LoRA 分支在缩放前输出 2。按 α/r 缩放，α 取 0、2、6 时总输出各是多少？从 2 调至 6，哪部分变为三倍？",
+  "id": "T24",
+  "en": "The base output is 10 and a rank-2 LoRA branch produces 2 before α/r scaling. What are the total outputs for α equal to 0, 2 and 6? Which quantity triples between 2 and 6?",
+  "section": "24.2"
+ },
+ "F129": {
+  "zh": "预测为 3+BAx，目标为 1，用平方损失，首步未达目标。若 B 初值为零而 Ax 非零，前两步哪些因子收到非零梯度？若 A、B 都从零开始呢？",
+  "id": "T24",
+  "en": "For prediction 3+BAx, target 1 and squared loss, the first update misses the target. If B starts at zero and Ax is nonzero, which factors get nonzero gradients in the first two steps? What if both start at zero?",
+  "section": "24.3"
+ },
+ "F130": {
+  "zh": "两层注意力都分别设有 Q、K、V 投影，只给 Q 和 V 加 LoRA。应找到多少对可训练因子？如何检查 K 未被替换，并处理误填的合并投影名 qkv？",
+  "id": "T24",
+  "en": "Two attention layers have separate Q, K and V projections. If LoRA targets only Q and V, how many trainable factor pairs should appear? How would you check K and handle a request for a nonexistent fused qkv projection?",
+  "section": "24.3"
+ },
+ "F131": {
+  "zh": "冻结全 1 的 2×3 主干，LoRA 取 A=(1,2,1)、B=0。输入全 1，对输出平方均值以步长 0.01 做一步 SGD。怎样验证只有适配器在训练？",
+  "id": "T24",
+  "en": "Freeze a 2×3 all-ones base weight with LoRA factors A=(1,2,1) and B=0. For all-ones input, take one SGD step of size 0.01 on mean squared output. What checks establish that only the adapter is training?",
+  "section": "24.3"
+ },
+ "F132": {
+  "zh": "主干和 LoRA 分支均为恒等映射，输入全 1。仅分支用 Dropout，丢弃率为 0.5 时训练中保留项加倍。丢弃率取 0.5 或 1，训练和评估各可能输出什么？",
+  "id": "T24",
+  "en": "The base and LoRA branches are identity maps on all-ones input. Apply dropout only to the LoRA input, doubling retained entries during training at 50% dropout. Which outputs are possible in training and evaluation at 50% and 100% dropout?",
+  "section": "24.4"
+ },
+ "F133": {
+  "zh": "适配器针对某模型 A 版的查询投影训练。只保存适配器时，怎样检验重载后输出一致且原权重没变？同形状的 B 版查询投影或 A 版键投影能直接替换吗？",
+  "id": "T24",
+  "en": "An adapter targets a model’s revision-A query projection. After saving only the adapter, how would you check output equivalence and unchanged base weights on reload? Can a same-shaped revision-B query or revision-A key projection substitute?",
+  "section": "24.4"
+ },
+ "F134": {
+  "zh": "推理层在 W 之外还加上非零的 LoRA 增量 0.5BA。连续调用两次合并，再解除合并。应怎样比较各步的权重和输出，才能查出增量被重复计算？",
+  "id": "T24",
+  "en": "An inference layer adds a nonzero LoRA update 0.5BA to W. Merge twice, then unmerge. Which weight and output comparisons would catch an update applied twice?",
+  "section": "24.4"
+ },
+ "F138": {
+  "zh": "QLoRA 输入全 1，冻结权重解码为 (−0.5,0,0.5)、(0,0.0398,0.5) 两行，另加 BA，A=(1,0,1)，B=(0.2,0.3)ᵀ。对输出之和反传，输入梯度是多少？哪些参数有梯度？",
+  "id": "T24",
+  "en": "Frozen QLoRA weights decode to rows (−0.5,0,0.5) and (0,0.0398,0.5). Add BA with A=(1,0,1) and B=(0.2,0.3)ᵀ. For all-ones input and summed outputs, what is the input gradient and which parameters receive gradients?",
+  "section": "24.5"
+ },
+ "F139": {
+  "zh": "16×32 矩阵做全量微调、秩 2 的 LoRA 或同秩 QLoRA。四位底座每行存一个尺度，另存 16 项码表，浮点项均为 FP32。各需存多少字节？",
+  "id": "T24",
+  "en": "Compare full fine-tuning, rank-2 LoRA and rank-2 QLoRA on a 16×32 FP32 matrix. The packed four-bit base includes one scale per row and a 16-entry codebook, with all floating-point entries in FP32. How many bytes does each model store?",
+  "section": "24.5"
+ },
+ "F274": {
+  "zh": "把单独保存的低秩增量合并到基础模型副本。怎样验证合并后的输出正确，并用各三道题的目标测试和保留测试判断微调是否损害原有能力？",
+  "id": "T24",
+  "en": "Merge a separately saved low-rank update into a copy of the base model. How would you verify the merged output and use three target questions and three retention questions to detect any loss of prior capabilities?",
+  "section": "24.6"
+ },
+ "F140": {
+  "zh": "人偏好“3 kg”胜过“3”，奖励模型只看有没有 kg。两答案初始等概率，按期望奖励更新后哪项更常出现？把候选改成“3 kg”和“8 kg”呢？",
+  "id": "T25",
+  "en": "A human prefers “3 kg” to “3”, and the reward model checks only for kg. Starting from equal probabilities, which answer gains after an expected-reward update? What if the choices become “3 kg” and “8 kg”?",
+  "section": "25.1"
+ },
+ "F141": {
+  "zh": "给“2+2”左右展示 4 和 5，标注者点左侧。交换两项后，点击哪边才记录同一偏好？能否把“3+2”的回答 5 用作这对中的落选回答？",
+  "id": "T25",
+  "en": "For “2+2”, a voter clicks the left answer in (4,5). After swapping the answers, which click records the same preference? Can the answer 5 from “3+2” serve as the rejected response here?",
+  "section": "25.2"
+ },
+ "F142": {
+  "zh": "四题投票为 (甲选A，甲选A，乙平)、(甲选B，乙选A)、(乙平)、(甲选B)。每人每题只计一次，非平票须一致且至少一票。第二题丙投 A 前后，各保留哪些偏好？",
+  "id": "T25",
+  "en": "Votes are (u picks A twice, v ties), (u picks B, v picks A), (v ties) and (u picks B). Count each voter once per prompt and require unanimous non-tie support. What survives before and after w picks A on prompt two?",
+  "section": "25.2"
+ },
+ "F143": {
+  "zh": "A、B、C、D 四题各有 1、2、3、4 条记录。要整题留出一题验证，如何让结果不受输入顺序影响？若抽到 A，验证集占多少题、多少记录？",
+  "id": "T25",
+  "en": "Prompts A, B, C and D have 1, 2, 3 and 4 records respectively. How can a one-prompt holdout be reproducible under row reordering? If A is selected, what fractions of prompts and records are held out?",
+  "section": "25.2"
+ },
+ "F144": {
+  "zh": "回答的有效向量依次为 (1,2)、(3,1)，填充向量为 (900,−1)。用最后一个有效向量与 (2,−1) 点乘打分，左右填充各得多少分？整行都是填充呢？",
+  "id": "T25",
+  "en": "The valid vectors are (1,2) and (3,1), with padding (900,−1). If the reward head dots the last valid vector with (2,−1), what scores result from left or right padding? What if every position is padding?",
+  "section": "25.3"
+ },
+ "F145": {
+  "zh": "偏好回答和落选回答的分数初值均为 0。对 Bradley–Terry 负对数似然做一步学习率为 1 的梯度下降，新分数和胜率是多少？调换分数后损失如何变化？",
+  "id": "T25",
+  "en": "Chosen and rejected scores both start at zero. After one gradient step of size 1 on the Bradley–Terry negative log-likelihood, what are the scores and win probability? How does swapping the updated scores affect the loss?",
+  "section": "25.3"
+ },
+ "F146": {
+  "zh": "偏好与落选分数 (8,6) 同加 10，Bradley–Terry 胜率和损失怎样变化？若另加两分之和的平方乘以 0.01，平移前后的总损失各是多少？",
+  "id": "T25",
+  "en": "Add 10 to both chosen and rejected scores (8,6). How do the Bradley–Terry win probability and loss change? With an extra penalty of 0.01 times the squared sum of scores, what are the two total losses?",
+  "section": "25.4"
+ },
+ "F147": {
+  "zh": "奖励只按词数计，每词 0.1 分。三组回答与对手的词数分别为 (1,3)、(1,3)、(3,9)。只给每组第一条追加四个无关词，各涨几分，哪几组排名反转？",
+  "id": "T25",
+  "en": "A reward model gives 0.1 points per word. Three pairs have word counts (1,3), (1,3) and (3,9). If you add four irrelevant words to the first answer in each pair, how much does its score rise, and which rankings flip?",
+  "section": "25.4"
+ },
+ "F148": {
+  "zh": "按偏好、落选顺序，策略对数概率为 (−2,−4)，冻结参考为 (−3,−4)。β=0.5 时，DPO 损失和策略梯度符号是什么？反转偏好后损失如何变化？",
+  "id": "T26",
+  "en": "In chosen-rejected order, policy log probabilities are (−2,−4) and frozen reference values are (−3,−4). At β=0.5, what are the DPO loss and signs of the policy gradients? How does reversing the preference affect the loss?",
+  "section": "26.1"
+ },
+ "F149": {
+  "zh": "二元词表中，提示 01 接回答 10 和填充 0，提示 1 接回答 0。预测下一位为 1 的概率以 (0.3,0.8,0.5) 和 (0.3) 开头。DPO 各怎么算回答概率？",
+  "id": "T26",
+  "en": "In a binary vocabulary, prompt 01 precedes reply 10 and padding 0, while prompt 1 precedes reply 0. Next-token probabilities for 1 begin with (0.3,0.8,0.5) and (0.3), respectively. How does DPO compute each reply probability?",
+  "section": "26.2"
+ },
+ "F150": {
+  "zh": "DPO 的策略和冻结参考都给两条回答各一半概率，偏好第一条，β=0.4。初始损失和策略对数概率的梯度是多少？若两边共用同一个可求导变量呢？",
+  "id": "T26",
+  "en": "In DPO the policy and frozen reference each assign equal probabilities to two answers, with the first preferred and β=0.4. What are the initial loss and policy log-probability gradients? What if both branches share the same differentiable variable?",
+  "section": "26.3"
+ },
+ "F151": {
+  "zh": "DPO 中，策略相对参考的偏好对数概率差为 2。β 从 0.1 增至 1 再到 5，损失以及它对这个差值的梯度绝对值各如何变化？",
+  "id": "T26",
+  "en": "The policy’s chosen-versus-rejected log-probability gap exceeds the reference gap by 2. As DPO β rises from 0.1 to 1 to 5, how do the loss and the magnitude of its derivative with respect to that excess change?",
+  "section": "26.3"
+ },
+ "F152": {
+  "zh": "三题标准答案为 2、4、6，旧模型答 3、4、6，新模型答 2、4、5。按正误判胜负，同样正确算平。交换展示顺序后，含平局和不含平局的新模型胜率各是多少？",
+  "id": "T26",
+  "en": "For targets (2,4,6), the old model gives (3,4,6) and the new one (2,4,5). Ties mean equal correctness. After swapping display order, what are the new model’s win rates including and excluding ties?",
+  "section": "26.4"
+ },
+ "F153": {
+  "zh": "模型回答“2+2”时先输出 4 再输出结束符，只有正确作答并生成结束符才奖 1 分。每步的状态、动作、奖励是什么？若只许生成一步呢？",
+  "id": "T27",
+  "en": "A model answers “2+2” with 4 followed by EOS, earning 1 only for a correct answer completed by EOS. What are the state, action and reward at each step? What changes with a one-step limit?",
+  "section": "27.1"
+ },
+ "F154": {
+  "zh": "两个等概率动作各采一次，回报为 3 和 1。将 REINFORCE 损失取样本均值，以步长 1 更新两个分数，第一项概率变为多少？两次回报都为 3 呢？",
+  "id": "T27",
+  "en": "Sample each of two equally likely actions once, with returns 3 and 1. Take a unit step on both logits using the mean REINFORCE loss. What is the first action’s new probability, and how would it differ if both returns were 3?",
+  "section": "27.2"
+ },
+ "F155": {
+  "zh": "奖励序列为 (0,0,4,99)，末位是填充，折扣因子为 0.5。三个有效位置从各自开始的回报是多少？把填充值改成 −7 会怎样？",
+  "id": "T27",
+  "en": "Rewards are (0,0,4,99), with the last entry reserved for padding. At discount factor 0.5, what are the returns from the three valid positions? What happens if the padding value becomes −7?",
+  "section": "27.1"
+ },
+ "F156": {
+  "zh": "给定前缀“2+2=”，策略有四分之一概率答对得 4 分，其余得 0 分。这个状态的价值是多少？第一次抽到 0 分和抽样 4096 次的均值各能说明什么？",
+  "id": "T27",
+  "en": "From “2+2=”, the policy earns 4 with probability ¼ and zero otherwise. What is the state value? How should you interpret a first draw of zero compared with the mean of 4096 draws?",
+  "section": "27.2"
+ },
+ "F157": {
+  "zh": "两个动作初始等概率，采到第一项，回报为 2。价值基线取 1、2、3 时，优势各是多少？用优势加权对数概率，以步长 1 更新两个分数，第一项概率如何变化？",
+  "id": "T27",
+  "en": "Two actions start equally likely. The first is sampled with return 2. For value baselines 1, 2 and 3, what are the advantages and first-action probabilities after a unit ascent step on both logits using advantage-weighted log probability?",
+  "section": "27.3"
+ },
+ "F158": {
+  "zh": "折扣 0.5，奖励 (0,0,4)，价值 (1,1,2,0)。λ 取 0、0.5、1 时首步 GAE 各多少？零奖励单步价值从 1 到 6，截断与终止有何区别？",
+  "id": "T27",
+  "en": "With discount 0.5, rewards (0,0,4) and values (1,1,2,0), what is the first GAE advantage for λ of 0, 0.5 and 1? For one zero-reward step with values (1,6), how do truncation and termination differ?",
+  "section": "27.3"
+ },
+ "F159": {
+  "zh": "PPO 策略和 RLHF 参考模型的初始分数都是 (0,0)，首轮更新后策略分数为 (0.2,−0.2)。第二轮采样时，概率比和参考惩罚各应以哪组分数为准？",
+  "id": "T28",
+  "en": "PPO policy and RLHF reference logits start at (0,0). The first update moves policy logits to (0.2,−0.2). When sampling round two, which logits should serve as baselines for the probability ratio and the reference penalty?",
+  "section": "28.1"
+ },
+ "F160": {
+  "zh": "两步实际选中词元的概率从 (0.2,0.3) 变成 (0.3,0.2)，第三步是填充。PPO 各步的新旧概率比是多少？只看整条回答的概率比能看出什么？",
+  "id": "T28",
+  "en": "The probabilities of two sampled tokens change from (0.2,0.3) to (0.3,0.2). A third position is padding. What are the per-token PPO probability ratios, and what can the whole-reply ratio tell you?",
+  "section": "28.1"
+ },
+ "F161": {
+  "zh": "PPO 将概率比裁剪到 [0.8,1.2]，再取原收益与裁剪收益中的较小者。当优势为 1 或 −1 时，目标对概率比在 0.6、1、1.5 处的斜率各是多少？",
+  "id": "T28",
+  "en": "PPO clips ratios to [0.8,1.2] and takes the smaller of the original and clipped gains. For advantages 1 and −1, what slopes does the objective have with respect to the ratio at 0.6, 1 and 1.5?",
+  "section": "28.2"
+ },
+ "F162": {
+  "zh": "两个状态的独立价值预测为 (1,2)，优势为 (2,−1)。PPO 的价值目标应固定为何值？用步长 0.5 对预测做一步均方误差下降，误差如何变化？",
+  "id": "T28",
+  "en": "Two independent state-value predictions are (1,2) with advantages (2,−1). What fixed targets should the PPO critic use? How does the mean squared error change after one gradient step of size 0.5 on the predictions?",
+  "section": "28.3"
+ },
+ "F163": {
+  "zh": "三步策略概率为 (0.6,0.2,0.8)，参考为 (0.3,0.4,0.4)。仅末步奖 4，每步减去对数概率比。第二步修正量和从该步起的无折扣回报各多少？",
+  "id": "T28",
+  "en": "Three sampled actions have policy probabilities (0.6,0.2,0.8) and reference probabilities (0.3,0.4,0.4). Award 4 only at the end and subtract each log probability ratio. What is the second reward adjustment and the undiscounted return from that step?",
+  "section": "28.3"
+ },
+ "F164": {
+  "zh": "PPO 从 (0.5,0.5) 采 64 个动作，参考为 (0.4,0.6)，同批更新两遍。起初相对旧策略和参考的 KL 各是多少？第二遍怎样检查偏移与裁剪？",
+  "id": "T28",
+  "en": "PPO samples 64 actions from (0.5,0.5) and makes two passes over them with reference (0.4,0.6). What are the initial KL divergences against the old and reference policies? How would you check drift and clipping on pass two?",
+  "section": "28.4"
+ },
+ "F165": {
+  "zh": "同批中难题的两个回答得 0、2 分，易题的两个回答得 8、10 分。把难题的 2 分分别减去本题均值和全批均值，GRPO 得到的更新方向有何差别？",
+  "id": "T29",
+  "en": "Two answers to a hard prompt earn 0 and 2, and two to an easy prompt earn 8 and 10. For the hard prompt’s score of 2, how would centering by prompt versus by batch affect the GRPO update direction?",
+  "section": "29.1"
+ },
+ "F166": {
+  "zh": "GRPO 两组奖励为 (1,2,3) 和 (10,20,30)。各组减均值后除以总体标准差，最大优势各约多少？改用样本标准差有何变化，尤其当组内只有一条回答时？",
+  "id": "T29",
+  "en": "GRPO rewards are (1,2,3) and (10,20,30). After centering each group and dividing by its population standard deviation, what are the approximate maximum advantages? What changes with sample standard deviation, especially for a single response?",
+  "section": "29.1"
+ },
+ "F167": {
+  "zh": "GRPO 两个等概率回答各采一次且同分。参考概率 (0.75,0.25)，t 为参考与策略概率比，每项罚 0.2(t−1−ln t)。平均损失对策略分数的梯度是多少？",
+  "id": "T29",
+  "en": "GRPO samples two equally likely answers once each, with tied rewards and reference probabilities (0.75,0.25). Let t be reference probability divided by policy probability, with penalty 0.2(t−1−ln t) per answer. What is the mean loss gradient on policy logits?",
+  "section": "29.2"
+ },
+ "F168": {
+  "zh": "两条回答分别有 1 和 3 个词元，优势为 1 和 −1，有效概率比均为 1，填充处写 99。按回答等权和按词元等权的 GRPO 损失各是多少？填充处梯度呢？",
+  "id": "T29",
+  "en": "Replies of lengths 1 and 3 have advantages 1 and −1, with valid ratios of 1 and padding entries of 99. What are the GRPO losses under equal weighting by reply and by token? What gradients reach padding?",
+  "section": "29.3"
+ },
+ "F169": {
+  "zh": "GRPO 两项等概率，奖励 (2,0)，按总体标准差标准化，裁剪区间 [0.8,1.2]。用平均负收益以步长 1 更新分数，首项概率变为多少？重用样本还有梯度吗？",
+  "id": "T29",
+  "en": "Two equally likely GRPO actions earn (2,0). Standardize using the population standard deviation and clip ratios to [0.8,1.2]. After a unit descent step on logits using mean negative gain, what is the first probability, and does replay still give a gradient?",
+  "section": "29.3"
+ },
+ "F170": {
+  "zh": "标准答案为 2.30，要求以 FINAL= 开头，绝对误差不超过 0.01。填入 2.290、2.31、2.3101 各如何判定？容差为零时，2.31 呢？",
+  "id": "T30",
+  "en": "A verifier requires the prefix FINAL= and accepts absolute errors up to 0.01 from 2.30. How should it grade 2.290, 2.31 and 2.3101? What about 2.31 at zero tolerance?",
+  "section": "30.1"
+ },
+ "F171": {
+  "zh": "要求 FINAL= 后接整数，答案为 4，输出 FINAL=4、FINAL=5、four、FINAL=4，末次超时。可判样本准确率和覆盖率各多少？若只剩超时项呢？",
+  "id": "T30",
+  "en": "The required format is FINAL= followed by an integer and the target is 4. Outputs are FINAL=4, FINAL=5, four and FINAL=4, with the last check timing out. What are accuracy on judged items and coverage overall and for the timeout alone?",
+  "section": "30.1"
+ },
+ "F172": {
+  "zh": "标准答案是整数 42，检查器只要在输出中找到“42”就给分。它会怎样判 FINAL=142 和 FINAL=+042？怎样改写规则才能按完整整数值评分？",
+  "id": "T30",
+  "en": "For target integer 42, a checker gives credit whenever “42” occurs in the output. How will it grade FINAL=142 and FINAL=+042? How could it grade the complete integer value instead?",
+  "section": "30.2"
+ },
+ "F173": {
+  "zh": "三题答案 4、6、8，采样得 (4,5)、(6,6)、(4,?)，数字前均有 FINAL=，只奖答对者。每题五项初始等概率，按题标准化后 GRPO 会更新哪些题？",
+  "id": "T30",
+  "en": "For targets 4, 6 and 8, sampled pairs are (4,5), (6,6) and (4,?), with FINAL= before every number. Each prompt has five equiprobable choices and only correct answers earn rewards. Which prompts receive GRPO updates after within-prompt normalization?",
+  "section": "30.2"
+ },
+ "F174": {
+  "zh": "两道题每题各试四次，甲分别答对 1、3 次，乙各答对 2 次。每题随机抽一次，或不放回抽两次且至少一次答对，甲乙的平均成功率各是多少？",
+  "id": "T30",
+  "en": "Each method makes four attempts on each of two questions. A gets 1 and 3 correct, B gets 2 and 2. What are their average success rates for one random draw and for at least one success in two draws without replacement?",
+  "section": "30.3"
+ },
+ "F199": {
+  "zh": "图像三行都是 [0,0,3,3]，核的两行都是 [−1,1]。不翻核滑动点乘，边缘处响应是多少？若全图加 10 或把核左右翻转，响应各怎样变化？",
+  "id": "T31",
+  "en": "Each of three image rows is [0,0,3,3] and both filter rows are [−1,1]. What response does cross-correlation give at the edge? How does it change if you add 10 everywhere or flip the filter horizontally?",
+  "section": "31.1"
+ },
+ "F200": {
+  "zh": "全 1 的 5×7 图像四周补一圈零，用全 1 的 3×3 核按步幅 2 卷积。输出尺寸和右下角的值是多少？输入宽度增至 8 会多出一列吗？",
+  "id": "T31",
+  "en": "Apply a 3×3 kernel of ones at stride 2 to a 5×7 image of ones with a one-pixel border of zeros. What are the output shape and bottom-right value? Would increasing the input width to 8 add a column?",
+  "section": "31.1"
+ },
+ "F201": {
+  "zh": "3×3 图像只有左上角为 9，其余为 0。以左上角为中心做 3×3 池化，最大值是多少？求平均时，计入和排除补零各得到多少？",
+  "id": "T31",
+  "en": "A 3×3 image is zero except for a 9 at the top left. Center a 3×3 pooling window on that corner. What maximum and what two averages do you get if the average includes or excludes padded zeros?",
+  "section": "31.2"
+ },
+ "F202": {
+  "zh": "11×11 图像依次通过两个 3×3 全 1 卷积核，步幅分别为 2 和 1，不填充。从中心输出反传单位梯度，非零输入梯度覆盖多大区域，总和是多少？",
+  "id": "T31",
+  "en": "An 11×11 image passes through two unpadded 3×3 convolutions with all-one kernels and strides 2 then 1. Backpropagating a unit gradient from the center output, what area has nonzero input gradients and what is their sum?",
+  "section": "31.2"
+ },
+ "F203": {
+  "zh": "5×7 输入经两路步幅 2 的卷积，各输出 8 通道，主路用 3×3 核补一圈零，捷径用 1×1 核。相加前尺寸如何？主路归零后，相加再过 ReLU 得到什么？",
+  "id": "T31",
+  "en": "Two stride-2 branches map a 5×7 input to eight channels each, using a 3×3 kernel with padding 1 and an unpadded 1×1 shortcut. What shapes meet at addition? With the main branch zeroed, what should ReLU return?",
+  "section": "31.3"
+ },
+ "F204": {
+  "zh": "一黑一白两张 4×4 图像各切成四块，前面放同一个分类词元。ViT 只读编码后的首位，能给出不同分类分数吗？怎样验证图块信息传到了首位？",
+  "id": "T31",
+  "en": "A black and a white 4×4 image each yield four patches preceded by the same class token. Can a ViT reading only the first encoded position produce different scores? How would you check that patch information reached it?",
+  "section": "31.4"
+ },
+ "F205": {
+  "zh": "三张图各生成两个增强视图，打乱后来源编号为 [1,2,0,0,1,2]。下标 0 的正样本在哪个位置？若同一编号出现三次，还能为每个视图唯一配对吗？",
+  "id": "T32",
+  "en": "Two augmented views of each of three images have shuffled source IDs [1,2,0,0,1,2]. Which index is the positive partner of index 0? Can every view have a unique partner if one ID occurs three times?",
+  "section": "32.1"
+ },
+ "F206": {
+  "zh": "两个正样本对分别是 (1,0) 和 (0,1) 的两份副本。温度为 1，用余弦相似度算 InfoNCE，分母含哪些项，单个视图的损失是多少？删去另一对呢？",
+  "id": "T32",
+  "en": "One positive pair consists of two copies of (1,0), the other of two copies of (0,1). With cosine similarity and temperature 1, which terms enter the InfoNCE denominator? What is the loss per view before and after removing the other pair?",
+  "section": "32.1"
+ },
+ "F207": {
+  "zh": "四个向量是 (1,0,8)、(1,0,0)、(0,1,8)、(0,1,0)，末维表示亮度。投影只保留前两维。首个向量的余弦最近邻怎样变化，投影和对亮度的梯度呢？",
+  "id": "T32",
+  "en": "In (1,0,8), (1,0,0), (0,1,8) and (0,1,0), the last coordinate is brightness. If a projection keeps the first two coordinates, how does the first vector’s cosine nearest neighbor change? What is the gradient of the projected sum with respect to brightness?",
+  "section": "32.2"
+ },
+ "F208": {
+  "zh": "训练好的 MAE 分别遮住 [1,0,0,1] 中的一到三块。每次固定遮挡位置，只把被遮住的真值加 9。预测应否变化，重建均方误差该在哪些位置计算？",
+  "id": "T32",
+  "en": "A trained MAE masks one, two or three patches of [1,0,0,1]. For each fixed mask, add 9 only to the hidden targets. Should predictions change, and which positions count toward mean squared reconstruction error?",
+  "section": "32.2"
+ },
+ "F209": {
+  "zh": "预训练时重采样二维输入的第二维，让编码器重建第一维。怎样用线性分类头和初始随机编码器做对照，检验预训练是否让第一维的正负更容易判断？",
+  "id": "T32",
+  "en": "Pretraining resamples the second input coordinate and reconstructs the first. How would you use a linear classifier and the original random encoder to test whether pretraining made the sign of the first coordinate easier to predict?",
+  "section": "32.2"
+ },
+ "F210": {
+  "zh": "三对图文按配对顺序排成 3×3 相似度矩阵。怎样检查双向检索是否都命中正确对象？若所有分数相等，两个方向的平均交叉熵是多少？",
+  "id": "T32",
+  "en": "Three image–text pairs form a 3×3 similarity matrix in matching order. How can you check that retrieval works in both directions? If all scores tie, what is the average of the two cross-entropy losses?",
+  "section": "32.3"
+ },
+ "F211": {
+  "zh": "三张图对三段文字的分数逐行为 [0,4,0]、[4,5,4]、[4.5,1,6]。用中间一段文字找图，直接查列与先逐行做 softmax 各选哪张图，为什么？",
+  "id": "T32",
+  "en": "The image–text score rows are [0,4,0], [4,5,4] and [4.5,1,6]. For the middle text, which image wins using the raw column? Which wins after a row-wise softmax, and why?",
+  "section": "32.3"
+ },
+ "F212": {
+  "zh": "图像编号为 [4,9]，三句描述对应的图像编号为 [4,4,9]。若正确匹配平分目标概率，双向检索的标签各怎么写？删去最后一句会有什么问题？",
+  "id": "T32",
+  "en": "The images have IDs [4,9] and their captions carry IDs [4,4,9]. If correct matches share target probability equally, what are the targets in each retrieval direction? What goes wrong if you remove the last caption?",
+  "section": "32.3"
+ },
+ "F213": {
+  "zh": "狗、猫的类别名向量为 (1,2)、(2,1)，照片描述向量为 (4,0)、(0,3)。对图像 (1,0) 做余弦分类各选谁？怎样等权合并两种模板？",
+  "id": "T32",
+  "en": "Dog and cat map to (1,2) and (2,1) as labels, or (4,0) and (0,3) as photo descriptions. Which class wins by cosine similarity to image (1,0) in each case? How can both templates contribute equally?",
+  "section": "32.4"
+ },
+ "F214": {
+  "zh": "四张图由整体亮度 ±0.3 和正负交替的纹理 ±0.1 独立组合而成。最优线性重建保留 0、1、2 维时均方误差各是多少？交换振幅后，一维会保留什么？",
+  "id": "T35",
+  "en": "Four images combine independent brightness shifts of ±0.3 with a zero-mean checkerboard of amplitude 0.1 in either orientation. What mean squared errors does optimal centered linear reconstruction yield with 0, 1 or 2 dimensions? Which feature survives in one dimension after swapping amplitudes?",
+  "section": "35.1"
+ },
+ "F215": {
+  "zh": "自编码器能从编码 ±3 精确还原两张相反的条纹图，编码 0 则解出均匀灰色。从标准正态分布抽取 1000 个编码，怎样检验生成结果是否也接近这两张图？",
+  "id": "T35",
+  "en": "An autoencoder reconstructs opposite stripes exactly from codes ±3 but decodes 0 as uniform gray. How would you test whether 1,000 codes drawn from a standard normal also yield images close to either training example?",
+  "section": "35.1"
+ },
+ "F216": {
+  "zh": "VAE 用 z=μ+σε 采样。设均值为 1、方差为 4、噪声为 0.5，z 对均值和对数方差的导数各是多少？用有限差分验证时为何要固定噪声？",
+  "id": "T35",
+  "en": "A VAE samples z=μ+σε with mean 1, variance 4 and noise 0.5. What are the derivatives of z with respect to the mean and log variance? Why reuse the noise when checking by finite differences?",
+  "section": "35.2"
+ },
+ "F217": {
+  "zh": "用相同初值在两张相反的条纹图上训练 VAE，把 KL 权重从 0.02 调至 4。怎样结合平均 KL 和后验均值重建的首个像素，判断模型还能否区分两张图？",
+  "id": "T35",
+  "en": "Train a VAE on two opposite stripe patterns from the same initialization with KL weights 0.02 and 4. How can mean KL and the first pixel reconstructed from each posterior mean help assess whether the model still distinguishes the images?",
+  "section": "35.3"
+ },
+ "F218": {
+  "zh": "线性判别器对 160 个二维训练点打分，非负就判为真实。即使总准确率很高，怎样在图上找出被误判为生成样本的真实点，并看出两类在哪里重叠？",
+  "id": "T36",
+  "en": "A linear discriminator calls a point real if its score is nonnegative. With 160 two-dimensional training points and high overall accuracy, how would you plot the errors to locate real points classified as generated and see where the classes overlap?",
+  "section": "36.1"
+ },
+ "F219": {
+  "zh": "生成器输出 w，初值为 −1。冻结判别器，用分数 aw 和目标 1 计算二元交叉熵。a 分别为 2 和 0 时，w 的梯度是什么符号，梯度下降会怎样更新 w？",
+  "id": "T36",
+  "en": "A generator outputs w, initially −1. Its frozen discriminator supplies the logit aw for binary cross-entropy with target 1. For a=2 and a=0, what sign does the gradient of w have, and how does gradient descent change w?",
+  "section": "36.2"
+ },
+ "F220": {
+  "zh": "同一批生成样本先用于更新判别器，再用于更新生成器。若每步都只允许待更新的一方收到梯度，哪一步该断开样本的计算图，何时冻结和恢复判别器？",
+  "id": "T36",
+  "en": "A GAN uses one batch of generated samples to update the discriminator, then the generator. If only the model being updated should receive gradients, when should you detach the samples, freeze the discriminator and restore it?",
+  "section": "36.2"
+ },
+ "F221": {
+  "zh": "四个不相交的半径 0.4 的圆各需 5 个点才算覆盖。1000 个点全在同一圆心，或各圆内分别有 [163,0,72,0] 个点，覆盖数和圆外点数各是多少？",
+  "id": "T36",
+  "en": "Four disjoint circles of radius 0.4 each require five points for coverage. Of 1,000 points, either all coincide at one center or [163,0,72,0] fall inside the respective circles. How many modes are covered and how many points lie outside in each case?",
+  "section": "36.3"
+ },
+ "F222": {
+  "zh": "对 8×8 竖条图逐步加噪，横排第 0、2、4、8、16 步的图像。拼图尺寸是多少？怎样复现整条轨迹，并用噪声系数为零的一步检查更新是否正确？",
+  "id": "T37",
+  "en": "Arrange diffusion steps 0, 2, 4, 8 and 16 of an 8×8 vertical stripe image side by side. What size is the strip? How can you reproduce the trajectory and check one update with a zero noise coefficient?",
+  "section": "37.1"
+ },
+ "F223": {
+  "zh": "从 2 出发按 x←√(1−β)x+√β ε 加独立标准正态噪声，β 依次为 0.1、0.2、0.3。第三步方差是多少？怎样用十万次采样核对一步直达的结果？",
+  "id": "T37",
+  "en": "Starting at 2, apply x←√(1−β)x+√β ε with independent standard normal noise and β values 0.1, 0.2, 0.3. What is the variance at step three? How could 100,000 samples test a direct jump to that step?",
+  "section": "37.1"
+ },
+ "F224": {
+  "zh": "去噪网络给四个通道分别加时间偏置。把同一张图复制两份，时间步先取 1 和 20，再都取 5。怎样比较激活前的各像素，检查偏置是否沿空间维广播？",
+  "id": "T37",
+  "en": "A denoiser adds a time bias to each of four channels. Feed two copies of one image at steps 1 and 20, then both at step 5. What pixel comparisons before activation would test whether the bias broadcasts across space?",
+  "section": "37.2"
+ },
+ "F225": {
+  "zh": "训练输入为 x=√a x₀+√(1−a)ε，且 0<a<1。已知干净样本 x₀ 和 a，怎样核对每行噪声标签？若整批标签循环错开一行，损失下降能排除错配吗？",
+  "id": "T37",
+  "en": "Training inputs satisfy x=√a x₀+√(1−a)ε with 0<a<1. Given the clean sample x₀ and a, how can you verify each noise label? Can falling loss rule out a one-row circular shift of the labels?",
+  "section": "37.2"
+ },
+ "F226": {
+  "zh": "DDPM 从两种相反条纹中预测噪声。分别在反向第 2 步和第 1 步固定输入与预测，把采样噪声从全零改为全一，哪一步的输出会变，为什么？",
+  "id": "T37",
+  "en": "A DDPM predicts noise for two possible stripe patterns. At reverse steps 2 and 1, hold the input and prediction fixed and switch the sampling noise from all zeros to all ones. Which step’s output changes, and why?",
+  "section": "37.3"
+ },
+ "F227": {
+  "zh": "师生都给出 [0.70,0.25,0.05]，首类正确。只交换教师后两项，硬、软标签交叉熵各怎样变？若学生后两项均为 0.15，第二类分数的梯度方向呢？",
+  "id": "T38",
+  "en": "Teacher and student both predict [0.70,0.25,0.05], with class one correct. How do hard and soft cross-entropies change if the teacher swaps the last two probabilities? If the student gives both alternatives 0.15, how does the second logit’s gradient sign change?",
+  "section": "38.1"
+ },
+ "F228": {
+  "zh": "学生分数 [2,0,−1]、[1,1,0]，教师 [3,1,−3]、[1,0,4]。温度由 1 升至 4，平均蒸馏损失的梯度范数怎样变？损失乘温度平方呢？",
+  "id": "T38",
+  "en": "Student logits are [2,0,−1] and [1,1,0], teacher logits [3,1,−3] and [1,0,4]. Averaging distillation loss over both examples, how does the student logit gradient norm change from temperature 1 to 4? What if you scale loss by temperature squared?",
+  "section": "38.2"
+ },
+ "F229": {
+  "zh": "把同一个学生模型复制三份，学习率设为 0.1，温度设为 2。分别用 0、0.25 和 1 的蒸馏权重做一步 SGD。怎样用两项损失各自的梯度核对第二次实验的更新，并验证教师参数没有变化？",
+  "id": "T38",
+  "en": "Take three copies of the same student model. Run one SGD step on each with learning rate 0.1, temperature 2 and distillation weights of 0, 0.25 and 1, respectively. How can you use the two loss gradients to check the update at weight 0.25? How would you verify that the teacher stayed frozen?",
+  "section": "38.2"
+ },
+ "F230": {
+  "zh": "教师同时提供硬标签和软目标。怎样安排两个学生各训练 40 步，在 128 个测试输入上区分蒸馏和额外训练的效果？与教师的一致率能说明什么？",
+  "id": "T38",
+  "en": "A teacher supplies both hard labels and soft targets. How would you train two students for 40 steps each and use 128 test inputs to separate the effect of distillation from extra training? What does agreement with the teacher measure?",
+  "section": "38.3"
+ },
+ "F231": {
+  "zh": "权重 [0.1,−0.7,−0.2,0.9,−0.3,0.4] 按绝对值先剪二再剪一，剪掉哪些？去掩码后梯度均为 1，SGD 步长 0.01，这些值变成多少？",
+  "id": "T39",
+  "en": "Prune two entries of [0.1,−0.7,−0.2,0.9,−0.3,0.4] by smallest magnitude, then one more. Which entries go? After removing the mask, what does one SGD step with unit gradients and learning rate 0.01 do to those entries?",
+  "section": "39.1"
+ },
+ "F232": {
+  "zh": "带偏置的 3→4→2 全连接网络用 ReLU 激活，按下标 [3,1] 保留隐藏单元。两层权重和偏置怎样裁剪，剩多少参数，输出应和哪个模型比较？",
+  "id": "T39",
+  "en": "A 3→4→2 network has biases and a hidden ReLU. Keep hidden units [3,1] in that order. How should you slice the weights and biases, how many parameters remain, and which model should provide the reference output?",
+  "section": "39.1"
+ },
+ "F233": {
+  "zh": "32×32 的 float32 矩阵半数非零，或仅一项非零。COO 每个非零值另存两个 int64 下标。不计文件头，两种情况下稠密和 COO 各占多少字节？",
+  "id": "T39",
+  "en": "A 32×32 float32 matrix is either half nonzero or has just one nonzero. COO stores two int64 indices per nonzero value. How many bytes do dense and COO storage require in each case, excluding file overhead?",
+  "section": "39.2"
+ },
+ "F234": {
+  "zh": "512 行权重乘一批 64 个输入，密度为 50% 和 2%。怎样在单线程下核对稠密与 CSR 乘法结果并计算加速比，判断降低密度能否让 CSR 更快？",
+  "id": "T39",
+  "en": "For a weight matrix with 512 rows and a batch of 64 inputs, test densities of 50% and 2%. How would you verify dense and CSR products and measure single-threaded speedup to see whether lower density favors CSR?",
+  "section": "39.3"
+ },
+ "F135": {
+  "zh": "INT8 码限 ±127，步长为绝对峰值除以 127。峰值从 2.54 升至 127，0.02 和 0.04 各舍入到哪个码？步长 0.5 时，100 还原为多少？",
+  "id": "T40",
+  "en": "Symmetric INT8 uses codes from −127 to 127 and rounds to the nearest step of peak magnitude divided by 127. How do 0.02 and 0.04 encode at peaks 2.54 and 127? With step 0.5, what does 100 reconstruct to?",
+  "section": "40.1"
+ },
+ "F136": {
+  "zh": "把 128 个 INT4 码紧密打包，每组另存一个四字节尺度。每组 4 项和 64 项时各需多少字节？算上尺度，前一种每项平均占几位？",
+  "id": "T40",
+  "en": "Pack 128 INT4 codes tightly and store one four-byte scale per group. How many bytes do groups of 4 and 64 require in total? Including scales, how many bits per entry does the first arrangement use?",
+  "section": "40.1"
+ },
+ "F137": {
+  "zh": "NF4 部分码点约为 −0.091、0、0.0796、0.1609、0.723、±1。对 (−1,−0.09,0,0.08,0.16,1) 和 (6/7,1)，它与步长 1/7 的均匀表谁的均方误差小？",
+  "id": "T40",
+  "en": "NF4 levels include approximately −0.091, 0, 0.0796, 0.1609, 0.723 and ±1. Which gives lower mean squared error on (−1,−0.09,0,0.08,0.16,1) and (6/7,1) respectively, NF4 or a uniform grid spaced 1/7 apart?",
+  "section": "40.1"
+ },
+ "F235": {
+  "zh": "天气、金融文本的激活峰值分别为 1 和 5。用峰值除以 127 作对称 INT8 步长，量化 [−4,0.4,−0.6,0.8]。哪种校准误差更小，为什么？",
+  "id": "T40",
+  "en": "Weather and finance texts have peak activation magnitudes of 1 and 5. Using each peak divided by 127 as the symmetric INT8 step, quantize [−4,0.4,−0.6,0.8]. Which calibration gives lower mean squared error, and why?",
+  "section": "40.2"
+ },
+ "F236": {
+  "zh": "校准矩阵两列都是 [1,2,3]，权重 [0.144,0.142] 按 0.1 量化。若第二项补上首项舍入误差的 14/14.1，输出均方误差比直接量化低吗？",
+  "id": "T40",
+  "en": "Both calibration columns are [1,2,3]. Quantize weights [0.144,0.142] in steps of 0.1. If you add 14/14.1 of the first weight’s rounding shortfall to the second before rounding it, how does output mean squared error compare with direct rounding?",
+  "section": "40.2"
+ },
+ "F237": {
+  "zh": "四位量化步长为 1/7，权重仅 0.049，输入却可达 12。为何要保护这个通道？用激活绝对值均值的 0 到 1 次幂缩放，怎样判断指数越大是否越好？",
+  "id": "T40",
+  "en": "A weight of 0.049 sees inputs as large as 12, with a four-bit quantization step of 1/7. Why might this channel need protection? How would you test whether raising the exponent on mean absolute activation from 0 toward 1 always helps?",
+  "section": "40.2"
+ },
+ "F238": {
+  "zh": "64 个四位权重每四个共用一个 float32 尺度。截断比例取 1 和 0.8 时，各需多少字节？在同样的 128 个预测位置上，还要比较哪些质量和部署指标？",
+  "id": "T40",
+  "en": "Every four of 64 four-bit weights share one float32 scale. How many bytes do clipping fractions 1 and 0.8 each require? Across the same 128 prediction positions, what quality and deployment measurements would you compare?",
+  "section": "40.3"
+ },
+ "F109": {
+  "zh": "一个权重张量含三个 FP32 参数，Adam 使用四字节步数计数器。反传、首次更新、将梯度置为 None 后，参数、梯度和优化器状态各占多少字节？",
+  "id": "T41",
+  "en": "One weight tensor holds three FP32 parameters. Adam uses a four-byte step counter. How many bytes do weights, gradients and optimizer state occupy after backpropagation, the first update and setting gradients to None?",
+  "section": "41.1"
+ },
+ "F110": {
+  "zh": "单条序列，隐藏宽度 4096，八头，每项两字节。长度从 512 增至 1024，隐藏状态和显式注意力分数表各占多大空间？仅用一个查询读 1024 个键呢？",
+  "id": "T41",
+  "en": "One sequence has hidden width 4096, eight heads and two bytes per element. How large are the hidden states and explicit attention scores at lengths 512 and 1024? How large are the scores for one query over 1024 keys?",
+  "section": "41.1"
+ },
+ "F111": {
+  "zh": "某阶段开始时已分配显存 20 个单位，阶段峰值为 45。新增峰值是多少？要判断前向、反向和更新哪段最占显存，还需怎样分段测量？",
+  "id": "T41",
+  "en": "A training phase starts with 20 units of GPU memory allocated and peaks at 45. What is the peak increase? How would you measure the forward pass, backward pass and update separately to locate the highest peak?",
+  "section": "41.2"
+ },
+ "F112": {
+  "zh": "两个变量和一个弱引用指向同一块 4 MiB 张量。依次删除两个变量，弱引用何时失效？仅凭 CPU 上的这个实验能推断 GPU 显存池的大小吗？",
+  "id": "T41",
+  "en": "Two variables and a weak reference point to one 4 MiB tensor. As you delete the variables in turn, when does the weak reference expire? Can this CPU experiment reveal the size of a GPU memory pool?",
+  "section": "41.2"
+ },
+ "F113": {
+  "zh": "同一个六层网络在 CPU 上分别开启和关闭激活检查点。怎样确认反向重算没有改变训练梯度，再比较耗时？这组实验能说明节省了多少显存吗？",
+  "id": "T41",
+  "en": "A six-layer network runs on CPU with and without activation checkpointing. How would you verify that recomputation preserves gradients and compare runtimes? Can this experiment quantify GPU memory savings?",
+  "section": "41.3"
+ },
+ "F239": {
+  "zh": "取第二批数据时主机故意暂停 15 毫秒。怎样分开记录取数、复制和计算时间，并判断这次暂停有没有让 GPU 在相邻两批之间空等？",
+  "id": "T42",
+  "en": "The host pauses for 15 ms while fetching batch two. How would you time fetching, copying and computing separately and tell whether the pause left the GPU idle between batches?",
+  "section": "42.1"
+ },
+ "F240": {
+  "zh": "反复把矩阵乘以单位矩阵，怎样先核对结果，再区分主机提交和 CUDA 实际执行所用的时间？若只在 CPU 上运行，设备耗时一栏该怎样记录？",
+  "id": "T42",
+  "en": "For repeated multiplication by the identity matrix, how would you check correctness and separate host submission time from CUDA execution time? What should the device timing field show in a CPU-only run?",
+  "section": "42.1"
+ },
+ "F241": {
+  "zh": "FP32 向量加法每项读两个数、写一个数。带宽为 600 GB/s，峰值算力为 10000 GFLOP/s。忽略缓存复用，哪项限制吞吐量，上限是多少？",
+  "id": "T42",
+  "en": "FP32 vector addition reads two values and writes one per element. With 600 GB/s bandwidth and 10,000 GFLOP/s peak compute, which limit binds first and what throughput ceiling follows if there is no cache reuse?",
+  "section": "42.1"
+ },
+ "F242": {
+  "zh": "CUDA 每块 256 个线程，每线程算 i+3，i 从 0 开始。长度 255、256、257 各需几块？最后一例的末项和后续哨兵 −999 应是多少？",
+  "id": "T42",
+  "en": "Each CUDA block has 256 threads computing one i+3 each, starting at i=0. How many blocks do lengths 255, 256 and 257 need? For 257, what are the final element and the following sentinel initialized to −999?",
+  "section": "42.2"
+ },
+ "F243": {
+  "zh": "32 个相邻线程从对齐地址开始，各读一个四字节元素。相邻线程的下标差为 1、2、4、8 时，每次共触及多少个 32 字节段？能据此确定实际带宽吗？",
+  "id": "T42",
+  "en": "From an aligned address, 32 neighboring threads each read one four-byte element. How many 32-byte sectors do strides of 1, 2, 4 and 8 elements touch? Can those counts alone establish actual bandwidth?",
+  "section": "42.2"
+ },
+ "F244": {
+  "zh": "Triton 每块 128 项，从 i=0 起算 i+(2i+1)。长度 127、128、129 如何掩码？长度 257 时末项和后续哨兵 −777 应是多少？",
+  "id": "T42",
+  "en": "A Triton kernel computes i+(2i+1) from i=0 in blocks of 128. How should you mask lengths 127, 128 and 129? At 257, what should the last entry and following sentinel initialized to −777 contain?",
+  "section": "42.2"
+ },
+ "F245": {
+  "zh": "对 513 列输入先加列偏置再做 ReLU，末项输入为 2，偏置为 1。融合前后末项应是多少？融合能省去哪些读写，只核对 CPU 结果能证明加速吗？",
+  "id": "T42",
+  "en": "Apply a column bias then ReLU to 513 columns, with last input 2 and bias 1. What should both implementations return there? Which memory operations can fusion save, and can a CPU result check establish speedup?",
+  "section": "42.3"
+ },
+ "F246": {
+  "zh": "分块计算 softmax，先读 128 个零，最后才读到 5。最大值改变时，已累积的分母要怎样调整？末项概率是多少，漏调后所有概率之和会是多少？",
+  "id": "T42",
+  "en": "A tiled softmax sees 128 zeros followed by a 5. How should the running denominator change when the maximum rises? What is the last probability, and what would the probabilities sum to if you skipped that adjustment?",
+  "section": "42.3"
+ },
+ "F247": {
+  "zh": "32 个查询对 129 个键的 FP32 分数表按 4×128 分块，最大块和整表各占多少字节？若一行是 128 个零后接 5，值全为 1，漏调分子会怎样？",
+  "id": "T42",
+  "en": "Tile a 32×129 FP32 attention score table in blocks of 4×128. How many bytes do the largest tile and full table occupy? With 128 zeros then 5 and all values 1, what happens if you skip rescaling the numerator?",
+  "section": "42.3"
+ },
+ "F248": {
+  "zh": "两个训练进程的局部梯度是 [1,4] 和 [−3,2]。执行求和式 All-Reduce 后，每个进程拿到什么向量？若两批样本等量，平均梯度又是多少？",
+  "id": "T43",
+  "en": "Two training processes have local gradients [1,4] and [−3,2]. Which vector does each receive after a sum All-Reduce? With equal batch sizes, what is the mean gradient?",
+  "section": "43.1"
+ },
+ "F249": {
+  "zh": "用 wx 拟合 2x，初始 w=1。两个进程分别对 [1,2] 和 [3,4] 算均方误差。DDP 同步梯度后，以 0.1 的学习率更新，能否复现整批结果？",
+  "id": "T43",
+  "en": "Fit wx to 2x starting at w=1. Two processes compute mean squared error on [1,2] and [3,4]. What gradient does DDP synchronize, and does one step at learning rate 0.1 match the full-batch update?",
+  "section": "43.1"
+ },
+ "F250": {
+  "zh": "两个进程按顺序交替取样本 [0,1,2,3,4]。为使两边等长，从头补齐或丢掉尾部会让哪个样本重复或缺失？若只有一个样本，丢尾后各剩多少？",
+  "id": "T43",
+  "en": "Two processes alternate over ordered samples [0,1,2,3,4]. Which sample repeats or disappears if you equalize shard lengths by padding from the beginning or dropping the tail? With a single sample, how many does each process retain after dropping the tail?",
+  "section": "43.1"
+ },
+ "F251": {
+  "zh": "四个进程训练八个参数，每个参数的权重、梯度、优化器状态分别占 2、2、12 字节。不计临时缓冲，未分片及 ZeRO 各阶段每个进程常驻多少字节？",
+  "id": "T43",
+  "en": "Four processes train eight parameters. Each parameter requires 2 bytes for its weight, 2 for its gradient and 12 for optimizer state. Excluding temporary buffers, how many bytes reside on each process without sharding and at each ZeRO stage?",
+  "section": "43.2"
+ },
+ "F252": {
+  "zh": "两层各有 8、12 个参数，两个进程始终各存一半，计算时另拼完整层。每层前向后立即释放或保留到反向结束，每进程的元素峰值和拼接次数各是多少？",
+  "id": "T43",
+  "en": "Two processes each retain half of two layers of 8 and 12 parameters. Computation gathers separate full copies. What peak element count and gather count per process result from freeing each copy after its forward pass versus keeping it through its backward pass?",
+  "section": "43.2"
+ },
+ "F253": {
+  "zh": "第一层的五个输出特征按原顺序拆成 3 个和 2 个，分给两台设备。怎样还原第一层的输出？若下一层也分开计算，输入列和偏置分别怎样处理？",
+  "id": "T43",
+  "en": "Two devices take the first three and last two output features of a linear layer. How do you reconstruct its output? If the next layer also runs in parallel, how should you divide its input columns and handle its bias?",
+  "section": "43.3"
+ },
+ "F254": {
+  "zh": "四阶段流水线先做完所有微批的前向，再逆序通过各段反向传播，每段每次占一个时隙。微批数分别为 1 和 27 时，每段有几个空闲时隙，占比多少？",
+  "id": "T43",
+  "en": "A four-stage pipeline completes all forward passes before running backward through the stages in reverse. Each stage takes one slot per pass per microbatch. With 1 and 27 microbatches, how many slots per stage are idle and what fraction is that?",
+  "section": "43.3"
+ },
+ "F99": {
+  "zh": "提示 ra 编码为 [1,2]，贪心续写三步得到 [3,4,0]，0 表示结束。换进程加载模型后，怎样检查重放是否连每步的预测分布都一致？",
+  "id": "T44",
+  "en": "The prompt ra encodes as [1,2] and greedy decoding adds [3,4,0], where 0 ends generation. After loading the model in another process, how would you verify that even the prediction distributions match at every step?",
+  "section": "44.1"
+ },
+ "F273": {
+  "zh": "每批三个样本，第 13 步后还剩三个，第 14 步后恰好用完。在这两处保存断点，恢复前再消耗一些随机数。怎样验证剩余队列和下一轮洗牌都能接上连续训练？",
+  "id": "T44",
+  "en": "With batches of three, three examples remain after step 13 and none after step 14. Checkpoint at both boundaries and consume random numbers before resuming. How can you test that the remaining queue and next shuffle match uninterrupted training?",
+  "section": "44.2"
+ },
+ "F277": {
+  "zh": "只拿到模型发布包，怎样从头核对基础模型与适配器在目标题和保留题上的表现，并测试正常及非法请求？若临时副本缺少词表，验收应怎样报告？",
+  "id": "T44",
+  "en": "Given only a model release package, how would you verify base and adapted performance on target and retention questions, then test valid and invalid requests? What should the acceptance check report if a temporary copy lacks the vocabulary?",
+  "section": "44.3"
+ },
+ "F255": {
+  "zh": "本地接口按 red→blue→green→red 循环续写，上下文限六词。提示为 red blue，续写两词会返回什么，用量怎样记？若请求五词，是否超限？",
+  "id": "T45",
+  "en": "A local endpoint cycles through red→blue→green→red with a six-token context limit. For the prompt “red blue”, what should a two-token request return and report as usage? Would a five-token request fit?",
+  "section": "45.1"
+ },
+ "F256": {
+  "zh": "两个槽位每步各生成一个词元。A、B 同时开始，各需 4、1 步，C 在第一步后到达，需 2 步。固定批次与连续组批下 C 各要等几步，总生成量有差别吗？",
+  "id": "T45",
+  "en": "Two slots each produce one token per step. A and B start together needing 4 and 1 steps, while C arrives after step one needing 2. How long does C wait under fixed versus continuous batching, and do token totals differ?",
+  "section": "45.2"
+ },
+ "F257": {
+  "zh": "五对键值每页存两对，逻辑页对应的物理页为 [2,0,1]。注意力分数含位置偏置，末页空槽填 NaN。怎样用连续存储的结果检查读页顺序和尾页边界？",
+  "id": "T45",
+  "en": "Five key–value pairs occupy two slots per page with physical page order [2,0,1]. Scores include a position bias and the unused slot holds NaN. How could a contiguous reference reveal incorrect page order or a read past the last valid pair?",
+  "section": "45.2"
+ },
+ "F259": {
+  "zh": "请求在 0 毫秒发出，三个词元分别在第 12、16、23 毫秒到达。首词等待和后续间隔各是多少？若流为空或立即返回一个词元，首词等待该怎样记？",
+  "id": "T45",
+  "en": "A request starts at 0 ms and tokens arrive at 12, 16 and 23 ms. What are the first-token latency and subsequent gaps? How should first-token latency distinguish an empty stream from one immediate token?",
+  "section": "45.3"
+ },
+ "F260": {
+  "zh": "20 个请求各生成两个词元，共用 100 毫秒，延迟依次为 1 到 20 毫秒。吞吐量和最近秩 P95 是多少？怎样用同一批 80 个请求比较一线程与四线程？",
+  "id": "T45",
+  "en": "Twenty requests each produce two tokens in a 100 ms window, with latencies of 1 through 20 ms. What are throughput and nearest-rank P95? How would you compare one versus four threads using the same 80 requests?",
+  "section": "45.3"
+ },
+ "F275": {
+  "zh": "会话 A、B 都从 ab 开始，随后输入不同，六次请求交错执行。怎样检查缓存是否混用了两段历史？A 再提交非法字符 ! 后，还应核对哪些状态？",
+  "id": "T45",
+  "en": "Sessions A and B both start with “ab”, then diverge over six interleaved requests. How can you check for mixed cache histories? What state should you verify after A submits the invalid character “!”?",
+  "section": "45.3"
+ },
+ "F276": {
+  "zh": "同样六个提示各生成 16 个字符，比较缓存开启和关闭。怎样安排预热与重放顺序，既核对输出质量，又分开衡量吞吐量和用户等到首字符的时间？",
+  "id": "T45",
+  "en": "Generate 16 characters for each of six prompts with caching on and off. How would you warm up and order the runs, verify output quality and measure throughput separately from the wait for the first character?",
+  "section": "45.3"
+ },
+ "F261": {
+  "zh": "99 个负例中，97 个得分 0.1，另两个为 0.65、0.75，唯一正例得分 0.8。全判负和以 0.6 为阈值时，准确率、漏报和误报各是多少？",
+  "id": "T46",
+  "en": "Of 99 negatives, 97 score 0.1 and the others 0.65 and 0.75. The only positive scores 0.8. How do accuracy, missed positives and false alarms compare for an all-negative classifier and a threshold of 0.6?",
+  "section": "46.1"
+ },
+ "F262": {
+  "zh": "标签 [1,0,1,0,1]，分数 [0.9,0.7,0.7,0.4,0.2]，达阈值即判正。阈值从 0.9 降至 0.7 再到 0.4，精确率和召回率怎样变？",
+  "id": "T46",
+  "en": "Five labels [1,0,1,0,1] have scores [0.9,0.7,0.7,0.4,0.2]. Scores at or above the threshold count as positive. How do precision and recall change as the threshold falls from 0.9 to 0.7 and then 0.4?",
+  "section": "46.1"
+ },
+ "F263": {
+  "zh": "五次预测的最高类别概率都是 0.8，其中三次正确。可靠性图上这一箱的横纵坐标各是多少？空箱和置信度恰好为 1 的样本该怎样处理？",
+  "id": "T46",
+  "en": "Five predictions have top-class probability 0.8 and three are correct. Where does this bin fall on a reliability plot? How should you handle empty bins and a prediction with confidence exactly 1?",
+  "section": "46.2"
+ },
+ "F264": {
+  "zh": "四例分数均为 [4,0]，三例答对。按负对数似然拟合温度后，测试分数 [3,0]、[0,3]、[4,1] 对应标签 0、1、1，类别和平均负对数似然如何变化？",
+  "id": "T46",
+  "en": "Four calibration examples have logits [4,0], with three correct. Fit a temperature by minimizing negative log-likelihood. For test logits [3,0], [0,3], [4,1] with labels 0, 1, 1, how do predicted classes and mean negative log-likelihood change?",
+  "section": "46.2"
+ },
+ "F265": {
+  "zh": "模型只答和的个位数，测试题为 2+3 和 7+5，按完整答案评分。怎样记录两次重跑的结果，并发现有人只把提示中的 Compute 换成了 Add？",
+  "id": "T47",
+  "en": "A model returns only the units digit for 2+3 and 7+5. Scoring requires the full answer. What should you record across two runs, and how can you detect a prompt edit from “Compute” to “Add”?",
+  "section": "47.1"
+ },
+ "F266": {
+  "zh": "筛查法国首都题时，三条同义题的词集交并比分别为 1、0.75、2/9，意大利首都题为 0.75，无关题为 0。阈值从 0.6 提到 0.8，误报和漏报怎样变？",
+  "id": "T47",
+  "en": "For a question about France’s capital, three equivalent questions have word-set Jaccard scores of 1, 0.75 and 2/9. An Italy question scores 0.75 and an unrelated question 0. How do false alarms and misses change from threshold 0.6 to 0.8?",
+  "section": "47.1"
+ },
+ "F267": {
+  "zh": "题目是 2+2，选项 A、B、C 依次为 4、3、5。每轮把首项移到末尾，共看三种排列。正确字母如何变化，总选 A 和总选 4 的策略各能答对几次？",
+  "id": "T47",
+  "en": "For 2+2, choices A, B and C are 4, 3 and 5. Move the first choice to the end between rounds. Across three arrangements, which letters are correct, and how often do “always A” and “always 4” succeed?",
+  "section": "47.2"
+ },
+ "F268": {
+  "zh": "盒里有 3 个红球和 2 个蓝球，问盒内共有几个球。补充“架子上有 7 个红球”后，直接把数字相加会怎样？若新增的球也在盒里，还能用来测试抗干扰性吗？",
+  "id": "T47",
+  "en": "A question asks how many balls a box holds given 3 red and 2 blue inside. After adding “A shelf holds 7 red balls,” what would summing every number predict? Would putting those extra balls inside still test resistance to irrelevant details?",
+  "section": "47.2"
+ },
+ "F269": {
+  "zh": "旧网页、旧手册、新网页、新手册分别答对 90/90、4/4、3/4、0/2。按样本和按组等权计算的准确率各是多少？哪一组的表现最需要结合样本量解释？",
+  "id": "T47",
+  "en": "Correct counts for old web pages, old manuals, new web pages and new manuals are 90/90, 4/4, 3/4 and 0/2. What accuracies result from weighting examples equally versus weighting groups equally? Which group most needs a sample-size caveat?",
+  "section": "47.3"
+ },
+ "F270": {
+  "zh": "100 道题各有两种表述，每个模型在同题两种表述上表现一致。仅 B 答对 8 题，仅 A 答对 7 题。怎样配对重采样 5000 次，判断 B 的领先是否稳健？",
+  "id": "T47",
+  "en": "Each model gives consistent results across two phrasings of each of 100 questions. B alone answers 8 correctly and A alone answers 7 correctly. How would 5,000 paired bootstrap samples help assess whether B’s lead is reliable?",
+  "section": "47.3"
+ }
+}

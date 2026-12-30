@@ -1,0 +1,2 @@
+PASS eaaa6829f188829c1388897184bb09f34b3d9540a9d7633968061e02f74e0a6e
+tensor([-1.2000e-08, -1.6000e-08], dtype=torch.float64) tensor([-0.0600, -0.0800], dtype=torch.float64)

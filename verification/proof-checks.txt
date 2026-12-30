@@ -1,0 +1,16 @@
+All code, test and experiment files and plates unchanged.
+EN 156 nodes. 1118 listings identical. 277 labs, 49 discussions, 131 short exercises. All answers collapsed. All 302 citation links match.
+ZH 156 nodes. 1118 listings identical. 277 labs, 49 discussions, 131 short exercises. All answers collapsed. All 302 citation links match.
+EN 1280 no horizontal overflow, independent reveals, tab keyboard navigation and exact code copy passed.
+EN 390 no horizontal overflow, independent reveals, tab keyboard navigation and exact code copy passed.
+all tabs 277
+ZH 1280 no horizontal overflow, independent reveals, tab keyboard navigation and exact code copy passed.
+ZH 390 no horizontal overflow, independent reveals, tab keyboard navigation and exact code copy passed.
+all tabs 277
+PASS
+F01 ran with assertions enabled and matched its saved output.
+F02 ran with assertions enabled and matched its saved output.
+F03 ran with assertions enabled and matched its saved output.
+Checked the two sampling expectations and the additional F02 order.
+Verified 302 paired links from the citation register to the study edition.
+T01 has 9 numbered follow-ups. T01 through T11 have 79 in total.

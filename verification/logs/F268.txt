@@ -1,0 +1,2 @@
+PASS 433f2f025d5cfe1ad82c207c160cee3134e934efb454f407ee5960a004ef3e3d
+('Box has 3 red balls. Box has 2 blue balls. How many balls are in Box?', 'Box has 3 red balls. Box has 2 blue balls. Shelf has 7 red balls. How many balls are in Box?', 5, 5, 12) Counter({(True, False): 2, (True, True): 1})

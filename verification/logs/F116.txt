@@ -1,0 +1,2 @@
+PASS 76382368d0d82787e46ada05ec402304f79536ce2123c54aa86b6abe4ef97ebe
+cpu {'x': torch.float32, 'weight': torch.float32, 'logits': torch.bfloat16, 'labels': torch.int64, 'loss': torch.float32, 'grad': torch.float32}

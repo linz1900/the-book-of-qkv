@@ -1,0 +1,2 @@
+PASS de4700b9b7f40c5c11da5e73ae6da5543ae329b29edff867ce8a360dca5993e3
+(1, tensor([0., 0.]), tensor([0., 0.]), tensor([ 0.2000, -0.2000])) (0, tensor([ 0.2000, -0.2000]), tensor([0., 0.]), tensor([ 0.3576, -0.3576]))

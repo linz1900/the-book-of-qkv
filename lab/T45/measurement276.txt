@@ -1,0 +1,6 @@
+cpu cache False {'ttft_ms': 0.395444, 'tokens_s': 2305.4653168679565, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache True {'ttft_ms': 0.1663705, 'tokens_s': 6415.700073506547, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache True {'ttft_ms': 0.307148, 'tokens_s': 5145.867659218773, 'peak_gpu_bytes': None, 'first_correct': 5}
+cpu cache False {'ttft_ms': 0.53957, 'tokens_s': 1298.0038674566067, 'peak_gpu_bytes': None, 'first_correct': 5}
+TTFT change (ms) -0.23074775000000003
+throughput ratio 3.2084547255237394

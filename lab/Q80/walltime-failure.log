@@ -1,0 +1,35 @@
+python -m pytest -q --disable-warnings -r sfE
+..F........                                                              [100%]
+=================================== FAILURES ===================================
+_______________ TestPerformance.test_cache_faster_than_recompute _______________
+
+self = <test_private.TestPerformance object at 0x7f41b3d2d820>
+
+    def test_cache_faster_than_recompute(self):
+        """Test that cache is faster than recomputing"""
+        import time
+    
+        cache_mgr = RoPECacheManager(head_dim=128, max_seq_len=4096)
+    
+        batch, num_heads, seq_len, head_dim = 4, 8, 128, 128
+        num_iterations = 50
+    
+        position_ids = torch.arange(seq_len).unsqueeze(0).expand(batch, -1)
+    
+        start = time.time()
+        for _ in range(num_iterations):
+            q = torch.randn(batch, num_heads, seq_len, head_dim)
+            k = torch.randn(batch, num_heads, seq_len, head_dim)
+            _ = cache_mgr.apply_cached_rope(q, k, position_ids)
+        cached_time = time.time() - start
+    
+>       assert cached_time < 1.0  # Should complete quickly
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert 1.2870688438415527 < 1.0
+
+test_private.py:49: AssertionError
+=========================== short test summary info ============================
+FAILED test_private.py::TestPerformance::test_cache_faster_than_recompute - a...
+1 failed, 10 passed in 6.63s
+
+exit=1

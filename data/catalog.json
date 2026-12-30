@@ -1,0 +1,3710 @@
+[
+ {
+  "id": "T01",
+  "zh": "从线性预测到神经网络",
+  "en": "From linear predictions to neural networks",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R001",
+   "R002",
+   "R005",
+   "R003",
+   "R004"
+  ],
+  "pages": [
+   14,
+   14
+  ]
+ },
+ {
+  "id": "T02",
+  "zh": "张量的形状、运算与内存",
+  "en": "Shapes, strides and tensor operations",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R006",
+   "R007",
+   "R501",
+   "R502",
+   "R008",
+   "R009",
+   "R010",
+   "R011",
+   "R516",
+   "R504",
+   "R012"
+  ],
+  "pages": [
+   17,
+   17
+  ]
+ },
+ {
+  "id": "T03",
+  "zh": "概率、信息量与损失函数",
+  "en": "Probability, information and loss",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R013",
+   "R015",
+   "R014",
+   "R503",
+   "R016",
+   "R017"
+  ],
+  "pages": [
+   19,
+   20
+  ]
+ },
+ {
+  "id": "T04",
+  "zh": "计算图、反向传播与自动求导",
+  "en": "Computation graphs and reverse-mode differentiation",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R018",
+   "R507",
+   "R019",
+   "R505",
+   "R506",
+   "R034"
+  ],
+  "pages": [
+   22,
+   23
+  ]
+ },
+ {
+  "id": "T05",
+  "zh": "深层网络里的信号与梯度",
+  "en": "Signals and gradients in deep networks",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R020",
+   "R021",
+   "R508",
+   "R022",
+   "R023",
+   "R024",
+   "R025"
+  ],
+  "pages": [
+   25,
+   26
+  ]
+ },
+ {
+  "id": "T06",
+  "zh": "优化器、正则项与学习率",
+  "en": "Optimizers, penalties and learning rates",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R509",
+   "R026",
+   "R029",
+   "R515",
+   "R027",
+   "R028"
+  ],
+  "pages": [
+   27,
+   29
+  ]
+ },
+ {
+  "id": "T07",
+  "zh": "一次有效更新与混合精度",
+  "en": "Effective updates and mixed precision",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R031",
+   "R023",
+   "R510",
+   "R512",
+   "R511",
+   "R030",
+   "R032"
+  ],
+  "pages": [
+   29,
+   31
+  ]
+ },
+ {
+  "id": "T08",
+  "zh": "泛化、数据泄漏与实验对照",
+  "en": "Generalization, leakage and controlled comparisons",
+  "group": [
+   "神经网络如何学习",
+   "Learning in neural networks"
+  ],
+  "refs": [
+   "R033",
+   "R035",
+   "R034"
+  ],
+  "pages": [
+   31,
+   34
+  ]
+ },
+ {
+  "id": "T09",
+  "zh": "语料如何塑造训练分布",
+  "en": "How a corpus becomes a training distribution",
+  "group": [
+   "一句话如何进入 Transformer",
+   "A sentence enters the Transformer"
+  ],
+  "refs": [
+   "R036",
+   "R037",
+   "R038"
+  ],
+  "pages": [
+   33,
+   37
+  ]
+ },
+ {
+  "id": "T10",
+  "zh": "分词、词嵌入与词表输出",
+  "en": "Tokenization, embeddings and vocabulary scores",
+  "group": [
+   "一句话如何进入 Transformer",
+   "A sentence enters the Transformer"
+  ],
+  "refs": [
+   "R039",
+   "R040",
+   "R513"
+  ],
+  "pages": [
+   35,
+   40
+  ]
+ },
+ {
+  "id": "T11",
+  "zh": "自回归语言建模与预训练",
+  "en": "Autoregressive modeling and pretraining",
+  "group": [
+   "一句话如何进入 Transformer",
+   "A sentence enters the Transformer"
+  ],
+  "refs": [
+   "R041",
+   "R514",
+   "R044",
+   "R042",
+   "R043"
+  ],
+  "pages": [
+   37,
+   42
+  ]
+ },
+ {
+  "id": "T12",
+  "zh": "Transformer 从输入到下一词",
+  "en": "Following a sentence through a Transformer",
+  "group": [
+   "一句话如何进入 Transformer",
+   "A sentence enters the Transformer"
+  ],
+  "refs": [
+   "R048",
+   "R046",
+   "R044",
+   "R045",
+   "R047"
+  ],
+  "pages": [
+   39,
+   44
+  ]
+ },
+ {
+  "id": "T13",
+  "zh": "自注意力的计算过程",
+  "en": "How self-attention works",
+  "group": [
+   "一句话如何进入 Transformer",
+   "A sentence enters the Transformer"
+  ],
+  "refs": [
+   "R044",
+   "R052",
+   "R053",
+   "R049",
+   "R050",
+   "R019",
+   "R051",
+   "R034",
+   "R047",
+   "R048"
+  ],
+  "pages": [
+   45,
+   51
+  ]
+ },
+ {
+  "id": "T14",
+  "zh": "位置编码与长度外推",
+  "en": "Position encodings and length extrapolation",
+  "group": [
+   "一句话如何进入 Transformer",
+   "A sentence enters the Transformer"
+  ],
+  "refs": [
+   "R047",
+   "R054",
+   "R055"
+  ],
+  "pages": [
+   61,
+   67
+  ]
+ },
+ {
+  "id": "T15",
+  "zh": "生成分布、采样与推测解码",
+  "en": "Generation, sampling and speculative decoding",
+  "group": [
+   "从预测到生成与长上下文",
+   "Generation and long contexts"
+  ],
+  "refs": [
+   "R056",
+   "R057"
+  ],
+  "pages": [
+   63,
+   69
+  ]
+ },
+ {
+  "id": "T16",
+  "zh": "序列搜索与约束生成",
+  "en": "Sequence search and constrained generation",
+  "group": [
+   "从预测到生成与长上下文",
+   "Generation and long contexts"
+  ],
+  "refs": [
+   "R060",
+   "R058",
+   "R059",
+   "R061"
+  ],
+  "pages": [
+   65,
+   71
+  ]
+ },
+ {
+  "id": "T17",
+  "zh": "增量推理与键值缓存",
+  "en": "Incremental inference and key–value caches",
+  "group": [
+   "从预测到生成与长上下文",
+   "Generation and long contexts"
+  ],
+  "refs": [
+   "R062",
+   "R063",
+   "R064"
+  ],
+  "pages": [
+   67,
+   73
+  ]
+ },
+ {
+  "id": "T18",
+  "zh": "长上下文与稀疏注意力",
+  "en": "Long context and sparse attention",
+  "group": [
+   "从预测到生成与长上下文",
+   "Generation and long contexts"
+  ],
+  "refs": [
+   "R065",
+   "R066",
+   "R067"
+  ],
+  "pages": [
+   69,
+   76
+  ]
+ },
+ {
+  "id": "T19",
+  "zh": "上下文学习与检索增强生成",
+  "en": "In-context learning and retrieval-augmented generation",
+  "group": [
+   "从预测到生成与长上下文",
+   "Generation and long contexts"
+  ],
+  "refs": [
+   "R068",
+   "R069",
+   "R070",
+   "R071"
+  ],
+  "pages": [
+   71,
+   79
+  ]
+ },
+ {
+  "id": "T20",
+  "zh": "混合专家与稀疏路由",
+  "en": "Mixtures of experts and sparse routing",
+  "group": [
+   "改变模型的计算方式",
+   "Alternative computation paths"
+  ],
+  "refs": [
+   "R072",
+   "R073",
+   "R074"
+  ],
+  "pages": [
+   73,
+   81
+  ]
+ },
+ {
+  "id": "T21",
+  "zh": "状态空间模型与 Mamba",
+  "en": "State space models and selective updates",
+  "group": [
+   "改变模型的计算方式",
+   "Alternative computation paths"
+  ],
+  "refs": [
+   "R075",
+   "R076",
+   "R601"
+  ],
+  "pages": [
+   75,
+   84
+  ]
+ },
+ {
+  "id": "T22",
+  "zh": "循环 Transformer 与动态深度",
+  "en": "Recurrent depth and early exit",
+  "group": [
+   "改变模型的计算方式",
+   "Alternative computation paths"
+  ],
+  "refs": [
+   "R077",
+   "R078",
+   "R079"
+  ],
+  "pages": [
+   77,
+   87
+  ]
+ },
+ {
+  "id": "T23",
+  "zh": "继续预训练与监督微调",
+  "en": "Continued pretraining and supervised fine-tuning",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R083",
+   "R080",
+   "R081",
+   "R082"
+  ],
+  "pages": [
+   80,
+   90
+  ]
+ },
+ {
+  "id": "T24",
+  "zh": "低秩适配、LoRA 与 QLoRA",
+  "en": "Low-rank adaptation, LoRA and QLoRA",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R084",
+   "R086",
+   "R085",
+   "R087",
+   "R088"
+  ],
+  "pages": [
+   82,
+   93
+  ]
+ },
+ {
+  "id": "T25",
+  "zh": "RLHF 全貌、偏好数据与奖励模型",
+  "en": "Human preferences, reward models and RLHF",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R081",
+   "R090",
+   "R089"
+  ],
+  "pages": [
+   87,
+   98
+  ]
+ },
+ {
+  "id": "T26",
+  "zh": "DPO 与离线偏好优化",
+  "en": "Direct preference optimization",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R090",
+   "R091"
+  ],
+  "pages": [
+   90,
+   101
+  ]
+ },
+ {
+  "id": "T27",
+  "zh": "策略梯度与信用分配",
+  "en": "Policy gradients and credit assignment",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R092",
+   "R093",
+   "R094"
+  ],
+  "pages": [
+   93,
+   104
+  ]
+ },
+ {
+  "id": "T28",
+  "zh": "PPO 如何更新语言模型",
+  "en": "Proximal policy optimization for language models",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R095",
+   "R081",
+   "R096"
+  ],
+  "pages": [
+   96,
+   107
+  ]
+ },
+ {
+  "id": "T29",
+  "zh": "GRPO 与组内相对优势",
+  "en": "Group relative policy optimization",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R097",
+   "R098",
+   "R099"
+  ],
+  "pages": [
+   99,
+   110
+  ]
+ },
+ {
+  "id": "T30",
+  "zh": "可验证奖励与验证器误差",
+  "en": "Verifiable rewards and verifier errors",
+  "group": [
+   "微调、偏好学习与强化学习",
+   "Fine-tuning, preferences and rewards"
+  ],
+  "refs": [
+   "R100",
+   "R101"
+  ],
+  "pages": [
+   101,
+   113
+  ]
+ },
+ {
+  "id": "T31",
+  "zh": "从卷积和残差网络到视觉 Transformer",
+  "en": "From convolutional networks to vision transformers",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R102",
+   "R103",
+   "R104",
+   "R020",
+   "R105",
+   "R106",
+   "R107"
+  ],
+  "pages": [
+   103,
+   116
+  ]
+ },
+ {
+  "id": "T32",
+  "zh": "自监督表示、对比学习与 CLIP",
+  "en": "Self-supervision, contrastive learning and CLIP",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R108",
+   "R109",
+   "R111",
+   "R110"
+  ],
+  "pages": [
+   106,
+   119
+  ]
+ },
+ {
+  "id": "T33",
+  "zh": "视觉特征怎样接入语言模型",
+  "en": "Connecting visual features to a language model",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R112",
+   "R113",
+   "R114",
+   "R044"
+  ],
+  "pages": [
+   109,
+   123
+  ]
+ },
+ {
+  "id": "T34",
+  "zh": "音视频采样与跨模态时间对齐",
+  "en": "Matching audio windows to video frames",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R115",
+   "R116",
+   "R117"
+  ],
+  "pages": [
+   111,
+   125
+  ]
+ },
+ {
+  "id": "T35",
+  "zh": "自编码器与变分推断",
+  "en": "Autoencoders and variational inference",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R118"
+  ],
+  "pages": [
+   113,
+   127
+  ]
+ },
+ {
+  "id": "T36",
+  "zh": "对抗生成与训练动态",
+  "en": "Adversarial generation and training dynamics",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R119",
+   "R120"
+  ],
+  "pages": [
+   115,
+   130
+  ]
+ },
+ {
+  "id": "T37",
+  "zh": "扩散模型与逐步去噪",
+  "en": "Diffusion and reverse sampling",
+  "group": [
+   "视觉、多模态与生成模型",
+   "Vision, multimodality and generation"
+  ],
+  "refs": [
+   "R121",
+   "R122"
+  ],
+  "pages": [
+   117,
+   132
+  ]
+ },
+ {
+  "id": "T38",
+  "zh": "知识蒸馏",
+  "en": "Knowledge distillation",
+  "group": [
+   "压缩与部署成本",
+   "Compression and deployment"
+  ],
+  "refs": [
+   "R124",
+   "R123"
+  ],
+  "pages": [
+   119,
+   135
+  ]
+ },
+ {
+  "id": "T39",
+  "zh": "剪枝、稀疏结构与加速条件",
+  "en": "Pruning, sparse formats and execution cost",
+  "group": [
+   "压缩与部署成本",
+   "Compression and deployment"
+  ],
+  "refs": [
+   "R125",
+   "R126",
+   "R127"
+  ],
+  "pages": [
+   121,
+   137
+  ]
+ },
+ {
+  "id": "T40",
+  "zh": "低比特表示与训练后量化",
+  "en": "Low-bit representations and post-training quantization",
+  "group": [
+   "压缩与部署成本",
+   "Compression and deployment"
+  ],
+  "refs": [
+   "R085",
+   "R128",
+   "R130",
+   "R129"
+  ],
+  "pages": [
+   123,
+   139
+  ]
+ },
+ {
+  "id": "T41",
+  "zh": "训练显存与激活重算",
+  "en": "Training memory and activation recomputation",
+  "group": [
+   "训练系统与在线推理",
+   "Systems for training and inference"
+  ],
+  "refs": [
+   "R131",
+   "R132",
+   "R133"
+  ],
+  "pages": [
+   126,
+   142
+  ]
+ },
+ {
+  "id": "T42",
+  "zh": "GPU 执行、算子融合与 FlashAttention",
+  "en": "GPU execution, fusion and FlashAttention",
+  "group": [
+   "训练系统与在线推理",
+   "Systems for training and inference"
+  ],
+  "refs": [
+   "R134",
+   "R135",
+   "R136"
+  ],
+  "pages": [
+   128,
+   144
+  ]
+ },
+ {
+  "id": "T43",
+  "zh": "分布式训练与并行策略",
+  "en": "Distributed training and parallelism",
+  "group": [
+   "训练系统与在线推理",
+   "Systems for training and inference"
+  ],
+  "refs": [
+   "R137",
+   "R701",
+   "R138",
+   "R139"
+  ],
+  "pages": [
+   130,
+   147
+  ]
+ },
+ {
+  "id": "T44",
+  "zh": "模型文件、断点与精确恢复",
+  "en": "Model files, checkpoints and exact resumption",
+  "group": [
+   "训练系统与在线推理",
+   "Systems for training and inference"
+  ],
+  "refs": [
+   "R140",
+   "R026",
+   "R142",
+   "R141"
+  ],
+  "pages": [
+   132,
+   149
+  ]
+ },
+ {
+  "id": "T45",
+  "zh": "推理服务、批处理与调度",
+  "en": "Inference services, batching and scheduling",
+  "group": [
+   "训练系统与在线推理",
+   "Systems for training and inference"
+  ],
+  "refs": [
+   "R143",
+   "R144",
+   "R145"
+  ],
+  "pages": [
+   134,
+   152
+  ]
+ },
+ {
+  "id": "T46",
+  "zh": "分类决策与概率校准",
+  "en": "Classification decisions and probability calibration",
+  "group": [
+   "如何判断模型真的进步了",
+   "Evaluating progress"
+  ],
+  "refs": [
+   "R146",
+   "R147"
+  ],
+  "pages": [
+   136,
+   155
+  ]
+ },
+ {
+  "id": "T47",
+  "zh": "大模型评估、污染与鲁棒性",
+  "en": "Evaluation, contamination and robustness",
+  "group": [
+   "如何判断模型真的进步了",
+   "Evaluating progress"
+  ],
+  "refs": [
+   "R148",
+   "R149",
+   "R150"
+  ],
+  "pages": [
+   138,
+   157
+  ]
+ },
+ {
+  "id": "Q04",
+  "zh": "模型下载中断后，哪些字节能继续用？",
+  "en": "Resuming a model download at the right byte",
+  "group": [
+   "模型下载、权重与词表",
+   "Models, weights and vocabularies"
+  ],
+  "refs": [
+   "R408",
+   "R151",
+   "R152"
+  ],
+  "pages": [
+   140,
+   160
+  ],
+  "api": "DownloadConfig(max_retries=3, timeout=60, initial_backoff=1.0,\n   max_backoff=30.0, chunk_size=8192, max_workers=4)\nFileMetadata(url, local_path, total_size=0, downloaded_size=0, etag=None,\n   expected_sha256=None, manifest_size=0)\n  digest_ok(path)\n  is_complete    [property]\n  temp_path    [property]\nMirrorManager(custom_mirrors=None)\n  get_current()\n  switch_next()\n  build_url(model_name, revision, filename)\nRetryStrategy(config)\n  wait()\n  should_retry()\n  reset()\nFileDownloader(config)\n  download(metadata)\nModelDownloader(cache_dir=None, mirrors=None, config=None)\n  download_model(model_name, revision='main', files=None, checksums=None, *,\n      sizes=None)\n  validate_disk_space(required_bytes)\ndownload_model(model_name, revision='main', cache_dir=None, mirrors=None,\n    max_retries=3, timeout=60, checksums=None, files=None, *, sizes=None,\n    max_workers=4)",
+  "appendix": [
+   352,
+   364,
+   403,
+   415
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q03",
+  "zh": "分片都在，怎样证明权重加载完整？",
+  "en": "Matching checkpoint tensors to their shards",
+  "group": [
+   "模型下载、权重与词表",
+   "Models, weights and vocabularies"
+  ],
+  "refs": [
+   "R153",
+   "R154",
+   "R140"
+  ],
+  "pages": [
+   142,
+   162
+  ],
+  "api": "load_checkpoint(checkpoint_path, dtype=None, device_map=None, strict=True,\n    lazy_load=False, *, max_memory=None)\nplan_placement(sizes, budgets)\nCheckpointLoader(checkpoint_path, target_dtype, device_map, strict, lazy_load)\n  discover_files()\n  load_state_dict()\n  build_metadata(discovered)\n  build_report(discovered, loading_time)",
+  "appendix": [
+   375,
+   387,
+   426,
+   438
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q05",
+  "zh": "改过模型配置后，哪些权重还能复用？",
+  "en": "Adapting a checkpoint after a configuration change",
+  "group": [
+   "模型下载、权重与词表",
+   "Models, weights and vocabularies"
+  ],
+  "refs": [
+   "R155",
+   "R156",
+   "R055"
+  ],
+  "pages": [
+   144,
+   164
+  ],
+  "api": "AdaptationInfo(original_shape, new_shape, strategy, init_method=None)\n  to_dict()\nLoadMetadata(loaded_directly, adapted, missing, unexpected, config_changes)\n  to_dict()\nWeightAdapter\n  can_adapt(param_name, original_shape, new_shape)\n  adapt(weight, new_shape)\nVocabAdapter(strategy='extend', *, limit_growth=False)\n  can_adapt(param_name, original_shape, new_shape)\n  adapt(weight, new_shape)\nPositionEmbeddingAdapter(strategy='interpolate')\n  can_adapt(param_name, original_shape, new_shape)\n  adapt(weight, new_shape)\nSafeConfigModifier(original_config_path)\n  modify_vocab_size(new_size, strategy='extend', *, limit_growth=False)\n  modify_max_position_embeddings(new_size, strategy='interpolate')\n  modify_rope_scaling(rope_scaling)\n  get_config()\n  save_config(output_path)\nSafeWeightLoader(original_checkpoint, modified_config, original_config=None,\n    strict=True)\n  load_weights()",
+  "appendix": [
+   389,
+   400,
+   440,
+   451
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q02",
+  "zh": "加入多模态标记后如何保留既有词向量？",
+  "en": "Extending a vocabulary without moving old embeddings",
+  "group": [
+   "模型下载、权重与词表",
+   "Models, weights and vocabularies"
+  ],
+  "refs": [
+   "R411",
+   "R157",
+   "R158"
+  ],
+  "pages": [
+   146,
+   166
+  ],
+  "api": "add_special_tokens_and_resize(model, tokenizer, special_tokens, save_path)\nverify_embedding_preservation(original_embeddings, resized_embeddings,\n    original_vocab_size, atol=1e-06)\ninitialize_new_embeddings(embedding_layer, original_vocab_size,\n    new_vocab_size)\nload_and_verify_consistency(save_path, original_model, atol=1e-05)\nget_embedding_statistics(embedding_layer)",
+  "appendix": [
+   402,
+   409,
+   453,
+   460
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q65",
+  "zh": "数据源会耗尽，怎样按阶段权重继续抽样？",
+  "en": "Sampling from finite sources on a schedule",
+  "group": [
+   "语料混合与清洗",
+   "Mixing and filtering data"
+  ],
+  "refs": [
+   "R159",
+   "R160",
+   "R036"
+  ],
+  "pages": [
+   148,
+   168
+  ],
+  "api": "Mixer(sources, schedule, seed=0)\n  draw(u=None)\n  snapshot()\n  restore(state)",
+  "appendix": [
+   419,
+   421,
+   470,
+   472
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q66",
+  "zh": "如何对分批到达的训练样本去重？",
+  "en": "Removing duplicates across batches",
+  "group": [
+   "语料混合与清洗",
+   "Mixing and filtering data"
+  ],
+  "refs": [
+   "R161",
+   "R162",
+   "R037"
+  ],
+  "pages": [
+   150,
+   170
+  ],
+  "api": "Deduplicator()\n  accept(kind, value)\n  filter(stream)\n  report()",
+  "appendix": [
+   422,
+   426,
+   473,
+   477
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q67",
+  "zh": "按词汇多样性筛选后，怎样保持来源比例？",
+  "en": "Preserving source ratios after lexical filtering",
+  "group": [
+   "语料混合与清洗",
+   "Mixing and filtering data"
+  ],
+  "refs": [
+   "R163",
+   "R164"
+  ],
+  "pages": [
+   151,
+   172
+  ],
+  "api": "lexical_counts(text)\nlexical_score(text)\ndescribe(text, threshold)\nselect(sources, weights, score, threshold, seed=0)",
+  "appendix": [
+   427,
+   429,
+   478,
+   480
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q69",
+  "zh": "不记录原文，怎样复核数据过滤决定？",
+  "en": "Auditing filter decisions without logging content",
+  "group": [
+   "语料混合与清洗",
+   "Mixing and filtering data"
+  ],
+  "refs": [
+   "R165",
+   "R166"
+  ],
+  "pages": [
+   153,
+   174
+  ],
+  "api": "Rule(code, action, match)\nwords(text)\nblacklist(code, action, tokens)\nGate(version, rules)\n  check(sample_id, text)\n  filter(rows)",
+  "appendix": [
+   430,
+   432,
+   481,
+   483
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q68",
+  "zh": "多篇文档共用一行，怎样阻止跨篇预测？",
+  "en": "Preventing cross-document prediction in a packed row",
+  "group": [
+   "语料混合与清洗",
+   "Mixing and filtering data"
+  ],
+  "refs": [
+   "R167",
+   "R168",
+   "R015"
+  ],
+  "pages": [
+   155,
+   176
+  ],
+  "api": "pack(docs, seq_len, pad_id=0)",
+  "appendix": [
+   433,
+   435,
+   484,
+   486
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q09",
+  "zh": "补齐变长序列时，哪些位置参与训练？",
+  "en": "Dynamic padding and supervision",
+  "group": [
+   "训练样本与损失",
+   "Training examples and losses"
+  ],
+  "refs": [
+   "R169",
+   "R170",
+   "R015"
+  ],
+  "pages": [
+   157,
+   178
+  ],
+  "api": "DataCollator(padding_value=0, ignore_index=-100, return_tensors='pt')\n  __call__(examples)\ncreate_data_collator(padding_value=0, ignore_index=-100)",
+  "appendix": [
+   436,
+   441,
+   487,
+   492
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q10",
+  "zh": "怎样在线打包短句而不丢掉尾块？",
+  "en": "Online packing without losing the tail",
+  "group": [
+   "训练样本与损失",
+   "Training examples and losses"
+  ],
+  "refs": [
+   "R171",
+   "R172"
+  ],
+  "pages": [
+   158,
+   180
+  ],
+  "api": "SequencePacker(seq_len, eos_token_id)\n  add_sample(tokens)\n  flush()\n  get_stats()\nSequencePackerBestFit(seq_len, eos_token_id, max_buffers=4)\n  add_sample(tokens)\n  flush()\n  get_stats()",
+  "appendix": [
+   456,
+   462,
+   507,
+   513
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q06",
+  "zh": "微调时第一条回答应该由哪个位置预测？",
+  "en": "Supervising the first answer token",
+  "group": [
+   "训练样本与损失",
+   "Training examples and losses"
+  ],
+  "refs": [
+   "R015",
+   "R173",
+   "R174"
+  ],
+  "pages": [
+   159,
+   182
+  ],
+  "api": "preprocess_function(examples, tokenizer, max_length=512,\n    instruction_template='### Instruction:\\n{instruction}\\n\\n###\n    Response:\\n{response}')\npreprocess_function_with_instruction_masking(examples, tokenizer,\n    max_length=512, instruction_template_parts=('###\n    Instruction:\\n{instruction}\\n\\n### Response:\\n', '{response}'))\nDataCollatorForCausalLM(tokenizer, pad_to_multiple_of=None)\n  __call__(features)\ncreate_sft_trainer(model_name, dataset_name, output_dir, num_train_epochs=3,\n    per_device_train_batch_size=4, gradient_accumulation_steps=4,\n    learning_rate=2e-05, fp16=False, bf16=False, save_steps=500,\n    eval_steps=500, max_length=512, resume_from_checkpoint=None,\n    use_instruction_masking=True)\ntrain_and_evaluate(trainer, resume_from_checkpoint=None)",
+  "appendix": [
+   472,
+   481,
+   523,
+   532
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q42",
+  "zh": "多篇文档打包后，困惑度应如何汇总？",
+  "en": "Perplexity across packed documents",
+  "group": [
+   "训练样本与损失",
+   "Training examples and losses"
+  ],
+  "refs": [
+   "R042",
+   "R175",
+   "R176"
+  ],
+  "pages": [
+   161,
+   184
+  ],
+  "api": "PerplexityStats(perplexity, loss, num_tokens, token_perplexities=None,\n   sequence_perplexities=None)\nPerplexityCalculator(ignore_index=-100, reduction='mean')\n  compute(logits, labels, return_per_token=False, return_per_sequence=False,\n      *, document_ids=None)\n  compute_loss(logits, labels)\n  compute_per_token_perplexity(logits, labels)\n  compute_per_sequence_perplexity(logits, labels, *, document_ids=None)\n  aggregate_batches(batches)\n  aggregate_statistics(perplexities)\nnext_token_pairs(logits, raw_labels, document_ids=None, ignore_index=-100)",
+  "appendix": [
+   485,
+   490,
+   536,
+   541
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q15",
+  "zh": "如何让注意力只汇总可见位置的值？",
+  "en": "Reading only the visible values",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R044",
+   "R050",
+   "R177",
+   "R178"
+  ],
+  "pages": [
+   163,
+   186
+  ],
+  "api": "ScaledDotProductAttention(dropout=0.0)\n  forward(query, key, value, attn_mask=None, is_causal=False)\nscaled_dot_product_attention(query, key, value, attn_mask=None, dropout_p=0.0,\n    is_causal=False, training=True)",
+  "appendix": [
+   495,
+   497,
+   546,
+   548
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q18",
+  "zh": "大幅度分数如何稳定转换成概率？",
+  "en": "Stable probabilities and log probabilities",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R179",
+   "R180",
+   "R052"
+  ],
+  "pages": [
+   165,
+   188
+  ],
+  "api": "stable_softmax(x, axis=-1, dtype=None)\nstable_softmax_with_temperature(x, temperature=1.0, axis=-1, dtype=None)\nlog_softmax(x, axis=-1, dtype=None)",
+  "appendix": [
+   516,
+   521,
+   567,
+   572
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q17",
+  "zh": "因果掩码和填充掩码如何合并？",
+  "en": "Combining causal and padding masks",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R181",
+   "R182",
+   "R050"
+  ],
+  "pages": [
+   167,
+   190
+  ],
+  "api": "create_causal_mask(seq_len, padding_mask=None, device=None, dtype=torch.bool,\n    *, block_queries=False)\ncreate_causal_mask_v2(seq_len, padding_mask=None, device=None,\n    dtype=torch.bool, *, block_queries=False)\napply_attention_mask(attention_scores, mask, mask_value=-1000000000.0)",
+  "appendix": [
+   523,
+   526,
+   574,
+   577
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q70",
+  "zh": "注意力掩码形状正确，为什么仍会泄漏？",
+  "en": "A broadcast that silently switches batch and head",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R183",
+   "R184",
+   "R216"
+  ],
+  "pages": [
+   168,
+   192
+  ],
+  "api": "attention(q, k, v, valid)",
+  "appendix": [
+   540,
+   541,
+   591,
+   592
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q16",
+  "zh": "如何拆分多头，又保持原来的序列顺序？",
+  "en": "Splitting heads without reordering tokens",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R044",
+   "R185",
+   "R186"
+  ],
+  "pages": [
+   169,
+   194
+  ],
+  "api": "MultiHeadAttention(embed_dim, num_heads, dropout=0.0, bias=True,\n    batch_first=False, kdim=None, vdim=None, head_dim=None)\n  forward(query, key, value, attn_mask=None, key_padding_mask=None)\nmulti_head_attention(query, key, value, embed_dim, num_heads, dropout=0.0,\n    bias=True, batch_first=False, kdim=None, vdim=None, attn_mask=None,\n    key_padding_mask=None)",
+  "appendix": [
+   542,
+   548,
+   593,
+   599
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q27",
+  "zh": "头宽独立指定后，投影层要怎么改？",
+  "en": "Choosing a head width independently",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R187",
+   "R188",
+   "R044"
+  ],
+  "pages": [
+   171,
+   196
+  ],
+  "api": "AdvancedMultiHeadAttention(d_model, num_heads, head_dim=None, bias_qkv=True,\n    bias_out=True, dropout=0.0, output_projection=True)\n  forward(query, key, value, mask=None, return_attention=False)",
+  "appendix": [
+   567,
+   573,
+   618,
+   624
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q19",
+  "zh": "多查询头怎样共用一份键和值？",
+  "en": "Sharing keys and values across query heads",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R401",
+   "R189",
+   "R190"
+  ],
+  "pages": [
+   172,
+   198
+  ],
+  "api": "MultiQueryAttention(embed_dim, num_heads, dropout=0.0)\n  forward(x, mask=None)\nverify_kv_sharing()",
+  "appendix": [
+   587,
+   591,
+   638,
+   642
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q20",
+  "zh": "分组查询怎样把每个头接到正确的键值组？",
+  "en": "Mapping query heads to contiguous KV groups",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R063",
+   "R191",
+   "R192"
+  ],
+  "pages": [
+   173,
+   200
+  ],
+  "api": "grouped_query_attention(q, k, v, num_q_heads, num_kv_heads, causal=False)\ngrouped_query_attention_optimized(q, k, v, num_q_heads, num_kv_heads,\n    causal=False)",
+  "appendix": [
+   603,
+   607,
+   654,
+   658
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q21",
+  "zh": "两处 dropout 分别改变了哪一步计算？",
+  "en": "Two dropout sites in one attention layer",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R034",
+   "R193",
+   "R194"
+  ],
+  "pages": [
+   174,
+   202
+  ],
+  "api": "AttentionWithDropout(d_model, n_heads, attention_dropout=0.1,\n    residual_dropout=0.1)\n  forward(x, mask=None)\n  get_attention_weights(x, mask=None)",
+  "appendix": [
+   609,
+   614,
+   660,
+   665
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q22",
+  "zh": "切换注意力后端，怎样保持同一可见范围？",
+  "en": "Preserving visibility when attention backends change",
+  "group": [
+   "注意力计算与可见范围",
+   "Attention and visibility"
+  ],
+  "refs": [
+   "R050",
+   "R195",
+   "R196"
+  ],
+  "pages": [
+   176,
+   204
+  ],
+  "api": "FlashAttentionCompat(dropout=0.0, force_backend=None, enable_checks=True)\n  check_backend_availability()\n  forward(query, key, value, attn_mask=None, is_causal=False)\nflash_attention_compat(query, key, value, attn_mask=None, dropout_p=0.0,\n    is_causal=False, training=True, force_backend=None)",
+  "appendix": [
+   623,
+   632,
+   674,
+   683
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q25",
+  "zh": "RMSNorm 应沿哪些维度调整特征尺度？",
+  "en": "Normalizing only the specified trailing axes",
+  "group": [
+   "Transformer 块与残差路径",
+   "Transformer blocks and residual paths"
+  ],
+  "refs": [
+   "R025",
+   "R197",
+   "R198"
+  ],
+  "pages": [
+   178,
+   206
+  ],
+  "api": "RMSNorm(normalized_shape, eps=1e-06)\n  forward(x)\n  extra_repr()\ncompare_with_layernorm(input_tensor, normalized_shape=None, eps=1e-06)\nanalyze_difference(input_tensor, normalized_shape=None, eps=1e-06)",
+  "appendix": [
+   654,
+   659,
+   705,
+   710
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q28",
+  "zh": "归一化的位置怎样影响残差与梯度？",
+  "en": "Comparing normalization positions",
+  "group": [
+   "Transformer 块与残差路径",
+   "Transformer blocks and residual paths"
+  ],
+  "refs": [
+   "R409",
+   "R199",
+   "R200"
+  ],
+  "pages": [
+   180,
+   208
+  ],
+  "api": "MultiHeadAttention(d_model, n_heads, dropout=0.1)\n  forward(x, mask=None)\nFeedForward(d_model, d_ff, dropout=0.1)\n  forward(x)\nTransformerBlock(d_model, n_heads, d_ff, dropout=0.1, norm_strategy='pre',\n    norm_type='layernorm')\n  forward(x, mask=None)\n  register_gradient_hooks()\nRMSNorm(d_model, eps=1e-06)\n  forward(x)\ncreate_causal_mask(seq_len, device='cpu')\ncompare_normalization_strategies(blocks, x, mask=None, num_steps=100)\nanalyze_gradient_flow(block, x, mask=None)",
+  "appendix": [
+   675,
+   685,
+   726,
+   736
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q23",
+  "zh": "怎样搭一个不会读取未来的解码器块？",
+  "en": "A decoder block that cannot read the future",
+  "group": [
+   "Transformer 块与残差路径",
+   "Transformer blocks and residual paths"
+  ],
+  "refs": [
+   "R402",
+   "R201",
+   "R202"
+  ],
+  "pages": [
+   182,
+   210
+  ],
+  "api": "CausalSelfAttention(d_model, n_heads, dropout=0.1)\n  forward(x, mask=None)\nSwiGLU\n  forward(x)\nGEGLU\n  forward(x)\nGatedMLP(d_model, d_ff, dropout=0.1, activation='swiglu')\n  forward(x)\nDecoderBlock(d_model, n_heads, d_ff, dropout=0.1, activation='swiglu')\n  forward(x, mask=None)",
+  "appendix": [
+   704,
+   710,
+   755,
+   761
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q24",
+  "zh": "解码器怎样读原文又不泄漏未来译文？",
+  "en": "Reading a source sequence without leaking target tokens",
+  "group": [
+   "Transformer 块与残差路径",
+   "Transformer blocks and residual paths"
+  ],
+  "refs": [
+   "R044",
+   "R203",
+   "R204"
+  ],
+  "pages": [
+   184,
+   212
+  ],
+  "api": "MultiHeadAttention(d_model, num_heads, dropout=0.1)\n  split_heads(x)\n  combine_heads(x)\n  forward(query, key, value, mask=None)\nPositionwiseFeedForward(d_model, d_ff, dropout=0.1)\n  forward(x)\nEncoderBlock(d_model, num_heads, d_ff, dropout=0.1)\n  forward(src, src_mask=None)\nDecoderBlock(d_model, num_heads, d_ff, dropout=0.1)\n  forward(tgt, memory, tgt_mask=None, memory_mask=None)\ngenerate_causal_mask(size, device=None)\ngenerate_padding_mask(seq, pad_idx=0)",
+  "appendix": [
+   723,
+   732,
+   774,
+   783
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q29",
+  "zh": "怎样把词元位置编码进查询和键？",
+  "en": "Which channels form a rotary pair?",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R047",
+   "R205",
+   "R206"
+  ],
+  "pages": [
+   186,
+   214
+  ],
+  "api": "rotate_half(x)\napply_rotary_pos_emb(q, k, cos, sin, position_ids=None, rotary_dim=None)\nprecompute_freqs_cis(dim, seq_len, theta=10000.0, device=None)",
+  "appendix": [
+   747,
+   751,
+   798,
+   802
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q30",
+  "zh": "已有历史缓存时，新词应该从哪里开始旋转？",
+  "en": "Continuing a rotation after a cached prefix",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R047",
+   "R207",
+   "R208"
+  ],
+  "pages": [
+   188,
+   216
+  ],
+  "api": "apply_rotary_pos_emb(q, k, position_ids, max_seq_len=2048, base=10000)\napply_rotary_pos_emb_explicit(q, k, position_ids, max_seq_len=2048,\n    base=10000)",
+  "appendix": [
+   753,
+   756,
+   804,
+   807
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q71",
+  "zh": "分段续写时，RoPE 的位置从哪里接上？",
+  "en": "Carrying rotary positions across chunks",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R209",
+   "R210",
+   "R047"
+  ],
+  "pages": [
+   190,
+   218
+  ],
+  "api": "rotate_chunk(q, k, valid, offset, base=10000.0, step=1.0)",
+  "appendix": [
+   768,
+   770,
+   819,
+   821
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q31",
+  "zh": "扩展上下文时怎样保留短句的旋转结果？",
+  "en": "Extending a window without changing short requests",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R055",
+   "R211",
+   "R212",
+   "R213"
+  ],
+  "pages": [
+   191,
+   219
+  ],
+  "api": "RoPEWithScaling(dim, max_seq_len, base=10000.0, scaling_strategy='linear',\n    scaling_factor=1.0, device=None)\n  apply_rotary_pos_emb(x, seq_len=None)",
+  "appendix": [
+   771,
+   773,
+   822,
+   824
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q32",
+  "zh": "如何让 ALiBi 降低远处词元的权重？",
+  "en": "The sign of a distance penalty",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R054",
+   "R214",
+   "R215"
+  ],
+  "pages": [
+   192,
+   221
+  ],
+  "api": "get_alibi_slopes(n_heads)\nbuild_alibi_bias(seq_len, n_heads, device=None, *, mode='signed')\nalibi_attention(query, key, value, use_causal_mask=True, return_scores=False,\n    *, mode='signed')\ndistance_penalty_attention(query, key, value, use_causal_mask=True,\n    return_scores=False)",
+  "appendix": [
+   786,
+   791,
+   837,
+   842
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q33",
+  "zh": "怎样定位 RoPE 中位置轴与头轴的错位？",
+  "en": "When a position index lands on the head axis",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R216",
+   "R217",
+   "R218"
+  ],
+  "pages": [
+   194,
+   223
+  ],
+  "api": "FixedRoPE(dim, max_seq_len=2048, base=10000.0)\n  forward(x, position_ids=None)\napply_rope(x, dim, max_seq_len=2048, base=10000.0, use_fixed=True)",
+  "appendix": [
+   801,
+   808,
+   852,
+   859
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q34",
+  "zh": "图像的行列坐标如何分别参与旋转？",
+  "en": "Rotating rows and columns independently",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R219",
+   "R220"
+  ],
+  "pages": [
+   196,
+   225
+  ],
+  "api": "axial(q, k, coords, widths=None, base=10000.0)",
+  "appendix": [
+   810,
+   811,
+   861,
+   862
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q35",
+  "zh": "如何公平比较四种位置编码？",
+  "en": "Comparing four ways to encode position",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R044",
+   "R047",
+   "R054",
+   "R221",
+   "R222"
+  ],
+  "pages": [
+   197,
+   227
+  ],
+  "api": "rotate(x, cs)\nCopyHead(kind, width=16, limit=128)\n  prepare(n)\n  forward(ids)\nbatch(n, seed)\nprevious_targets(ids, count)\nexperiment(kind)",
+  "appendix": [
+   812,
+   814,
+   863,
+   865
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q81",
+  "zh": "双向前缀和因果续写如何共享位置编号？",
+  "en": "Continuous positions across a bidirectional prefix",
+  "group": [
+   "位置编码与序列边界",
+   "Position and sequence boundaries"
+  ],
+  "refs": [
+   "R223",
+   "R224",
+   "R050"
+  ],
+  "pages": [
+   199,
+   229
+  ],
+  "api": "rotate_half(x)\nprefix_mask(n, p, device=None)\napply_rope_bidirectional(q, k, prefix_length, position_ids, head_dim,\n    theta=10000.0)",
+  "appendix": [
+   815,
+   818,
+   866,
+   869
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q75",
+  "zh": "每层只旋转部分通道，哪些缓存能共用？",
+  "en": "Sharing rotary tables across layers",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R225",
+   "R226",
+   "R047"
+  ],
+  "pages": [
+   201,
+   231
+  ],
+  "api": "rotate_half(x)\nLayerWiseRoPE(head_dim, num_layers, rotary_pct_per_layer, max_seq_len=8192,\n    theta=10000.0, device=None)\n  apply_rope_layer(q, k, layer_idx, position_ids=None)\n  get_rotary_dim(layer_idx)\n  get_rotary_pct(layer_idx)",
+  "appendix": [
+   821,
+   827,
+   872,
+   878
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q76",
+  "zh": "怎样避免半精度把相邻位置合并？",
+  "en": "Preserving neighboring positions in half precision",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R227",
+   "R228",
+   "R047"
+  ],
+  "pages": [
+   203,
+   233
+  ],
+  "api": "rotate_half(x)\ncompute_stable_freqs(dim, max_position, theta=10000.0, device=None,\n    dtype=torch.float32, use_fp16_safe=True)\nstable_apply_rotary_pos_emb(q, k, position_ids, head_dim, max_position=131072,\n    theta=10000.0, use_fp16_safe=True)\nNumericallyStableRoPE(head_dim, max_position=131072, theta=10000.0,\n    device=None)\n  forward(q, k, position_ids)",
+  "appendix": [
+   839,
+   845,
+   890,
+   896
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q77",
+  "zh": "长对话超出旋转表后，如何增量扩容？",
+  "en": "Extending a rotary cache without changing its prefix",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R229",
+   "R230",
+   "R047"
+  ],
+  "pages": [
+   205,
+   235
+  ],
+  "api": "rotate_half(x)\nDynamicRoPE(head_dim, initial_max_seq_len=2048, extension_factor=2.0,\n    theta=10000.0, device=None)\n  extend_to_length(new_max_length)\n  apply_rope(q, k, position_ids)\n  forward(q, k, position_ids)\n  get_current_max_length()",
+  "appendix": [
+   849,
+   855,
+   900,
+   906
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q78",
+  "zh": "如何定位穿过 RoPE 的异常梯度？",
+  "en": "Tracing gradients through rotary embeddings",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R231",
+   "R232",
+   "R233"
+  ],
+  "pages": [
+   207,
+   237
+  ],
+  "api": "rotate_half(x)\napply_rotary_pos_emb(q, k, cos, sin)\nRoPEGradientAnalyzer(head_dim, track_positions=True, detect_anomalies=True,\n    position_bin_size=512)\n  reset_stats()\n  analyze_forward(q, k, position_ids, *, layer=0, q_rot=_UNOBSERVED,\n      k_rot=_UNOBSERVED)\n  analyze_backward(q_grad, k_grad, position_ids, *, layer=0,\n      q_rot_grad=_UNOBSERVED, k_rot_grad=_UNOBSERVED, parameters=None)\n  get_summary()\n  plot_gradient_flow(path, *, layer=None)\nbenchmark_overhead(*, device='cpu', steps=128, repeats=5, sample_every=128)",
+  "appendix": [
+   862,
+   871,
+   913,
+   922
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q79",
+  "zh": "共享键值时，RoPE 应在分组前还是分组后做？",
+  "en": "Rotating shared keys before expanding query groups",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R234",
+   "R235",
+   "R063",
+   "R047"
+  ],
+  "pages": [
+   209,
+   239
+  ],
+  "api": "rotate_half(x)\nprecompute_freqs_cis(dim, seq_len, theta=10000.0, device=None)\napply_rope_mqa(q, k, v, position_ids, head_dim, num_kv_heads=1, theta=10000.0)\nMultiQueryAttentionWithRoPE(embed_dim, num_heads, num_kv_heads=1,\n    theta=10000.0, dropout=0.0)\n  forward(x, position_ids, attn_mask=None)",
+  "appendix": [
+   876,
+   882,
+   927,
+   933
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q80",
+  "zh": "怎样让并发请求复用同一张旋转表？",
+  "en": "Sharing a rotary table across concurrent lookups",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R236",
+   "R237",
+   "R238"
+  ],
+  "pages": [
+   211,
+   241
+  ],
+  "api": "rotate_half(x)\nRoPECacheManager(head_dim, max_seq_len, device=None, theta=10000.0,\n    dtype=torch.float32)\n  get_cached_rope(position_ids)\n  apply_cached_rope(q, k, position_ids)\n  warm_cache(positions)\n  get_cache_stats()\n  reset_stats()\n  get_memory_usage()",
+  "appendix": [
+   886,
+   892,
+   937,
+   943
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q82",
+  "zh": "上下文扩展后，RoPE 应该怎样缩放？",
+  "en": "Comparing rotary scaling rules on the same targets",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R211",
+   "R239",
+   "R240",
+   "R241"
+  ],
+  "pages": [
+   213,
+   243
+  ],
+  "api": "rotate_half(x)\napply_rope_with_scaling(q, k, position_ids, scaling_method, target_length,\n    training_length, head_dim=None, theta=10000.0)\ncompare_contexts(steps=45, repeats=5, *, fixed_target=None)",
+  "appendix": [
+   896,
+   900,
+   947,
+   951
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q83",
+  "zh": "怎样确认 RoPE 加速测试测的是同一件事？",
+  "en": "Benchmarking equivalent rotary implementations",
+  "group": [
+   "RoPE 精度、共享与性能",
+   "RoPE precision and reuse"
+  ],
+  "refs": [
+   "R242",
+   "R243",
+   "R047"
+  ],
+  "pages": [
+   215,
+   245
+  ],
+  "api": "rotate_half(x)\nRoPEBenchmark(head_dim, theta=10000.0)\n  rope_standard(q, k, position_ids)\n  rope_complex(q, k, position_ids)\n  rope_matrix(q, k, position_ids)\n  benchmark_implementation(method, batch_size, seq_len, num_iterations=100,\n      device='cpu')\n  profile_trace(method, path, device='cpu', length=128, iterations=5)",
+  "appendix": [
+   904,
+   908,
+   955,
+   959
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q07",
+  "zh": "多卡累积梯度时，在哪一步裁剪？",
+  "en": "Clipping a synchronized update",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R415",
+   "R244",
+   "R245"
+  ],
+  "pages": [
+   217,
+   247
+  ],
+  "api": "train_with_accelerate(model, train_dataloader, eval_dataloader, optimizer,\n    lr_scheduler, num_epochs, gradient_accumulation_steps=1,\n    max_grad_norm=1.0, output_dir='./checkpoints', logging_steps=10,\n    save_steps=500, resume_from_checkpoint=None, mixed_precision='no')\nevaluate(model, eval_dataloader, accelerator)\ntrain_with_accelerate_mixed_precision(model, train_dataloader,\n    eval_dataloader, optimizer, lr_scheduler, num_epochs,\n    gradient_accumulation_steps=1, max_grad_norm=1.0,\n    output_dir='./checkpoints', logging_steps=10, save_steps=500,\n    resume_from_checkpoint=None, mixed_precision='no')",
+  "appendix": [
+   911,
+   918,
+   962,
+   969
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q26",
+  "zh": "如何靠重算激活降显存并核对梯度？",
+  "en": "Recomputing activations and checking gradients",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R132",
+   "R246",
+   "R247",
+   "R248"
+  ],
+  "pages": [
+   219,
+   249
+  ],
+  "api": "CheckpointedModel(model, use_checkpointing=False, checkpoint_segments=2)\n  forward(x)\n  get_memory_stats()\n  reset_memory_stats()\ncompare_checkpointing_effect(model, input_tensor, checkpoint_segments=2)",
+  "appendix": [
+   920,
+   927,
+   971,
+   978
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q43",
+  "zh": "混合精度训练遇到溢出时应跳过哪些操作？",
+  "en": "Skipping an entire optimizer update on overflow",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R030",
+   "R249",
+   "R250"
+  ],
+  "pages": [
+   221,
+   251
+  ],
+  "api": "train(model, batches, optimizer, scaler, *, max_norm=1.0, inject=None)",
+  "appendix": [
+   940,
+   942,
+   991,
+   993
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q74",
+  "zh": "混合精度训练中，第一处坏数在哪里？",
+  "en": "Locating the first nonfinite value in mixed precision",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R251",
+   "R252",
+   "R030"
+  ],
+  "pages": [
+   223,
+   253
+  ],
+  "api": "stats(t)\nGuardedSGD(model, lr, scale=128.0)\n  step(x, target, objective)",
+  "appendix": [
+   943,
+   946,
+   994,
+   997
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q45",
+  "zh": "ZeRO-2 怎样让每个参数只更新一次？",
+  "en": "Assigning each Adam update to exactly one rank",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R138",
+   "R253",
+   "R254"
+  ],
+  "pages": [
+   225,
+   255
+  ],
+  "api": "ShardedAdam(weights, world, lr=0.01, beta1=0.9, beta2=0.999, eps=1e-08)\n  gather()\n  update(local_grads)",
+  "appendix": [
+   948,
+   950,
+   999,
+   1001
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q46",
+  "zh": "FSDP 如何把分片还原成同一个线性层？",
+  "en": "Reconstructing a linear layer from parameter shards",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R403",
+   "R255",
+   "R256"
+  ],
+  "pages": [
+   227,
+   257
+  ],
+  "api": "LinearWrapper(weight, world, mode='fsdp', sizes=None)\n  split(w)\n  gather()\n  forward(x)\n  step(batches, lr=0.01)",
+  "appendix": [
+   951,
+   953,
+   1002,
+   1004
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q73",
+  "zh": "多卡训练卡住，最早是哪次通信没对上？",
+  "en": "Finding the first unmatched collective",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R257",
+   "R258",
+   "R137"
+  ],
+  "pages": [
+   229,
+   259
+  ],
+  "api": "Call(op, shape, dtype, root=None, group='train')\nfirst_mismatch(logs)\ntrain_step(inputs, *, timeout=1.0, reproduce=False)",
+  "appendix": [
+   954,
+   956,
+   1005,
+   1007
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q50",
+  "zh": "多卡日志乱序又重发，怎样算全局指标？",
+  "en": "Global metrics under late and repeated reports",
+  "group": [
+   "训练更新、并行与故障定位",
+   "Updates and parallel training"
+  ],
+  "refs": [
+   "R259",
+   "R260"
+  ],
+  "pages": [
+   230,
+   261
+  ],
+  "api": "Report(step, rank, tokens, seconds, loss_sum, correct, count)\nMetrics(world, window)\n  add(r)\n  snapshot()",
+  "appendix": [
+   957,
+   959,
+   1008,
+   1010
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q08",
+  "zh": "训练中断时，最后一次有效更新是哪一步？",
+  "en": "Recovering the last completed training step",
+  "group": [
+   "保存与恢复训练",
+   "Saving and resuming training"
+  ],
+  "refs": [
+   "R261",
+   "R262",
+   "R140"
+  ],
+  "pages": [
+   232,
+   263
+  ],
+  "api": "StepMetrics(step, tokens_per_sec, step_time_ms, peak_memory_mb, timestamp)\nMonitoringCallback(save_dir)\n  on_init_end(args, state, control, **kwargs)\n  on_train_begin(args, state, control, **kwargs)\n  protect(trainer)\n  on_step_begin(args, state, control, **kwargs)\n  on_step_end(args, state, control, **kwargs)\n  on_train_end(args, state, control, **kwargs)\n  restore_checkpoint(checkpoint_dir, model, optimizer, lr_scheduler=None, *,\n      scaler=None)\n  get_metrics()\nEnhancedMonitoringCallback(save_dir, window_size=10, memory_threshold_mb=None,\n    throughput_threshold=None)\n  on_step_end(args, state, control, **kwargs)\n  get_metrics()",
+  "appendix": [
+   960,
+   971,
+   1011,
+   1022
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q44",
+  "zh": "梯度还没累积完就中断，怎样接着训练？",
+  "en": "Resuming in the middle of a gradient accumulation window",
+  "group": [
+   "保存与恢复训练",
+   "Saving and resuming training"
+  ],
+  "refs": [
+   "R263",
+   "R264",
+   "R030"
+  ],
+  "pages": [
+   234,
+   265
+  ],
+  "api": "Loop(model, k, lr=0.1)\n  commit()\n  run(batches, stop=None)\n  save()\n  load(state)",
+  "appendix": [
+   990,
+   993,
+   1041,
+   1044
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q47",
+  "zh": "保存中途崩溃，读者会读到半份检查点吗？",
+  "en": "Publishing an entire checkpoint in one rename",
+  "group": [
+   "保存与恢复训练",
+   "Saving and resuming training"
+  ],
+  "refs": [
+   "R141",
+   "R265",
+   "R266"
+  ],
+  "pages": [
+   236,
+   267
+  ],
+  "api": "sync_dir(path)\ndurable(path, data)\nencode(obj)\nsave(root, step, state, rng, cursor, *, before_publish=None)\nread(folder)",
+  "appendix": [
+   995,
+   997,
+   1046,
+   1048
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q48",
+  "zh": "如何保证恢复后下一步训练不走样？",
+  "en": "Recovering the same next training step",
+  "group": [
+   "保存与恢复训练",
+   "Saving and resuming training"
+  ],
+  "refs": [
+   "R267",
+   "R268",
+   "R140"
+  ],
+  "pages": [
+   238,
+   269
+  ],
+  "api": "Trainer(data, seed=42)\n  update()\n  snapshot()\n  restore(raw)",
+  "appendix": [
+   999,
+   1001,
+   1050,
+   1052
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q49",
+  "zh": "怎样找到最近一个真正能恢复的检查点？",
+  "en": "Falling back to the newest usable checkpoint",
+  "group": [
+   "保存与恢复训练",
+   "Saving and resuming training"
+  ],
+  "refs": [
+   "R269",
+   "R270",
+   "R140"
+  ],
+  "pages": [
+   240,
+   271
+  ],
+  "api": "load_one(folder, expected_step, width)\nrecover(root, width)\nfixture(root, step, payload, complete=True)",
+  "appendix": [
+   1003,
+   1005,
+   1054,
+   1056
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q72",
+  "zh": "数据已经预取，恢复训练该从哪一批开始？",
+  "en": "Resuming after the last committed batch",
+  "group": [
+   "保存与恢复训练",
+   "Saving and resuming training"
+  ],
+  "refs": [
+   "R271",
+   "R272",
+   "R701"
+  ],
+  "pages": [
+   241,
+   273
+  ],
+  "api": "mismatch(expected, observed)\nLoader(orders, size, drop_last=False)\n  prefetch(depth)\n  commit(batch)\n  save(path, model)\n  resume(path)\nupdate(loader, batch, model)",
+  "appendix": [
+   1006,
+   1009,
+   1057,
+   1060
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q01",
+  "zh": "如何让长短不同的提示词一起生成？",
+  "en": "Generating from uneven prompts",
+  "group": [
+   "批量生成、会话与流式响应",
+   "Batches, sessions and streams"
+  ],
+  "refs": [
+   "R273",
+   "R274"
+  ],
+  "pages": [
+   243,
+   275
+  ],
+  "api": "make_fixture(folder)\ngenerate(folder, prompts)",
+  "appendix": [
+   1011,
+   1013,
+   1062,
+   1064
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q12",
+  "zh": "按长度组批后，结果如何交还原请求？",
+  "en": "Returning length-sorted batches to their callers",
+  "group": [
+   "批量生成、会话与流式响应",
+   "Batches, sessions and streams"
+  ],
+  "refs": [
+   "R275",
+   "R276"
+  ],
+  "pages": [
+   244,
+   277
+  ],
+  "api": "DynamicBatcher(max_batch_size, max_length)\n  tokenize(text)\n  detokenize(tokens, valid_length=None)\n  pad_batch(batch_tokens)\n  process_batch(prompts)\n  mock_llm_forward(batch_tokens)\nAdaptiveDynamicBatcher(max_batch_size, max_length, length_threshold=512)\n  get_adaptive_batch_size(seq_length)\n  process_batch(prompts)\ncalculate_padding_ratio(prompts, batcher)",
+  "appendix": [
+   1015,
+   1021,
+   1066,
+   1072
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q11",
+  "zh": "怎样在流式生成中完整隐藏停止词？",
+  "en": "Keeping stop sequences out of a stream",
+  "group": [
+   "批量生成、会话与流式响应",
+   "Batches, sessions and streams"
+  ],
+  "refs": [
+   "R277",
+   "R278",
+   "R273"
+  ],
+  "pages": [
+   246,
+   279
+  ],
+  "api": "GenerationConfig(strategy='greedy', num_beams=1, top_k=50, top_p=0.9,\n   temperature=1.0, repetition_penalty=1.0, max_length=512, min_length=0,\n   stop_sequences=field(default_factory=list), eos_token_id=2,\n   pad_token_id=0, stream=True, batch_size=1, callback=None)\n  validate()\nBeamHypothesis(tokens, score, is_finished=False, committed=0)\n  length_normalized_score    [property]\n  normalized(score, length)\nLogitsProcessor\n  apply_temperature(logits, temperature)\n  apply_repetition_penalty(logits, input_ids, penalty)\n  apply_min_length_penalty(logits, current_length, min_length, eos_token_id)\n  top_k_filtering(logits, top_k)\n  top_p_filtering(logits, top_p)\nStopSequenceChecker(stop_sequences)\n  update(token_id)\n  reset()\nAdvancedGenerator(model, tokenizer)\n  generate(input_ids, config=None, **kwargs)\n  generate_batch(batch_input_ids, config=None, **kwargs)\ngenerate(model, tokenizer, input_text, strategy='greedy', max_length=100,\n    temperature=1.0, top_k=50, top_p=0.9, num_beams=1, repetition_penalty=1.0,\n    stop_sequences=None, stream=True, **kwargs)",
+  "appendix": [
+   1022,
+   1032,
+   1073,
+   1083
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q13",
+  "zh": "多轮对话截断后，旧缓存还能用吗？",
+  "en": "Reusing a conversation cache after truncation",
+  "group": [
+   "批量生成、会话与流式响应",
+   "Batches, sessions and streams"
+  ],
+  "refs": [
+   "R062",
+   "R279",
+   "R280",
+   "R281"
+  ],
+  "pages": [
+   248,
+   281
+  ],
+  "api": "MultiTurnDialogue(model, tokenizer, max_length=2048)\n  add_turn(user_input, max_new_tokens=50)\n  reset()\n  get_cache_info()\nMultiTurnDialogueWithSystemPrompt(model, tokenizer, system_prompt='',\n    max_length=2048)\n  reset()",
+  "appendix": [
+   1036,
+   1043,
+   1087,
+   1094
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q14",
+  "zh": "设置相同种子后，如何定位生成差异？",
+  "en": "Locating the first difference between generation runs",
+  "group": [
+   "批量生成、会话与流式响应",
+   "Batches, sessions and streams"
+  ],
+  "refs": [
+   "R405",
+   "R282",
+   "R283"
+  ],
+  "pages": [
+   250,
+   283
+  ],
+  "api": "ReproducibleGenerator(model_name, seed=42, device=None,\n    force_deterministic=True)\n  generate(prompt, max_length=50, strategy='greedy', **kwargs)\n  batch_generate(prompts, max_length=50, strategy='greedy', **kwargs)\n  verify_reproducibility(prompt, n_runs=3, **kwargs)\nquick_test()",
+  "appendix": [
+   1052,
+   1062,
+   1103,
+   1113
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q38",
+  "zh": "温度、Top-k 和 Top-p 应按什么顺序使用？",
+  "en": "Temperature, top-k and the boundary of the nucleus",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R056",
+   "R284",
+   "R285"
+  ],
+  "pages": [
+   252,
+   285
+  ],
+  "api": "TemperatureSampler(temperature=1.0, top_k=None, top_p=None, seed=None)\n  sample(logits)\n  get_probabilities(logits)",
+  "appendix": [
+   1064,
+   1067,
+   1115,
+   1118
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q39",
+  "zh": "重复惩罚怎样处理负分和多次出现的词？",
+  "en": "Penalizing repeated tokens with signed logits",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R286",
+   "R287"
+  ],
+  "pages": [
+   254,
+   287
+  ],
+  "api": "RepetitionPenalizer(penalty_type=PenaltyType.REPETITION, penalty=1.2,\n    penalty_alpha=0.0, penalty_beta=0.0)\n  apply(logits, token_ids_history)",
+  "appendix": [
+   1072,
+   1074,
+   1123,
+   1125
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q40",
+  "zh": "用了长度惩罚，束搜索何时能提前结束？",
+  "en": "A safe stopping bound for length-normalized beam search",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R288",
+   "R289",
+   "R058"
+  ],
+  "pages": [
+   256,
+   289
+  ],
+  "api": "Beam(tokens, logp, ended)\n  score(alpha)\nbeam_search(model, prompt=(), *, eos=0, width=4, n_best=1, max_new=32,\n    alpha=1.0, early_stopping=True)",
+  "appendix": [
+   1075,
+   1077,
+   1126,
+   1128
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q90",
+  "zh": "怎样让不同束组探索不同的续写？",
+  "en": "Encouraging different continuations across beam groups",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R060",
+   "R290",
+   "R291"
+  ],
+  "pages": [
+   258,
+   291
+  ],
+  "api": "diverse_beam_search(logits, num_beams, num_groups, diversity_penalty,\n    max_length, length_penalty=1.0, eos_token_id=2, pad_token_id=0)",
+  "appendix": [
+   1078,
+   1081,
+   1129,
+   1132
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q41",
+  "zh": "怎样让模型只生成符合格式的编号？",
+  "en": "Decoding an identifier under a whole-string constraint",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R292",
+   "R293",
+   "R059"
+  ],
+  "pages": [
+   260,
+   293
+  ],
+  "api": "decode(model, *, allowed=None, pattern=None, eos='<end>', max_tokens=12,\n    max_nodes=10000)",
+  "appendix": [
+   1093,
+   1095,
+   1144,
+   1146
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q93",
+  "zh": "提示词停在半个单词时如何续写？",
+  "en": "Completing a prompt that ends inside a token",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R294",
+   "R295",
+   "R059"
+  ],
+  "pages": [
+   262,
+   295
+  ],
+  "api": "token_healing(prompt_tokens, logits, tokenizer_vocab, max_new_tokens,\n    temperature=1.0, *, fallback_token_id=None)",
+  "appendix": [
+   1096,
+   1099,
+   1147,
+   1150
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q91",
+  "zh": "推测采样拒绝草稿后该从哪里补抽？",
+  "en": "Sampling the residual after rejecting a draft",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R057",
+   "R296",
+   "R297"
+  ],
+  "pages": [
+   264,
+   297
+  ],
+  "api": "speculative_sampling(draft_logits, target_logits, draft_tokens, gamma=5,\n    temperature=1.0)",
+  "appendix": [
+   1111,
+   1114,
+   1162,
+   1165
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q92",
+  "zh": "怎样放大提示词对采样结果的影响？",
+  "en": "Amplifying a conditioning signal before sampling",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R416",
+   "R298",
+   "R299"
+  ],
+  "pages": [
+   265,
+   299
+  ],
+  "api": "classifier_free_guidance_sampling(conditional_logits, unconditional_logits,\n    guidance_scale, max_length, temperature=1.0, top_k=None, top_p=None,\n    eos_token_id=2)",
+  "appendix": [
+   1125,
+   1128,
+   1176,
+   1179
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q94",
+  "zh": "如何根据上一步采样更新下一步的阈值？",
+  "en": "Updating a surprise threshold after each draw",
+  "group": [
+   "采样、搜索与约束生成",
+   "Sampling and search"
+  ],
+  "refs": [
+   "R300",
+   "R301",
+   "R302"
+  ],
+  "pages": [
+   267,
+   301
+  ],
+  "api": "mirostat_step(logits, threshold, tau, learning_rate=1.0, generator=None)\nmirostat_sampling(logits, target_perplexity, max_length, learning_rate=1.0,\n    initial_mu=None, eos_token_id=2, *, generator=None)",
+  "appendix": [
+   1141,
+   1145,
+   1192,
+   1196
+  ],
+  "signatureAt": 2
+ },
+ {
+  "id": "K02",
+  "zh": "逐词解码能省掉哪些重复计算？",
+  "en": "Counting projections during incremental decoding",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R303",
+   "R062"
+  ],
+  "pages": [
+   269,
+   303
+  ],
+  "api": "Decoder()\n  feed(values, valid=None)\n  feed_position(value, valid=True)\n  replace_suffix(start, values)\ncompare(prefix, suffix)",
+  "appendix": [
+   1159,
+   1160,
+   1210,
+   1211
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "K01",
+  "zh": "批次换序时怎样保持各层缓存对齐？",
+  "en": "Reordering a multilayer cache",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R304",
+   "R062"
+  ],
+  "pages": [
+   271,
+   305
+  ],
+  "api": "Cache(names, depth)\n  append(name, pairs)\n  truncate(name, length)\n  reorder(rows)",
+  "appendix": [
+   1161,
+   1162,
+   1212,
+   1213
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "K03",
+  "zh": "批内请求提前结束时，怎样安全移除？",
+  "en": "Removing finished requests from a batch",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R305",
+   "R143"
+  ],
+  "pages": [
+   272,
+   307
+  ],
+  "api": "decode(names, rounds, eos=0)",
+  "appendix": [
+   1163,
+   1164,
+   1214,
+   1215
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "K04",
+  "zh": "窗口滑动后，新词的位置从哪里算？",
+  "en": "Absolute positions in a sliding window",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R306",
+   "R307"
+  ],
+  "pages": [
+   273,
+   308
+  ],
+  "api": "Window(width=3)\n  extend(values)\n  read()",
+  "appendix": [
+   1165,
+   1166,
+   1216,
+   1217
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q36",
+  "zh": "序列跨页增长时如何追加和回收 KV？",
+  "en": "Appending and reclaiming pages in a KV cache",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R144",
+   "R308",
+   "R309"
+  ],
+  "pages": [
+   274,
+   310
+  ],
+  "api": "SequenceMetadata(seq_id, length, page_ids)\nPagedKVCache(max_pages, page_size, num_heads, head_dim, dtype=torch.float16,\n    device='cuda')\n  add_sequence(seq_id)\n  append_tokens(seq_id, new_keys, new_values)\n  remove_sequence(seq_id)\n  gather_kv(seq_id)\n  get_memory_stats()",
+  "appendix": [
+   1167,
+   1170,
+   1218,
+   1221
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q37",
+  "zh": "一张显卡还能容纳多少条序列？",
+  "en": "Estimating how many sequences fit in a KV budget",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R310",
+   "R311",
+   "R144"
+  ],
+  "pages": [
+   276,
+   312
+  ],
+  "api": "ModelConfig(num_layers, num_attention_heads, num_kv_heads, head_dim,\n   dtype=DType.FP16)\nMemoryReport(total_bytes, total_gb, per_layer_bytes, num_sequences,\n   max_seq_len, efficiency, breakdown)\nKVCacheMemoryEstimator(config)\n  estimate_single_sequence(seq_len)\n  estimate_batch(seq_lengths, padding='max_length')\n  max_batch_size(available_memory_gb, max_seq_len)\n  compare_configurations(seq_len, configs)",
+  "appendix": [
+   1173,
+   1176,
+   1224,
+   1227
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q84",
+  "zh": "量化后的 KV 如何追加、解码和核算空间？",
+  "en": "Packing and restoring quantized key and value caches",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R312",
+   "R313"
+  ],
+  "pages": [
+   278,
+   314
+  ],
+  "api": "QuantizedKVCache(num_layers, num_heads, head_dim, max_seq_len,\n    dtype=torch.float16, *, clip_abs=None)\n  quantize_int8(tensor, granularity)\n  dequantize_int8(quantized, scales)\n  quantize_int4(tensor, granularity)\n  dequantize_int4(packed, scales, original_dim)\n  append(layer_idx, keys, values, method='int8', granularity='per_token')\n  get_kv(layer_idx)\n  compute_attention(layer_idx, query, mask=None)\n  memory_saved_ratio()\ncreate_quantized_kv_cache(num_layers, num_heads, head_dim, max_seq_len,\n    dtype=torch.float16, *, clip_abs=None)",
+  "appendix": [
+   1177,
+   1186,
+   1228,
+   1237
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q85",
+  "zh": "如何给多层 KV 缓存分配统一预算？",
+  "en": "Allocating a global cache budget across layers",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R314",
+   "R315",
+   "R062"
+  ],
+  "pages": [
+   280,
+   317
+  ],
+  "api": "LayerCache(keys, values, current_seq_len, max_seq_len, access_count=0,\n   eviction_count=0)\nMultiLayerKVCacheManager(num_layers, num_heads, head_dim, memory_budget_gb,\n    allocation_policy='uniform', dtype=torch.float16, batch_size=1)\n  allocate_layer(layer_idx)\n  append(layer_idx, keys, values)\n  get_kv(layer_idx)\n  evict_tokens(layer_idx, num_tokens)\n  get_memory_usage()\n  get_available_memory()\n  clear_layer(layer_idx)\n  rebalance_memory()\n  get_statistics()\n  get_layer_quota(layer_idx)\ncreate_multi_layer_cache_manager(num_layers, num_heads, head_dim,\n    memory_budget_gb, allocation_policy='uniform', dtype=torch.float16,\n    batch_size=1)",
+  "appendix": [
+   1199,
+   1208,
+   1250,
+   1259
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q86",
+  "zh": "输入无限延长时，缓存应该淘汰谁？",
+  "en": "Evicting entries from a bounded stream",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R316",
+   "R317"
+  ],
+  "pages": [
+   282,
+   319
+  ],
+  "api": "TokenMetadata(insert_time, last_access_time, access_count, global_position)\nStreamingKVCache(num_heads, head_dim, max_tokens, eviction_policy='fifo',\n    num_protected_start=0, num_protected_end=0, dtype=torch.float16,\n    batch_size=1)\n  append(keys, values)\n  evict_one_token()\n  get_evictable_tokens()\n  is_protected(position)\n  mark_access(token_positions)\n  lookup_global(position)\n  get_kv()\n  compute_attention(query, mask=None)\n  get_statistics()\n  reset()\ncreate_streaming_kv_cache(num_heads, head_dim, max_tokens,\n    eviction_policy='fifo', num_protected_start=0, num_protected_end=0,\n    dtype=torch.float16, batch_size=1)",
+  "appendix": [
+   1214,
+   1222,
+   1265,
+   1273
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q87",
+  "zh": "分支共享前缀时，什么时候才能释放缓存？",
+  "en": "Releasing a shared prefix after a fork",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R144",
+   "R318",
+   "R319"
+  ],
+  "pages": [
+   284,
+   321
+  ],
+  "api": "CacheNode(keys, values, endpoints=0, children=field(default_factory=dict),\n   parent=None)\n  ref_count    [property]\nPrefixCachingManager(num_heads, head_dim, max_total_tokens,\n    dtype=torch.float16, batch_size=1)\n  append(seq_id, keys, values)\n  fork_sequence(parent_id, child_id)\n  get_kv(seq_id)\n  find_common_prefix(seq_ids)\n  compute_memory_savings()\n  get_sharing_statistics()\n  delete_sequence(seq_id)\ncreate_prefix_caching_manager(num_heads, head_dim, max_total_tokens,\n    dtype=torch.float16)\nTokenPrefixCache(capacity)\n  register(request, tokens, keys, values)\n  lookup(tokens)\n  release(request)",
+  "appendix": [
+   1225,
+   1230,
+   1276,
+   1281
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q88",
+  "zh": "删减 KV 后，怎样判断输出还可信？",
+  "en": "Testing the error of a lossy cache",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R320",
+   "R321"
+  ],
+  "pages": [
+   286,
+   323
+  ],
+  "api": "CompressedKVCache(num_heads, head_dim, max_tokens, dtype=torch.float16)\n  append(keys, values, method='none', **kwargs)\n  append_incremental(keys, values, queries, *, threshold, keep_recent, max_error)\n  get_kv()\n  compute_attention(query, mask=None)\n  measure_quality(baseline_output, queries)\n  get_compression_stats()\n  auto_compress(target_ratio, max_quality_loss, queries=None)\ncreate_compressed_kv_cache(num_heads, head_dim, max_tokens,\n    dtype=torch.float16)",
+  "appendix": [
+   1232,
+   1238,
+   1283,
+   1289
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q89",
+  "zh": "稀疏注意力如何避免重复读取同一位置？",
+  "en": "Counting each sparse attention position once",
+  "group": [
+   "KV 缓存、显存与长序列",
+   "KV memory and long sequences"
+  ],
+  "refs": [
+   "R322",
+   "R323",
+   "R065"
+  ],
+  "pages": [
+   288,
+   326
+  ],
+  "api": "SparseKVCache(num_heads, head_dim, local_window=64, num_global_tokens=10,\n    stride=50, max_seq_len=4096, dtype=torch.float16)\n  set_pattern(local_window, global_tokens, stride)\n  append(keys, values)\n  strided_positions    [property]\n  strided_keys    [property]\n  strided_values    [property]\n  get_sparse_kv(position=None)\n  compute_sparse_attention(query, mask=None)\n  num_stored_tokens()\n  get_memory_savings()\n  get_attention_mask(seq_len=None)\ncreate_sparse_kv_cache(num_heads, head_dim, local_window=64,\n    num_global_tokens=10, stride=50, max_seq_len=4096, dtype=torch.float16)",
+  "appendix": [
+   1243,
+   1247,
+   1294,
+   1298
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q52",
+  "zh": "各卡样本数不同，CLIP 正例该指向哪一列？",
+  "en": "Global positive indices for uneven CLIP batches",
+  "group": [
+   "图文对比学习与检索",
+   "Image–text retrieval"
+  ],
+  "refs": [
+   "R110",
+   "R324",
+   "R325"
+  ],
+  "pages": [
+   290,
+   328
+  ],
+  "api": "symmetric_ce(scores)\nclip_loss(shards, temperature=0.07, block=256)",
+  "appendix": [
+   1251,
+   1253,
+   1302,
+   1304
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q55",
+  "zh": "一张图有多个正确标题，损失怎么计算？",
+  "en": "Independent image–text decisions with multiple positives",
+  "group": [
+   "图文对比学习与检索",
+   "Image–text retrieval"
+  ],
+  "refs": [
+   "R326",
+   "R327",
+   "R328"
+  ],
+  "pages": [
+   291,
+   330
+  ],
+  "api": "pair_loss(scores, positive=None)\nsiglip(images, text, scale=1.0, bias=0.0, positive=None)",
+  "appendix": [
+   1255,
+   1257,
+   1306,
+   1308
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q97",
+  "zh": "图文配对和图注生成怎样共用一次训练？",
+  "en": "Balancing retrieval against caption generation",
+  "group": [
+   "图文对比学习与检索",
+   "Image–text retrieval"
+  ],
+  "refs": [
+   "R329",
+   "R330",
+   "R110"
+  ],
+  "pages": [
+   293,
+   332
+  ],
+  "api": "vision_language_alignment_loss(vision_embeddings, text_embeddings,\n    caption_logits, caption_labels, caption_mask, temperature=0.07,\n    lambda_contrastive=1.0, lambda_caption=1.0, *, hard_negative_k=None,\n    caption_reduction='token_mean')\nVisionLanguageAlignmentLoss(temperature=0.07, lambda_contrastive=1.0,\n    lambda_caption=1.0, *, hard_negative_k=None,\n    caption_reduction='token_mean')\n  forward(vision_embeddings, text_embeddings, caption_logits, caption_labels,\n      caption_mask)\nscaled_alignment_step(loss, optimizer, scaler)",
+  "appendix": [
+   1259,
+   1263,
+   1310,
+   1314
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q103",
+  "zh": "检索训练选出的难负例，都进入损失了吗？",
+  "en": "Which negatives actually reach the retrieval loss?",
+  "group": [
+   "图文对比学习与检索",
+   "Image–text retrieval"
+  ],
+  "refs": [
+   "R331",
+   "R332",
+   "R108"
+  ],
+  "pages": [
+   295,
+   334
+  ],
+  "api": "CrossModalRetrieval(image_encoder, text_encoder, temperature=0.07,\n    num_hard_negatives=4)\n  encode_images(images)\n  encode_texts(texts)\n  compute_similarity(image_embeds, text_embeds)\n  mine_hard_negatives(similarity, labels)\n  compute_retrieval_loss(image_embeds, text_embeds)\n  retrieve(query_embeds, candidate_embeds, top_k=5)\ncross_modal_retrieval_loss(image_features, text_features, temperature=0.07)",
+  "appendix": [
+   1269,
+   1274,
+   1320,
+   1325
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q51",
+  "zh": "怎样把一张图按固定次序切成视觉词元？",
+  "en": "Projecting image patches in row-major order",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R106",
+   "R333",
+   "R334"
+  ],
+  "pages": [
+   297,
+   336
+  ],
+  "api": "PatchEmbedding(channels, patch, hidden, max_patches)\n  forward(image)",
+  "appendix": [
+   1278,
+   1279,
+   1329,
+   1330
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q53",
+  "zh": "怎样改变视觉特征的宽度而不打乱图块？",
+  "en": "Changing feature width without mixing patches",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R335",
+   "R336",
+   "R112"
+  ],
+  "pages": [
+   298,
+   338
+  ],
+  "api": "Projector(vision_dim, hidden, middle, mode='linear')\n  set_mode(mode)\n  forward(x)",
+  "appendix": [
+   1280,
+   1281,
+   1331,
+   1332
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q54",
+  "zh": "图像占位符展开后，文本标签怎么对齐？",
+  "en": "Keeping text supervision aligned when an image expands",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R337",
+   "R338",
+   "R112"
+  ],
+  "pages": [
+   299,
+   340
+  ],
+  "api": "insert(ids, labels, images, marker=-1, ignore=-100)\ncollate(samples, pad=0, ignore=-100)",
+  "appendix": [
+   1282,
+   1283,
+   1333,
+   1334
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "V01",
+  "zh": "词元池化时，如何区分真实的零与填充？",
+  "en": "Pooling tokens without losing real zeros",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R412",
+   "R339"
+  ],
+  "pages": [
+   300,
+   342
+  ],
+  "api": "pool(values, valid)",
+  "appendix": [
+   1284,
+   1285,
+   1335,
+   1336
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q95",
+  "zh": "一行里有多张图，怎样展开并重新组批？",
+  "en": "Expanding interleaved images without losing a real zero",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R340",
+   "R341",
+   "R112"
+  ],
+  "pages": [
+   301,
+   344
+  ],
+  "api": "process_interleaved_batch(input_ids, images, image_token_id, vision_encoder,\n    projector, text_embedding, *, attention_mask=None, pad_token_id=0)\nInterleavedVisionLanguageProcessor(vision_encoder, projector, text_embedding,\n    image_token_id, pad_token_id=0)\n  forward(input_ids, images, attention_mask=None)\nSimpleVisionEncoder(vision_dim=512, num_tokens=64, compact=True)\n  forward(images)\nVisionProjector(vision_dim, llm_dim)\n  forward(vision_features)\ncreate_interleaved_processor(vocab_size=32000, hidden_dim=2048,\n    vision_dim=512, num_vision_tokens=64, image_token_id=32000, *,\n    pad_token_id=0, compact=True)",
+  "appendix": [
+   1286,
+   1292,
+   1337,
+   1343
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q96",
+  "zh": "不同分辨率的图块，哪些位置可以融合？",
+  "en": "Matching grids at different resolutions",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R342",
+   "R343",
+   "R106"
+  ],
+  "pages": [
+   303,
+   346
+  ],
+  "api": "MultiResolutionVisionEncoder(vision_encoder, feature_dim,\n    target_num_tokens=256, fusion_mode='attention')\n  forward(images, resolutions)\nSimpleViTEncoder(feature_dim=768, patch_size=16)\n  forward(images)\nmulti_resolution_encode(images, resolutions, vision_encoder,\n    fusion_mode='attention', target_num_tokens=256)\ncreate_multi_resolution_encoder(feature_dim=768, patch_size=16,\n    target_num_tokens=256, fusion_mode='attention')",
+  "appendix": [
+   1303,
+   1311,
+   1354,
+   1362
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q98",
+  "zh": "遮住图块后，怎样把预测放回原位置？",
+  "en": "Restoring masked patches to their original coordinates",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R109",
+   "R344"
+  ],
+  "pages": [
+   305,
+   348
+  ],
+  "api": "reconstruct(image, ratio, encode, decode, *, seed=0, order=None)\nassemble(pred, h, w)",
+  "appendix": [
+   1321,
+   1322,
+   1372,
+   1373
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q100",
+  "zh": "点云换个存储顺序，编码结果应该变吗？",
+  "en": "What should survive a permutation of a point cloud?",
+  "group": [
+   "视觉词元与空间布局",
+   "Visual tokens and spatial layout"
+  ],
+  "refs": [
+   "R107",
+   "R345",
+   "R346"
+  ],
+  "pages": [
+   307,
+   350
+  ],
+  "api": "PointCloudEncoder(output_dim=512)\n  normalize_points(point_cloud, valid=None)\n  forward(point_cloud, valid=None)",
+  "appendix": [
+   1324,
+   1326,
+   1375,
+   1377
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q56",
+  "zh": "怎样让解码器在一段文字中读到图片？",
+  "en": "A causal decoder that reads image patches",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R112",
+   "R347",
+   "R348"
+  ],
+  "pages": [
+   309,
+   352
+  ],
+  "api": "FusedDecoder(vocab=20, width=8, vision=6, heads=2, patch=2, limit=16)\n  forward(ids, image=None, labels=None)",
+  "appendix": [
+   1329,
+   1331,
+   1380,
+   1382
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q57",
+  "zh": "怎样让文本读取图片，又不增加文本长度？",
+  "en": "Reading visual features without extending the text",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R051",
+   "R349",
+   "R350"
+  ],
+  "pages": [
+   311,
+   354
+  ],
+  "api": "CrossAdapter(width, vision_dim, heads=1, gate=0.0)\n  forward(x, visual, valid=None)",
+  "appendix": [
+   1333,
+   1335,
+   1384,
+   1386
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q58",
+  "zh": "如何用可学习查询把图块压成固定长度？",
+  "en": "Compressing a variable patch grid with learned queries",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R113",
+   "R351",
+   "R352"
+  ],
+  "pages": [
+   313,
+   356
+  ],
+  "api": "QueryReader(patches_dim, width, count)\n  forward(patches, valid)",
+  "appendix": [
+   1337,
+   1339,
+   1388,
+   1390
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q59",
+  "zh": "同一组潜向量怎样反复读取变长输入？",
+  "en": "Reusing a visual source across latent updates",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R353",
+   "R354",
+   "R113"
+  ],
+  "pages": [
+   314,
+   358
+  ],
+  "api": "Resampler(vision_dim, width, slots, rounds=2)\n  forward(rows)",
+  "appendix": [
+   1341,
+   1343,
+   1392,
+   1394
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q60",
+  "zh": "多张图合成一条序列后，如何找回每张图？",
+  "en": "Preserving image boundaries in a single token stream",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R355",
+   "R356"
+  ],
+  "pages": [
+   315,
+   360
+  ],
+  "api": "ImageStream(tokens, segments, missing, offsets)\n  segment(i)\njoin_images(images, begin=-1, end=-2, max_tokens=None)",
+  "appendix": [
+   1344,
+   1346,
+   1395,
+   1397
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q102",
+  "zh": "有限的词元预算怎样分给多种模态？",
+  "en": "Allocating a fixed number of multimodal tokens",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R357",
+   "R358"
+  ],
+  "pages": [
+   316,
+   362
+  ],
+  "api": "MultimodalTokenBudgetAllocator(modality_dims, total_budget,\n    min_tokens_per_modality=32)\n  score_importance(features)\n  allocate_budget(importance_scores, available_tokens)\n  resample_features(features, target_tokens)\n  forward(features)\n  forward_individual(features, valid=None)\nallocate_multimodal_budget(features, modality_dims, total_budget,\n    min_tokens=32)",
+  "appendix": [
+   1347,
+   1352,
+   1398,
+   1403
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q104",
+  "zh": "怎样让不同模态各自微调同一套主干？",
+  "en": "Giving each modality its own low-rank update",
+  "group": [
+   "多模态连接与压缩",
+   "Connecting modalities"
+  ],
+  "refs": [
+   "R084",
+   "R359",
+   "R360"
+  ],
+  "pages": [
+   318,
+   364
+  ],
+  "api": "LoRAAdapter(input_dim, output_dim, rank=8, alpha=1.0)\n  forward(x)\nModalitySpecificAdapterLayer(hidden_dim, modalities, adapter_rank=8,\n    adapter_alpha=1.0)\n  forward(x, modality)\n  freeze_backbone()\n  unfreeze_all()\nMultiModalityAdapterModel(input_dims, hidden_dim=512, num_layers=2,\n    adapter_rank=8, fusion_mode='attention')\n  encode_modality(features, modality)\n  fuse_modalities(modality_features)\n  forward(modality_inputs)\n  forward_mixed(rows)\n  freeze_backbone_layers()\n  get_adapter_parameters()\ncreate_modality_adapter_model(input_dims, hidden_dim=512, adapter_rank=8)",
+  "appendix": [
+   1355,
+   1361,
+   1406,
+   1412
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q61",
+  "zh": "视频帧数不够时，如何返回固定长度的样本？",
+  "en": "Returning a fixed frame count for a short clip",
+  "group": [
+   "视频、音频与时间轴",
+   "Audio, video and time"
+  ],
+  "refs": [
+   "R404",
+   "R361",
+   "R362"
+  ],
+  "pages": [
+   320,
+   366
+  ],
+  "api": "sample_frames(frames, k, mode='uniform', seed=0)",
+  "appendix": [
+   1367,
+   1369,
+   1418,
+   1420
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q62",
+  "zh": "固定容量装包时怎样避免拆开一帧？",
+  "en": "Packing video tokens without splitting frames",
+  "group": [
+   "视频、音频与时间轴",
+   "Audio, video and time"
+  ],
+  "refs": [
+   "R363",
+   "R364"
+  ],
+  "pages": [
+   322,
+   368
+  ],
+  "api": "Pack(tokens, video, frame, valid)\n  visibility(causal=False)\npack_videos(videos, max_tokens, end=-1, pad=0)",
+  "appendix": [
+   1370,
+   1372,
+   1421,
+   1423
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q63",
+  "zh": "音频帧数不能整除目标长度，尾帧放哪里？",
+  "en": "Assigning every audio frame to exactly one output slot",
+  "group": [
+   "视频、音频与时间轴",
+   "Audio, video and time"
+  ],
+  "refs": [
+   "R365",
+   "R366"
+  ],
+  "pages": [
+   323,
+   370
+  ],
+  "api": "AudioAligner(feature_dim, lm_dim, slots)\n  forward(x, valid)",
+  "appendix": [
+   1373,
+   1375,
+   1424,
+   1426
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q64",
+  "zh": "解码器报错或卡住时，如何保住其余视频帧？",
+  "en": "Isolating a stalled or corrupt frame decoder",
+  "group": [
+   "视频、音频与时间轴",
+   "Audio, video and time"
+  ],
+  "refs": [
+   "R367",
+   "R368",
+   "R369"
+  ],
+  "pages": [
+   324,
+   372
+  ],
+  "api": "Frame(index, pixels, valid)\nfetch(decode, clip, index, nbytes, timeout)\nload_clip(decode, clip, total, nbytes, policy='replace', timeout=3.0)",
+  "appendix": [
+   1376,
+   1378,
+   1427,
+   1429
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q99",
+  "zh": "音频和视频采样频率不同，怎样对齐？",
+  "en": "Reading between two clocks",
+  "group": [
+   "视频、音频与时间轴",
+   "Audio, video and time"
+  ],
+  "refs": [
+   "R370",
+   "R371"
+  ],
+  "pages": [
+   326,
+   374
+  ],
+  "api": "AudioVisualFusion(audio_dim, video_dim, hidden_dim=512, num_heads=8,\n    fusion_mode='concat')\n  forward(audio_features, video_features, audio_mask=None, video_mask=None, *,\n      audio_times=None, video_times=None, radius=None, return_mask=False)\naudio_visual_fusion(audio_features, video_features, audio_dim, video_dim,\n    fusion_mode='concat', **kwargs)",
+  "appendix": [
+   1380,
+   1383,
+   1431,
+   1434
+  ],
+  "signatureAt": 1
+ },
+ {
+  "id": "Q101",
+  "zh": "同一段视频倒放，模型如何识别运动方向？",
+  "en": "Can a temporal encoder distinguish a clip from its reverse?",
+  "group": [
+   "视频、音频与时间轴",
+   "Audio, video and time"
+  ],
+  "refs": [
+   "R372",
+   "R373"
+  ],
+  "pages": [
+   328,
+   376
+  ],
+  "api": "TemporalVideoEncoder(output_dim=512)\n  forward(video, lengths=None, *, return_mask=False)",
+  "appendix": [
+   1386,
+   1388,
+   1437,
+   1439
+  ],
+  "signatureAt": 1
+ }
+]

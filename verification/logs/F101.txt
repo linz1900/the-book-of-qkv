@@ -1,0 +1,4 @@
+PASS 48e70af3c04161f9b7978448f94c5b915c8a378c7dd177a668adbf6103e55154
+before [] sent [(0, 'r'), (1, 'a')] after [0, 1]
+before [0, 1] sent [(2, 'i')] after [0, 1, 2]
+before [0, 1, 2] sent [(3, 'n')] after [0, 1, 2, 3]

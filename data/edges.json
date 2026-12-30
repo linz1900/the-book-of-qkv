@@ -1,0 +1,1714 @@
+{
+  "T01>T04": {
+    "zh": "手工构造与训练得到的异或解",
+    "en": "Learning the XOR solution by gradient descent"
+  },
+  "T02>T13": {
+    "zh": "点积收缩头宽，保留两个位置轴",
+    "en": "Head width contracts, both position axes remain"
+  },
+  "T03>T01": {
+    "zh": "线性分数怎样进入损失",
+    "en": "From linear scores to a loss"
+  },
+  "T03>T11": {
+    "zh": "逐词损失与序列似然",
+    "en": "Token losses and sequence likelihood"
+  },
+  "T04>T03": {
+    "zh": "标量损失的梯度回到哪些参数",
+    "en": "Which parameters receive the loss gradient?"
+  },
+  "T04>T22": {
+    "zh": "共享权重累加各轮梯度",
+    "en": "Gradients add across uses of a shared block"
+  },
+  "T05>T04": {
+    "zh": "深层路径上的导数乘积",
+    "en": "Products of derivatives along deep paths"
+  },
+  "T05>T02": {
+    "zh": "归一化在哪些轴上求均值",
+    "en": "Which axes define the normalization mean?"
+  },
+  "T05>T12": {
+    "zh": "残差分支怎样传递信号",
+    "en": "Signal flow through residual branches"
+  },
+  "T06>T04": {
+    "zh": "优化器如何使用梯度",
+    "en": "From a gradient to an update"
+  },
+  "T06>T05": {
+    "zh": "参数尺度与实际步长",
+    "en": "Parameter scale and effective step size"
+  },
+  "T06>T07": {
+    "zh": "跳过更新时的学习率与动量",
+    "en": "Learning rate and momentum on skipped steps"
+  },
+  "T07>T03": {
+    "zh": "变长微批共用的分母",
+    "en": "A common divisor for unequal microbatches"
+  },
+  "T07>T43": {
+    "zh": "跨卡平均与样本权重",
+    "en": "Sample weights under distributed averaging"
+  },
+  "T08>T03": {
+    "zh": "训练与验证损失的统计口径",
+    "en": "What each loss averages"
+  },
+  "T08>T07": {
+    "zh": "同样的批次数未必同样多次更新",
+    "en": "Batch counts versus actual updates"
+  },
+  "T08>T47": {
+    "zh": "选模与评测数据泄漏",
+    "en": "When model selection leaks test data"
+  },
+  "T09>T08": {
+    "zh": "训练集与留出集之间的重复",
+    "en": "Duplicates across data splits"
+  },
+  "T09>T03": {
+    "zh": "抽样频率改变损失权重",
+    "en": "Sampling frequency weights the loss"
+  },
+  "T09>T11": {
+    "zh": "文档频率与有效目标数",
+    "en": "Document frequency and valid target counts"
+  },
+  "T10>T02": {
+    "zh": "嵌入查表和词表投影的轴",
+    "en": "Axes of lookup and vocabulary projection"
+  },
+  "T10>T04": {
+    "zh": "共享词表收到两路梯度",
+    "en": "Two gradient paths into a tied table"
+  },
+  "T10>T03": {
+    "zh": "未出现的词也在分母里",
+    "en": "Unseen tokens in the denominator"
+  },
+  "T11>T10": {
+    "zh": "分词改变概率的计量单位",
+    "en": "Tokenization sets the unit of likelihood"
+  },
+  "T11>T15": {
+    "zh": "真实前缀与生成前缀",
+    "en": "Observed versus generated prefixes"
+  },
+  "T12>T10": {
+    "zh": "从词元编号到词表分数",
+    "en": "From token IDs to vocabulary scores"
+  },
+  "T12>T11": {
+    "zh": "末行究竟预测哪个词",
+    "en": "The target of the final row"
+  },
+  "T12>T13": {
+    "zh": "每个头从哪里取得键和值",
+    "en": "The source of each head’s keys and values"
+  },
+  "T13>T03": {
+    "zh": "一行分数共用一个分母",
+    "en": "One denominator per score row"
+  },
+  "T13>T14": {
+    "zh": "位置旋转改变归一化前的点积",
+    "en": "Rotation changes the dot product before softmax"
+  },
+  "T14>T18": {
+    "zh": "能编码远处位置，能读到证据吗",
+    "en": "Can a distant encoded position still be read?"
+  },
+  "T15>T03": {
+    "zh": "温度与截断改变抽样概率",
+    "en": "Temperature and truncation alter probabilities"
+  },
+  "T15>T16": {
+    "zh": "单步抽样与整条路径得分",
+    "en": "Sampling a token versus scoring a path"
+  },
+  "T16>T10": {
+    "zh": "一个词元可能跨过多次语法转移",
+    "en": "One token can span several grammar transitions"
+  },
+  "T17>T12": {
+    "zh": "解码时逐层复用的张量",
+    "en": "What each layer reuses during decoding"
+  },
+  "T17>T13": {
+    "zh": "可见范围决定旧键值能否复用",
+    "en": "Visibility determines whether cached values hold"
+  },
+  "T17>T14": {
+    "zh": "滑窗后的逻辑位置",
+    "en": "Logical positions after a window shift"
+  },
+  "T17>T45": {
+    "zh": "缓存始终跟随请求",
+    "en": "Cache ownership as batches change"
+  },
+  "T18>T17": {
+    "zh": "哪些历史位置仍可读取",
+    "en": "Which past positions remain readable?"
+  },
+  "T18>T19": {
+    "zh": "检索命中后证据放在哪里",
+    "en": "Evidence placement after retrieval"
+  },
+  "T19>T11": {
+    "zh": "固定权重下改变生成条件",
+    "en": "Changing context with fixed weights"
+  },
+  "T19>T47": {
+    "zh": "检索命中与回答正确分别计数",
+    "en": "Retrieval hits versus correct answers"
+  },
+  "T20>T12": {
+    "zh": "前馈层怎样换成专家",
+    "en": "Experts in place of a feedforward layer"
+  },
+  "T20>T03": {
+    "zh": "路由分数与入选专家的权重",
+    "en": "Router scores and selected expert weights"
+  },
+  "T20>T43": {
+    "zh": "路由负载与跨设备通信",
+    "en": "Routing load and device communication"
+  },
+  "T21>T12": {
+    "zh": "逐步递推与并行读取",
+    "en": "Sequential recurrence and parallel reads"
+  },
+  "T21>T17": {
+    "zh": "固定宽度状态与逐位置缓存",
+    "en": "Fixed state versus a cache per position"
+  },
+  "T22>T12": {
+    "zh": "重复调用同一块与堆叠独立层",
+    "en": "Reused blocks versus independent layers"
+  },
+  "T23>T11": {
+    "zh": "哪些位置提供下一词监督",
+    "en": "Which positions supervise next-token prediction?"
+  },
+  "T23>T08": {
+    "zh": "适应新任务后旧任务的表现",
+    "en": "Old-task performance after adaptation"
+  },
+  "T24>T02": {
+    "zh": "低秩旁路的矩阵形状",
+    "en": "Shapes in a low-rank branch"
+  },
+  "T24>T04": {
+    "zh": "冻结参数后仍需回传输入梯度",
+    "en": "Input gradients through frozen weights"
+  },
+  "T24>T23": {
+    "zh": "微调数据与可训练参数",
+    "en": "Adaptation data and trainable weights"
+  },
+  "T24>T40": {
+    "zh": "量化基座合并时的舍入误差",
+    "en": "Rounding when merging a quantized base"
+  },
+  "T25>T03": {
+    "zh": "两个分数的差怎样给出胜率",
+    "en": "From score difference to win probability"
+  },
+  "T25>T23": {
+    "zh": "示范与偏好对的监督差别",
+    "en": "Demonstrations versus pairwise preferences"
+  },
+  "T25>T26": {
+    "zh": "从偏好胜率到策略对数概率比",
+    "en": "Win probability and policy log ratios"
+  },
+  "T26>T11": {
+    "zh": "两条回答分别累加条件对数概率",
+    "en": "Conditional log probabilities for both answers"
+  },
+  "T26>T23": {
+    "zh": "提示参与预测，回答计入损失",
+    "en": "Prompts condition, answers contribute to loss"
+  },
+  "T27>T04": {
+    "zh": "梯度沿对数概率回传",
+    "en": "The gradient path through log probability"
+  },
+  "T27>T11": {
+    "zh": "下一词选择如何成为动作",
+    "en": "A next-token choice as an action"
+  },
+  "T27>T28": {
+    "zh": "优势怎样改变策略更新方向",
+    "en": "How advantage directs a policy update"
+  },
+  "T28>T25": {
+    "zh": "奖励模型与参考策略各自的作用",
+    "en": "Reward model and reference policy roles"
+  },
+  "T28>T29": {
+    "zh": "裁剪相同，优势的来源不同",
+    "en": "Same clipping rule, different advantage estimates"
+  },
+  "T29>T27": {
+    "zh": "同题回答的均值作为基线",
+    "en": "The group mean as a baseline"
+  },
+  "T29>T30": {
+    "zh": "一次误判改变整组优势",
+    "en": "One grading error changes every advantage"
+  },
+  "T30>T08": {
+    "zh": "评分错误如何用对照样例暴露",
+    "en": "Control cases for grading errors"
+  },
+  "T30>T47": {
+    "zh": "生成预算与评分规则影响比较",
+    "en": "Generation budgets and scoring rules"
+  },
+  "T31>T02": {
+    "zh": "图像张量里的通道和空间轴",
+    "en": "Channel and spatial axes"
+  },
+  "T31>T05": {
+    "zh": "降采样后两条分支怎样相加",
+    "en": "Adding residual paths after downsampling"
+  },
+  "T31>T12": {
+    "zh": "图块向量组成输入序列",
+    "en": "Patches as a sequence of vectors"
+  },
+  "T31>T33": {
+    "zh": "图块数与视觉序列长度",
+    "en": "Patch count and visual sequence length"
+  },
+  "T32>T03": {
+    "zh": "对比损失中谁参与归一化",
+    "en": "Which examples share the contrastive denominator?"
+  },
+  "T32>T31": {
+    "zh": "图块怎样汇成整图表示",
+    "en": "From patches to an image representation"
+  },
+  "T32>T19": {
+    "zh": "检索命中与下游利用",
+    "en": "Finding a match versus using it"
+  },
+  "T33>T13": {
+    "zh": "视觉特征作为交叉注意力的键值",
+    "en": "Image features as cross-attention keys and values"
+  },
+  "T33>T32": {
+    "zh": "图文表示怎样接入生成模型",
+    "en": "From aligned features to generation"
+  },
+  "T33>T23": {
+    "zh": "图片展开后移动回答标签",
+    "en": "Answer labels shift as images expand"
+  },
+  "T34>T31": {
+    "zh": "视频帧的空间与时间坐标",
+    "en": "Spatial and temporal coordinates of a frame"
+  },
+  "T34>T33": {
+    "zh": "多模态输入怎样找到对应片段",
+    "en": "Matching evidence across modalities"
+  },
+  "T35>T03": {
+    "zh": "后验与先验之间的散度",
+    "en": "Divergence between posterior and prior"
+  },
+  "T35>T04": {
+    "zh": "采样中的可微路径",
+    "en": "Differentiable paths through sampling"
+  },
+  "T36>T04": {
+    "zh": "梯度如何穿过冻结的判别器",
+    "en": "Gradients through a frozen discriminator"
+  },
+  "T36>T03": {
+    "zh": "真假判别的分类损失",
+    "en": "Classification loss for real and generated data"
+  },
+  "T37>T03": {
+    "zh": "噪声预测与重建的误差目标",
+    "en": "Noise prediction and reconstruction losses"
+  },
+  "T37>T35": {
+    "zh": "独立噪声怎样构造训练样本",
+    "en": "Training samples from independent noise"
+  },
+  "T38>T03": {
+    "zh": "教师固定时交叉熵与 KL 的梯度",
+    "en": "Cross-entropy and KL gradients with a fixed teacher"
+  },
+  "T38>T08": {
+    "zh": "同一训练预算下的蒸馏对照",
+    "en": "Distillation at a fixed training budget"
+  },
+  "T39>T02": {
+    "zh": "剪去一行后要删哪一列",
+    "en": "Which column goes with a pruned row?"
+  },
+  "T39>T08": {
+    "zh": "稀疏率与实测耗时",
+    "en": "Sparsity versus measured runtime"
+  },
+  "T39>T42": {
+    "zh": "稀疏乘法还要算上转换开销",
+    "en": "Conversion costs in sparse multiplication"
+  },
+  "T40>T07": {
+    "zh": "低精度的取值范围与舍入",
+    "en": "Range and rounding at lower precision"
+  },
+  "T41>T04": {
+    "zh": "反向传播会用到哪些前向值",
+    "en": "Forward values needed in the backward pass"
+  },
+  "T41>T06": {
+    "zh": "优化器状态何时占用显存",
+    "en": "When optimizer state consumes memory"
+  },
+  "T41>T07": {
+    "zh": "每个张量占用的字节数",
+    "en": "Bytes per tensor at different precisions"
+  },
+  "T41>T42": {
+    "zh": "重算与融合怎样省去中间存储",
+    "en": "Recomputation and fusion save intermediates"
+  },
+  "T42>T02": {
+    "zh": "张量布局决定线程访问顺序",
+    "en": "Tensor layout and thread access"
+  },
+  "T42>T13": {
+    "zh": "分块归一化如何保持注意力结果",
+    "en": "Blockwise normalization and attention equivalence"
+  },
+  "T43>T41": {
+    "zh": "哪类训练状态值得切分",
+    "en": "Which training states are worth sharding?"
+  },
+  "T44>T06": {
+    "zh": "权重与动量必须来自同一步",
+    "en": "Matching weights and momentum at restart"
+  },
+  "T44>T07": {
+    "zh": "检查点对应哪次有效更新",
+    "en": "Which update does a checkpoint represent?"
+  },
+  "T44>T43": {
+    "zh": "各卡何时共同提交快照",
+    "en": "Coordinating a checkpoint across devices"
+  },
+  "T45>T42": {
+    "zh": "设备计算时间与用户等待时间",
+    "en": "Device work versus user wait time"
+  },
+  "T46>T03": {
+    "zh": "概率损失与分类阈值",
+    "en": "Probability loss and decision thresholds"
+  },
+  "T46>T08": {
+    "zh": "校准器使用哪一批留出数据",
+    "en": "Held-out data for calibration"
+  },
+  "T46>T47": {
+    "zh": "每个估计背后有多少样本",
+    "en": "Observations behind each estimate"
+  },
+  "T47>T09": {
+    "zh": "近重复文本造成的评测污染",
+    "en": "Test contamination by near duplicates"
+  },
+  "Q04>T44": {
+    "zh": "文件下载完成后能否加载",
+    "en": "From a complete download to a loadable model"
+  },
+  "Q04>Q47": {
+    "zh": "临时写入与完整文件可见的时刻",
+    "en": "When staged writes become visible"
+  },
+  "Q03>T44": {
+    "zh": "分片清单怎样覆盖整套权重",
+    "en": "Shard manifests and complete weight coverage"
+  },
+  "Q03>T02": {
+    "zh": "分片里的张量形状与存储",
+    "en": "Tensor shapes and storage in shards"
+  },
+  "Q03>Q04": {
+    "zh": "文件校验与参数核对",
+    "en": "File integrity versus parameter coverage"
+  },
+  "Q05>T44": {
+    "zh": "重载权重还要匹配配置",
+    "en": "Configuration compatibility at load time"
+  },
+  "Q05>T14": {
+    "zh": "位置参数改变哪些旋转角",
+    "en": "Configuration changes and rotation angles"
+  },
+  "Q05>T10": {
+    "zh": "词表大小限制可复用的行",
+    "en": "Vocabulary size and reusable rows"
+  },
+  "Q05>Q82": {
+    "zh": "配置中的缩放是否进入前向计算",
+    "en": "Does the configured scale reach the forward pass?"
+  },
+  "Q02>T10": {
+    "zh": "新词元与旧嵌入行如何共存",
+    "en": "New tokens and existing embedding rows"
+  },
+  "Q02>T33": {
+    "zh": "图片标记对应哪个输入位置",
+    "en": "Which position holds the image marker?"
+  },
+  "Q02>Q05": {
+    "zh": "迁移词表时保留原编号",
+    "en": "Preserving token IDs during migration"
+  },
+  "Q65>T09": {
+    "zh": "数据源耗尽后的抽样分布",
+    "en": "Sampling after a source runs dry"
+  },
+  "Q65>T44": {
+    "zh": "恢复时要保存的抽样状态",
+    "en": "Sampler state needed on restart"
+  },
+  "Q65>Q67": {
+    "zh": "抽取概率与筛选后的实际比例",
+    "en": "Sampling odds versus retained proportions"
+  },
+  "Q66>T09": {
+    "zh": "跨批重复如何改变样本频率",
+    "en": "Cross-batch duplicates and sampling frequency"
+  },
+  "Q66>T47": {
+    "zh": "训练文本与评测样本的重合",
+    "en": "Overlap between training and evaluation"
+  },
+  "Q66>Q69": {
+    "zh": "用于比较的文本与可保留的记录",
+    "en": "Normalized comparisons and retained records"
+  },
+  "Q67>T09": {
+    "zh": "过滤条件改变来源构成",
+    "en": "Filtering changes the source mix"
+  },
+  "Q69>T09": {
+    "zh": "筛选决策如何追溯到数据源",
+    "en": "Tracing a filter decision to its source"
+  },
+  "Q68>T09": {
+    "zh": "打包时文档边界如何保留",
+    "en": "Preserving document boundaries when packing"
+  },
+  "Q68>T13": {
+    "zh": "文档边界限制哪些键可见",
+    "en": "Document boundaries and key visibility"
+  },
+  "Q68>T11": {
+    "zh": "下一词预测在哪里断开",
+    "en": "Where next-token prediction must stop"
+  },
+  "Q09>T11": {
+    "zh": "补齐后标签怎样错开一位",
+    "en": "Shifting labels in padded batches"
+  },
+  "Q09>T03": {
+    "zh": "填充项会稀释平均损失",
+    "en": "Padding can dilute the mean loss"
+  },
+  "Q09>V01": {
+    "zh": "真实的零和填充如何区分",
+    "en": "Real zeros versus padding"
+  },
+  "Q10>T09": {
+    "zh": "流式打包保留哪些尾部记录",
+    "en": "Tail records in a packed stream"
+  },
+  "Q10>T11": {
+    "zh": "窗口切口处的预测目标",
+    "en": "Prediction targets at a window boundary"
+  },
+  "Q10>Q68": {
+    "zh": "共用一行不等于可以互读",
+    "en": "Shared rows with separate attention masks"
+  },
+  "Q06>T23": {
+    "zh": "回答首词的监督落在哪一行",
+    "en": "Which row predicts the first answer token?"
+  },
+  "Q06>T11": {
+    "zh": "标签与预测相差一个位置",
+    "en": "The one-position offset in supervision"
+  },
+  "Q06>Q68": {
+    "zh": "回答开头和独立文档开头的差别",
+    "en": "Answer starts versus new document starts"
+  },
+  "Q42>T11": {
+    "zh": "从总对数似然算困惑度",
+    "en": "Perplexity from total log likelihood"
+  },
+  "Q42>T03": {
+    "zh": "平均损失的有效分母",
+    "en": "The valid count behind mean loss"
+  },
+  "Q42>Q68": {
+    "zh": "只有篇内目标计入困惑度",
+    "en": "Only within-document targets count"
+  },
+  "Q15>T13": {
+    "zh": "屏蔽项为什么不能进入分母",
+    "en": "Why masked keys leave the denominator"
+  },
+  "Q15>T12": {
+    "zh": "模型中一个头的加权和",
+    "en": "The weighted sum in one trained head"
+  },
+  "Q15>T03": {
+    "zh": "可见项之间怎样分配概率",
+    "en": "Probability over visible entries"
+  },
+  "Q15>Q21": {
+    "zh": "随机丢弃前后的权重行和",
+    "en": "Attention row sums before and after dropout"
+  },
+  "Q18>T03": {
+    "zh": "平移分数避免指数溢出",
+    "en": "Shifting scores to avoid overflow"
+  },
+  "Q18>T13": {
+    "zh": "整行负无穷时如何处理",
+    "en": "Rows with only negative infinity"
+  },
+  "Q18>Q15": {
+    "zh": "每个查询各有一个归一化范围",
+    "en": "A separate normalization set per query"
+  },
+  "Q17>T13": {
+    "zh": "因果限制与填充限制的交集",
+    "en": "Intersecting causal and padding constraints"
+  },
+  "Q17>T02": {
+    "zh": "掩码向批次轴和头轴广播",
+    "en": "Mask broadcasting across batches and heads"
+  },
+  "Q17>Q70": {
+    "zh": "不同填充模式能暴露错误广播",
+    "en": "Unequal padding exposes broadcast errors"
+  },
+  "Q70>T13": {
+    "zh": "按行核对可见键集合",
+    "en": "Per-row key visibility"
+  },
+  "Q70>T12": {
+    "zh": "修改未来词元能否影响早期输出",
+    "en": "Can a later token change an earlier output?"
+  },
+  "Q16>T13": {
+    "zh": "多头结果怎样按位置合并",
+    "en": "Reassembling head outputs by position"
+  },
+  "Q16>T02": {
+    "zh": "转置之后的形状与步幅",
+    "en": "Shape and strides after transposition"
+  },
+  "Q16>Q27": {
+    "zh": "头宽变了，拆合顺序不变",
+    "en": "Head order at a different width"
+  },
+  "Q27>T13": {
+    "zh": "投影宽度与每头缩放因子",
+    "en": "Projection width and scaling per head"
+  },
+  "Q27>T12": {
+    "zh": "输出投影如何接回原通道",
+    "en": "Projecting back to the residual width"
+  },
+  "Q19>T17": {
+    "zh": "共享键值能省几份缓存",
+    "en": "Cache savings from shared keys and values"
+  },
+  "Q19>T13": {
+    "zh": "不同查询头如何读取相同的值",
+    "en": "Multiple query heads reading shared values"
+  },
+  "Q19>Q20": {
+    "zh": "从共享一个头到共享多个组",
+    "en": "One shared head versus multiple groups"
+  },
+  "Q20>T17": {
+    "zh": "键值组数决定每层缓存大小",
+    "en": "Cache size per layer and KV group count"
+  },
+  "Q20>T13": {
+    "zh": "查询头到键值头的对应关系",
+    "en": "Query-to-KV head mapping"
+  },
+  "Q20>Q79": {
+    "zh": "哪些头复用同一份旋转后的键",
+    "en": "Which heads share each rotated key?"
+  },
+  "Q21>T13": {
+    "zh": "注意力权重和输出上的两次丢弃",
+    "en": "Dropout on attention weights and outputs"
+  },
+  "Q21>T08": {
+    "zh": "训练与评估模式下的随机性",
+    "en": "Randomness in training and evaluation"
+  },
+  "Q22>T13": {
+    "zh": "非方阵因果掩码如何对齐",
+    "en": "Alignment of rectangular causal masks"
+  },
+  "Q22>T42": {
+    "zh": "分块与完整注意力的结果对照",
+    "en": "Tiled versus full attention outputs"
+  },
+  "Q22>K02": {
+    "zh": "逐词解码时分数表的长宽",
+    "en": "Score shapes in incremental decoding"
+  },
+  "Q25>T05": {
+    "zh": "均方根按哪些特征计算",
+    "en": "Which features enter the RMS?"
+  },
+  "Q25>T12": {
+    "zh": "归一化与残差分支的接口",
+    "en": "Normalization at a residual branch"
+  },
+  "Q25>Q28": {
+    "zh": "归一化放在相加之前还是之后",
+    "en": "Normalization before or after addition"
+  },
+  "Q28>T05": {
+    "zh": "捷径是否直接保留输入",
+    "en": "When a shortcut preserves the input"
+  },
+  "Q28>T04": {
+    "zh": "两条残差路径怎样合并梯度",
+    "en": "How residual paths combine gradients"
+  },
+  "Q23>T12": {
+    "zh": "一个解码块内两次残差相加",
+    "en": "Two residual additions inside a decoder block"
+  },
+  "Q23>T13": {
+    "zh": "未来词元与因果可见范围",
+    "en": "Future tokens and causal visibility"
+  },
+  "Q23>Q28": {
+    "zh": "关闭前馈层后还剩哪条捷径",
+    "en": "The shortcut with the feedforward branch off"
+  },
+  "Q24>T12": {
+    "zh": "原文与译文走不同的注意力路径",
+    "en": "Separate attention paths for source and target"
+  },
+  "Q24>T13": {
+    "zh": "查询和键来自不同序列",
+    "en": "Queries and keys from different sequences"
+  },
+  "Q24>Q57": {
+    "zh": "交叉读取时保留查询长度",
+    "en": "Cross-attention preserves query length"
+  },
+  "Q29>T14": {
+    "zh": "角度差怎样编码相对位置",
+    "en": "Angle differences encode relative position"
+  },
+  "Q29>T13": {
+    "zh": "旋转查询和键后再做点积",
+    "en": "Dot products of rotated queries and keys"
+  },
+  "Q29>Q33": {
+    "zh": "向量等长仍可能转错坐标",
+    "en": "A wrong rotation can preserve length"
+  },
+  "Q30>T14": {
+    "zh": "新位置在相位表里的起点",
+    "en": "Where new positions begin in the phase table"
+  },
+  "Q30>T17": {
+    "zh": "历史长度与新键位置",
+    "en": "History length and new key positions"
+  },
+  "Q30>K04": {
+    "zh": "旧键淘汰后绝对位置仍在增长",
+    "en": "Absolute positions after eviction"
+  },
+  "Q71>T17": {
+    "zh": "每条请求的历史长度可能不同",
+    "en": "Separate history lengths per request"
+  },
+  "Q71>T14": {
+    "zh": "分段计算是否保持相对角度",
+    "en": "Relative angles across segment boundaries"
+  },
+  "Q71>Q30": {
+    "zh": "各行的位置编号决定旋转偏移",
+    "en": "Per-row indices and rotation offsets"
+  },
+  "Q31>T14": {
+    "zh": "长度缩放改变短距离相位差",
+    "en": "Short-range angles after context scaling"
+  },
+  "Q31>T18": {
+    "zh": "扩展位置范围与远端信息读取",
+    "en": "Extending positions and reading distant evidence"
+  },
+  "Q31>Q82": {
+    "zh": "改变底数与统一插值的区别",
+    "en": "Changing the base versus uniform interpolation"
+  },
+  "Q32>T14": {
+    "zh": "用距离偏置表达相对位置",
+    "en": "Relative positions as distance biases"
+  },
+  "Q32>T13": {
+    "zh": "距离偏置怎样改变注意力权重",
+    "en": "How distance bias shifts attention weights"
+  },
+  "Q32>Q17": {
+    "zh": "降低分数与禁止读取的区别",
+    "en": "Lowering a score versus blocking access"
+  },
+  "Q33>T14": {
+    "zh": "旋转角度属于哪个位置",
+    "en": "Which position sets the rotation angle?"
+  },
+  "Q33>T02": {
+    "zh": "轴长相等时的转置错误",
+    "en": "Swapped axes of equal length"
+  },
+  "Q33>Q70": {
+    "zh": "广播到错误轴也能通过形状检查",
+    "en": "Wrong axes can pass shape checks"
+  },
+  "Q34>T14": {
+    "zh": "两个方向各自的旋转角",
+    "en": "Separate angles for the two spatial axes"
+  },
+  "Q34>T31": {
+    "zh": "图块平铺后如何保留行列",
+    "en": "Row and column coordinates after flattening"
+  },
+  "Q34>Q51": {
+    "zh": "图块顺序与二维位置的对应",
+    "en": "Patch order and two-dimensional positions"
+  },
+  "Q35>T14": {
+    "zh": "位置编码之间如何比较",
+    "en": "Comparing position encodings"
+  },
+  "Q35>T08": {
+    "zh": "哪些实验条件必须保持一致",
+    "en": "Matched conditions for a fair comparison"
+  },
+  "Q35>Q83": {
+    "zh": "相同输入下的算法对照",
+    "en": "Comparisons on identical inputs"
+  },
+  "Q81>T14": {
+    "zh": "位置编号与前缀边界",
+    "en": "Position indices across a prefix boundary"
+  },
+  "Q81>T13": {
+    "zh": "前缀和续写的可见范围",
+    "en": "Prefix and continuation visibility"
+  },
+  "Q81>Q17": {
+    "zh": "前缀内允许读取哪些后续列",
+    "en": "Future columns inside a bidirectional prefix"
+  },
+  "Q75>T14": {
+    "zh": "哪些通道需要旋转",
+    "en": "The channels that receive a rotation"
+  },
+  "Q75>T17": {
+    "zh": "各层共享缓存所需的条件",
+    "en": "Conditions for sharing a cache across layers"
+  },
+  "Q75>Q80": {
+    "zh": "共享旋转表还要匹配频率",
+    "en": "Shared rotation tables need matching frequencies"
+  },
+  "Q76>T14": {
+    "zh": "相邻位置能否得到不同角度",
+    "en": "Distinguishing adjacent angles"
+  },
+  "Q76>T07": {
+    "zh": "半精度的整数间距",
+    "en": "Integer spacing in half precision"
+  },
+  "Q76>Q78": {
+    "zh": "位置舍入怎样影响旋转梯度",
+    "en": "Position rounding and rotation gradients"
+  },
+  "Q77>T14": {
+    "zh": "新增位置对应的角度",
+    "en": "Angles for newly allocated positions"
+  },
+  "Q77>T18": {
+    "zh": "长对话何时超出原表",
+    "en": "When a conversation outgrows its table"
+  },
+  "Q77>Q31": {
+    "zh": "频率改变后旧表还能否沿用",
+    "en": "Reusing old rows after a frequency change"
+  },
+  "Q78>T14": {
+    "zh": "正反两次旋转的方向",
+    "en": "Forward and backward rotation directions"
+  },
+  "Q78>T04": {
+    "zh": "梯度在计算图的哪一步出错",
+    "en": "Tracing a faulty gradient to its first operation"
+  },
+  "Q78>T05": {
+    "zh": "旋转前后的梯度大小",
+    "en": "Gradient magnitude across rotation"
+  },
+  "Q78>Q74": {
+    "zh": "首个非有限值来自哪条分支",
+    "en": "Locating the first nonfinite branch"
+  },
+  "Q79>T17": {
+    "zh": "共享的键是否重复存储",
+    "en": "Duplicate storage of shared keys"
+  },
+  "Q79>T14": {
+    "zh": "分组是否改变同一位置的转角",
+    "en": "Do head groups change the angle?"
+  },
+  "Q80>T14": {
+    "zh": "请求之间可共用的频率表",
+    "en": "Frequency tables shared across requests"
+  },
+  "Q80>T45": {
+    "zh": "并发请求读取同一份缓存",
+    "en": "Concurrent readers of a shared cache"
+  },
+  "Q80>Q77": {
+    "zh": "扩容时正弦与余弦表要配套",
+    "en": "Matching sine and cosine tables during growth"
+  },
+  "Q82>T14": {
+    "zh": "各个频带的缩放方式",
+    "en": "Scaling across frequency bands"
+  },
+  "Q82>T18": {
+    "zh": "更长的窗口与局部分辨率",
+    "en": "Longer windows and local resolution"
+  },
+  "Q82>Q42": {
+    "zh": "比较不同长度时，怎样让同一组目标词进入困惑度？",
+    "en": "Use the same target tokens to compare perplexity across context lengths."
+  },
+  "Q83>T42": {
+    "zh": "计时范围和设备同步",
+    "en": "Timing boundaries and device synchronization"
+  },
+  "Q83>T14": {
+    "zh": "加速前后旋转结果是否相同",
+    "en": "Rotation equivalence before benchmarking"
+  },
+  "Q83>Q22": {
+    "zh": "后端名称与实际执行路径",
+    "en": "Backend labels versus actual execution"
+  },
+  "Q07>T07": {
+    "zh": "累积结束后何时裁剪梯度",
+    "en": "Clipping after gradient accumulation"
+  },
+  "Q07>T43": {
+    "zh": "同步前后梯度范数的差别",
+    "en": "Gradient norms before and after synchronization"
+  },
+  "Q07>Q43": {
+    "zh": "解除缩放、裁剪与跳步的次序",
+    "en": "Order of unscaling, clipping and skipped steps"
+  },
+  "Q26>T41": {
+    "zh": "重算激活省下哪些存储",
+    "en": "Storage saved by recomputing activations"
+  },
+  "Q26>T04": {
+    "zh": "重算路径上的梯度对照",
+    "en": "Checking gradients through recomputation"
+  },
+  "Q26>Q48": {
+    "zh": "重放前向所需的随机状态",
+    "en": "Random state needed to replay a forward pass"
+  },
+  "Q43>T07": {
+    "zh": "溢出时哪些更新应该跳过",
+    "en": "Which updates stop on overflow?"
+  },
+  "Q43>T06": {
+    "zh": "跳步时动量和步数是否推进",
+    "en": "Momentum and step counts on overflow"
+  },
+  "Q43>Q74": {
+    "zh": "首次溢出发生在前向还是反向",
+    "en": "Forward versus backward overflow"
+  },
+  "Q74>T07": {
+    "zh": "低精度转换前后的异常值",
+    "en": "Nonfinite values around a precision cast"
+  },
+  "Q74>T04": {
+    "zh": "首条异常梯度的上游路径",
+    "en": "Tracing a nonfinite gradient upstream"
+  },
+  "Q45>T43": {
+    "zh": "每个分片由哪个进程更新",
+    "en": "Which process updates each shard?"
+  },
+  "Q45>T06": {
+    "zh": "优化器状态与参数的归属",
+    "en": "Matching optimizer state to parameter owners"
+  },
+  "Q45>Q46": {
+    "zh": "参数和梯度分别怎样切分",
+    "en": "Parameter versus gradient sharding"
+  },
+  "Q46>T43": {
+    "zh": "分片还原与层内计算",
+    "en": "Reconstructing shards for a layer"
+  },
+  "Q46>T02": {
+    "zh": "展平的分片怎样恢复原形状",
+    "en": "Restoring shapes from flat shards"
+  },
+  "Q73>T43": {
+    "zh": "各进程的集合通信次序",
+    "en": "Collective order across processes"
+  },
+  "Q50>T43": {
+    "zh": "跨进程汇总指标的分母",
+    "en": "Denominators for distributed metrics"
+  },
+  "Q50>T07": {
+    "zh": "日志里的步数与实际更新次数",
+    "en": "Logged steps and effective updates"
+  },
+  "Q50>Q73": {
+    "zh": "哪个进程漏掉一次通信或上报",
+    "en": "A missing participant in logs or collectives"
+  },
+  "Q08>T44": {
+    "zh": "最后一次可恢复的更新",
+    "en": "The last recoverable update"
+  },
+  "Q08>T07": {
+    "zh": "微批计数与有效训练步",
+    "en": "Microbatch count versus training step"
+  },
+  "Q08>Q48": {
+    "zh": "重放下一步检验恢复位置",
+    "en": "Verifying the restart point by replay"
+  },
+  "Q44>T44": {
+    "zh": "存档时尚未提交的梯度",
+    "en": "Pending gradients at checkpoint time"
+  },
+  "Q44>T07": {
+    "zh": "累积窗口中已经用过的样本",
+    "en": "Samples already counted in the current update"
+  },
+  "Q44>Q72": {
+    "zh": "读取进度与梯度贡献同步保存",
+    "en": "Saving the input cursor with pending gradients"
+  },
+  "Q47>T44": {
+    "zh": "何时能看见完整的一份快照",
+    "en": "When a complete snapshot becomes visible"
+  },
+  "Q47>Q49": {
+    "zh": "临时目录与可恢复版本的界线",
+    "en": "Staged files versus recoverable versions"
+  },
+  "Q48>T44": {
+    "zh": "下一批和下一次更新能否复现",
+    "en": "Reproducing the next batch and update"
+  },
+  "Q48>T06": {
+    "zh": "优化器状态缺失何时暴露",
+    "en": "When missing optimizer state becomes visible"
+  },
+  "Q49>T44": {
+    "zh": "最新快照未必能恢复",
+    "en": "The newest checkpoint may be incomplete"
+  },
+  "Q72>T44": {
+    "zh": "预取位置与已消费位置",
+    "en": "Prefetch and consumption cursors"
+  },
+  "Q72>T07": {
+    "zh": "批次进度怎样对应更新边界",
+    "en": "Batch progress at update boundaries"
+  },
+  "Q01>T17": {
+    "zh": "不同长度提示各自的末行",
+    "en": "Last real position in each prompt"
+  },
+  "Q01>T45": {
+    "zh": "同批请求的不同结束时刻",
+    "en": "Different finish times within a batch"
+  },
+  "Q01>Q12": {
+    "zh": "补齐宽度与续写的起点",
+    "en": "Padded width and continuation offsets"
+  },
+  "Q12>T45": {
+    "zh": "按长度组批对调度的影响",
+    "en": "Scheduling batches by length"
+  },
+  "Q12>T17": {
+    "zh": "变长输入与缓存位置",
+    "en": "Cache positions in uneven batches"
+  },
+  "Q12>K01": {
+    "zh": "输出和缓存共用请求映射",
+    "en": "Request IDs for outputs and caches"
+  },
+  "Q11>T15": {
+    "zh": "哪一步真正触发停止",
+    "en": "When generation stops"
+  },
+  "Q11>T10": {
+    "zh": "停止词可能跨越多个词元",
+    "en": "Stop strings spanning several tokens"
+  },
+  "Q11>K03": {
+    "zh": "请求结束后哪些行仍在生成",
+    "en": "Which rows continue after a request finishes?"
+  },
+  "Q13>T17": {
+    "zh": "前缀变化后历史键值是否有效",
+    "en": "Cache validity after a prefix edit"
+  },
+  "Q13>T45": {
+    "zh": "各轮对话的缓存归属",
+    "en": "Cache ownership across turns"
+  },
+  "Q13>T23": {
+    "zh": "对话截断保留哪些上下文",
+    "en": "Context retained after truncation"
+  },
+  "Q13>K04": {
+    "zh": "滑窗淘汰与删除旧对话的区别",
+    "en": "Window eviction versus deleting old turns"
+  },
+  "Q14>T15": {
+    "zh": "相同种子下的首个采样差异",
+    "en": "The first differing draw under a fixed seed"
+  },
+  "Q14>T44": {
+    "zh": "复现生成所需的随机状态",
+    "en": "Random state for reproducible generation"
+  },
+  "Q14>T16": {
+    "zh": "分数并列时的选择规则",
+    "en": "Tie-breaking among equal scores"
+  },
+  "Q14>Q38": {
+    "zh": "候选变化与抽样变化分别排查",
+    "en": "Candidate changes versus random draws"
+  },
+  "Q38>T15": {
+    "zh": "候选截断和调温的先后次序",
+    "en": "Order of filtering and temperature scaling"
+  },
+  "Q38>T03": {
+    "zh": "截断后剩余候选的概率",
+    "en": "Probabilities of surviving candidates"
+  },
+  "Q38>Q94": {
+    "zh": "固定概率阈值与自适应阈值",
+    "en": "Fixed mass versus adaptive thresholds"
+  },
+  "Q39>T15": {
+    "zh": "历史词元怎样改变下一步分数",
+    "en": "How past tokens affect the next scores"
+  },
+  "Q39>Q38": {
+    "zh": "重复惩罚会改变入选候选",
+    "en": "Repetition penalties can change the shortlist"
+  },
+  "Q40>T16": {
+    "zh": "长度惩罚下的得分上界",
+    "en": "Score bounds with length penalties"
+  },
+  "Q40>T15": {
+    "zh": "生成预算与搜索停止时刻",
+    "en": "Generation limits and search termination"
+  },
+  "Q40>Q90": {
+    "zh": "多样性惩罚改变路径得分",
+    "en": "Path scores with diversity penalties"
+  },
+  "Q90>T16": {
+    "zh": "不同束组的候选分配",
+    "en": "Candidate selection across beam groups"
+  },
+  "Q41>T16": {
+    "zh": "合法前缀能否完成整个格式",
+    "en": "Can a legal prefix reach a valid ending?"
+  },
+  "Q41>T10": {
+    "zh": "词元边界与格式约束",
+    "en": "Token boundaries and format constraints"
+  },
+  "Q41>Q93": {
+    "zh": "整个词元能否通过字符检查",
+    "en": "Testing every character in a token"
+  },
+  "Q93>T16": {
+    "zh": "前缀约束下哪些续写仍然合法",
+    "en": "Legal continuations of a partial prefix"
+  },
+  "Q93>T10": {
+    "zh": "单词中间的分词边界",
+    "en": "Token boundaries inside a word"
+  },
+  "Q91>T15": {
+    "zh": "草稿被拒后的补抽分布",
+    "en": "Resampling after draft rejection"
+  },
+  "Q91>T03": {
+    "zh": "剩余概率质量怎样归一化",
+    "en": "Normalization of residual probability mass"
+  },
+  "Q91>Q38": {
+    "zh": "截断后的目标分布决定验收率",
+    "en": "Acceptance under a truncated target"
+  },
+  "Q92>T15": {
+    "zh": "提示引导怎样改变抽样分布",
+    "en": "How guidance alters sampling"
+  },
+  "Q92>T37": {
+    "zh": "条件与无条件预测怎样组合",
+    "en": "Combining conditional and unconditional predictions"
+  },
+  "Q92>Q38": {
+    "zh": "引导和截断的先后次序",
+    "en": "Guidance before or after filtering"
+  },
+  "Q94>T15": {
+    "zh": "阈值怎样随已选词元调整",
+    "en": "Updating a threshold from sampled tokens"
+  },
+  "Q94>T03": {
+    "zh": "词元概率与实际信息量",
+    "en": "Token probability and surprisal"
+  },
+  "K02>T17": {
+    "zh": "分步解码复用旧位置的投影",
+    "en": "Reusing earlier projections during decoding"
+  },
+  "K02>T12": {
+    "zh": "整段前向与逐词结果的对照",
+    "en": "Full-prefix versus incremental outputs"
+  },
+  "K02>Q37": {
+    "zh": "少算投影需要多留多少缓存",
+    "en": "Cache cost of avoiding repeated projections"
+  },
+  "K01>T17": {
+    "zh": "换序后每层缓存归谁",
+    "en": "Cache ownership after a permutation"
+  },
+  "K01>T45": {
+    "zh": "调度器如何维护请求与批次行",
+    "en": "Request identities across batch changes"
+  },
+  "K01>K03": {
+    "zh": "移去已结束的行后怎样重排",
+    "en": "Reordering rows after completions"
+  },
+  "K03>T17": {
+    "zh": "提前结束后哪些缓存能移除",
+    "en": "Removing cache rows for finished requests"
+  },
+  "K03>T45": {
+    "zh": "空槽何时能接纳下一条请求",
+    "en": "When a free slot can accept new work"
+  },
+  "K04>T17": {
+    "zh": "缓存长度与逻辑位置",
+    "en": "Cache length versus logical position"
+  },
+  "K04>T14": {
+    "zh": "滑窗后位置编码从哪里继续",
+    "en": "Continuing positions after a window shift"
+  },
+  "K04>T18": {
+    "zh": "窗口宽度限制可见的历史",
+    "en": "Window width limits visible history"
+  },
+  "K04>Q71": {
+    "zh": "分段续写跨过窗口边界",
+    "en": "Continuing across a window boundary"
+  },
+  "Q36>T45": {
+    "zh": "请求结束时如何归还页面",
+    "en": "Returning pages when a request finishes"
+  },
+  "Q36>T17": {
+    "zh": "逻辑位置对应的物理页",
+    "en": "Mapping positions to physical pages"
+  },
+  "Q36>Q87": {
+    "zh": "独占页可直接回收，共享前缀还要检查谁在使用。",
+    "en": "Private pages can be freed directly. Shared prefixes require an ownership check."
+  },
+  "Q37>T17": {
+    "zh": "每个位置占多少缓存",
+    "en": "Cache bytes per position"
+  },
+  "Q37>T45": {
+    "zh": "并发上限与批内长度分布",
+    "en": "Concurrent capacity and batch lengths"
+  },
+  "Q37>Q85": {
+    "zh": "多层分配量如何计入整卡预算",
+    "en": "Per-layer allocations and the device budget"
+  },
+  "Q84>T40": {
+    "zh": "低比特编码与尺度的额外开销",
+    "en": "Low-bit codes and scale overhead"
+  },
+  "Q84>T17": {
+    "zh": "压缩键值后如何逐词追加",
+    "en": "Appending tokens to compressed KV storage"
+  },
+  "Q84>Q88": {
+    "zh": "同一查询下压缩带来的输出误差",
+    "en": "Output error at a fixed query"
+  },
+  "Q85>T17": {
+    "zh": "多层缓存的字节数怎样合计",
+    "en": "Total cache bytes across layers"
+  },
+  "Q85>T45": {
+    "zh": "请求共享的缓存预算",
+    "en": "Cache budget across active requests"
+  },
+  "Q86>T18": {
+    "zh": "哪些旧位置必须留在窗口内",
+    "en": "Which old positions must survive eviction?"
+  },
+  "Q86>T17": {
+    "zh": "淘汰一个键值对的后果",
+    "en": "What a missing key-value pair changes"
+  },
+  "Q86>K04": {
+    "zh": "固定前缀与滑动窗口的衔接",
+    "en": "A pinned prefix and a moving window"
+  },
+  "Q87>T45": {
+    "zh": "请求释放槽位后，哪些共享的前缀仍需保留？",
+    "en": "Which shared prefixes must survive after a request releases its slot?"
+  },
+  "Q87>T17": {
+    "zh": "多条分支怎样共用前缀键值",
+    "en": "Sharing prefix keys and values across branches"
+  },
+  "Q88>T18": {
+    "zh": "删除远处证据对输出的影响",
+    "en": "Output changes after distant evidence is dropped"
+  },
+  "Q88>T47": {
+    "zh": "压缩前后用相同问题评测",
+    "en": "Matched questions before and after compression"
+  },
+  "Q89>T18": {
+    "zh": "稀疏窗口的重叠位置",
+    "en": "Overlap between sparse windows"
+  },
+  "Q89>T13": {
+    "zh": "重复键如何改变归一化分母",
+    "en": "Duplicate keys change the denominator"
+  },
+  "Q89>Q70": {
+    "zh": "输出形状无法证明可见范围正确",
+    "en": "Shape checks can miss visibility errors"
+  },
+  "Q52>T32": {
+    "zh": "图文相似度表的正例坐标",
+    "en": "Positive entries in an image-text score table"
+  },
+  "Q52>T43": {
+    "zh": "各卡样本数决定全局列偏移",
+    "en": "Local batch sizes set global column offsets"
+  },
+  "Q52>Q103": {
+    "zh": "正例列怎样从负例候选中排除",
+    "en": "Excluding positive columns from negative mining"
+  },
+  "Q55>T32": {
+    "zh": "一张图对应多个正确文本",
+    "en": "Multiple correct captions for one image"
+  },
+  "Q55>T03": {
+    "zh": "多个正确目标怎样分配概率",
+    "en": "Probability mass across multiple targets"
+  },
+  "Q55>Q52": {
+    "zh": "正例唯一时与多正例时的损失",
+    "en": "Single-positive versus multi-positive losses"
+  },
+  "Q97>T32": {
+    "zh": "图文配对项在联合训练中的作用",
+    "en": "The contrastive term in joint training"
+  },
+  "Q97>T11": {
+    "zh": "图注生成的逐词监督",
+    "en": "Next-token targets for captions"
+  },
+  "Q97>T07": {
+    "zh": "两项损失的有效样本数",
+    "en": "Valid counts for the two objectives"
+  },
+  "Q97>Q103": {
+    "zh": "双向检索的负例是否计入损失",
+    "en": "Which negatives enter each retrieval direction?"
+  },
+  "Q103>T32": {
+    "zh": "难负例怎样进入对比目标",
+    "en": "Hard negatives in the contrastive objective"
+  },
+  "Q103>T19": {
+    "zh": "高分候选是否真是负例",
+    "en": "When a high-scoring match is a true negative"
+  },
+  "Q103>Q55": {
+    "zh": "同图的另一条正确标题不能当负例",
+    "en": "Other valid captions are still positives"
+  },
+  "Q51>T31": {
+    "zh": "图像网格转换成词元序列",
+    "en": "Turning an image grid into a sequence"
+  },
+  "Q51>T02": {
+    "zh": "切块时通道与空间轴的顺序",
+    "en": "Channel and spatial order in patches"
+  },
+  "Q51>Q98": {
+    "zh": "原图扫描顺序与掩码还原",
+    "en": "Patch scan order and masked reconstruction"
+  },
+  "Q53>T33": {
+    "zh": "视觉特征如何对齐语言模型宽度",
+    "en": "Matching visual and language widths"
+  },
+  "Q53>T31": {
+    "zh": "每个图块共用同一个投影",
+    "en": "A shared projection for all patches"
+  },
+  "Q53>Q58": {
+    "zh": "投影改变宽度，查询数决定长度",
+    "en": "Projection width versus query count"
+  },
+  "Q54>T33": {
+    "zh": "占位符展开后回答词移到哪里",
+    "en": "Answer positions after image expansion"
+  },
+  "Q54>T23": {
+    "zh": "图像位置如何影响回答监督",
+    "en": "Visual positions and answer supervision"
+  },
+  "Q54>Q95": {
+    "zh": "多图展开后重新对齐掩码与标签",
+    "en": "Realigning masks and labels after expansion"
+  },
+  "V01>T33": {
+    "zh": "聚合视觉位置时忽略填充",
+    "en": "Excluding padding from visual pooling"
+  },
+  "V01>T01": {
+    "zh": "空窗口与平均值的分母",
+    "en": "Empty windows and mean denominators"
+  },
+  "Q95>T33": {
+    "zh": "多张图片分别占据哪些位置",
+    "en": "Position ranges for multiple images"
+  },
+  "Q95>T10": {
+    "zh": "图片标记与普通词元如何区分",
+    "en": "Distinguishing image markers from text tokens"
+  },
+  "Q96>T33": {
+    "zh": "来自不同网格的视觉特征对齐",
+    "en": "Visual alignment across patch grids"
+  },
+  "Q96>T31": {
+    "zh": "分辨率改变图块覆盖的区域",
+    "en": "Resolution and patch footprints"
+  },
+  "Q96>Q51": {
+    "zh": "网格坐标与图块中心",
+    "en": "Grid coordinates and patch centers"
+  },
+  "Q98>T32": {
+    "zh": "可见图块与待重建位置",
+    "en": "Visible patches and reconstruction targets"
+  },
+  "Q98>T31": {
+    "zh": "图块预测如何回到原图网格",
+    "en": "Returning patch predictions to the grid"
+  },
+  "Q100>T31": {
+    "zh": "点云与有序图像网格的区别",
+    "en": "Unordered points and ordered image grids"
+  },
+  "Q100>T02": {
+    "zh": "换序操作作用在哪个张量轴",
+    "en": "Which tensor axis is permuted?"
+  },
+  "Q100>Q51": {
+    "zh": "逐点映射与图块次序",
+    "en": "Shared local maps and spatial order"
+  },
+  "Q56>T33": {
+    "zh": "图像特征直接进入文本序列",
+    "en": "Image features inside the text sequence"
+  },
+  "Q56>T12": {
+    "zh": "视觉行与解码器的因果范围",
+    "en": "Visual rows and decoder visibility"
+  },
+  "Q56>Q57": {
+    "zh": "拼接图块和跨序列读取的长度差别",
+    "en": "Sequence length under fusion and cross-attention"
+  },
+  "Q57>T33": {
+    "zh": "文字如何读取外部视觉特征",
+    "en": "Text queries reading external visual features"
+  },
+  "Q57>T13": {
+    "zh": "交叉注意力中的键值来源",
+    "en": "The source of cross-attention keys and values"
+  },
+  "Q57>Q59": {
+    "zh": "查询更新后仍需遵守可见范围",
+    "en": "Masking with updated queries"
+  },
+  "Q58>T33": {
+    "zh": "查询个数限定输出长度",
+    "en": "Query count fixes output length"
+  },
+  "Q58>T13": {
+    "zh": "可学习查询怎样对图块加权",
+    "en": "How learned queries weight patches"
+  },
+  "Q58>Q59": {
+    "zh": "后一轮读取如何使用更新后的查询",
+    "en": "Updated queries in a second read"
+  },
+  "Q59>T33": {
+    "zh": "固定长度表示与变长视觉输入",
+    "en": "Fixed representations for variable visual inputs"
+  },
+  "Q59>T13": {
+    "zh": "每轮读取的查询与键值",
+    "en": "Queries and key-value inputs on each pass"
+  },
+  "Q60>T33": {
+    "zh": "合并后每张图片的起止位置",
+    "en": "Image boundaries after packing"
+  },
+  "Q60>T02": {
+    "zh": "从展平序列恢复各段形状",
+    "en": "Recovering segment shapes after flattening"
+  },
+  "Q60>Q62": {
+    "zh": "边界标记也要计入装包容量",
+    "en": "Boundary markers count toward capacity"
+  },
+  "Q102>T33": {
+    "zh": "视觉细节与词元预算的取舍",
+    "en": "Visual detail under a token budget"
+  },
+  "Q102>T34": {
+    "zh": "不同模态的采样密度如何影响预算",
+    "en": "Sampling density and multimodal budgets"
+  },
+  "Q102>Q62": {
+    "zh": "整帧与标记共同占用配额",
+    "en": "Whole frames and markers share a quota"
+  },
+  "Q104>T24": {
+    "zh": "共享基座上的独立低秩更新",
+    "en": "Separate low-rank updates on a shared base"
+  },
+  "Q104>T33": {
+    "zh": "不同模态怎样接入同一主干",
+    "en": "Multiple modalities and a shared backbone"
+  },
+  "Q104>Q53": {
+    "zh": "特征投影与低秩分支的形状",
+    "en": "Projection and adapter shapes"
+  },
+  "Q61>T34": {
+    "zh": "帧编号与实际采样时刻",
+    "en": "Frame indices and sampling times"
+  },
+  "Q61>Q64": {
+    "zh": "短片补齐与解码缺帧的区别",
+    "en": "Padding short clips versus missing decoded frames"
+  },
+  "Q62>T34": {
+    "zh": "视频帧边界如何保留",
+    "en": "Preserving video frame boundaries"
+  },
+  "Q62>T09": {
+    "zh": "打包容量与完整样本边界",
+    "en": "Pack capacity and intact sample boundaries"
+  },
+  "Q63>T34": {
+    "zh": "尾部音频窗口覆盖哪段时间",
+    "en": "Time span of the last audio window"
+  },
+  "Q63>V01": {
+    "zh": "池化窗口里的有效位置数",
+    "en": "Valid positions in a pooling window"
+  },
+  "Q64>T34": {
+    "zh": "解码缺帧后如何保留时间位置",
+    "en": "Preserving the timeline after missing frames"
+  },
+  "Q99>T34": {
+    "zh": "音视频时钟与区间重叠",
+    "en": "Audio and video clocks and interval overlap"
+  },
+  "Q99>Q63": {
+    "zh": "按帧数分组与按时间区间对齐",
+    "en": "Frame counts versus time intervals"
+  },
+  "Q101>T34": {
+    "zh": "倒放后视频帧的时间次序",
+    "en": "Temporal order in a reversed clip"
+  },
+  "Q101>T31": {
+    "zh": "单帧特征与跨帧运动方向",
+    "en": "Frame features versus motion direction"
+  },
+  "Q101>T14": {
+    "zh": "时间位置信息怎样区分顺序",
+    "en": "Temporal positions distinguish frame order"
+  },
+  "Q101>Q61": {
+    "zh": "重复帧和填充帧对方向判断的影响",
+    "en": "Repeated and padded frames can obscure motion"
+  },
+  "T01>Q53": {
+    "zh": "对每个图块单独做线性投影，为什么不会改变图块顺序？",
+    "en": "Why a linear projection changes patch width without reordering patches"
+  },
+  "Q15>Q17": {
+    "zh": "先确定每一行可见的键，再算加权和。",
+    "en": "Find the visible keys in each row before computing the weighted sum."
+  },
+  "Q15>Q70": {
+    "zh": "同一个头算对了，掩码广播到多个样本时还对吗？",
+    "en": "Does a correct single-head mask still work when broadcast over a batch?"
+  },
+  "Q15>Q23": {
+    "zh": "因果约束如何从一个头传到整个解码块。",
+    "en": "How a causal mask affects a full decoder block"
+  },
+  "T12>Q16": {
+    "zh": "拼回多头输出时，序列轴必须回到原来的位置。",
+    "en": "Restoring the sequence axis after merging heads"
+  },
+  "T01>T02": {
+    "zh": "同一组线性权重怎样同时作用于多行数据？",
+    "en": "How one linear map acts on a batch of rows"
+  },
+  "T01>T05": {
+    "zh": "多层非线性变换会怎样改变反向传播的斜率？",
+    "en": "How successive nonlinearities affect the backward signal"
+  },
+  "Q87>K03": {
+    "zh": "移除请求时，仍有其他读者的历史必须保留。",
+    "en": "Removing a request must preserve history still used by other readers."
+  },
+  "Q87>Q85": {
+    "zh": "同一份前缀由多条请求共享，预算中只能算一次。",
+    "en": "Count shared prefix storage only once in the memory budget."
+  },
+  "T20>Q104": {
+    "zh": "两种分流方式分别由路由器和输入模态决定。",
+    "en": "Compare learned expert routing with dispatch by input modality."
+  },
+  "T21>K02": {
+    "zh": "逐词更新时，比较固定大小的状态和随序列增长的键值。",
+    "en": "Compare a fixed-size state with a growing key–value history."
+  },
+  "T22>Q23": {
+    "zh": "同一个解码块调用两次，哪些参数得到两次梯度？",
+    "en": "Which parameters receive gradients twice when a decoder block is reused?"
+  },
+  "T26>Q06": {
+    "zh": "计算回答的对数概率前，先找出第一个被计分的词。",
+    "en": "Locate the first scored token before summing response log probabilities."
+  },
+  "T30>Q41": {
+    "zh": "比较生成时检查前缀与答完后检查整个格式。",
+    "en": "Compare checking a prefix during generation with validating a finished answer."
+  },
+  "T35>Q98": {
+    "zh": "重建误差覆盖整个输入，还是只覆盖被遮挡的位置？",
+    "en": "Does reconstruction loss cover the entire input or only the masked positions?"
+  },
+  "T36>Q104": {
+    "zh": "即使不更新中间层参数，梯度也可能需要穿过这一层。",
+    "en": "Gradients may have to pass through a frozen layer."
+  },
+  "T38>Q38": {
+    "zh": "调高温度时，低分项在软标签与采样分布中各占多少？",
+    "en": "Compare the effect of temperature on soft targets and on sampling probabilities."
+  },
+  "T39>Q89": {
+    "zh": "稀疏读取是否节省运算，还要看索引和去重成本。",
+    "en": "Sparse reads must also pay for indexing and deduplication."
+  },
+  "T46>Q18": {
+    "zh": "分数能稳定地变成概率，这些概率与实际命中率一致吗？",
+    "en": "Once scores become probabilities, do they match observed frequencies?"
+  },
+  "T35>T36": {
+    "zh": "用重建误差和用判别器训练，模型分别会保留哪些差异？",
+    "en": "Compare what a reconstruction objective and a discriminator reward."
+  },
+  "T21>T22": {
+    "zh": "沿序列位置递推和沿网络深度递推时，各自传递什么状态？",
+    "en": "What state passes between time steps or between repeated layers?"
+  },
+  "Q13>Q71": {
+    "zh": "截短历史再续写时，新词的位置与保留的键必须一致。",
+    "en": "After truncation, the new position must agree with the retained keys."
+  },
+  "Q14>Q11": {
+    "zh": "先核对生成停止的位置，再比较显示出来的文本长度。",
+    "en": "Check where decoding stopped before comparing the visible text lengths."
+  },
+  "Q21>Q18": {
+    "zh": "注意力权重归一化后再随机丢弃，行和还等于一吗？",
+    "en": "Does a row still sum to one after dropout on normalized weights?"
+  }
+}

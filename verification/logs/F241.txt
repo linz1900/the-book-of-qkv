@@ -1,0 +1,2 @@
+PASS 53bad4f8ec5e69ee8ec281a9dde7797f19ba893414bc124b2197d8cfb838832d
+CUDA effective GB/s unavailable

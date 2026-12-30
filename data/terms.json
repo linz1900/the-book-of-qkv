@@ -1,0 +1,1258 @@
+{
+  "absolute": [
+    "绝对位置",
+    "absolute positions"
+  ],
+  "accept": [
+    "接受概率",
+    "acceptance probabilities"
+  ],
+  "activation": [
+    "激活值",
+    "activations"
+  ],
+  "adapt": [
+    "自适应阈值",
+    "adaptive thresholds"
+  ],
+  "adapter": [
+    "适配器",
+    "adapters"
+  ],
+  "adjustLogits": [
+    "分数调整",
+    "logit adjustments"
+  ],
+  "advantage": [
+    "优势函数",
+    "advantage estimates"
+  ],
+  "adversarial": [
+    "对抗训练",
+    "adversarial training"
+  ],
+  "affine": [
+    "仿射变换",
+    "affine maps"
+  ],
+  "aggregate": [
+    "指标汇总",
+    "metric aggregation"
+  ],
+  "alignGrid": [
+    "网格对齐",
+    "grid alignment"
+  ],
+  "alignTime": [
+    "时间轴对齐",
+    "time alignment"
+  ],
+  "alignment": [
+    "跨模态对齐",
+    "cross-modal alignment"
+  ],
+  "allocation": [
+    "预算分配",
+    "budget allocation"
+  ],
+  "allowed": [
+    "允许的词元",
+    "allowed tokens"
+  ],
+  "answerMask": [
+    "回答区间掩码",
+    "answer masks"
+  ],
+  "append": [
+    "追加缓存",
+    "appending to a cache"
+  ],
+  "atomic": [
+    "原子写入",
+    "atomic writes"
+  ],
+  "attention": [
+    "注意力",
+    "attention"
+  ],
+  "attentionMask": [
+    "注意力掩码",
+    "attention masks"
+  ],
+  "audioFrames": [
+    "音频帧",
+    "audio frames"
+  ],
+  "audit": [
+    "数据审计",
+    "data audits"
+  ],
+  "backend": [
+    "计算后端",
+    "compute backends"
+  ],
+  "backprop": [
+    "反向传播",
+    "backpropagation"
+  ],
+  "batchDecode": [
+    "批量解码",
+    "batched decoding"
+  ],
+  "batchSlots": [
+    "批次槽位",
+    "batch slots"
+  ],
+  "batching": [
+    "组批",
+    "batching"
+  ],
+  "beam": [
+    "束搜索",
+    "beam search"
+  ],
+  "beamGroups": [
+    "分组束搜索",
+    "beam groups"
+  ],
+  "benchmark": [
+    "基准测试",
+    "benchmarking"
+  ],
+  "bias": [
+    "分数偏置",
+    "score biases"
+  ],
+  "block": [
+    "解码器块",
+    "decoder blocks"
+  ],
+  "blocks": [
+    "数据分块",
+    "data blocks"
+  ],
+  "boundary": [
+    "装包时的分段边界",
+    "segment boundaries in packed sequences"
+  ],
+  "broadcast": [
+    "广播",
+    "broadcasting"
+  ],
+  "buckets": [
+    "长度分桶",
+    "length buckets"
+  ],
+  "bytes": [
+    "字节数",
+    "byte counts"
+  ],
+  "cacheOffset": [
+    "缓存位置偏移",
+    "cache offsets"
+  ],
+  "calibration": [
+    "概率校准",
+    "probability calibration"
+  ],
+  "candidates": [
+    "候选词元",
+    "candidate tokens"
+  ],
+  "capacity": [
+    "容量",
+    "capacity"
+  ],
+  "causal": [
+    "因果约束",
+    "causal masking"
+  ],
+  "channelPairs": [
+    "通道配对",
+    "channel pairs"
+  ],
+  "clip": [
+    "比率裁剪",
+    "ratio clipping"
+  ],
+  "clipGradient": [
+    "梯度裁剪",
+    "gradient clipping"
+  ],
+  "collectiveOrder": [
+    "集合通信顺序",
+    "collective ordering"
+  ],
+  "combine": [
+    "联合目标",
+    "joint objectives"
+  ],
+  "commit": [
+    "提交操作",
+    "commits"
+  ],
+  "committed": [
+    "已提交进度",
+    "committed progress"
+  ],
+  "communicate": [
+    "设备间通信",
+    "device communication"
+  ],
+  "compact": [
+    "批次压缩",
+    "batch compaction"
+  ],
+  "concurrency": [
+    "并发访问",
+    "concurrent access"
+  ],
+  "config": [
+    "模型配置",
+    "model configuration"
+  ],
+  "connector": [
+    "模态连接层",
+    "modality connectors"
+  ],
+  "constraints": [
+    "生成约束",
+    "generation constraints"
+  ],
+  "contamination": [
+    "数据污染",
+    "data contamination"
+  ],
+  "context": [
+    "上下文",
+    "context"
+  ],
+  "contrast": [
+    "对比学习",
+    "contrastive learning"
+  ],
+  "controls": [
+    "对照实验",
+    "controlled experiments"
+  ],
+  "conv": [
+    "卷积",
+    "convolution"
+  ],
+  "coordinates": [
+    "张量坐标",
+    "tensor coordinates"
+  ],
+  "corpus": [
+    "训练语料",
+    "training corpora"
+  ],
+  "coverage": [
+    "覆盖率",
+    "coverage"
+  ],
+  "credit": [
+    "信用分配",
+    "credit assignment"
+  ],
+  "crossAttention": [
+    "交叉注意力",
+    "cross-attention"
+  ],
+  "cursor": [
+    "数据游标",
+    "data cursors"
+  ],
+  "decay": [
+    "权重衰减",
+    "weight decay"
+  ],
+  "decodeTimeout": [
+    "解码超时",
+    "decoder timeouts"
+  ],
+  "decoder": [
+    "解码器",
+    "decoders"
+  ],
+  "decoderStep": [
+    "逐步解码",
+    "incremental decoding"
+  ],
+  "dedup": [
+    "去重",
+    "deduplication"
+  ],
+  "denoise": [
+    "去噪",
+    "denoising"
+  ],
+  "denominator": [
+    "归一化分母",
+    "normalization denominators"
+  ],
+  "depth": [
+    "网络深度",
+    "network depth"
+  ],
+  "direction": [
+    "时间方向",
+    "temporal direction"
+  ],
+  "discriminator": [
+    "判别器",
+    "discriminators"
+  ],
+  "distance": [
+    "相对距离",
+    "relative distance"
+  ],
+  "distill": [
+    "知识蒸馏",
+    "knowledge distillation"
+  ],
+  "distribution": [
+    "概率分布",
+    "probability distributions"
+  ],
+  "dotPrecision": [
+    "点积前的精度提升",
+    "precision promotion before dot products"
+  ],
+  "dropout": [
+    "随机失活",
+    "dropout"
+  ],
+  "earlyStopping": [
+    "提前停止",
+    "early stopping"
+  ],
+  "embedding": [
+    "词嵌入",
+    "token embeddings"
+  ],
+  "empty": [
+    "空输入",
+    "empty inputs"
+  ],
+  "evaluation": [
+    "模型评估",
+    "evaluation"
+  ],
+  "eviction": [
+    "缓存淘汰",
+    "cache eviction"
+  ],
+  "evidence": [
+    "检索证据",
+    "retrieved evidence"
+  ],
+  "exhausted": [
+    "数据源耗尽",
+    "source exhaustion"
+  ],
+  "expand": [
+    "占位符展开",
+    "placeholder expansion"
+  ],
+  "expert": [
+    "专家网络",
+    "experts"
+  ],
+  "extend": [
+    "上下文扩展",
+    "context extension"
+  ],
+  "fallback": [
+    "回退处理",
+    "fallbacks"
+  ],
+  "ffn": [
+    "前馈网络",
+    "feedforward networks"
+  ],
+  "filterQuota": [
+    "筛选配额",
+    "filter quotas"
+  ],
+  "finetune": [
+    "微调",
+    "fine-tuning"
+  ],
+  "finiteDiff": [
+    "有限差分",
+    "finite differences"
+  ],
+  "frameMask": [
+    "帧掩码",
+    "frame masks"
+  ],
+  "frames": [
+    "帧序列",
+    "sequences of frames"
+  ],
+  "freeze": [
+    "参数冻结",
+    "parameter freezing"
+  ],
+  "fullyMasked": [
+    "整行被屏蔽",
+    "fully masked rows"
+  ],
+  "gatedResidual": [
+    "门控残差",
+    "gated residuals"
+  ],
+  "gather": [
+    "按索引取值",
+    "indexed reads"
+  ],
+  "gatherWeights": [
+    "汇集分片权重",
+    "gathering weights"
+  ],
+  "generation": [
+    "生成模型",
+    "generative models"
+  ],
+  "gradient": [
+    "梯度",
+    "gradients"
+  ],
+  "gradientAccum": [
+    "梯度累积",
+    "gradient accumulation"
+  ],
+  "grammar": [
+    "语法约束",
+    "grammars"
+  ],
+  "graph": [
+    "计算图",
+    "computation graphs"
+  ],
+  "grid": [
+    "空间网格",
+    "spatial grids"
+  ],
+  "group": [
+    "分组采样",
+    "group sampling"
+  ],
+  "grouped": [
+    "分组查询",
+    "grouped queries"
+  ],
+  "guidance": [
+    "条件引导",
+    "conditional guidance"
+  ],
+  "heads": [
+    "注意力头",
+    "attention heads"
+  ],
+  "hooks": [
+    "梯度钩子",
+    "gradient hooks"
+  ],
+  "imageSegments": [
+    "图像分段",
+    "image segments"
+  ],
+  "insert": [
+    "视觉词元插入",
+    "visual token insertion"
+  ],
+  "int4Packing": [
+    "四位编码与字节打包",
+    "four-bit encoding and packing"
+  ],
+  "integrity": [
+    "完整性校验",
+    "integrity checks"
+  ],
+  "invalidate": [
+    "缓存失效",
+    "cache invalidation"
+  ],
+  "kernel": [
+    "计算内核",
+    "compute kernels"
+  ],
+  "klDivergence": [
+    "KL 散度",
+    "KL divergence"
+  ],
+  "kvBudget": [
+    "KV 缓存预算",
+    "KV cache budgets"
+  ],
+  "kvCache": [
+    "KV 缓存",
+    "KV caching"
+  ],
+  "kvCommit": [
+    "缓存写入与回滚",
+    "cache writes and rollback"
+  ],
+  "kvCompression": [
+    "KV 缓存压缩",
+    "KV compression"
+  ],
+  "kvLayers": [
+    "逐层缓存",
+    "per-layer caches"
+  ],
+  "kvLifetime": [
+    "缓存的分配与释放",
+    "cache allocation and reclamation"
+  ],
+  "kvOwnership": [
+    "缓存块归属",
+    "cache block ownership"
+  ],
+  "kvPage": [
+    "KV 缓存分页",
+    "paged KV caches"
+  ],
+  "kvReuse": [
+    "键值复用",
+    "key and value reuse"
+  ],
+  "labels": [
+    "训练标签",
+    "training labels"
+  ],
+  "latent": [
+    "潜变量",
+    "latent variables"
+  ],
+  "latents": [
+    "潜向量",
+    "latent vectors"
+  ],
+  "layout": [
+    "内存布局",
+    "memory layout"
+  ],
+  "leakTest": [
+    "信息泄漏检测",
+    "leakage tests"
+  ],
+  "leakage": [
+    "数据泄漏",
+    "data leakage"
+  ],
+  "lengthPenalty": [
+    "长度惩罚",
+    "length penalties"
+  ],
+  "lexicalDiversity": [
+    "词汇多样性",
+    "lexical diversity"
+  ],
+  "logits": [
+    "未归一化分数",
+    "logits"
+  ],
+  "logprob": [
+    "对数概率",
+    "log probabilities"
+  ],
+  "loss": [
+    "损失函数",
+    "loss functions"
+  ],
+  "lossMask": [
+    "损失掩码",
+    "loss masking"
+  ],
+  "lossScale": [
+    "损失缩放",
+    "loss scaling"
+  ],
+  "lowRank": [
+    "低秩分解",
+    "low-rank factors"
+  ],
+  "manifest": [
+    "文件清单",
+    "file manifests"
+  ],
+  "mapHeads": [
+    "注意力头映射",
+    "head mapping"
+  ],
+  "maskSemantics": [
+    "布尔与加性掩码的约定",
+    "Boolean and additive mask conventions"
+  ],
+  "maskedReconstruction": [
+    "掩码图块重建",
+    "masked patch reconstruction"
+  ],
+  "maskedSoftmax": [
+    "带掩码的 softmax",
+    "masked softmax"
+  ],
+  "mean": [
+    "均值",
+    "averages"
+  ],
+  "memory": [
+    "显存占用",
+    "memory use"
+  ],
+  "merge": [
+    "权重合并",
+    "weight merging"
+  ],
+  "mergeHeads": [
+    "多头合并",
+    "merging heads"
+  ],
+  "mismatch": [
+    "通信不匹配",
+    "collective mismatches"
+  ],
+  "mixture": [
+    "语料混合",
+    "corpus mixtures"
+  ],
+  "modalityRouting": [
+    "模态路由",
+    "modality routing"
+  ],
+  "modelCheckpoint": [
+    "模型检查点",
+    "model checkpoints"
+  ],
+  "nanPadding": [
+    "填充位的非数隔离",
+    "isolating NaNs in padding"
+  ],
+  "negativeMask": [
+    "负例掩码",
+    "negative masks"
+  ],
+  "nextToken": [
+    "下一词预测",
+    "next-token prediction"
+  ],
+  "noise": [
+    "噪声",
+    "noise"
+  ],
+  "nonlinear": [
+    "非线性",
+    "nonlinearity"
+  ],
+  "norm": [
+    "归一化",
+    "normalization"
+  ],
+  "onlineSoftmax": [
+    "在线 softmax",
+    "online softmax"
+  ],
+  "optimizer": [
+    "优化器",
+    "optimizers"
+  ],
+  "optimizerState": [
+    "优化器内部状态",
+    "optimizer state"
+  ],
+  "order": [
+    "元素顺序",
+    "element order"
+  ],
+  "overflow": [
+    "数值溢出",
+    "overflow"
+  ],
+  "overlap": [
+    "时间区间重叠",
+    "interval overlap"
+  ],
+  "ownership": [
+    "参数分片归属",
+    "parameter shard ownership"
+  ],
+  "packing": [
+    "序列装包",
+    "sequence packing"
+  ],
+  "padding": [
+    "填充",
+    "padding"
+  ],
+  "pageTable": [
+    "页表",
+    "page tables"
+  ],
+  "pairedEval": [
+    "配对评估",
+    "paired evaluation"
+  ],
+  "pairs": [
+    "样本配对",
+    "paired examples"
+  ],
+  "parallel": [
+    "并行策略",
+    "parallelism"
+  ],
+  "parity": [
+    "结果一致性",
+    "output parity"
+  ],
+  "partial": [
+    "部分下载",
+    "partial downloads"
+  ],
+  "partialGrad": [
+    "未累积完成的梯度",
+    "partial gradients"
+  ],
+  "patchOrder": [
+    "图块顺序",
+    "patch order"
+  ],
+  "patches": [
+    "图像分块",
+    "image patches"
+  ],
+  "pendingToken": [
+    "已生成但尚未送入模型的词元",
+    "generated tokens pending a forward pass"
+  ],
+  "permutation": [
+    "置换",
+    "permutations"
+  ],
+  "perplexity": [
+    "困惑度",
+    "perplexity"
+  ],
+  "pointNormalization": [
+    "点云归一化",
+    "point normalization"
+  ],
+  "policy": [
+    "策略",
+    "policies"
+  ],
+  "pooling": [
+    "池化",
+    "pooling"
+  ],
+  "position": [
+    "位置编码",
+    "position encoding"
+  ],
+  "positionUnion": [
+    "位置集合求并",
+    "position unions"
+  ],
+  "positiveIndex": [
+    "正例索引",
+    "positive indices"
+  ],
+  "positiveMask": [
+    "正例掩码",
+    "positive masks"
+  ],
+  "precision": [
+    "数值精度",
+    "numerical precision"
+  ],
+  "preference": [
+    "偏好数据",
+    "preference data"
+  ],
+  "prefix": [
+    "前缀",
+    "prefixes"
+  ],
+  "prefixMask": [
+    "前缀掩码",
+    "prefix masking"
+  ],
+  "prefixSharing": [
+    "共享前缀",
+    "prefix sharing"
+  ],
+  "prefixTrie": [
+    "前缀树",
+    "prefix tries"
+  ],
+  "preserve": [
+    "保留原权重",
+    "preserving weights"
+  ],
+  "privacy": [
+    "隐私保护",
+    "privacy"
+  ],
+  "prob": [
+    "概率",
+    "probability"
+  ],
+  "projection": [
+    "特征投影",
+    "projection layers"
+  ],
+  "prompt": [
+    "提示词",
+    "prompts"
+  ],
+  "pruning": [
+    "剪枝",
+    "pruning"
+  ],
+  "publish": [
+    "文件发布",
+    "file publication"
+  ],
+  "quant": [
+    "量化",
+    "quantization"
+  ],
+  "queryPool": [
+    "查询池化",
+    "query pooling"
+  ],
+  "ratio": [
+    "概率比",
+    "probability ratios"
+  ],
+  "recompute": [
+    "激活重算",
+    "activation recomputation"
+  ],
+  "reconstruction": [
+    "重建误差",
+    "reconstruction"
+  ],
+  "recordID": [
+    "记录标识",
+    "record identifiers"
+  ],
+  "recurrent": [
+    "递归状态",
+    "recurrence"
+  ],
+  "reduce": [
+    "归约",
+    "reductions"
+  ],
+  "refcount": [
+    "引用计数",
+    "reference counts"
+  ],
+  "reference": [
+    "参考模型",
+    "reference models"
+  ],
+  "relative": [
+    "组内相对优势",
+    "group-relative advantages"
+  ],
+  "release": [
+    "缓存回收",
+    "cache reclamation"
+  ],
+  "reorder": [
+    "重排",
+    "reordering"
+  ],
+  "reparam": [
+    "重参数化",
+    "reparameterization"
+  ],
+  "repeat": [
+    "重复惩罚",
+    "repetition penalties"
+  ],
+  "replay": [
+    "重放",
+    "replay"
+  ],
+  "replication": [
+    "数据复制",
+    "replication"
+  ],
+  "reportDedup": [
+    "日志去重",
+    "log deduplication"
+  ],
+  "residual": [
+    "残差连接",
+    "residual connections"
+  ],
+  "residualMass": [
+    "剩余概率质量",
+    "residual probability mass"
+  ],
+  "resize": [
+    "调整词表大小",
+    "vocabulary resizing"
+  ],
+  "restore": [
+    "顺序还原",
+    "restoring order"
+  ],
+  "retrieval": [
+    "检索",
+    "retrieval"
+  ],
+  "reward": [
+    "奖励",
+    "rewards"
+  ],
+  "rms": [
+    "均方根",
+    "root mean squares"
+  ],
+  "rng": [
+    "随机数状态",
+    "random generator state"
+  ],
+  "robustness": [
+    "鲁棒性",
+    "robustness"
+  ],
+  "rope": [
+    "旋转位置编码",
+    "RoPE"
+  ],
+  "ropeTable": [
+    "旋转表",
+    "rotary tables"
+  ],
+  "rotate": [
+    "二维旋转",
+    "rotations"
+  ],
+  "rounding": [
+    "舍入",
+    "rounding"
+  ],
+  "routing": [
+    "路由",
+    "routing"
+  ],
+  "rowColumn": [
+    "行列坐标",
+    "row and column coordinates"
+  ],
+  "rowSum": [
+    "每行权重之和",
+    "row sums"
+  ],
+  "sampleFrames": [
+    "帧采样",
+    "frame sampling"
+  ],
+  "sampling": [
+    "词元采样",
+    "token sampling"
+  ],
+  "scale": [
+    "量化尺度",
+    "quantization scales"
+  ],
+  "scaling": [
+    "位置缩放",
+    "position scaling"
+  ],
+  "scatter": [
+    "分发操作",
+    "scatter operations"
+  ],
+  "schedule": [
+    "学习率计划",
+    "learning rate schedules"
+  ],
+  "score": [
+    "打分",
+    "scoring"
+  ],
+  "search": [
+    "序列搜索",
+    "sequence search"
+  ],
+  "segmentOffsets": [
+    "分段偏移",
+    "segment offsets"
+  ],
+  "serving": [
+    "推理服务",
+    "inference serving"
+  ],
+  "shape": [
+    "张量形状",
+    "tensor shapes"
+  ],
+  "shard": [
+    "分片",
+    "sharding"
+  ],
+  "shardOffsets": [
+    "分片偏移",
+    "shard offsets"
+  ],
+  "sharedKV": [
+    "键值共享",
+    "shared keys and values"
+  ],
+  "sharing": [
+    "参数共享",
+    "parameter sharing"
+  ],
+  "shifted": [
+    "标签移位",
+    "label shifting"
+  ],
+  "shortParity": [
+    "短序列结果一致性",
+    "short-context parity"
+  ],
+  "signal": [
+    "信号传播",
+    "signal propagation"
+  ],
+  "similarity": [
+    "相似度",
+    "similarity"
+  ],
+  "skipStep": [
+    "跳过参数更新",
+    "skipped updates"
+  ],
+  "slide": [
+    "滑动窗口",
+    "sliding windows"
+  ],
+  "slope": [
+    "局部斜率",
+    "local slopes"
+  ],
+  "slopes": [
+    "距离惩罚斜率",
+    "distance penalties"
+  ],
+  "snapshotCopy": [
+    "独立状态副本",
+    "independent state snapshots"
+  ],
+  "softTargets": [
+    "软标签",
+    "soft targets"
+  ],
+  "softmax": [
+    "softmax",
+    "softmax"
+  ],
+  "sourceKeys": [
+    "源端键",
+    "source keys"
+  ],
+  "sparse": [
+    "稀疏性",
+    "sparsity"
+  ],
+  "spatialCoords": [
+    "空间坐标",
+    "spatial coordinates"
+  ],
+  "speculate": [
+    "推测解码",
+    "speculative decoding"
+  ],
+  "splitHeads": [
+    "拆分注意力头",
+    "splitting heads"
+  ],
+  "stability": [
+    "数值稳定性",
+    "numerical stability"
+  ],
+  "state": [
+    "隐藏状态",
+    "hidden states"
+  ],
+  "stateUpdate": [
+    "状态更新",
+    "state updates"
+  ],
+  "step": [
+    "优化器步",
+    "optimizer steps"
+  ],
+  "stepOrder": [
+    "更新顺序",
+    "update order"
+  ],
+  "stopGradient": [
+    "停止梯度传播",
+    "stopping gradients"
+  ],
+  "streaming": [
+    "流式生成",
+    "streaming generation"
+  ],
+  "stride": [
+    "张量步长",
+    "tensor strides"
+  ],
+  "structuredSparsity": [
+    "结构化稀疏",
+    "structured sparsity"
+  ],
+  "suffix": [
+    "后缀",
+    "suffixes"
+  ],
+  "sum": [
+    "求和",
+    "summation"
+  ],
+  "tail": [
+    "尾块",
+    "incomplete blocks"
+  ],
+  "temperature": [
+    "温度",
+    "temperature"
+  ],
+  "temporal": [
+    "时间顺序",
+    "temporal order"
+  ],
+  "tensorAxes": [
+    "张量维度",
+    "tensor axes"
+  ],
+  "termination": [
+    "停止条件",
+    "stopping conditions"
+  ],
+  "textNormalization": [
+    "文本规范化",
+    "text normalization"
+  ],
+  "threshold": [
+    "阈值",
+    "thresholds"
+  ],
+  "tiles": [
+    "分块计算",
+    "tiling"
+  ],
+  "time": [
+    "时间轴",
+    "time axes"
+  ],
+  "timing": [
+    "计时",
+    "timing"
+  ],
+  "tokenBudget": [
+    "词元预算",
+    "token budgets"
+  ],
+  "tokenHealing": [
+    "词元边界修复",
+    "token healing"
+  ],
+  "tokenizer": [
+    "分词器",
+    "tokenization"
+  ],
+  "trace": [
+    "计算追踪",
+    "execution traces"
+  ],
+  "trainingResume": [
+    "恢复训练",
+    "training resumption"
+  ],
+  "truncate": [
+    "截断",
+    "truncation"
+  ],
+  "unscale": [
+    "梯度反缩放",
+    "gradient unscaling"
+  ],
+  "validCount": [
+    "有效项数",
+    "valid counts"
+  ],
+  "validLength": [
+    "有效序列长度",
+    "valid sequence lengths"
+  ],
+  "value": [
+    "价值函数",
+    "value functions"
+  ],
+  "verifier": [
+    "验证器",
+    "verifiers"
+  ],
+  "verify": [
+    "文件校验",
+    "file checks"
+  ],
+  "videoFrames": [
+    "视频帧",
+    "video frames"
+  ],
+  "visible": [
+    "可见位置",
+    "visibility"
+  ],
+  "vision": [
+    "视觉特征",
+    "visual features"
+  ],
+  "visualProjection": [
+    "视觉投影",
+    "visual projections"
+  ],
+  "visualTokens": [
+    "视觉词元",
+    "visual tokens"
+  ],
+  "vocab": [
+    "词表",
+    "vocabulary"
+  ],
+  "weightReplica": [
+    "权重副本",
+    "parameter replicas"
+  ],
+  "weightedSum": [
+    "加权和",
+    "weighted sums"
+  ],
+  "wholeFrame": [
+    "完整帧",
+    "whole frames"
+  ],
+  "width": [
+    "特征宽度",
+    "feature width"
+  ],
+  "window": [
+    "注意力窗口",
+    "attention windows"
+  ],
+  "xor": [
+    "异或",
+    "XOR"
+  ]
+}

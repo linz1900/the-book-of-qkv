@@ -1,0 +1,198 @@
+{
+ "T01": [
+  "第 1.1 节的两套价格都能让前两张收据的均方误差为零。第三位顾客只买一份牛奶，实付 3 元。两套价格现在各错了多少？如果一直只有前两张收据，调学习率有用吗？",
+  "Both price lists in § 1.1 give zero mean squared error on the first two receipts. A third customer buys just one measure of milk and pays 3. What is the new error for each list? Could changing the learning rate have settled the question with only two receipts?"
+ ],
+ "T02": [
+  "把前面按偶数列和按前两列得到的切片分别展平。下一层把展平后的第一项改掉，两种情况下原矩阵都会跟着变吗？",
+  "Flatten the two slices from this section, one containing every other column and one containing the first two. If the next layer overwrites the first element of each flattened result, which writes reach the original matrix?"
+ ],
+ "T03": [
+  "同一对有效目标，分别追加 0、3 和 20 行标签为 −100 的填充。如果三次平均损失相同，还需要检查什么，才能确定填充没有参与训练？",
+  "Append zero, three or twenty rows labelled −100 to the same pair of valid targets. If the mean loss is identical in all three runs, what else would show whether padding participates in training?"
+ ],
+ "T04": [
+  "两条路径对同一参数的梯度贡献分别为 4 和 3。连续反传两次都不清空梯度，第三次只保留第一条路径。第三次之前清空或保留梯度，各会读到什么？",
+  "Two paths contribute 4 and 3 to the gradient of one parameter. Run two backward passes without clearing the buffer, then keep only the first path for a third pass. What will the buffer contain if you clear it before the third pass? What if you leave it alone?"
+ ],
+ "T05": [
+  "把线性残差分支的权重全部清零，输入为 (−2, 3)，上游梯度为 (4, 5)。分支还能学习吗？在相加后接一个 ReLU，哪部分梯度会改变？",
+  "Zero the weights of the linear residual branch. The input is (−2, 3) and the upstream gradient is (4, 5). Can the branch still learn? Which gradients change if a ReLU follows the addition?"
+ ],
+ "T06": [
+  "使用相同的初始权重，第一步的数据梯度为零。把平方惩罚放进损失和单独衰减参数，对动量缓冲区的影响相同吗？",
+  "Start with the same weights and a zero data gradient. Will a squared penalty in the loss and a separate weight decay step leave the same momentum buffer?"
+ ],
+ "T07": [
+  "两批梯度方向相反，长度分别是 10 和 2。若裁剪上限为 1，先分别裁剪再平均，和先平均再裁剪，更新会一样吗？",
+  "Two gradients point in opposite directions and have lengths 10 and 2. With a norm limit of 1, how does clipping each before averaging compare with clipping their average?"
+ ],
+ "T08": [
+  "只把第 4 天的读数从 100 改到 10，重新运行整条预处理流程。哪几个训练期统计量应该保持原样？第 4 天自己的结果呢？",
+  "Change only the reading on day four from 100 to 10 and rerun preprocessing. Which training statistics should stay fixed? What about the transformed reading on day four?"
+ ],
+ "T09": [
+  "同一条重复文本出现在训练集内部，或分别出现在训练集和评估集中。去重程序能把两种情况一视同仁吗？",
+  "A duplicate can occur twice in training or once on each side of the training and evaluation split. Can a deduplication routine safely treat the cases alike?"
+ ],
+ "T10": [
+  "输入编号为 (1, 2, 1)，目标为 (2, 1, 3)。编号 4 两边都没出现。分别检查输入嵌入和词表输出层的第 4 号向量，哪一个会收到梯度？共享权重后呢？",
+  "The inputs are (1, 2, 1) and the targets are (2, 1, 3). ID 4 occurs in neither. Which row for ID 4 receives a gradient, the embedding row or the output row? What changes if they share weights?"
+ ],
+ "T11": [
+  "第一行有四个真实标签，第二行为 (−100, 1, 0, −100)。移位后假设第二行首个分数可以预测 1。总损失为 7 比特，应该用几项求平均？",
+  "The first row has four valid labels. The second is (−100, 1, 0, −100), and its first score can predict 1 after shifting. The total loss is seven bits. What is the right count for the mean?"
+ ],
+ "T12": [
+  "源句是 I like tea。译出“我”以后，下一个目标位置还能读到 tea 吗？随着译文变长，自注意力与交叉注意力的可见范围各怎样变化？",
+  "The source is “I like tea”. After emitting 我, can the next target position still read “tea”? How do the visible ranges of self-attention and cross-attention change as the translation grows?"
+ ],
+ "T13": [
+  "用上一章的两次前向计算做替换实验。先换键再换值，和先换值再换键，哪一步的贡献可能不同？两次总变化呢？",
+  "Use the two forward passes from the previous chapter. Replace keys and then values, then try the reverse order. Can the contributions assigned to each replacement differ? What about the total change?"
+ ],
+ "T14": [
+  "两个向量起初都指向横轴，位置从 (2, 3) 平移到 (5, 6)。如果程序把两次旋转的方向都写反，只比较点积和长度能发现吗？",
+  "Both vectors initially point along the horizontal axis. Shift their positions from (2, 3) to (5, 6). If both rotations run backwards, can lengths and dot products reveal the error?"
+ ],
+ "T15": [
+  "候选概率为 (0.5, 0.25, 0.125, 0.125)。采用累计概率达到阈值就停止的规则。阈值从 0.75 提高到 0.76，会留下哪些候选？",
+  "The probabilities are (0.5, 0.25, 0.125, 0.125). Stop as soon as the cumulative mass reaches the threshold. Which candidates survive at 0.75 and at 0.76?"
+ ],
+ "T16": [
+  "沿用本章开头的概率树，把束宽从 1 改为 2，结果会怎样？如果生成步数有上限，只检验当前前缀合乎语法，能保证最后写完吗？",
+  "Increase the beam width from one to two on the opening tree. Which path wins? With a finite budget, is a syntactically valid prefix enough to guarantee completion?"
+ ],
+ "T17": [
+  "分批读入 rain!，首批两个字符，之后每批一个。缓存省去了哪些投影？读取最后一个字符时能看到的历史也变短了吗？",
+  "Read “rain!” two characters at first, then one at a time. Which projections can the cache save? Does the final character have a shorter history to attend to?"
+ ],
+ "T18": [
+  "从第 6 号位置回看，每层只能读取包含自身的最近 3 个位置。几层之后才能接触第 0 号位置？把窗口缩到 1 后，加深网络还有用吗？",
+  "Position 6 can read the last three positions including itself at each layer. How many layers let it depend on position 0? What can more layers achieve with a window of one?"
+ ],
+ "T19": [
+  "把展示的站台从 3 改成 8，评分依据仍保留 3。一个程序改答 8，另一个仍答 3。哪份回答有材料支持，哪份能拿分？",
+  "Change the displayed platform from 3 to 8 but keep 3 in the answer key. One program changes its answer to 8 and the other stays with 3. Which answer has support in the supplied evidence, and which earns the point?"
+ ],
+ "T20": [
+  "第一行 (1, 2) 发给两个专家，一个原样返回，一个放大四倍，权重分别为 0.25 和 0.75。如果两个专家换了返回顺序，怎样检查结果仍属于正确的输入行？",
+  "Send (1, 2) to an identity expert and a fourfold amplifier with weights 0.25 and 0.75. If the responses arrive in reverse order, how can you verify the output still belongs to the right input row?"
+ ],
+ "T21": [
+  "把连续扫描拆成两段。假设两次计算得到相同的末状态，还能从哪些位置发现跨段传递出了错？",
+  "Split a scan in two. If the final states agree, where else could you look for an error in how the boundary state was passed on?"
+ ],
+ "T22": [
+  "连续两轮里，模型给每个样本选出的类别都不变。还能用什么量判断多算的这一轮有没有代价？",
+  "The predicted class of every example stays fixed for two rounds. What else could reveal a cost to running the extra round?"
+ ],
+ "T23": [
+  "一批标签只有第一列有效。完成下一词对齐后还有多少个目标？如果上一步刚做过正常更新，这一步该检查哪些训练状态？",
+  "Only the first label in each sequence is valid. How many targets remain after next-token alignment? After a normal update, which parts of the training state should we inspect on this batch?"
+ ],
+ "T24": [
+  "低秩增量写作 BA。只把 B 清零和把两个矩阵都清零，初始输出相同。做完两步更新，哪些梯度能把两种初始化区分开？",
+  "A low-rank update is BA. Zeroing B or zeroing both matrices gives the same initial output. Which gradients distinguish the two initializations over two steps?"
+ ],
+ "T25": [
+  "把一对回答的分数从 (8, 6) 改成 (18, 16)。偏好概率会变吗？如果再罚两项得分之和的平方，总损失呢？",
+  "Change the scores of two answers from (8, 6) to (18, 16). Does the preference probability change? What if the objective also penalizes the squared sum of the scores?"
+ ],
+ "T26": [
+  "相对参考策略，优选回答和落选回答的对数概率分别下降 1 和 3。偏好损失能告诉我们模型自由生成时会答得更好吗？",
+  "Relative to the reference policy, the preferred and rejected answers lose 1 and 3 units of log probability. Can the preference loss tell us whether the model will write a better answer on its own?"
+ ],
+ "T27": [
+  "奖励序列为 (0, 0, 4, 99)，末项是填充，折扣为 0.5。把 99 改成 −7，哪一步的回报该变？改变折扣又会怎样？",
+  "Rewards are (0, 0, 4, 99), with padding in the last slot and a discount of 0.5. Which returns should change if 99 becomes −7? What happens if the discount changes instead?"
+ ],
+ "T28": [
+  "概率比为 1.5，裁剪区间是 [0.8, 1.2]。优势分别为 1 和 −1 时，目标对概率比的导数各是多少？",
+  "The probability ratio is 1.5 and the clipping interval is [0.8, 1.2]. What is the derivative of the objective with respect to the ratio for advantages of 1 and −1?"
+ ],
+ "T29": [
+  "两条回答同分，策略分布是 (0.5, 0.5)，参考分布是 (0.75, 0.25)。这一步的梯度一定为零吗？怎样把偏好和偏离惩罚的作用分开？",
+  "The answers tie. The policy assigns (0.5, 0.5) and the reference assigns (0.75, 0.25). Must the gradient vanish? How could we isolate the penalty from the preference signal?"
+ ],
+ "T30": [
+  "验证器收到四个回答，依次判对、判错、无法解析、超时。准确率和覆盖率各用哪几条记录作分母？若只剩超时这一条呢？",
+  "Four attempts are correct, wrong, unparseable and timed out. What belongs in the denominator for accuracy and for coverage? What if the only attempt times out?"
+ ],
+ "T31": [
+  "一个亮度为 9 的点移到图像左上角附近。窗口覆盖了它，但窗口的一部分越过图像边界。如何区分亮度损失与平均时分母的变化？",
+  "A point of brightness 9 lies inside a pooling window that extends beyond the top left corner. How could you distinguish lost intensity from a change in the averaging denominator?"
+ ],
+ "T32": [
+  "三列图注对应的图像编号为 (4, 4, 9)。交换后两列分数时，还得交换什么才能保持训练目标不变？",
+  "Three caption columns refer to images (4, 4, 9). If we swap the last two columns of scores, what else has to move to preserve the training objective?"
+ ],
+ "T33": [
+  "甲图后的读数不应看到乙图。把乙图换掉，输出没有变化。怎样排除模型根本没用图像这一种解释？",
+  "A readout after image A should have no access to image B. Replacing B leaves the output unchanged. How do we rule out a model that ignores images altogether?"
+ ],
+ "T34": [
+  "两次闪光已经足以拟合时钟的偏移和速率。另留一次中间闪光不用来拟合，能发现什么问题？",
+  "Two flashes suffice to fit clock offset and rate. What could a third flash, held out between them, reveal?"
+ ],
+ "T35": [
+  "重参数化时，均值为 1，对数方差为 ln 4，噪声为 0.5。样本值正确，怎样再确认梯度能传回对数方差？",
+  "A reparameterized sample uses mean 1, log variance ln 4 and noise 0.5. If the sample value is correct, how could we check the gradient to the log variance?"
+ ],
+ "T36": [
+  "冻结判别器后，生成器没有更新。怎样区分计算图断开与导数恰好为零？",
+  "The generator stops updating when the discriminator is frozen. How can we tell a broken gradient path from a derivative that happens to be zero?"
+ ],
+ "T37": [
+  "条纹实验里，假设每一步给出的条件均值都算对了。还要怎样检查最后一步是否多加了噪声？",
+  "Suppose each step in the stripe experiment gives the right conditional mean. How could we test whether the sampler adds unwanted noise on the final step?"
+ ],
+ "T38": [
+  "教师在 128 个留出样本上全部答对，标签取自教师自己的首选。拿这组数据比较两个学生，能回答什么问题？还缺什么证据？",
+  "A teacher scores 128 out of 128 on held-out inputs labelled with its own top choices. What can comparing two students on those labels tell us? What evidence is missing?"
+ ],
+ "T39": [
+  "宽网络在 ReLU 之后把第 0、2 个通道清零。缩窄网络时，如果保留的通道换了顺序，下一层需要怎样改？拿哪一个输出作对照？",
+  "A wide network zeros channels 0 and 2 after ReLU. If we reorder the remaining channels in a narrower network, what must change in the next layer, and which output should serve as a reference?"
+ ],
+ "T40": [
+  "两个输入通道总相等，权重为 0.144 和 0.142，量化步长为 0.1。第一项取 0.1 后，第二项选 0.1 还是 0.2 能使输出更准？",
+  "Two input channels are always equal. Their weights are 0.144 and 0.142 and the quantization step is 0.1. With the first rounded to 0.1, does rounding the second to 0.1 or 0.2 preserve the output better?"
+ ],
+ "T41": [
+  "第一次更新后，一部分张量仍然常驻。第二次更新额外分配的内存很少，能据此选择容量更小的设备吗？",
+  "Some tensors remain resident after the first update. If the second update allocates little additional memory, is that enough evidence to choose a smaller device?"
+ ],
+ "T42": [
+  "分块计算注意力时，先让每个可见位置的值都等于 1。若结果偏离 1，这个对照能帮我们排查哪一步？",
+  "Set every visible value to one in a tiled attention calculation. If a nonempty row returns something else, which part of the computation can we investigate with this control?"
+ ],
+ "T43": [
+  "把五条记录分给两个进程，两边读到的条数相同。怎样检查有没有一条记录在两个进程里各出现了一次？",
+  "Five records are split across two processes of equal local length. How can we check whether a record occurred on both processes?"
+ ],
+ "T44": [
+  "一个训练轮次只包含两步。分别在第 13 和第 14 步结束时保存，恢复后各自该从哪里得到下一批的次序？",
+  "Each epoch has two steps. Save after step 13 and separately after step 14. Where should each resumed run get its next batch order?"
+ ],
+ "T45": [
+  "分配三页，每页两个槽，序列长度为 5。最后一个空槽分别填 0 和 NaN，哪一种更容易暴露越界读取？",
+  "A sequence of five items occupies three pages of two slots each. Which value in the last unused slot makes an extra read easier to detect, zero or NaN?"
+ ],
+ "T46": [
+  "四个样本的分数都是 (4, 0)。当四个全对和只对三个时，最合适的温度都应该落在同一个搜索边界上吗？",
+  "Four examples share logits (4, 0). Should the best temperature fall at the same search boundary when all four predictions are correct and when only three are correct?"
+ ],
+ "T47": [
+  "第一题有两个版本，B 相对 A 的分差是 1 和 0。第二题只有一个版本，分差是 −1。按行平均与先按题平均，结论相同吗？",
+  "On two versions of one question, B scores 1 and 0 more than A. On the only version of another, B scores 1 less. Does averaging rows agree with weighting questions equally?"
+ ],
+ "Q15": [
+  "已经屏蔽了第三列。只改变第三个值，输出保持不变。怎样检验第三个键是否还在影响另外两个值的权重？",
+  "The third column is masked. Changing its value leaves the output unchanged. How can you test whether its key still affects the weights of the other two values?"
+ ],
+ "Q87": [
+  "请求 (1, 2, 3) 和 (1, 2, 4) 独立到达，没有声明父子关系。它们能复用哪些存储？要允许安全回收，缓存需要记录什么？",
+  "Requests (1, 2, 3) and (1, 2, 4) arrive independently with no declared parent. Which storage can they reuse, and what must the cache record to reclaim it safely?"
+ ]
+}

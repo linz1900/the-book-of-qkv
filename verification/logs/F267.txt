@@ -1,0 +1,2 @@
+PASS 8aca5d22aeff87b425e5bc13a0009360665e2f68fe3ed6ff8fa4d1e34c97f45d
+[('A', 'A', 0, True), ('C', 'A', 1, False), ('B', 'A', 2, False)] [('A', 'A', 0, True), ('C', 'C', 0, True), ('B', 'B', 0, True)]

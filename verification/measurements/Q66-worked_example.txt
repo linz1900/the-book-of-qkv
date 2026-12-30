@@ -1,0 +1,3 @@
+[[('text', 'Red Cat')], [('text', 'red cats'), ('image', b'red cat')]]
+[('text', 'GPU Rack'), ('image', b'\x89PNG\r\n\x1a\n')]
+[('text', 'GPU Racks')]

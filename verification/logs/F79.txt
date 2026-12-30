@@ -1,0 +1,6 @@
+PASS b31b1dbf6a1dc271497786dab42c567fd6dcc63f12ba72910f3ca798d2b6af7e
+tensor([[0.0000, 0.0000, 0.0000],
+        [0.3302, 0.6698, 0.0000]]) tensor([[0.0000],
+        [2.3395]])
+examples/F79/checks.py:24: UserWarning: Anomaly Detection has been enabled. This mode will increase the runtime and should only be enabled for debugging.
+  with torch.autograd.detect_anomaly():

@@ -1,0 +1,2 @@
+PASS 4ccd26bdce08a4d934212e6f676b43cff8dc6856c2c8d80d615d28ec2f7c0ec0
+{'choices': [{'text': 'green red'}], 'usage': {'prompt_tokens': 2, 'completion_tokens': 2}} (400, {'error': 'context overflow'})

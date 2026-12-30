@@ -1,0 +1,31 @@
+<aside id="rail" aria-label="Knowledge map" data-aria="知识关系图">
+ <div class="graph-title">
+  <h2 data-zh="知识关系">Knowledge map</h2>
+  <button id="weightsToggle" aria-controls="weightOptions" aria-expanded="false"><span data-zh="权重">Weights</span><span aria-hidden="true">⌄</span></button>
+  <button class="dismiss" aria-label="Close" data-aria="关闭"><svg class="ic"><use href="#i-close"/></svg></button>
+ </div>
+ <section id="weightOptions" hidden>
+  <p data-zh="可用一份 JSON 替换整本书的 Q、K 权重。文件只在本页读取，刷新后恢复默认。">Load Q and K for the whole book from a JSON file. It stays in this tab. Reload to restore the default weights.</p>
+  <button id="getWeights" data-zh="下载默认权重">Download defaults</button>
+  <input type="file" id="fileWeights" accept=".json,application/json" hidden/>
+  <button id="loadWeights" data-zh="导入 JSON">Load JSON</button>
+  <button id="resetWeights" data-zh="恢复默认" hidden>Reset</button>
+  <div id="weightStatus" role="status"></div>
+ </section>
+ <div id="mapBody">
+  <div id="network"></div>
+  <div class="guide" data-zh="点节点阅读，选连线查看推荐理由。">Open a node or select a link to see why.</div>
+  <div class="rank-limit">
+   <label for="topK">Top-K</label>
+   <div class="k-step">
+    <button type="button" id="fewerLinks" aria-label="Show fewer recommendations" data-aria="减少推荐条数">−</button>
+    <input id="topK" type="number" inputmode="numeric" autocomplete="off" min="1" max="10" step="1" value="5" aria-describedby="matchCount" />
+    <button type="button" id="moreLinks" aria-label="Show more recommendations" data-aria="增加推荐条数">+</button>
+   </div>
+   <output id="matchCount" for="topK" aria-live="polite"></output>
+  </div>
+  <div id="paths"></div>
+  <div id="because" aria-live="polite"></div>
+ </div>
+ <p id="noChapter" hidden data-zh="打开一章理论或一道工程题，就能看到与它相关的章节。">Open a chapter or engineering problem to see its connections.</p>
+</aside>

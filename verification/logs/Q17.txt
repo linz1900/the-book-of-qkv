@@ -1,0 +1,7 @@
+PASS f4ba372b0e81b795dc62ed2bbf865cbc84a6cd197bb6b822ce9350aae25cbfb3
+........ss.............s............                                     [100%]
+=========================== short test summary info ============================
+SKIPPED [1] corrected_test.py:142: 需要 CUDA
+SKIPPED [1] corrected_test.py:149: 需要 CUDA
+SKIPPED [1] corrected_test.py:473: 需要 CUDA 来测试内存泄漏
+33 passed, 3 skipped in 2.73s

@@ -1,0 +1,2 @@
+PASS 58ff0fecd5a55ffa33466c7147cdf1ef7992dc29220df719df5119f4758d958c
+tensor([1., 3., 1., 1., 1., 1., 3., 3.])
