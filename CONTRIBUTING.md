@@ -16,7 +16,7 @@
 The following block is a template. Set its path to a real file in the examples directory. The packer validates that each Python source is present in both languages. The reader fills the empty code element from that source. Do not paste a second version into the chapter.
 
 ```html
-<details class="file" data-source="Q15/solution.py"><summary>Full implementation</summary><button type="button" class="copier">Copy code</button><pre><code></code></pre></details>
+<details class="file" data-source="E14/solution.py"><summary>Full implementation</summary><button type="button" class="copier">Copy code</button><pre><code></code></pre></details>
 ```
 
 For a test, put `<span class="badge">Test</span>` inside the summary before the test title. Where a filename in a Python string needs a reader-friendly label, the optional records in `data/alias-en.json` and `data/alias-zh.json` contain the Unicode code-point offset, literal string and display label. Editing those strings can change their offsets. Update both alias files when the build reports a mismatch. Copy and download always use the actual Python.

@@ -11,7 +11,7 @@
     "因果掩码改变了哪一个分母",
     "Which denominator does the causal mask change?"
   ],
-  "Q15": [
+  "E14": [
     "分别检查被遮住的键和值",
     "Test the hidden key and value separately"
   ],
@@ -39,31 +39,31 @@
     "窗口 3 落在哪一帧？",
     "Where does audio window 3 land?"
   ],
-  "Q22": [
+  "E23": [
     "因果掩码从哪一列开始？",
     "Where does the causal mask start?"
   ],
-  "Q34": [
+  "E34": [
     "六个通道，三个独立旋转平面",
     "Six channels in three rotation planes"
   ],
-  "Q35": [
+  "E35": [
     "找回前一个符号",
     "Recovering the previous symbol"
   ],
-  "Q38": [
+  "E64": [
     "越过阈值的第一项",
     "The first token to reach the threshold"
   ],
-  "Q85": [
+  "E80": [
     "第 100 次访问前后",
     "On the hundredth access"
   ],
-  "Q98": [
+  "E95": [
     "将图块放回原坐标",
     "Put each patch back in place"
   ],
-  "Q100": [
+  "E96": [
     "重复点会移动质心吗？",
     "Does a duplicate move the centroid?"
   ],
@@ -119,55 +119,55 @@
     "改变偏置，观察判别边界的平移",
     "Moving a discriminator’s boundary"
   ],
-  "Q04": [
+  "E01": [
     "从偏移 4 接着写，还是重写？",
     "Resume at offset 4 or start again?"
   ],
-  "Q20": [
+  "E21": [
     "六个查询头各自读哪一组值？",
     "Which values do the six query heads read?"
   ],
-  "Q29": [
+  "E28": [
     "单位向量旋转后，哪个通道变化？",
     "Where does the rotated basis vector land?"
   ],
-  "Q01": [
+  "E59": [
     "续写从哪一列开始？",
     "Where does the continuation start?"
   ],
-  "K04": [
+  "E76": [
     "沿绝对位置读出环形缓存",
     "Reading a ring by absolute position"
   ],
-  "Q37": [
+  "E78": [
     "同一批请求需要多少缓存？",
     "How much memory does this batch need?"
   ],
-  "Q51": [
+  "E89": [
     "第二个图块的左上角在哪里？",
     "Which pixel starts the second patch?"
   ],
-  "V01": [
+  "E92": [
     "真零和缺测分别落在哪一组？",
     "Where do a real zero and a missing entry land?"
   ],
-  "Q09": [
+  "E10": [
     "损失都相同，梯度落在哪一格？",
     "Equal losses, different gradient locations"
   ],
-  "Q17": [
+  "E16": [
     "屏蔽一列和屏蔽一行有什么差别？",
     "Blocking a column versus blocking a row"
   ],
-  "Q26": [
+  "E46": [
     "七层网络在哪里切开？",
     "Where should seven layers be split?"
   ],
-  "Q42": [
+  "E13": [
     "为什么两份困惑度不能直接平均？",
     "Why do the two perplexities not average?"
   ],
-  "Q88": [
+  "E83": [
     "一次通过校准，换个查询还成立吗？",
     "Does pruning pass on a different query?"
   ],
@@ -187,27 +187,27 @@
     "微批之间断电",
     "Power loss between microbatches"
   ],
-  "Q23": [
+  "E26": [
     "前缀会跟着末词变吗？",
     "Can a suffix change the prefix?"
   ],
-  "Q30": [
+  "E29": [
     "续写时的两个起点",
     "Two offsets for continuation"
   ],
-  "Q32": [
+  "E32": [
     "第 4 行读取六个键",
     "Row 4 reads six keys"
   ],
-  "Q57": [
+  "E98": [
     "图块能改写哪一行？",
     "Which rows can the patches change?"
   ],
-  "Q84": [
+  "E79": [
     "两个半字节拼成一个字节",
     "Pack two nibbles per byte"
   ],
-  "Q94": [
+  "E72": [
     "点选一个允许抽取的词",
     "Choose an eligible token"
   ],

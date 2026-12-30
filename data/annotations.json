@@ -1110,2221 +1110,2221 @@
   ]
  },
  "implementation": {
-  "Q01": [
+  "E59": [
    "`generate` 用左填充后的整批宽度 `width` 切出续写，若按每行掩码求和来切，短行末尾的提示词会混进回答。",
    "In `generate`, slice continuations at the padded batch `width` because a per-row mask sum would leave part of a short prompt in its reply."
   ],
-  "Q02": [
+  "E04": [
    "`add_special_tokens_and_resize` 在扩表后用 `data_ptr` 判定输入和输出是否仍共享存储，只有独立表才单独初始化输出行，以免二次抽样覆盖刚写入的输入向量。",
    "After resizing, `add_special_tokens_and_resize` checks storage with `data_ptr` and initializes output rows separately only for untied tables, avoiding a second draw over newly written input vectors."
   ],
-  "Q03": [
+  "E02": [
    "`_load_balanced` 先按目标类型计算每个张量的字节数，再交给 `plan_placement` 分配，沿用文件里的精度会高估或低估转换后的常驻空间。",
    "`_load_balanced` computes each tensor’s byte count in the target dtype before calling `plan_placement`, since the file’s precision can overstate or understate resident storage."
   ],
-  "Q04": [
+  "E01": [
    "在 `FileDownloader.download` 里沿着临时文件读到 `os.replace`，可见区间和完整性检查都排在替换前，传输失败才不会破坏已有文件。",
    "Follow the temporary file through `FileDownloader.download` to `os.replace`, which runs after range and integrity checks so a failed transfer leaves an existing file intact."
   ],
-  "Q05": [
+  "E03": [
    "`SafeWeightLoader.load_weights` 用 `shared_tables` 记录已处理的共享词表，再次遇到同一布局和目标形状就复用结果，避免两个参数名各自生成一组新行。",
    "`SafeWeightLoader.load_weights` records processed tables in `shared_tables` and reuses the result for a matching storage layout and target shape so two aliases cannot grow different rows."
   ],
-  "Q06": [
+  "E12": [
    "`DataCollatorForCausalLM` 用 `supervised` 同时检查当前位置和前一位置是否有效，否则左填充末尾的空位也会被要求预测第一个真实词。",
    "`DataCollatorForCausalLM` uses `supervised` to require both the target and its predecessor to be valid, preventing a left pad from predicting the first real token."
   ],
-  "Q07": [
+  "E45": [
    "`train_with_accelerate` 在反传后只于 `accelerator.sync_gradients` 为真时裁剪，逐个微批裁剪会提前改变累积方向，后续梯度再相加也无法还原。",
    "`train_with_accelerate` clips after backward only when `accelerator.sync_gradients` is true, because clipping partial sums can change the final gradient direction before later contributions arrive."
   ],
-  "Q08": [
+  "E53": [
    "`on_step_end` 把候选快照暂存在局部变量，等本步所需的 `_save_metrics` 成功后才更新 `last_good_step`，否则写盘失败会把恢复点错误地推进一步。",
    "`on_step_end` keeps its candidate snapshot local until any required `_save_metrics` call succeeds, so a failed write cannot advance `last_good_step` prematurely."
   ],
-  "Q09": [
+  "E10": [
    "`DataCollator` 先扫描整批设置 `has_labels`，再给无标签行填满忽略值，若只看第一行，换个顺序就可能丢掉整批监督信号。",
    "`DataCollator` scans the full batch for `has_labels` before filling unlabeled rows with ignore values, since inspecting only the first row could discard supervision after reordering."
   ],
-  "Q10": [
+  "E11": [
    "`_emit_buffer` 只给副本 `packed` 补齐，实际占用仍从 `buffer` 的长度读取，这样样本间的分隔符会计入占用，块尾相同编号的填充符则不会。",
    "`_emit_buffer` pads only the copy `packed` and measures occupancy from `buffer`, counting separators while excluding identical token IDs added as trailing padding."
   ],
-  "Q11": [
+  "E61": [
    "`_Row.commit` 在各束的共同前缀内再扣住可能组成停止串的后缀，哪怕所有候选暂时一致，下一步也可能让这段文字整体消失。",
    "`_Row.commit` limits the prefix shared by the beams to withhold any suffix that could start a stop sequence, since the next step could erase text every candidate currently shares."
   ],
-  "Q12": [
+  "E60": [
    "`process_batch` 按长度分组时保留每条请求的索引，并把补齐前的长度传给 `detokenize`，否则逆序后的前导填充和真实的零无法区分。",
    "`process_batch` retains row indices during length sorting and passes the unpadded length to `detokenize` so leading padding after reversal remains distinguishable from genuine zeros."
   ],
-  "Q13": [
+  "E62": [
    "`add_turn` 截断历史时先让旧缓存失效，再从新窗口构造 `pending`，即使两次窗口长度相同，保留的上下文和词元位置也可能已经变了。",
    "When `add_turn` trims history it invalidates the cache before forming `pending` from the new window, since equal lengths can hide changes in context and token positions."
   ],
-  "Q14": [
+  "E63": [
    "`batch_generate` 先用掩码去掉左填充，再从 `prompt_length` 之后查找结束符，防止提示词里合法出现的相同编号提前截断回答。",
    "`batch_generate` removes left pads using the mask and searches for an end token only beyond `prompt_length`, preventing a matching ID inside the prompt from cutting the reply short."
   ],
-  "Q15": [
+  "E14": [
    "`_combine` 合并掩码后才知道哪些行完全不可见，`forward` 在归一化前给这些行填入有限值，再清零相应概率，从而避免整行负无穷让反向计算产生 NaN。",
    "Only after `_combine` can `forward` identify fully blocked rows, substitute finite scores before normalization and zero their probabilities afterward to keep all-negative-infinity rows out of the backward calculation."
   ],
-  "Q16": [
+  "E18": [
    "合并各头前，`attn_output` 先用 `transpose` 把位置轴换回头轴之前，再把相邻通道展平，直接改形状会把不同位置的结果拼到一起。",
    "Before flattening channels, `attn_output` uses `transpose` to put positions ahead of heads, since a direct reshape would join features from different positions."
   ],
-  "Q17": [
+  "E16": [
    "`create_causal_mask` 先沿键轴屏蔽填充列，只有启用 `block_queries` 才沿查询轴再遮整行，防止无意间清空填充查询的可读范围。",
    "`create_causal_mask` first broadcasts padding over key columns and blocks whole rows only under `block_queries`, keeping padded queries from losing all access unintentionally."
   ],
-  "Q18": [
+  "E15": [
    "`stable_softmax_with_temperature` 只在有限分数相减溢出时改成两项分别除以温度再相减，免得本可表示的相对分数被当成负无穷。",
    "`stable_softmax_with_temperature` divides both terms before subtracting only where finite scores overflow on subtraction, preserving a relative score that would otherwise become negative infinity."
   ],
-  "Q19": [
+  "E20": [
    "`MultiQueryAttention` 把查询拆成多个头却给键值保留长度为 1 的头轴，让矩阵乘法自动广播，提前复制键值会抵消共享带来的存储收益。",
    "`MultiQueryAttention` splits query heads while keeping a singleton head axis on keys and values so matrix multiplication can broadcast them without allocating full per-head copies."
   ],
-  "Q20": [
+  "E21": [
    "沿着 `group_size` 找到头轴上的 `repeat_interleave`，这里要连续复制同一组键值，若把全部组循环排列，相邻查询头就会读到不同组。",
    "Follow `group_size` into `repeat_interleave` along the head axis, where each group needs consecutive copies because cycling through all groups would route adjacent queries to different keys and values."
   ],
-  "Q21": [
+  "E22": [
    "`attention_dropout` 作用于读值前的权重，`residual_dropout` 则在输出投影后、加回输入前执行，若把第二次丢弃后移，直通的输入也会被抹去。",
    "`attention_dropout` acts on weights before reading values and `residual_dropout` follows output projection but precedes residual addition, since moving it later would also drop the direct input."
   ],
-  "Q22": [
+  "E23": [
    "`FlashAttentionCompat.forward` 把后端运行失败和 `OutOfMemoryError` 分开处理，内存不足时立即向上抛出，以免回退到需要显式分数表的实现再分配更多内存。",
    "`FlashAttentionCompat.forward` propagates `OutOfMemoryError` separately from backend failures because falling back to an explicit score table could demand still more memory."
   ],
-  "Q23": [
+  "E26": [
    "`CausalSelfAttention` 用下三角初始化 `allowed` 再与调用者给出的许可取交集，直接用外部表覆盖它会让一张全许可表放开未来位置。",
    "`CausalSelfAttention` initializes `allowed` with the lower triangle and intersects it with the caller’s permissions, since replacing it with an all-true mask would expose future positions."
   ],
-  "Q24": [
+  "E27": [
    "`DecoderBlock` 把二维 `memory_mask` 扩成按批次屏蔽源端列的四维表，再送进交叉注意力，以免批量恰好等于目标长度时把样本轴误读成查询轴。",
    "`DecoderBlock` expands a two-dimensional `memory_mask` into a four-dimensional per-example source mask before cross-attention, avoiding a silent batch–query mix-up when batch size equals target length."
   ],
-  "Q25": [
+  "E24": [
    "`RMSNorm` 先用最大绝对值与稳定项平方根中较大者作为 `scale`，把输入和稳定项平方根一起缩小再平方，避免大数溢出的同时保留零行的有效分母。",
    "`RMSNorm` sets `scale` to the larger of the maximum magnitude and the square root of epsilon, scaling both the input and that root before squaring to avoid overflow and keep a valid denominator for zero rows."
   ],
-  "Q26": [
+  "E46": [
    "`CheckpointedModel` 在分段重算前检查 `tracks_batches`，遇到训练中维护运行统计的批归一化层就直接执行该段，避免同一批数据在反传重算时被统计两次。",
    "`CheckpointedModel` checks `tracks_batches` and runs a segment directly when training BatchNorm tracks running statistics, preventing backward recomputation from counting the same batch twice."
   ],
-  "Q27": [
+  "E19": [
    "`_merge_heads` 按 `inner_dim` 拼接，只有后面的 `out_proj` 才把通道映回模型宽度，跳过投影就必须先保证内外宽度相等。",
    "`_merge_heads` concatenates to `inner_dim` and only `out_proj` maps channels back to model width, so bypassing projection requires matching widths upfront."
   ],
-  "Q28": [
+  "E25": [
    "`_forward_sandwich_ln` 在加回残差之前用 `norm1_post` 归一化注意力输出，把这一步移到加法后面，就连本该直通的输入也会被重新缩放。",
    "`_forward_sandwich_ln` applies `norm1_post` to the attention output before residual addition because moving it past the addition would rescale the direct input as well."
   ],
-  "Q29": [
+  "E28": [
    "`rotate_half` 把前后两半中位置对应的通道配对，因此余弦表和正弦表都按整段复制，逐项重复会让同一对坐标使用不同角度。",
    "`rotate_half` pairs corresponding channels across the two halves, so both trigonometric tables repeat as complete blocks to avoid assigning different angles to one pair."
   ],
-  "Q30": [
+  "E29": [
    "`apply_rotary_pos_emb` 先用每条请求自己的 `position_ids` 查出角度，再沿头轴广播，若直接取角表开头几行，新片段的位置就会与已缓存的前缀重叠。",
    "`apply_rotary_pos_emb` gathers angles using each request’s `position_ids` before broadcasting across heads, since taking the first table rows would overlap the new chunk with the cached prefix."
   ],
-  "Q31": [
+  "E31": [
    "`_table` 只在请求长度与 `_last` 记录的长度完全相同时复用角表，因为动态缩放会改变整段的有效频率，截取更长表的前几行也可能读错角度。",
    "`_table` reuses `_last` only for an exact length match because dynamic scaling can change frequencies across the entire sequence, making even the prefix of a longer table incorrect."
   ],
-  "Q32": [
+  "E32": [
    "`build_alibi_bias` 在距离模式下先取绝对值再乘负斜率，若直接沿用有符号的键位置减查询位置，越早的键反而得到越大的正偏置。",
    "In distance mode `build_alibi_bias` takes the absolute offset before applying the negative slope, since a signed key-minus-query offset would give earlier keys a larger positive bonus."
   ],
-  "Q33": [
+  "E33": [
    "`FixedRoPE._apply_rotation` 用 `unsqueeze` 在头轴插入单例维，让同一位置的各头共用角度，少了这根轴，序列长度恰好等于头数时可能悄悄按头编号旋转。",
    "`FixedRoPE._apply_rotation` uses `unsqueeze` to insert a singleton head axis so each position shares angles across heads, avoiding silent rotation by head index when head count equals sequence length."
   ],
-  "Q34": [
+  "E34": [
    "`axial` 对每根坐标轴分别去重计算角度，再用各自的 `lookup` 映回词元顺序，若两轴共用索引，同一行里的不同列就可能得到相同旋转。",
    "`axial` computes angles for distinct coordinates on each axis and restores token order with that axis’s own `lookup`, since a shared index could give different columns in one row identical rotations."
   ],
-  "Q35": [
+  "E35": [
    "训练时，从第二个位置开始的输出分别与输入中前一个位置的符号配对。评估时，`previous_targets` 为最后 32 个位置取出各自的前一个符号。若用相同下标配对，复制当前输入也能得满分。",
    "During training, each output from the second position onward is paired with the preceding input symbol. At evaluation, `previous_targets` selects the predecessors of the last 32 positions. Matching outputs to inputs at the same index would reward copying the current symbol."
   ],
-  "Q36": [
+  "E77": [
    "`append_tokens` 用新旧页数之差计算 `pages_to_allocate`，写入前一次核对空闲页总量，免得旧页尾部已经改写才发现后半段无处可放。",
    "`append_tokens` computes `pages_to_allocate` from the change in page count and checks the entire allocation before writing, avoiding a partly modified tail when the remaining tokens cannot fit."
   ],
-  "Q37": [
+  "E78": [
    "`estimate_batch` 先按存储布局算出 `total_padded_tokens` 再换成字节，若先把每行平均值向下取整再乘批量，预算就可能少算几个字节。",
    "`estimate_batch` determines `total_padded_tokens` from the storage layout before converting to bytes, since rounding the per-row average down and multiplying back can undercount the reservation."
   ],
-  "Q38": [
+  "E64": [
    "`get_probabilities` 用 `raw` 排名，再用调温后的分数累积概率，避免高温把相邻分数舍入到同一个值后改变入选顺序。",
    "`get_probabilities` ranks by `raw` but accumulates mass at the chosen temperature, preserving the order of scores that round to a tie at high temperature."
   ],
-  "Q39": [
+  "E65": [
    "`apply` 把批次行号和词编号合成 `rows*v + ids` 再累加，这样同一句里的重复会增加计数，相邻句子里的同一个词却不会受罚。",
    "`apply` accumulates counts at `rows*v + ids` so repeats within one history add up without penalizing the same token in another row."
   ],
-  "Q40": [
+  "E66": [
    "`beam_search` 要求末位入选的完成路径严格超过 `upper` 才提前结束，因为追平上界的路径仍可能靠词元序列的字典序胜出。",
    "`beam_search` stops early only when the last qualifying finished path strictly beats `upper`, since a path tying that bound can still win lexicographically."
   ],
-  "Q41": [
+  "E68": [
    "`visit` 保留词元路径 `path` 供模型续写，只在尝试结束时用拼接文本做完整匹配，否则尚可补全的前缀会过早出局。",
    "`visit` keeps `path` for the model and checks the joined text for a full match only at termination, so prefixes that can still be completed survive."
   ],
-  "Q42": [
+  "E13": [
    "`_mean` 先用 `scale` 缩小逐词损失再累加，除以有效目标数后才还原尺度，避免均值本可表示但分子已溢出。",
    "`_mean` divides token losses by `scale` before summing and restores the scale after dividing by the valid count, avoiding overflow when the final mean still fits."
   ],
-  "Q43": [
+  "E47": [
    "`train` 先调用 `unscale_` 再计算所有参数共用的裁剪倍率，若用放大后的梯度定倍率，真正的更新就会被多压小一次。",
    "`train` calls `unscale_` before computing one clipping factor across parameters, since measuring inflated gradients would shrink the actual update too far."
   ],
-  "Q44": [
+  "E54": [
    "`Loop` 用 `pending` 判断何时更新，却用 `items` 除累积梯度，因为短批和长批各占一次反传，贡献的目标元素数并不相同。",
    "`Loop` uses `pending` to trigger an update but divides accumulated gradients by `items`, since two backward passes can cover very different numbers of targets."
   ],
-  "Q45": [
+  "E49": [
    "`update` 把各分片的新参数和两个矩先写进 `next_shards`，全部算完才一同替换，后段溢出时不会留下半新半旧的模型。",
    "`update` stages weights and both moments in `next_shards` until every shard succeeds, so a late overflow cannot leave a partially updated model."
   ],
-  "Q46": [
+  "E50": [
    "`LinearWrapper` 的 `step` 先累加每批误差与输入的矩阵乘积，最后只除一次总样本数，让只含一个样本的进程按实际份量参与更新。",
    "The `step` method of `LinearWrapper` sums error-input products before dividing once by the global sample count, giving a one-example worker its proper weight."
   ],
-  "Q47": [
+  "E55": [
    "`save` 先将状态和清单写完并同步到 `pending` 目录，再整目录改名发布，读取方因此不会看到新状态搭配旧清单。",
    "`save` writes and syncs the state and manifest in `pending` before publishing the directory by rename, keeping readers from pairing new state with an old manifest."
   ],
-  "Q48": [
+  "E56": [
    "`snapshot` 在同一把锁内记录游标、动量和 `rng` 的内部状态，因为只恢复种子会从头抽取扰动，把下一步训练带向不同的目标值。",
    "`snapshot` records the cursor, momentum and `rng` state under one lock, since reseeding would restart the noise sequence and change the next training target."
   ],
-  "Q49": [
+  "E57": [
    "`recover` 按数字步号从大到小调用 `load_one`，候选通过文件校验后还要匹配模型宽度，避免把内容完整但形状不兼容的权重当成恢复点。",
    "`recover` calls `load_one` in descending numeric step order and requires a width match after file validation, preventing an intact but incompatible weight vector from winning."
   ],
-  "Q50": [
+  "E52": [
    "`snapshot` 先从 `complete` 中取最新的完整步骤，再逐步选最慢进程的时间求和，这样落后进程造成的同步等待也进了吞吐量的分母。",
    "`snapshot` selects the newest steps from `complete` and sums their slowest worker times so the throughput denominator includes waiting at each barrier."
   ],
-  "Q51": [
+  "E89": [
    "`PatchEmbedding` 让 `unfold` 的窗口和步幅都等于图块边长，转置后再投影，保证每个序列位置接收的是同一块里的各通道像素。",
    "`PatchEmbedding` gives `unfold` equal kernel and stride sizes and transposes before projection, keeping pixels from every channel of one patch at the same sequence position."
   ],
-  "Q52": [
+  "E85": [
    "`clip_loss` 只切查询行，候选始终保留整张表，因此 `labels` 要从当前块的全局起点编号，若每块从零开始就会把后面的样本配给首批图文。",
    "`clip_loss` blocks only the queries and retains every candidate, so `labels` start at the global block offset to keep later queries from pointing back to the first pairs."
   ],
-  "Q53": [
+  "E90": [
    "`Projector` 让 `linear` 和 `gate` 分别读取同一个图块的输入，再按输出分量相乘，整个过程无需合并相邻图块就能调节每个分量的强度。",
    "In `Projector`, `linear` and `gate` read the same patch independently and combine their outputs elementwise, adjusting feature strengths without pooling neighboring patches."
   ],
-  "Q54": [
+  "E91": [
    "`insert` 将图块标签填为忽略值，`collate` 另按展开后的实际长度决定可见性，否则用标签筛选输入会连回答问题所需的图块一起屏蔽。",
    "`insert` assigns ignored labels to patches while `collate` derives visibility from expanded lengths, since masking by label would hide the patches needed to answer."
   ],
-  "Q55": [
+  "E86": [
    "`pair_loss` 根据 `positive` 逐对决定分数符号，再对每一项单独求损失，让第二条正确描述也能得到提高分数的梯度。",
    "`pair_loss` uses `positive` to sign each score before applying a separate loss per pair, allowing a second valid caption to receive a gradient that raises its score."
   ],
-  "Q56": [
+  "E97": [
    "`FusedDecoder` 先把图块和等长的忽略标签插入序列，再用 `logits` 的前一行预测下一项，让最后一个图块所在的行也能预测紧随其后的答案。",
    "`FusedDecoder` inserts patches and equally many ignored labels before shifting `logits` against targets, letting the last patch row predict the answer immediately after it."
   ],
-  "Q57": [
+  "E98": [
    "`CrossAdapter` 先用 `rows` 跳过没有图像的样本，再于投影前清零其余样本的无效图块，避免填充值中的 NaN 经矩阵乘法传入梯度。",
    "`CrossAdapter` uses `rows` to skip samples without images and clears invalid patches before projection so NaNs in padding cannot reach gradients through matrix multiplication."
   ],
-  "Q58": [
+  "E99": [
    "`QueryReader` 先把查询和键转换到 `work` 指定的精度再做点积，若等乘完才转换，半精度溢出的分数已经无法靠后面的缩放恢复。",
    "`QueryReader` casts queries and keys to `work` precision before multiplying, since scaling cannot recover a score that already overflowed during a half-precision dot product."
   ],
-  "Q59": [
+  "E100": [
    "`Resampler` 把图块的键和值留在循环外，每轮却用更新后的 `h` 重新生成查询，否则多读一遍仍会给每个图块相同的权重分配。",
    "`Resampler` reuses patch keys and values but rebuilds queries from the updated `h` each round, since fixed queries would repeat the previous weighting."
   ],
-  "Q60": [
+  "E101": [
    "`join_images` 先把首尾标记放进 `chunk` 再计算区间终点，即使图像没有内容也占两个位置，后面的图片仍能按段号找回。",
    "`join_images` encloses each image in markers inside `chunk` before computing its endpoint, reserving two slots even for an empty image so later segment indices stay aligned."
   ],
-  "Q61": [
+  "E104": [
    "`sample_frames` 先按画面变化幅度选出 `cuts`，再按帧号排序，避免把场景变化的强弱次序当成视频中的发生次序。",
    "`sample_frames` selects `cuts` by change magnitude and then sorts by frame index, preserving chronology instead of replaying scenes in order of visual impact."
   ],
-  "Q62": [
+  "E105": [
    "`visibility` 同时要求两端都是有效位置且 `video` 编号相同，单用因果下三角会让后一段视频读到前一段的内容。",
    "`visibility` requires valid endpoints with matching `video` IDs because a causal triangle alone would expose the previous video to the next one."
   ],
-  "Q63": [
+  "E106": [
    "`AudioAligner` 用有效帧的累积序号 `rank` 划分区间，序列中间的无效帧不增加序号，因此不会把后面的有效帧推入下一组。",
    "`AudioAligner` partitions by the cumulative valid-frame `rank`, so an invalid frame inside a recording cannot push later valid frames into a different group."
   ],
-  "Q64": [
+  "E107": [
    "`_worker` 先把全部像素复制到共享缓冲区，最后才将 `channel` 的首字节标为成功，避免进程中途退出时把半帧交给调用者。",
    "`_worker` marks the first byte of `channel` as successful only after copying every pixel into shared storage, keeping a partial frame from escaping if the process exits."
   ],
-  "Q65": [
+  "E05": [
    "`draw` 用 `as_integer_ratio` 把抽样值写成精确分数后再乘总权重并整除，避免先做浮点乘法把边界左侧的值舍入到右侧。",
    "`draw` uses `as_integer_ratio` before integer scaling and floor division, preventing a floating-point product from rounding a draw just below a boundary into the next interval."
   ],
-  "Q66": [
+  "E06": [
    "`accept` 只对文本统一大小写、重音编码和空白，并把 `kind` 连同摘要一起记入去重表，这样图像字节恰好等于文本编码时两条记录仍能并存。",
    "`accept` normalizes case, Unicode and spacing only for text and stores `kind` alongside the digest, allowing image bytes identical to an encoded sentence to coexist with it."
   ],
-  "Q67": [
+  "E07": [
    "`select` 先筛出各来源的合格样本，再按 `quota` 计算每个来源能供几组，取最小值即可保证发出的每一组都满足比例。",
    "`select` filters each source before dividing its eligible count by `quota`, then takes the smallest number of complete groups so every delivered group preserves the mix."
   ],
-  "K01": [
+  "E74": [
    "`reorder` 用同一份行号同时重排 `ids` 与每层缓存，只调整请求列表就会让下一次追加把键值写到其他请求的历史里。",
    "`reorder` applies one permutation to `ids` and every cache layer together, since changing just the request list would send the next write into another request’s history."
   ],
-  "K02": [
+  "E73": [
    "`feed` 从缓存和新增条目共同计算均值，却只把新投影的数量加进 `projected`，这样重新读取旧值就不会被误算成重复投影。",
    "`feed` averages cached and incoming values together but increases `projected` only for new entries, keeping a reread of old values distinct from a new projection."
   ],
-  "K03": [
+  "E75": [
    "`decode` 先按本轮请求顺序把词元写入 `histories`，再用未结束的名单替换活动行，避免中间一行退出后把本轮后续词元错记给别人。",
    "`decode` writes tokens into `histories` in the current request order before replacing active rows with survivors, preventing a middle exit from shifting later assignments."
   ],
-  "K04": [
+  "E76": [
    "`read` 从 `next_position` 向前确定仍有效的逻辑区间，再逐项取模定位物理槽，绕回开头后读出的顺序仍从最早的记录开始。",
    "`read` derives the live logical interval from `next_position` before mapping each index to a physical slot by modulo, preserving oldest-first order after wraparound."
   ],
-  "V01": [
+  "E92": [
    "`pool` 依据输入位置 `i` 的奇偶性结束一组，有效标记只决定哪些数参与平均，缺测就不会改变后面各项的配对。",
    "`pool` closes each pair according to the parity of the input index `i`, using validity only to decide which values contribute so gaps never shift later pairings."
   ],
-  "Q68": [
+  "E09": [
    "`pack` 从每篇的第二格才写入 `labels`，这样标签左移后，上一篇的末词就不会因没猜中下一篇的首词而受到惩罚。",
    "`pack` starts filling `labels` at the second slot of each document so shifting targets never penalizes one document’s last token for failing to predict the next opening."
   ],
-  "Q69": [
+  "E08": [
    "`Gate.check` 先收齐 `matches`，再由首项决定去向，若命中一条就返回，排在后面的规则会漏记同时命中的记录。",
    "`Gate.check` collects all `matches` before choosing the first one, since returning on the first hit would undercount later rules that also matched."
   ],
-  "Q70": [
+  "E17": [
    "`attention` 先把整行不可见的分数临时换成零，归一化后再用 `keep` 清掉权重，避免全负无穷产生 NaN 或临时均匀分布把值带回输出。",
    "`attention` gives fully blocked rows temporary zero scores and reapplies `keep` after softmax, avoiding both all-infinite normalization and leakage from the temporary uniform weights."
   ],
-  "Q71": [
+  "E30": [
    "`rotate_chunk` 将有效标记的累加值加到 `offset` 上再减一，使新块第一个有效词接上游标，哪怕前面有填充也不多转一格。",
    "`rotate_chunk` adds cumulative valid counts to `offset` and subtracts one so the first live token starts at the cursor even after left padding."
   ],
-  "Q72": [
+  "E58": [
    "`Loader.prefetch` 从 `cursor` 预览数据，只有 `commit` 核对整批后才推进游标，否则保存时会跳过那些已经取出却尚未用于更新的样本。",
    "`Loader.prefetch` previews data at `cursor` and only `commit` advances it after checking the batch, preventing a restart from skipping prefetched but unused examples."
   ],
-  "Q73": [
+  "E51": [
    "`rank_step` 在正常路径上先等各方写完 `slots`，再共同决定是否跳过，免得一个线程提前返回，其余线程还在等它进入同步点。",
    "In normal operation `rank_step` waits for all workers to fill `slots` before deciding whether to skip, preventing one early return from stranding its peers at the barrier."
   ],
-  "Q74": [
+  "E48": [
    "`GuardedSGD.step` 把候选权重先存进 `updates`，等全部通过有限性检查再统一写回，避免最后一项溢出时模型已更新了一半。",
    "`GuardedSGD.step` stages candidate weights in `updates` and checks them all before writing any, so overflow in the last tensor cannot leave the model partially updated."
   ],
-  "Q75": [
+  "E37": [
    "`apply_rope_layer` 先截出本层参与旋转的前缀再调用 `rotate_half`，若顺序颠倒，前半段的搭档就会落到本该原样保留的后缀里。",
    "`apply_rope_layer` slices the active prefix before calling `rotate_half`, since splitting the entire head would pair active coordinates with channels meant to pass through untouched."
   ],
-  "Q76": [
+  "E38": [
    "`_phase` 在安全模式下用双精度算角度并缩回一个周期，最后才转换三角函数值的精度，防止相邻的大位置编号过早舍入成同一个数。",
    "In safe mode `_phase` computes and reduces angles in double precision before casting the trigonometric values, keeping adjacent large positions distinct until their phases are resolved."
   ],
-  "Q77": [
+  "E39": [
    "`_extend_cache` 从已有表长开始生成新行再接回 `cos_cached`，若每个新增区间都从位置零起算，扩容处的相位就会突然重置。",
    "`_extend_cache` starts new rows at the existing table length before appending to `cos_cached`, since starting each extension at zero would reset the phase at the join."
   ],
-  "Q78": [
+  "E40": [
    "`_groups` 算每个位置桶的均方根时先把平方和除以实际样本数再开方，避免只因某个位置出现得更频繁就误判它的梯度更强。",
    "`_groups` divides each position bin’s squared total by its actual sample count before taking the square root so frequent positions do not look stronger merely by repetition."
   ],
-  "Q79": [
+  "E41": [
    "`MultiQueryAttentionWithRoPE.forward` 用 `repeat_interleave` 把同一个键值头连续分给相邻查询头，若改成整组平铺，形状仍对，查询却会读到别组的值。",
    "`MultiQueryAttentionWithRoPE.forward` uses `repeat_interleave` to assign each KV head to adjacent queries, since tiling the whole list would preserve shapes while routing queries to the wrong values."
   ],
-  "Q80": [
+  "E42": [
    "`get_cached_rope` 在索引前先拒绝负位置并计入 `cache_misses`，否则张量会悄悄从表尾取出一行，统计上还会多一次命中。",
    "`get_cached_rope` rejects negative positions and increments `cache_misses` before indexing, preventing a read from the end of the table from masquerading as a hit."
   ],
-  "Q81": [
+  "E36": [
    "`prefix_mask` 只在查询和键都位于提示内时额外开放反向读取，`apply_rope_bidirectional` 仍按绝对位置旋转，因此续写首词无需从零重新编号。",
    "`prefix_mask` permits lookahead only when both positions belong to the prompt, while `apply_rope_bidirectional` keeps absolute positions so the continuation inherits the same phase origin."
   ],
-  "Q82": [
+  "E43": [
    "`apply_rope_with_scaling` 在动态分支逐行以最大位置加一计算 `used`，若改用全批最大值，短请求只因与长请求组批就会换掉旋转角度。",
    "The dynamic branch of `apply_rope_with_scaling` computes `used` as each row’s largest position plus one, preventing a longer neighbor from changing a short request’s angles."
   ],
-  "Q83": [
+  "E44": [
    "`rope_complex` 把向量前后两半分别当作实部和虚部再相乘，若直接把相邻通道配成复数，基准测试比较的就会是两种不同的旋转。",
    "`rope_complex` pairs the two halves as real and imaginary parts before multiplication, since treating adjacent channels as complex pairs would benchmark a different rotation."
   ],
-  "Q84": [
+  "E79": [
    "`quantize_int4` 先把尺度转成缓存实际保存的精度，再用这个 `stored` 值决定整数码，使编码和还原沿用同一套量化间隔。",
    "`quantize_int4` rounds the scale to its storage precision and uses that `stored` value to select codes so encoding and reconstruction share the same spacing."
   ],
-  "Q85": [
+  "E80": [
    "`rebalance_memory` 先给每层预留一格，只按访问次数分配剩下的 `spare`，防止活跃层把尚未首次写入的层挤出预算。",
    "`rebalance_memory` reserves a slot per layer and distributes only the remaining `spare` capacity by access counts so active layers cannot crowd out a layer awaiting its first write."
   ],
-  "Q86": [
+  "E81": [
    "`lookup_global` 先在元数据里找到 `global_position` 对应的当前槽位，再用槽位登记访问，避免淘汰前移后把一次命中记到别的词上。",
    "`lookup_global` resolves `global_position` to its current slot before recording an access, so a shift after eviction cannot credit a hit to a different token."
   ],
-  "Q87": [
+  "E82": [
    "`TokenPrefixCache.register` 保护已匹配路径，先模拟删叶并收齐 `victims` 再真正断开节点，若空位最终不足，既有请求仍能沿原路径读取。",
    "`TokenPrefixCache.register` protects the matched path and simulates leaf removal to collect all `victims` before detaching nodes, keeping existing paths usable if capacity proves insufficient."
   ],
-  "Q88": [
+  "E83": [
    "`append_incremental` 只剪新块，却在临时缓存 `staged` 中接回旧前缀再评估误差，因为删掉一个新词也会改变旧词分到的注意力权重。",
    "`append_incremental` prunes only the new chunk but evaluates it alongside the retained prefix in `staged`, since removing one new token redistributes attention over older tokens too."
   ],
-  "Q89": [
+  "E84": [
    "`_positions` 先用集合 `keep` 合并局部窗口和全局位置，再从近到远补步幅位置，避免同一个词占两份容量并在归一化时多分一次权重。",
    "`_positions` combines local and global indices in the set `keep` before adding strided entries from newest to oldest, so overlaps cannot consume two slots or get double weight."
   ],
-  "Q90": [
+  "E67": [
    "`diverse_beam_search` 按 `parent` 一次取齐各条旧前缀再写回，即使两个子束来自同一父束，先写的子束也不会篡改后一个要复制的历史。",
    "`diverse_beam_search` gathers all old prefixes by `parent` before writing back, preventing one child from overwriting the history a sibling still needs."
   ],
-  "Q91": [
+  "E70": [
    "`_residual` 先在对数域选出目标概率更高的词，再用 `expm1` 求两者的相对差，防止两个极小概率分别取指数后都变成零而丢掉补抽候选。",
    "`_residual` identifies larger target probabilities in log space and uses `expm1` for the relative gap so two tiny probabilities cannot both underflow before their difference is captured."
   ],
-  "Q92": [
+  "E71": [
    "`classifier_free_guidance_sampling` 在一般权重下先让条件分数和无条件分数各减去本行最大值，再计算 `guided`，免得两行之间巨大的共同偏移吞掉词与词之间的小分差。",
    "For non-endpoint weights, `classifier_free_guidance_sampling` centers each score row separately before computing `guided`, keeping a large offset between rows from erasing small differences between tokens."
   ],
-  "Q93": [
+  "E69": [
    "`token_healing` 先检查 `final_token_text` 非空才做前缀匹配，因为每个字符串都以空串开头，漏掉这一步会把整个词表都当成合法替换。",
    "`token_healing` requires a nonempty `final_token_text` before prefix matching because every string starts with the empty string, which would admit the entire vocabulary as replacements."
   ],
-  "Q94": [
+  "E72": [
    "`mirostat_step` 从过滤后的分布抽词，却回到过滤前的 `bits` 查这个词的信息量，否则一旦只剩单个候选，反馈就会把它当成完全可预测的词。",
    "`mirostat_step` samples from the filtered distribution but reads surprise from the unfiltered `bits` so a sole surviving candidate does not automatically count as perfectly predictable."
   ],
-  "Q95": [
+  "E93": [
    "`process_interleaved_batch` 先按有效标记压紧每行，再逐行核对 `image_count`，避免填充区的占位符消耗真图，也防止两行的数量错误互相抵消。",
    "`process_interleaved_batch` filters each row by validity before checking its `image_count`, so padding markers cannot consume images and opposite count errors cannot cancel across rows."
   ],
-  "Q96": [
+  "E94": [
    "`_align_features` 按 `content` 裁去纯补边的网格再池化，即使编码长度恰好等于目标长度也要先裁，否则本该分给图像的格子会留给边框。",
    "`_align_features` crops the grid to `content` before pooling even when token counts already match, since an early return would reserve output slots for pure padding."
   ],
-  "Q97": [
+  "E87": [
    "`vision_language_alignment_loss` 用同一张 `live` 表选出分数和标签，再以选中的行数计算每词平均，防止忽略标签只从损失分子里消失却仍占分母。",
    "`vision_language_alignment_loss` selects scores and labels with the same `live` mask and counts selected rows for token averaging so ignored labels disappear from the denominator as well."
   ],
-  "Q98": [
+  "E95": [
    "`reconstruct` 先把可见编码与占位向量按乱序接好，再用 `inverse` 取回原图顺序，解码器收到的每个向量才与网格坐标和遮挡标记指向同一块。",
    "`reconstruct` appends placeholders to visible codes in shuffled order before applying `inverse`, aligning each decoder input with the correct grid coordinate and hidden flag."
   ],
-  "Q99": [
+  "E108": [
    "`AudioVisualFusion.forward` 把同一张 `links` 表转置后交给反向注意力，使每一对音视频时刻在两个方向使用相同的时间边界，即使两路长度不同也能对应。",
    "`AudioVisualFusion.forward` transposes the same `links` table for reverse attention so each audio–video pair obeys one time boundary even when the streams have different lengths."
   ],
-  "Q100": [
+  "E96": [
    "`normalize_points` 居中后先除以残差峰值 `spread` 再求欧氏半径，防止巨大公共平移下留下的微小差异一经平方就下溢，误把分开的点判成重合。",
    "`normalize_points` rescales centered residuals by `spread` before taking Euclidean norms so tiny differences left after a large common translation cannot vanish when squared."
   ],
-  "Q101": [
+  "E109": [
    "`TemporalVideoEncoder.forward` 每次卷积后按步幅更新 `lengths` 并立即清零越界位置，否则下一层卷积会把刚写进填充区的信号又带回真实帧。",
    "`TemporalVideoEncoder.forward` updates `lengths` by the stride after each convolution and immediately clears invalid positions so the next layer cannot carry a leaked padding signal back to real frames."
   ],
-  "Q102": [
+  "E102": [
    "`allocate_budget` 先找出份额已达到供给上限的 `full` 模态，填满后再重算其余份额，若先舍入就会把有限的名额分给已经无词可取的来源。",
    "`allocate_budget` fills the capacity-limited streams in `full` and recomputes the remaining shares before rounding, avoiding allocations to streams that have run out of tokens."
   ],
-  "Q103": [
+  "E88": [
    "`compute_retrieval_loss` 分别把相似度矩阵及其转置传给 `direction` 重新挖掘负例，因为一张图最容易混淆的文字，反过来未必也最容易选错这张图。",
    "`compute_retrieval_loss` calls `direction` on both the score matrix and its transpose because an image’s closest incorrect caption may have a different image as its own hardest rival."
   ],
-  "Q104": [
+  "E103": [
    "`ModalitySpecificAdapterLayer.forward` 按模态抽取行算增量，再用 `index_add` 加回主干输出的对应行，避免按分支拼接时悄悄打乱混合批次的顺序。",
    "`ModalitySpecificAdapterLayer.forward` selects rows by modality and uses `index_add` to return each correction to its backbone row, preserving mixed-batch order that branchwise concatenation would scramble."
   ]
  },
  "tests": {
-  "K01/test_edges.py": [
+  "E74/test_edges.py": [
    "以 [2, 0, 1] 重排三行，两层都应变成 C、A、B，追加给 A 的键值只能写入新位置 1。",
    "Reorder by [2, 0, 1] and both layers must read C, A, B, with a later append to A reaching only row 1."
   ],
-  "K01/test_review.py": [
+  "E74/test_review.py": [
    "拒绝不可哈希的请求标识，第二层键值对格式错误时，两层都必须保持为空。",
    "Reject unhashable IDs and leave both layers empty if the second pair in an append is malformed."
   ],
-  "K01/test_solution.py": [
+  "E74/test_solution.py": [
    "交错追加两条请求，再截断、换序和清空 A，检查 B 始终独立，并拒绝重复索引及非法长度。",
    "Interleave two requests, truncate, reorder and clear A while preserving B, and reject repeated indices and invalid lengths."
   ],
-  "K02/test_edges.py": [
+  "E73/test_edges.py": [
    "把 [6, 8] 换成 [9]，均值仍是 5，缓存却必须改变。再模拟输入中断，确认替换失败不会留下半份新数据。",
    "Replacing [6, 8] with [9] keeps the mean at 5 but changes the cache. An interrupted replacement must leave the previous state intact."
   ],
-  "K02/test_review.py": [
+  "E73/test_review.py": [
    "用两条独立序列区分有效的零和填充，再让极大正负数相消，核对均值为 1 且拒收无穷值不改变缓存。",
    "Distinguish live zeros from padding in two streams, recover a mean of 1 after large terms cancel, and reject infinity without changing the cache."
   ],
-  "K02/test_solution.py": [
+  "E73/test_solution.py": [
    "缓存和全量重算都应得到 [4, 5]，但投影次数分别为 4 和 7。另查空输入、遮挡和非法后缀。",
    "Cached and full passes should return [4, 5] in four versus seven projections. Also check empty inputs, masking and invalid suffixes."
   ],
-  "K03/test_edges.py": [
+  "E75/test_edges.py": [
    "把结束标记改为 9，B 收到 0 后必须继续，直到收到 9 才退出，所有请求完成后不得再读输入。",
    "Set the end marker to 9 so B must stay active after 0, stop at 9 and consume no further input once all requests finish."
   ],
-  "K03/test_review.py": [
+  "E75/test_review.py": [
    "拒绝无效轮次和不可哈希的请求标识，用第三次读取就报错的迭代器检查全部结束后立即停读。",
    "Reject invalid rounds and unhashable IDs, then use an iterator that fails on the third read to catch consumption after completion."
   ],
-  "K03/test_solution.py": [
+  "E75/test_solution.py": [
    "B 先结束后，下一轮只能接收 A、C 的两个值，仍传三个值应报错。",
    "Once B finishes, the next round must contain two values for A and C, and sending three must fail."
   ],
-  "K04/test_edges.py": [
+  "E76/test_edges.py": [
    "容量 3 的窗口先装两个值，再写入五个值，只留下位置 4 到 6，下一项应回绕至槽 1。",
    "Partly fill a three-slot window and append five values. Only positions 4–6 survive and the next write wraps to slot 1."
   ],
-  "K04/test_solution.py": [
+  "E76/test_solution.py": [
    "对五种容量遍历所有分块切点，读出结果都应等于完整输入的末尾窗口，并拒绝容量 0。",
    "Try every split of the input at five capacities, compare with the tail of the full sequence and reject zero capacity."
   ],
-  "Q01/test_edges.py": [
+  "E59/test_edges.py": [
    "固定一行先结束，检查左填充掩码和去掉提示后的空字符串，并按最长提示预留三个生成位置。",
    "Force one row to finish early, check its left-padding mask and empty decoded continuation, and reserve three positions beyond the longest prompt."
   ],
-  "Q01/test_example.py": [
+  "E59/test_example.py": [
    "在临时目录运行主程序自带的本地模型示例，检查两行掩码分别为 [1, 1] 和 [0, 1]，续写宽度为 1 至 3。",
    "Run the local model example in a temporary directory and check masks [1, 1] and [0, 1] plus a continuation width of one to three."
   ],
-  "Q01/test_review.py": [
+  "E59/test_review.py": [
    "让真实结束符和填充共用编号，检查掩码仍能区分两者，提示长度 29 可用而 30 越界。",
    "Give real end tokens and padding the same ID, check that masks distinguish them and verify length 29 fits while 30 fails."
   ],
-  "Q02/corrected_test.py": [
+  "E04/corrected_test.py": [
    "用 64 行旧嵌入作参照，核对新增 2048 行各列的均值和标准差，同时逐项检查旧权重。",
    "Compare column means and standard deviations of 2,048 new rows with 64 reference embeddings and check the old weights remain intact."
   ],
-  "Q02/test_edges.py": [
+  "E04/test_edges.py": [
    "用单行样本检查输入表和输出表分别扩展，另用四个小误差区分逐元素容差与整体向量范数。",
    "Expand distinct single-row input and output tables separately, then distinguish elementwise tolerance from the norm of four small errors."
   ],
-  "Q02/test_entrypoints.py": [
+  "E04/test_entrypoints.py": [
    "从单词扩到百词，覆盖重复词、特殊符号和多次扩表，核对旧权重、权重共享、重载、推理维度与参数增量。",
    "Exercise single and bulk additions, duplicates, symbols and repeated resizing, checking old weights, tying, reload, inference width and parameter growth."
   ],
-  "Q02/test_regression.py": [
+  "E04/test_regression.py": [
    "在共享与独立两种权重配置下重复扩表并重载，检查旧输出行保留，含 NaN 的权重不能判为一致。",
    "Resize and reload tied and untied models, preserving old output rows and rejecting NaN in consistency checks."
   ],
-  "Q02/test_review.py": [
+  "E04/test_review.py": [
    "本地重载后逐项比对词表，新增标记的编号应为 9，输入和输出权重是否为同一对象也要保持不变。",
    "Reload locally and compare the entire vocabulary, the new token’s ID of 9 and the identity relationship between input and output weights."
   ],
-  "Q03/test_edges.py": [
+  "E02/test_edges.py": [
    "修改、截断分片并检查来源及错误报告，拒绝目录外路径，另查混合格式选择和复数张量的八字节计量。",
    "Modify and truncate shards to check provenance and error reports, reject paths outside the directory and verify mixed-format selection and eight-byte complex elements."
   ],
-  "Q03/test_placement.py": [
+  "E02/test_placement.py": [
    "给 CPU 八字节预算，检查 FP32 下溢出的 v 每次按需重读，改用 FP16 后两项都能常驻，磁盘项仍须校验索引。",
    "With an eight-byte CPU budget, reread spilled v on demand in FP32, fit both tensors in FP16 and validate index entries even for disk storage."
   ],
-  "Q03/test_regression.py": [
+  "E02/test_regression.py": [
    "对两种文件格式核对索引错配的严格与宽松行为，保留整数缓冲区类型，并拒绝畸形索引。",
    "Exercise strict and permissive handling of mismatched indices in both formats, preserve integer buffer types and reject malformed indices."
   ],
-  "Q04/corrected_test.py": [
+  "E01/corrected_test.py": [
    "模拟两种已有前缀的续传，核对 Range 起点、最终内容和临时文件清理，再用分块响应检查大文件长度。",
    "Resume from two partial prefixes, checking the Range offset, published bytes and temporary-file cleanup, then verify a large streamed file’s length."
   ],
-  "Q04/test_chapter.py": [
+  "E01/test_chapter.py": [
    "从第 4 字节请求十字节文件的剩余部分，只允许匹配的响应替换旧文件，错误区间必须保留旧内容。",
    "Request the tail of a ten-byte file from offset 4 and allow publication only for a matching response, keeping the old file on a range mismatch."
   ],
-  "Q04/test_fixed.py": [
+  "E01/test_fixed.py": [
    "逐项模拟 200、206、416、摘要错误和磁盘写满，确认只有完整可信的下载才能替换旧文件，失败也要关闭响应。",
    "Simulate 200, 206, 416, digest failures and a full disk, allowing only verified complete downloads to replace the old file and closing responses on failure."
   ],
-  "Q04/test_parallel.py": [
+  "E01/test_parallel.py": [
    "检查不同分片能并行、同一文件只下载一次，另测镜像独立重试、磁盘预检及从中断后的第 580 字节续传。",
    "Check concurrent shards and single-fetch locking for identical paths, plus independent mirror retries, space preflight and recovery from offset 580."
   ],
-  "Q05/corrected_test.py": [
+  "E03/corrected_test.py": [
    "分别提交缺少缩放因子、类型无效及两者兼有的 RoPE 配置，失败后配置必须仍为空。",
    "Reject missing RoPE factors, unsupported types and their combination without mutating the configuration."
   ],
-  "Q05/test_edges.py": [
+  "E03/test_edges.py": [
    "扩表后检查前 1000 行不变，用一次写入区分共享和独立权重，并检查空权重报告。",
    "Verify the first 1,000 rows survive resizing, distinguish tied from independent weights by mutation and inspect the empty-weight report."
   ],
-  "Q05/test_growth.py": [
+  "E03/test_growth.py": [
    "开启增长限制后，从 1000 扩到 2001 应在写入前失败，扩到 2000 则合法。",
    "With the growth limit enabled, reject 1,000 to 2,001 before mutation but allow an exact doubling to 2,000."
   ],
-  "Q05/test_regression.py": [
+  "E03/test_regression.py": [
    "检查 RoPE 配置错误、位置表缩短后保留的前三行，以及隐藏宽度变化不会被当成词表增长。",
    "Validate RoPE errors, preserve the first three rows on position-table shrinkage and reject hidden-width changes as vocabulary growth."
   ],
-  "Q05/test_review.py": [
+  "E03/test_review.py": [
    "给词表和位置上限传小数或未知策略，配置及修改日志都应保持为空。",
    "Pass fractional sizes or unknown strategies for vocabulary and position limits and require both configuration and change log to remain empty."
   ],
-  "Q06/test_edges.py": [
+  "E12/test_edges.py": [
    "只留一个回答词元，核对损失与手算一致。恢复训练后检查优化器步数和磁盘检查点都随训练前进。",
    "Keep one answer target and compare loss with a manual calculation. After resuming, verify optimizer steps and saved checkpoints advance with training."
   ],
-  "Q06/test_regression.py": [
+  "E12/test_regression.py": [
    "检查左右填充后的回答标签、本地训练与验证、单样本不虚构验证集，以及 CPU 上的两种低精度路径。",
    "Check answer labels under both padding sides, local training and evaluation, the single-row case without a fabricated validation split and both CPU precision modes."
   ],
-  "Q06/test_review.py": [
+  "E12/test_review.py": [
    "指令只有空格时改用输入字段，若指令有内容则保留指令，两个回答仍须逐行配对。",
    "Fall back to the input for a whitespace-only instruction and preserve a nonempty instruction, keeping both answers aligned."
   ],
-  "Q06/test_review_b.py": [
+  "E12/test_review_b.py": [
    "分别做左右填充，再把监督目标移一位，只有 2 到 3、4 到 5、5 到 6 三对相邻真实词元应参与损失。",
    "Shift labels after left and right padding and retain only the real adjacent pairs 2 to 3, 4 to 5 and 5 to 6."
   ],
-  "Q07/corrected_test.py": [
+  "E45/corrected_test.py": [
    "执行一次 AdamW 更新，确认权重下降且学习率减至 0.0005，再用两种批量检查验证子集的标签顺序。",
    "Take an AdamW step and check that the weight decreases and learning rate reaches 0.0005, then verify label order at two evaluation batch sizes."
   ],
-  "Q07/test_edges.py": [
+  "E45/test_edges.py": [
    "五个微批每两个累积一次，末尾单批也要产生第三次更新，两种裁剪阈值下最终权重应为 0.7 和 0.9。",
    "Accumulate five microbatches in pairs and require a third update for the tail, with final weights 0.7 and 0.9 at two clipping thresholds."
   ],
-  "Q07/test_regression.py": [
+  "E45/test_regression.py": [
    "核对按样本加权的评估值为 5，恢复时只重放剩下的第 5 个微批，最终权重与连续训练一致。",
    "Check that sample-weighted evaluation gives 5 and resuming processes only microbatch 5, matching the uninterrupted final weight."
   ],
-  "Q08/test_edges.py": [
+  "E53/test_edges.py": [
    "让第 100 步写指标失败，历史和恢复状态必须停在 99，并拒绝步号矛盾的快照。",
    "Fail metric writing at step 100, keep history and restored state at 99 and reject inconsistent snapshot steps."
   ],
-  "Q08/test_private.py": [
+  "E53/test_private.py": [
    "区分各进程记录指标与主进程保存检查点，覆盖零词元吞吐、滑动均值、阈值告警及随机状态保存。",
    "Separate metric tracking on all ranks from checkpointing on the main rank and check zero-token throughput, moving averages, alerts and saved random state."
   ],
-  "Q08/test_public.py": [
+  "E53/test_public.py": [
    "从空历史开始检查逐步计时及汇总，三条记录的平均吞吐量应为 1050，另查指标文件和检查点组成。",
    "Start with empty history, test step timing and a three-record average throughput of 1,050, then inspect metric files and checkpoint contents."
   ],
-  "Q08/test_recovery.py": [
+  "E53/test_recovery.py": [
    "在首次更新前、指标写入、前向计算及训练结束处注入中断，核对恢复后的批次、权重和优化器状态，并拒绝残缺快照。",
    "Interrupt before training, during metric writes, in forward and at shutdown, then compare resumed batches, weights and optimizer state and reject incomplete checkpoints."
   ],
-  "Q08/test_regression.py": [
+  "E53/test_regression.py": [
    "核对快照步号、权重和随机状态。指标失败时应保存上一步权重，即使保存也失败仍须报告最初的指标异常。",
    "Check snapshot steps, weights and RNG states. Metric failure must preserve the previous weights, and a later save error must not hide the metric exception."
   ],
-  "Q09/corrected_test.py": [
+  "E10/corrected_test.py": [
    "交换带标签和无标签样本的顺序，把缺失或为 None 的标签填成 −100，再逐行检查 128 条样本的有效长度。",
    "Swap labeled and unlabeled rows, fill missing or None labels with −100 and check valid lengths across 128 examples."
   ],
-  "Q09/test_fixed.py": [
+  "E10/test_fixed.py": [
    "遍历混合标签行的各种排列，检查填充、形状、类型和输入不变性，并反传确认忽略行的梯度全为零。",
    "Permute mixed-label rows, verify padding, shapes, types and input preservation and backpropagate to require zero gradients on ignored rows."
   ],
-  "Q10/test_edges.py": [
+  "E11/test_edges.py": [
    "让真实词元和填充值都为 9，即使输出块相同，占用率仍应为 4/6。再核对十槽示例的利用率为 13/20。",
    "Use 9 for both tokens and padding so identical blocks still yield occupancy 4/6. Recount the ten-slot example at 13/20."
   ],
-  "Q10/test_public.py": [
+  "E11/test_public.py": [
    "检查分隔符位置、恰好装满、超长截断和尾块填充，缓冲区清空后再次刷新应返回空。",
    "Check separators, exact fits, truncation and padded tails, requiring a repeated flush of an empty buffer to return no block."
   ],
-  "Q10/test_retained.py": [
+  "E11/test_retained.py": [
    "按分隔符恢复样本核对词元有无丢失，再用不同长度分布和连续输入检查利用率、丢弃比例与缓冲上限。",
    "Recover samples by separators to detect lost tokens, then vary length distributions and stream inputs to check efficiency, discard rates and buffer bounds."
   ],
-  "Q10/test_review.py": [
+  "E11/test_review.py": [
    "拒绝非正数或小数容量。四个词元只装下三个时，丢弃比例应以输入总量为分母，等于 1/4。",
    "Reject nonpositive and fractional capacities. Keeping three of four tokens must give a discard rate of 1/4 using the input count."
   ],
-  "Q100/test_boundaries.py": [
+  "E96/test_boundaries.py": [
    "检查对角点的欧氏半径、填充隔离和重合点归零，尺度放大或缩小到极端时输出及梯度仍须有限。",
    "Test Euclidean radius on diagonals, padding isolation and coincident points, including finite results and gradients at extreme scales."
   ],
-  "Q100/test_edges.py": [
+  "E96/test_edges.py": [
    "重复采样会改变质心，屏蔽重复点后输出从 0.5 变为 1，另查巨大公共横坐标不会抹去纵向差异。",
    "Masking repeated points changes the centroid and raises the output from 0.5 to 1. A huge common x coordinate must preserve vertical differences."
   ],
-  "Q100/test_private.py": [
+  "E96/test_private.py": [
    "改变点数仍应得到单个 512 维表示，另检查反传能到达输入点云。",
    "Vary the point count while retaining a single 512-dimensional embedding and check gradients reach the input cloud."
   ],
-  "Q100/test_public.py": [
+  "E96/test_public.py": [
    "两组点云应编码为 2×512，打乱点的排列后嵌入应在容差内保持相同。",
    "Encode two clouds into a 2×512 tensor and require agreement within tolerance after permuting points."
   ],
-  "Q101/test_boundaries.py": [
+  "E109/test_boundaries.py": [
    "将短片补齐后与独立编码对照，填充输出须为零，再用倒放片段确认相同帧集合仍能区分顺序。",
    "Compare padded and standalone clips, require zero padded outputs and reverse the same frames to verify temporal order affects encoding."
   ],
-  "Q101/test_edges.py": [
+  "E109/test_edges.py": [
    "让长度 5 和 6 的视频共享最终掩码，用数值 7 探测中间卷积，只有较长视频能让信号通过。",
    "Use clips of lengths 5 and 6 with identical final masks and trace a signal of 7 that should pass only in the longer clip."
   ],
-  "Q101/test_private.py": [
+  "E109/test_private.py": [
    "对八帧视频编码结果求和后反传，检查输入视频能收到梯度。",
    "Backpropagate the sum of encoded features for an eight-frame clip and check that input gradients exist."
   ],
-  "Q101/test_public.py": [
+  "E109/test_public.py": [
    "将两段八帧视频送入编码器，检查批量仍为 2、特征宽度为 512。",
    "Encode two eight-frame clips and verify batch size 2 and feature width 512."
   ],
-  "Q102/test_boundaries.py": [
+  "E102/test_boundaries.py": [
    "扫描预算 0 至 11，分配量受总供给和各模态容量限制，并检查短输入、不可满足的下限及批内样本相互独立。",
    "Sweep budgets 0–11 against total supply and per-modality caps, testing short inputs, infeasible minima and isolation between batch items."
   ],
-  "Q102/test_edges.py": [
+  "E102/test_edges.py": [
    "图像配满后其余模态同为零分，换输入顺序也应分成图像 2、视频 3、音频 2，并将音频重采样为 [2, 14]。",
    "Once images saturate, zero remaining scores must yield quotas of 2 images, 3 video and 2 audio tokens regardless of order, with audio pooled to [2, 14]."
   ],
-  "Q102/test_private.py": [
+  "E102/test_private.py": [
    "给定预算 300，要求总分配在 290 到 300 之间，并检查图像特征能收到梯度。",
    "With a budget of 300 require 290–300 allocated tokens and verify gradients reach the image features."
   ],
-  "Q102/test_public.py": [
+  "E102/test_public.py": [
    "检查总分配不超过 256，缺少其他模态时图像分支仍保留且不超过单独设置的 200 个位置。",
    "Limit total allocation to 256 and keep the image branch within its separate 200-token budget when other modalities are absent."
   ],
-  "Q103/test_corrected_public.py": [
+  "E88/test_corrected_public.py": [
    "检查四对 256 维嵌入的单位范数、双向损失的平均值，以及独立损失函数反传出的有限非零梯度。",
    "Check unit norms for four pairs of 256-dimensional embeddings, the mean of both directional losses and finite nonzero gradients from the standalone loss."
   ],
-  "Q103/test_edges.py": [
+  "E88/test_edges.py": [
    "困难负例数取 0 或 1 时，双向召回仍按六个候选计算，前一名召回率均为 1/6。另查极端尺度下的归一化。",
    "With zero or one hard negative, both directions must still rank all six candidates and yield recall at one of 1/6. Also test extreme-scale normalization."
   ],
-  "Q103/test_empty_width.py": [
+  "E88/test_empty_width.py": [
    "对模型方法和独立损失函数分别传入零宽张量、标量和空批次，三种情况都应报错。",
    "Send zero-width tensors, scalars and empty batches to both loss entry points and require rejection."
   ],
-  "Q103/test_private.py": [
+  "E88/test_private.py": [
    "检查每行恰好选中两个困难负例，五个查询各取前三名时索引表和分数表都应为 5×3。",
    "Select exactly two hard negatives per row and return 5×3 index and score tables for five top-three queries."
   ],
-  "Q103/test_regression.py": [
+  "E88/test_regression.py": [
    "手算多一个负例带来的损失增量，另查非对角配对、无效范数、半精度稳定性和同分候选的顺序。",
    "Check the exact loss increase from a second negative, off-diagonal matches, invalid norms, half precision and deterministic tie ordering."
   ],
-  "Q104/test_boundaries.py": [
+  "E103/test_boundaries.py": [
    "缺少模态时核对加权融合仍按模态身份取权重，混合批次逐行对照，并确认优化器只选适配器参数。",
    "Verify modality-specific fusion weights with missing inputs, compare mixed batches row by row and isolate adapter parameters for optimization."
   ],
-  "Q104/test_corrected_public.py": [
+  "E103/test_corrected_public.py": [
    "两个模态初始都应复现冻结主干，只修改图像适配器后文本输出须保持不变，并核对适配器参数占比。",
    "Both modalities initially reproduce the frozen backbone. Changing only the image adapter must preserve text outputs, with adapter parameter share checked separately."
   ],
-  "Q104/test_edges.py": [
+  "E103/test_edges.py": [
    "第一次反传只有 B 收到非零梯度，第二次 A 的首项梯度变为 −3，更新后为 3.75，主干和音频分支保持不变。",
    "Only B gets a nonzero first gradient, then A’s first gradient reaches −3 and its value updates to 3.75, leaving backbone and audio untouched."
   ],
-  "Q104/test_private.py": [
+  "E103/test_private.py": [
    "检查适配器与主干的梯度隔离、不同模态编码及融合输出无 NaN，秩 4 的参数量必须少于秩 16。",
    "Check adapter gradient isolation, distinct modality encodings and NaN-free fusion, with fewer parameters at rank 4 than at rank 16."
   ],
-  "Q104/test_regression.py": [
+  "E103/test_regression.py": [
    "把 A 填成 1，初始增量仍须为零，首次反传时 A 的梯度全零、B 的梯度全非零。",
    "Fill A with ones and require zero initial output, zero gradients throughout A and nonzero gradients throughout B on the first backward pass."
   ],
-  "Q11/corrected_test.py": [
+  "E61/corrected_test.py": [
    "让模型先输出 42 再输出结束符 2，贪心生成应只返回 [42]，并恰好调用模型两次。",
    "Emit 42 followed by end token 2 and require greedy generation to return only [42] after exactly two calls."
   ],
-  "Q11/test_chapter.py": [
+  "E61/test_chapter.py": [
    "为 [7, 7, 7, 8] 设置停止串 [7, 7, 8]，第三次调用才可释放首个 7，其余三个词元必须隐藏。",
    "With output [7, 7, 7, 8] and stop sequence [7, 7, 8], release the first 7 on call three and hide the remaining three tokens."
   ],
-  "Q11/test_edges.py": [
+  "E61/test_edges.py": [
    "让四种解码策略处理无有限候选的分数行，再检查负分词元受到重复惩罚后是否让位给候选 6。",
    "Test four strategies on a row with no finite candidate, then check that penalizing a repeated negative score lets token 6 win."
   ],
-  "Q11/test_regression.py": [
+  "E61/test_regression.py": [
    "跟踪束搜索的父序列和流式输出，检查只释放共同前缀、隐藏停止串、保留已完成候选并及时移除结束行。",
    "Trace beam ancestry and streaming to verify common-prefix release, stop-sequence suppression, retention of completed candidates and removal of finished rows."
   ],
-  "Q11/test_review_b.py": [
+  "E61/test_review_b.py": [
    "拒绝非有限温度、重复惩罚及核采样阈值，长度、束数和词元编号等整型参数不得接收小数或布尔值。",
    "Reject nonfinite temperature, repetition penalty and top-p values, plus fractions or booleans in integer settings such as lengths, beam counts and token IDs."
   ],
-  "Q12/test_denominator.py": [
+  "E60/test_denominator.py": [
    "长度 9、1、8、2 的四条输入分成两批后只补两个位置，分母是 20 个真实词元，比例为 2/20。",
    "Batch lengths 9, 1, 8 and 2 in pairs and count two pads per 20 real tokens, giving 2/20."
   ],
-  "Q12/test_edges.py": [
+  "E60/test_edges.py": [
    "记录实际批量从 [4, 1] 变到 [2, 2, 1]，确认自适应分组消除填充且重复提示仍各归原位。",
    "Trace batch sizes changing from [4, 1] to [2, 2, 1], eliminating padding while restoring both copies of a repeated prompt to their slots."
   ],
-  "Q12/test_regression.py": [
+  "E60/test_regression.py": [
    "两种组批器都要正确反转含空字符的字符串，保留末尾的真实零，拒绝批量大小为 0。",
    "Both batchers must reverse strings containing null characters, preserve real trailing zeros and reject a batch size of zero."
   ],
-  "Q12/test_review_b.py": [
+  "E60/test_review_b.py": [
    "长度和容量参数拒绝小数及布尔值，显式指定有效长度 0 时必须还原为空字符串。",
    "Reject fractional and boolean lengths or limits, and decode an explicit valid length of zero as an empty string."
   ],
-  "Q13/test_edges.py": [
+  "E62/test_edges.py": [
    "六个位置刚好填满时只追加一个词元，溢出后重建全部六个位置，多次截断后逐层对照完整重算。",
    "Append one token to fill a six-position window, rebuild all six on overflow and compare every cache layer with a full pass after repeated truncations."
   ],
-  "Q13/test_entrypoints.py": [
+  "E62/test_entrypoints.py": [
    "记录多轮生成的输入和缓存长度，对照全量重算及处理词元数，另查长输入下的系统前缀保留和重置。",
    "Trace multi-turn inputs and cache lengths against full recomputation and processed-token counts, including system-prefix retention on long inputs and reset."
   ],
-  "Q13/test_regression.py": [
+  "E62/test_regression.py": [
    "有无系统前缀都要在十个位置内截断，缓存长度与历史一致，逐层核对内容并测试没有可用空间时的报错。",
    "Test truncation within ten positions with and without a system prefix, compare cache contents and history lengths and reject a window with no room."
   ],
-  "Q13/test_review.py": [
+  "E62/test_review.py": [
    "故意中断前向计算，保留五个历史词元但清空可疑缓存，下一次成功请求后缓存应重建到七个位置。",
    "Interrupt a forward pass, preserve five history tokens and invalidate the cache, then require a rebuilt length of seven after the next successful request."
   ],
-  "Q13/test_review_b.py": [
+  "E62/test_review_b.py": [
    "空消息在无上下文时应被拒绝，已有两个系统词元时则可直接建立长度为 2 的缓存。",
    "Reject an empty message without context but allow two system tokens to establish a cache of length 2."
   ],
-  "Q14/test_edges.py": [
+  "E63/test_edges.py": [
    "固定模型每步都选词元 4，短提示单独运行可生成四步，与长提示同批时只剩两步，定位批宽对预算的影响。",
    "Force token 4 at every step and check that a short prompt gets four steps alone but only two beside a longer prompt because batch width consumes the budget."
   ],
-  "Q14/test_regression.py": [
+  "E63/test_regression.py": [
    "核对逐行提示长度、超长截断、空提示处理和生成记录，重复生成应一致且分词器填充方向不变。",
    "Check per-row prompt lengths, truncation, empty prompts and generation metadata, requiring repeatable output and preservation of the tokenizer’s padding side."
   ],
-  "Q14/test_review.py": [
+  "E63/test_review.py": [
    "记录温度、采样参数与束数，逐个词元定位重跑差异，包括一侧缺项或多项的位置。",
    "Record temperature, sampling settings and beam count, then locate token mismatches including missing and extra positions across runs."
   ],
-  "Q15/test_contract.py": [
+  "E14/test_contract.py": [
    "用手算和内置注意力核对屏蔽时机、加性偏置与组合掩码，并检查空轴、丢弃后的真实权重和反向梯度。",
    "Compare masking order, additive bias and combined masks against hand calculations and built-in attention, then check empty axes, post-dropout weights and gradients."
   ],
-  "Q15/test_edges.py": [
+  "E14/test_edges.py": [
    "因果与外部掩码相交后第一行无可见键，两行输出应为 [0, 6]，值向量梯度只落在第二个键上。",
    "Intersect causal and external masks to empty the first row, yielding [0, 6] with value gradients only at the second key."
   ],
-  "Q15/test_mask_boundary.py": [
+  "E14/test_mask_boundary.py": [
    "全遮行的输出、权重和查询梯度都应为零。另用半精度输入得到三个相等的原始点积 360000，直接归一化后各项权重都应为三分之一。",
    "Fully masked rows must have zero output, zero weights and zero query gradients. In a separate check, half-precision inputs give three equal raw dot products of 360,000. Applying softmax directly to them should give each key a weight of one third."
   ],
-  "Q15/test_public.py": [
+  "E14/test_public.py": [
    "查询和键长度不同时核对输出与权重的形状，另查值宽度不同的情形。在方阵上检查权重行和与未来位置的遮挡，再比较训练和评估模式下的随机丢弃行为。",
    "Check the shapes of the output and weights when query and key lengths differ, then vary the value width. On square score matrices, check row sums and masking of future positions. Compare dropout in training and evaluation modes."
   ],
-  "Q15/test_reference.py": [
+  "E14/test_reference.py": [
    "用独立的 PyTorch 计算核对极端输入和掩码广播下的输出与权重。序列长为 512 时核对输出。另用同一种子重复运行，检查随机丢弃后的输出能否复现。",
    "Compare the output and weights with an independent PyTorch calculation for extreme inputs and broadcast masks. At sequence length 512, compare the output. In a separate test, reset the seed and check that dropout produces the same output on both runs."
   ],
-  "Q15/test_review.py": [
+  "E14/test_review.py": [
    "分别让偏置在类型转换和与分数相加时溢出，两种情况都必须明确报错。",
    "Trigger bias overflow during dtype conversion and score addition and require an explicit error in both cases."
   ],
-  "Q15/test_walkthrough.py": [
+  "E14/test_walkthrough.py": [
    "改变被屏蔽键的分数和值，正确输出始终为 4，事后置零却会留下错误分母。另核对加性偏置使输出变为 7。",
    "Vary the blocked score and value to keep the correct output at 4 while late masking leaves the wrong denominator. Also verify that additive bias produces 7."
   ],
-  "Q16/test_edges.py": [
+  "E18/test_edges.py": [
    "交换两头的可见位置，平均权重仍为 [0.5, 0.5]，输出却从 [2, 60] 变成 [6, 20]，能查出头与值的错配。",
    "Swap head visibility and require output to change from [2, 60] to [6, 20] despite the same mean weights [0.5, 0.5], exposing head–value mismatches."
   ],
-  "Q16/test_inner.py": [
+  "E18/test_inner.py": [
    "在两种批次布局下检查内部宽度 6 投影回 5，核对权重形状及查询、键、值的有限梯度。",
    "Project an internal width of 6 back to 5 in both batch layouts, checking attention shape and finite query, key and value gradients."
   ],
-  "Q16/test_private.py": [
+  "E18/test_private.py": [
    "复制相同权重与 PyTorch 多头注意力对照，覆盖交叉注意力、多维掩码、长序列及极端输入。",
    "Copy matching weights into a PyTorch comparison and exercise cross-attention, multidimensional masks, long sequences and extreme inputs."
   ],
-  "Q16/test_public.py": [
+  "E18/test_public.py": [
    "检查自注意力和交叉注意力在两种布局中的输出形状，未来位置与填充列的权重应接近零。",
    "Verify output shapes for self- and cross-attention across layouts and near-zero weights on future and padded positions."
   ],
-  "Q16/test_regression.py": [
+  "E18/test_regression.py": [
    "用十个种子把输入放大百倍，与 PyTorch 的合并投影对照，并检查全部屏蔽后权重为零。",
    "Scale inputs by 100 across ten seeds, compare with PyTorch’s packed projection and require zero attention weights when all keys are blocked."
   ],
-  "Q16/test_review.py": [
+  "E18/test_review.py": [
    "全部屏蔽时权重为零，投影后输出却应等于输出层偏置，另查批量、宽度和掩码类型错误。",
    "With all keys blocked, require zero weights but output equal to the projection bias, then reject batch, width and mask dtype errors."
   ],
-  "Q16/test_review_b.py": [
+  "E18/test_review_b.py": [
    "检查函数临时创建的层沿用双精度查询的类型和形状，并拒绝四种无法匹配的掩码尺寸。",
    "Check that the temporary functional layer preserves double-precision query dtype and shape and rejects four incompatible mask layouts."
   ],
-  "Q17/corrected_test.py": [
+  "E16/corrected_test.py": [
    "逐位置核对未来为真、对角线为假的因果掩码，叠加填充后检查整列屏蔽、跨头广播、类型和设备。",
    "Check that future entries are true and the diagonal false, then test padded columns, head broadcasting, dtype and device."
   ],
-  "Q17/test_edges.py": [
+  "E16/test_edges.py": [
    "直接加上 0/1 掩码会给未来位置约 0.73 的权重，正确屏蔽后该行必须是 [1, 0]，另查长度为 1 的情形。",
    "Adding a binary mask directly gives a future token about 0.73 weight. Proper masking must give [1, 0], including a separate singleton check."
   ],
-  "Q17/test_regression.py": [
+  "E16/test_regression.py": [
    "核对只遮键与同时遮查询两种规则，覆盖非连续填充表，修改一份输出不得连带改变其他行或下次调用。",
    "Test key-only versus query-and-key blocking on noncontiguous inputs and ensure mutating one result cannot change other rows or future calls."
   ],
-  "Q17/test_review.py": [
+  "E16/test_review.py": [
    "两个掩码入口都必须拒绝负长度，长度为零时返回形状 1×1×0×0。",
    "Both mask functions must reject negative length and return shape 1×1×0×0 for zero length."
   ],
-  "Q18/corrected_test.py": [
+  "E15/corrected_test.py": [
    "用极小数及最小正非正规数构造三项输入，结果应均为 1/3，增大可分辨差值后概率应严格递增。",
    "Tiny inputs including the smallest positive subnormal must give three equal probabilities, while resolvable differences must produce strict ordering."
   ],
-  "Q18/test_edges.py": [
+  "E15/test_edges.py": [
    "比较先转半精度与先减最大值的差别，前者可能把不同分数压成平局，另查正无穷并列和 NaN 行。",
    "Compare half conversion before and after centering to expose false ties, plus tied positive infinities and NaN rows."
   ],
-  "Q18/test_regression.py": [
+  "E15/test_regression.py": [
    "检查半精度输入提升到单精度、普通结果与对数结果取指数一致，全负无穷报错且低温大分数仍能选出最大项。",
    "Check FP16 promotion, agreement with exponentiated log-softmax, rejection of an all-negative-infinity row and stable low-temperature selection."
   ],
-  "Q18/test_review.py": [
+  "E15/test_review.py": [
    "把温度降到 1e−60，单一最大项应独占概率，两个并列最大项平分概率，输出仍为单精度。",
    "At temperature 1e−60 a unique maximum takes all mass, a tie splits it evenly and the output stays FP32."
   ],
-  "Q18/test_review_b.py": [
+  "E15/test_review_b.py": [
    "用正负 1e308 构造直接相减会溢出的输入，在极大和极小温度下分别与可手算的分布对照。",
    "Use opposite scores of magnitude 1e308 to trigger naive subtraction overflow and compare both high- and low-temperature results with exact distributions."
   ],
-  "Q19/test_edges.py": [
+  "E20/test_edges.py": [
    "两头共享值投影时，两个可见值贡献的梯度应相加为 8，遮住第二头后只剩 2。",
    "With shared value projection the two heads’ gradient contributions sum to 8, dropping to 2 when the second head is blocked."
   ],
-  "Q19/test_mask_boundary.py": [
+  "E20/test_mask_boundary.py": [
    "全遮行应只剩零向量经输出投影的结果，反传不影响输入，另查半精度大点积的概率与梯度。",
    "A blocked row must equal the projected zero vector and contribute no input gradient. Also check probabilities and gradients with large half-precision dot products."
   ],
-  "Q19/test_public.py": [
+  "E20/test_public.py": [
    "检查多个查询头只配一组键值投影，核对参数节省、掩码广播、输出形状和反传。",
    "Verify one key–value projection pair serves multiple query heads, checking parameter savings, mask broadcasting, output shape and gradients."
   ],
-  "Q19/test_retained.py": [
+  "E20/test_retained.py": [
    "用钩子检查键值只有一头，与显式广播结果对照，再改动未来输入确认因果输出和批内其他样本不受影响。",
    "Inspect the single key–value head with hooks, compare against explicit broadcasting and check causal isolation and batch independence."
   ],
-  "Q19/test_review.py": [
+  "E20/test_review.py": [
    "拒绝非法维度、头数及丢弃率，二至四维的全遮掩码都应产生全零输出。",
    "Reject invalid widths, head counts and dropout rates and require zero output for fully blocked masks of ranks two through four."
   ],
-  "Q20/corrected_test.py": [
+  "E21/corrected_test.py": [
    "将单位基向量用作值，直接从两种实现的输出读出注意力权重，核对非负、总和为 1、额外维度为零。",
    "Use basis vectors as values to expose both implementations’ attention weights and verify nonnegativity, unit sums and zero unused coordinates."
   ],
-  "Q20/test_edges.py": [
+  "E21/test_edges.py": [
    "六个查询头分别共享 1、2 或 6 组键值，检查因果首行只读第一项、次行取平均，值梯度按共享次数累加。",
    "Share 1, 2 or 6 key–value groups across six query heads and check that causal rows read the first value then the mean, with gradients accumulating by sharing count."
   ],
-  "Q20/test_regression.py": [
+  "E21/test_regression.py": [
    "给两种实现传入零个键值头，都必须明确报错。",
    "Pass zero key–value heads to both implementations and require an explicit error."
   ],
-  "Q20/test_review.py": [
+  "E21/test_review.py": [
    "把半精度查询和键都设为 300，核对两种实现每三个查询头读取相同值，因果开关两侧的梯度都应有限。",
    "Set half-precision queries and keys to 300, check matching groups of three heads in both implementations and require finite gradients with and without causality."
   ],
-  "Q20/test_review_b.py": [
+  "E21/test_review_b.py": [
    "即使数值恰好是整数也不接收浮点头数，另拒绝布尔头数和零宽度的特征。",
    "Reject floating-point head counts even when integral, plus boolean counts and zero-width features."
   ],
-  "Q21/corrected_test.py": [
+  "E22/corrected_test.py": [
    "分别检查注意力和残差丢弃，切换训练与评估模式，核对全遮权重为零、梯度可达及固定种子的可重现性。",
    "Test attention and residual dropout separately across training and evaluation, including zero blocked weights, gradient flow and seeded reproducibility."
   ],
-  "Q21/test_edges.py": [
+  "E22/test_edges.py": [
    "用输入 4 和输出偏置 3 区分两处丢弃，训练时分别应得 7 或 4，评估时为 11，并核对偏置与输入的梯度。",
    "Use input 4 and output bias 3 to distinguish dropout sites, expecting 7 or 4 during training and 11 in evaluation, with matching bias and input gradients."
   ],
-  "Q21/test_regression.py": [
+  "E22/test_regression.py": [
    "传入全 1 的整型阻断掩码，注意力权重必须全零，含残差的完整输出反传后输入梯度仍须有限。",
    "Pass an all-ones integer block mask and require zero attention weights and finite input gradients through the residual output."
   ],
-  "Q21/test_review.py": [
+  "E22/test_review.py": [
    "排除非法头数和丢弃概率，两处丢弃率都为 1 时残差必须完整保留输入，权重接口仍有两个头。",
    "Reject invalid head counts and rates, then set both dropout rates to 1 and require an unchanged residual input and two heads in the weight interface."
   ],
-  "Q22/test_alignment.py": [
+  "E23/test_alignment.py": [
    "用两个查询和五个键区分左上因果对齐与尾部对齐，可见数分别为 [1, 2] 和 [4, 5]，叠加时取交集。",
    "Use two queries and five keys to distinguish upper-left counts [1, 2] from tail counts [4, 5] and check intersection when combined."
   ],
-  "Q22/test_edges.py": [
+  "E23/test_edges.py": [
    "内存不足应直接抛出，禁止静默改走标准后端。点积或有限偏置相加溢出也必须区别于合法屏蔽。",
    "Propagate out-of-memory errors without falling back to the standard backend and distinguish overflow in dot products or finite bias addition from valid blocking."
   ],
-  "Q22/test_private.py": [
+  "E23/test_private.py": [
    "对照独立注意力计算检查不同维度和组合掩码，并核对后端可用性说明、强制选择、自动选择和回退。",
    "Compare dimensions and combined masks with independent attention calculations, checking availability explanations, forced and automatic selection and fallback."
   ],
-  "Q22/test_public.py": [
+  "E23/test_public.py": [
    "核对实际使用的后端及一致性检查记录，比较自动和标准输出，另查全遮行归零、接口参数和丢弃模式。",
    "Inspect the chosen backend and consistency metadata, compare automatic and standard results and test blocked rows, interface arguments and dropout modes."
   ],
-  "Q22/test_regression.py": [
+  "E23/test_regression.py": [
    "模拟 Flash 失败且 SDPA 结果超出容差，检查依次回退到标准实现，另核对掩码取交和空行反传。",
    "Simulate a Flash failure followed by inaccurate SDPA output and require ordered fallback to standard attention, then check mask intersection and blocked-row gradients."
   ],
-  "Q22/test_review.py": [
+  "E23/test_review.py": [
    "在标准和 SDPA 后端开启一致性检查，分别验证尾部掩码与因果掩码的可见键数及实际选用的后端。",
    "Enable consistency checks on standard and SDPA paths, comparing visible counts for tail and causal masks and verifying the actual backend used."
   ],
-  "Q22/test_review_b.py": [
+  "E23/test_review_b.py": [
    "单键偏置 −1e20 仍应读出 7，负无穷才屏蔽为 0，转换时溢出的正负 1e40 必须报错。",
    "A lone key biased by −1e20 must still return 7, negative infinity must block it to zero and conversion overflow at ±1e40 must raise."
   ],
-  "Q23/corrected_test.py": [
+  "E26/corrected_test.py": [
    "以逐元素平方均值作损失连续更新五步，每一步参数梯度和最后一次前向输出都应有限。",
    "Run five updates with mean squared output as loss and require finite parameter gradients at every step and a finite final forward pass."
   ],
-  "Q23/test_edges.py": [
+  "E26/test_edges.py": [
    "遮住全部注意力后，SwiGLU 和 GEGLU 仍分别给出约 3.462 和 3.683，另查半精度残差 4 加 300 得 304。",
    "With attention blocked, SwiGLU and GEGLU still produce about 3.462 and 3.683. Also check a half-precision residual of 4 plus 300 gives 304."
   ],
-  "Q23/test_prefix.py": [
+  "E26/test_prefix.py": [
    "翻转末词不应改变前两个输出，前缀损失对末词梯度为零。再用仅允许当前位置的掩码隔离过去键。",
    "Flip the last token without changing the first two outputs or receiving a gradient from their loss. A current-only mask must also exclude earlier keys."
   ],
-  "Q23/test_reference.py": [
+  "E26/test_reference.py": [
    "逐位置检查因果性和增量生成，覆盖投影缩放、两种门控的非线性、前置归一化统计及残差梯度。",
    "Test causality position by position and incremental generation, including projection scaling, both gates’ nonlinear behavior, pre-normalization statistics and residual gradients."
   ],
-  "Q23/test_regression.py": [
+  "E26/test_regression.py": [
    "传入全零可见性矩阵，使每行都没有可读键，检查解码块的输出与输入梯度均为有限值。",
    "Give the decoder an all-zero visibility matrix so no row sees any key and require finite outputs and input gradients."
   ],
-  "Q23/test_review_b.py": [
+  "E26/test_review_b.py": [
    "构造前拒绝非正维度及浮点维度，运行时输入宽度 3 也不得送入宽度 2 的解码块。",
    "Reject nonpositive and floating-point dimensions at construction and disallow width-3 inputs to a width-2 decoder."
   ],
-  "Q24/test_edges.py": [
+  "E27/test_edges.py": [
    "修改源端填充位置不影响输出，最后一个有效值从 8 改到 11 时均值从 5 升到 6，填充梯度始终为零。",
    "Changing source padding must leave outputs intact, while raising the last valid value from 8 to 11 raises the mean from 5 to 6 and padding gradients stay zero."
   ],
-  "Q24/test_mask_boundary.py": [
+  "E27/test_mask_boundary.py": [
    "专门令批量等于时间长度，检查掩码轴没有混淆或泄露未来信息，另查空源、歧义掩码及半精度大分数。",
    "Set batch size equal to time length to expose mask-axis errors and future leakage, then test missing sources, ambiguous masks and large half-precision scores."
   ],
-  "Q24/test_public.py": [
+  "E27/test_public.py": [
    "源端与目标端取不同长度，核对编码和解码输出形状、掩码影响、残差与归一化，并确认两端都有非零梯度。",
    "Vary source and target lengths to check encoder and decoder shapes, masks, residuals and normalization, requiring nonzero gradients on both sides."
   ],
-  "Q24/test_retained.py": [
+  "E27/test_retained.py": [
    "替换有效键值验证解码器依赖编码器，逐样本对照批量结果，并检查填充隔离、头维拆分及极端输入的数值稳定性。",
    "Change key–value inputs to verify encoder influence on decoding, compare individual and batched results and check padding isolation, head splits and extreme-value stability."
   ],
-  "Q24/test_review.py": [
+  "E27/test_review.py": [
    "拒绝零宽度、非正头数和无法按头数整除的特征宽度。",
    "Reject zero width, nonpositive head counts and widths that cannot divide evenly across heads."
   ],
-  "Q24/test_review_b.py": [
+  "E27/test_review_b.py": [
    "禁止把单条编码结果广播给两条目标序列，键和值的批量、长度、宽度或轴数不匹配也应报错。",
    "Disallow broadcasting one encoder memory across two targets and reject key–value mismatches in batch, length, width or rank."
   ],
-  "Q25/test_edges.py": [
+  "E24/test_edges.py": [
    "从仅归一化末轴改为联合两个末轴时，首项由 1/√2 变为 1/√6，第二个位置才会收到来自首项的梯度。",
    "Switch from normalizing the last axis to both trailing axes and the first output changes from 1/√2 to 1/√6, sending gradients to the second position only in the latter case."
   ],
-  "Q25/test_precision.py": [
+  "E24/test_precision.py": [
    "半精度下把 [300, 300] 归一化到 [1, 1]，零行保持零且梯度有限，同时拒绝非正及非有限的稳定项。",
    "Normalize [300, 300] to [1, 1] in half precision, preserve zero rows and finite gradients and reject nonpositive or nonfinite epsilon."
   ],
-  "Q25/test_public.py": [
+  "E24/test_public.py": [
    "从单特征到多维输入核对缩放权重、形状和数值梯度，比较 RMSNorm 与 LayerNorm 在常量及不同均值下的表现。",
    "Check scale initialization, shapes and numerical gradients from single features to multidimensional inputs, comparing RMSNorm and LayerNorm under different means and constant inputs."
   ],
-  "Q25/test_retained.py": [
+  "E24/test_retained.py": [
    "逐项对照独立实现的输出、输入与权重梯度，再检查极端量级、多轴归一化、二阶梯度和批量变化。",
    "Compare outputs and input and weight gradients with an independent implementation, then test extreme magnitudes, multiple axes, second derivatives and batch-size changes."
   ],
-  "Q25/test_review.py": [
+  "E24/test_review.py": [
    "稳定项取 1e−60，零行应保持为零，两个 1e−30 应归一化成两个 1/√2，反传不得出现非有限值。",
    "At epsilon 1e−60 keep zeros unchanged, normalize two values of 1e−30 to 1/√2 each and require finite gradients."
   ],
-  "Q25/test_review_b.py": [
+  "E24/test_review_b.py": [
    "用单精度 1e20 和双精度 1e200 检查平方溢出，核对输出方向、有限梯度及双精度数值梯度。",
    "Stress square overflow with FP32 values of 1e20 and FP64 values of 1e200, verifying output directions, finite gradients and double-precision gradient checks."
   ],
-  "Q26/test_edges.py": [
+  "E46/test_edges.py": [
    "重算启用后 BatchNorm 仍只能登记一个批次，运行均值为 1。两个名称指向同一层时，两次调用的输出和共享权重梯度都应为 4。",
    "Recomputation must leave BatchNorm at one tracked batch and running mean 1. Calling a shared layer under two names gives output and weight gradient 4."
   ],
-  "Q26/test_public.py": [
+  "E46/test_public.py": [
    "对照分段前后的输出、输入梯度和统计字段，覆盖单层、段数过多及非法配置。仅在 CUDA 上要求该深层网络的显存降幅超过 20%。",
    "Compare outputs, input gradients and memory counters across segment counts, including single layers and invalid settings. The deep network’s memory reduction must exceed 20% on CUDA."
   ],
-  "Q26/test_retained.py": [
+  "E46/test_retained.py": [
    "分别核对简单与复杂网络的输出、梯度、多段执行和监控接口。中型和深层网络的显存评分仅在 CUDA 上检查。",
    "Require full marks for simple and complex forward passes, gradients, segmentation and monitoring. Medium and deep memory checks run only on CUDA."
   ],
-  "Q26/test_review.py": [
+  "E46/test_review.py": [
    "让顺序容器连续调用同一个权重为 2 的层，启停重算时输出、输入梯度和权重梯度都必须为 4。",
    "Call the same weight-2 layer twice in sequence. Output and both input and parameter gradients must equal 4 with checkpointing on or off."
   ],
-  "Q27/test_edges.py": [
+  "E19/test_edges.py": [
    "布尔和浮点遮罩都不能广播出额外的行，合法的逐头遮罩应使三个头分别选中第 0、1、2 列。维度参数拒绝浮点数和布尔值。",
    "Reject masks that create rows and dimensions supplied as floats or booleans. Valid Boolean and additive masks must select columns 0, 1 and 2 across heads."
   ],
-  "Q27/test_mask_boundary.py": [
+  "E19/test_mask_boundary.py": [
    "全遮行只留下零向量经输出投影后的结果，传回输入的梯度为零。半精度输入 300 的点积应保留 360000，三项等分且反传有限。",
    "A blocked row gives the projection of zero and zero input gradient. Half inputs of 300 must produce a dot product of 360000, uniform thirds and finite gradients."
   ],
-  "Q27/test_public.py": [
+  "E19/test_public.py": [
    "切换自注意力、交叉注意力、批次、头宽和投影选项，核对输出形状、非负归一化权重与梯度。维度、序列长度或丢弃率不合约时应报错。",
    "Vary self- and cross-attention, batching, head width and projection options. Check shapes, nonnegative normalized weights, gradients and rejection of incompatible sizes or dropout rates."
   ],
-  "Q27/test_retained.py": [
+  "E19/test_retained.py": [
    "手算缩放后的权重，检查遮罩位置和未来位置权重为零。再检查不同投影、偏置和头宽下的表现以及三路梯度幅度。",
    "Compare scaled weights against a manual calculation and verify masked and future entries vanish. Check projection and bias choices, head widths and gradient magnitudes across Q, K and V."
   ],
-  "Q27/test_review.py": [
+  "E19/test_review.py": [
    "单批查询不能暗中扩展到两批键值。批次匹配时保持查询形状，去掉批次轴后返回的权重形状为 (3, 1, 4)。",
    "Reject broadcasting one query batch over two key batches. Matching batches preserve query shape and unbatched weights have shape (3, 1, 4)."
   ],
-  "Q28/test_edges.py": [
+  "E25/test_edges.py": [
    "两行中遮空一行后，平均熵应为 ln(2)/2，平均最大概率为 0.25。另用 10²⁰ 检查 RMSNorm 是否在平方前避免溢出。",
    "Blocking one of two rows must reduce mean entropy to ln(2)/2 and mean maximum probability to 0.25. An input of 10²⁰ probes RMSNorm overflow before squaring."
   ],
-  "Q28/test_private.py": [
+  "E25/test_private.py": [
    "对照三种归一化位置的梯度、训练波动、初始化和参数量，覆盖不同批量、长度、重算和状态恢复。低精度前向检查需要 CUDA。",
    "Compare gradients, training variation, initialization and parameter counts across normalization placements. Cover batch and sequence sizes, checkpointing, restoration and CUDA-only low-precision passes."
   ],
-  "Q28/test_public.py": [
+  "E25/test_public.py": [
    "先分开检查注意力、前馈层、RMSNorm 和因果遮罩，再核对三种块结构的残差、梯度和十步指标记录。",
    "Check attention, feedforward layers, RMSNorm and causal masks individually, then verify residual behavior, gradients and ten-step metrics across three block layouts."
   ],
-  "Q28/test_regression.py": [
+  "E25/test_regression.py": [
    "三种归一化位置在空序列上都应保留 (2, 0, 16) 形状，七项指标均为零。普通批次遮罩下输出须有限，最大概率在 0 到 1 之间。",
    "For all three layouts an empty sequence keeps shape (2, 0, 16) and seven zero metrics. A batched mask must yield finite outputs and a maximum probability in the unit interval."
   ],
-  "Q28/test_review.py": [
+  "E25/test_review.py": [
    "仅有一个输出元素时总体标准差应为零。头数为零必须在构造时拒绝。",
    "A single output element has population standard deviation zero. Construction must reject zero heads."
   ],
-  "Q28/test_review_b.py": [
+  "E25/test_review_b.py": [
    "后置归一化后直接求和会让投影梯度接近零。分析工具应复现非均匀加权读出的梯度范数，且大于 0.001。",
    "Summing post-normalized features nearly erases projection gradients. The probe must match a nonuniform readout with gradient norm above 0.001."
   ],
-  "Q29/corrected_test.py": [
+  "E28/corrected_test.py": [
    "位置 5 到 8 需要至少九行旋转表。二维和四维表按编号查得的查询、键都应与直接切片相同，负位置应报错。",
    "Positions 5 through 8 require nine table rows. Both table layouts must reproduce direct slices for queries and keys and reject negative IDs."
   ],
-  "Q29/test_chapter.py": [
+  "E28/test_chapter.py": [
    "只旋转前四维，把首个单位分量转到第三维，尾部 7 和 8 不动，检查配对方向。",
    "Rotate only the first four coordinates. Moving the unit entry from first to third while preserving 7 and 8 checks the pairing direction."
   ],
-  "Q29/test_edges.py": [
+  "E28/test_edges.py": [
    "两条请求按相反次序查询位置 0 和 7，三种精度下都须按正确行旋转且保留尾部。长度为 2 的表无法覆盖位置 7。",
    "Read positions 0 and 7 in opposite orders across requests and three dtypes. The tail must survive and a two-row table must fail."
   ],
-  "Q29/test_regression.py": [
+  "E28/test_regression.py": [
    "在 32 维向量中只旋转前 16 维，后 16 维必须逐项完全相同。",
    "Rotate 16 of 32 coordinates and require exact equality on the untouched half."
   ],
-  "Q29/test_review.py": [
+  "E28/test_review.py": [
    "把旋转频率基数设为 10⁻⁶⁰，预计算应报错，避免使用下溢的基数。",
    "A frequency base of 10⁻⁶⁰ must raise an error before using an underflowed value."
   ],
-  "Q29/test_review_b.py": [
+  "E28/test_review_b.py": [
    "分别取旋转宽度 0、2、4，拒绝查询与键的批次、头数、精度或维数不一致。相同输入应保持形状并给出相同结果。",
    "At widths 0, 2 and 4 reject mismatched batches, heads, dtypes and ranks. Matching inputs must preserve shape and agree."
   ],
-  "Q30/test_chapter.py": [
+  "E29/test_chapter.py": [
    "把位置 5 至 8 分成两段，快速与显式实现都应复现整段对应的旋转结果。容量为 9 时，−1 和 9 均越界。",
    "Split positions 5 through 8 into two chunks and match each implementation to its full pass. Capacity 9 excludes both −1 and 9."
   ],
-  "Q30/test_edges.py": [
+  "E29/test_edges.py": [
    "固定位置 4 的旧键，再将新位置从 5 重置到 0，同步旋转的新查询和新键点积仍为 1，旧键才能暴露偏移错误。另查 2047 与 2048 的边界。",
    "A key cached at position 4 exposes a reset from 5 to 0 that a new query and key scoring 1 together would miss. Check the 2047 and 2048 boundary too."
   ],
-  "Q30/test_offsets.py": [
+  "E29/test_offsets.py": [
    "用两个请求的不同偏移对照整段切片，重复旋转已缓存的键会改变结果。位置零保持输入，非法形状、小数与越界位置均报错。",
    "Match different per-request offsets to full slices and show that rotating cached keys again changes them. Position zero is an identity and malformed, fractional or invalid IDs fail."
   ],
-  "Q30/test_public.py": [
+  "E29/test_public.py": [
    "改变位置偏移、批次、头宽和续写长度，检查位置零、单词续写、范数保持与重复调用一致性。",
    "Vary offsets, batches, head widths and continuation lengths to check the zero-position identity, single-token decoding, norm preservation and repeatability."
   ],
-  "Q30/test_reference.py": [
+  "E29/test_reference.py": [
    "按显式公式检查旋转及相对位置点积，覆盖不连续位置、增量生成、长偏移、不同基数和梯度通路。",
    "Check rotations and relative-position dot products against explicit math across sparse positions, incremental generation, long offsets, different bases and backpropagation."
   ],
-  "Q30/test_review.py": [
+  "E29/test_review.py": [
    "两种旋转实现都应拒绝 10⁻⁶⁰ 这个过小的基数。",
    "Both rotation implementations must reject a base of 10⁻⁶⁰."
   ],
-  "Q31/test_edges.py": [
+  "E31/test_edges.py": [
    "让同一实例依次处理长度 8、9、12、8 的输入，位置 6 的角度应回到 6。逐项对照新实例，检查缓存有没有沿用过时尺度。",
    "Reuse one instance at lengths 8, 9, 12 and 8. Position 6 must return to angle 6 and match fresh instances, exposing stale scales."
   ],
-  "Q31/test_public.py": [
+  "E31/test_public.py": [
    "窗口内与标准旋转逐项比较，扩窗后分别检查线性、动态与 NTK 缩放对角度、形状和范数的影响。",
    "Match standard rotation inside the window and check angles, shapes and norms under linear, dynamic and NTK scaling beyond it."
   ],
-  "Q31/test_retained.py": [
+  "E31/test_retained.py": [
    "逐一检验三种缩放公式、旧窗口兼容性、极端长度和批次独立性，并检查无效配置与运行开销。",
    "Verify the three scaling formulas, compatibility inside the window, extreme lengths and batch independence, plus invalid settings and runtime behavior."
   ],
-  "Q31/test_scales.py": [
+  "E31/test_scales.py": [
    "跨窗口往返时以复数旋转为对照，平方和的梯度应为两倍输入。另检查十万长度和 1.15 倍扩窗时 115 与 116 的容量边界。",
    "Use complex rotation as a reference across window changes and expect twice the input as the squared-norm gradient. Check length 100000 and the 115 versus 116 limit under 1.15 scaling."
   ],
-  "Q32/test_boundary_review.py": [
+  "E32/test_boundary_review.py": [
    "让 64 个半精度分量全取 64，点积会超出半精度范围。两种偏置模式都应对齐单精度参照，反传梯度有限。",
    "Set 64 half-precision entries to 64 so their dot product exceeds half range. Both bias modes must match the single-precision reference with finite gradients."
   ],
-  "Q32/test_chapter.py": [
+  "E32/test_chapter.py": [
    "把内容分数清零，第三行首列与自身权重之比在有符号模式为 e，在距离模式为 1/e，直接检查偏置正负。",
    "Remove content scores and compare first-to-self weight ratios in row three. Signed mode gives e and distance mode gives 1/e."
   ],
-  "Q32/test_edges.py": [
+  "E32/test_edges.py": [
    "把未来值从 10 提到一百万，首位置的因果读数应始终为零，关掉遮罩才响应。另查半精度输入 200 的单项权重仍为 1。",
    "Raise a future value from 10 to a million. The causal first output must stay zero until masking is disabled, and a single half-precision entry of 200 must retain unit weight."
   ],
-  "Q32/test_reference.py": [
+  "E32/test_reference.py": [
    "核对不同头数的斜率、距离偏置、遮罩优先级、值的加权和及梯度，覆盖单词、长序列与批次隔离。",
    "Check slopes across head counts, distance biases, mask precedence, weighted values and gradients on short, long and independently batched inputs."
   ],
-  "Q32/test_regression.py": [
+  "E32/test_regression.py": [
    "内容完全一致时，末行从左到右的权重在距离惩罚下递增，在有符号偏置下递减。距离矩阵还应对称，未知模式应拒绝。",
    "With identical content, last-row weights rise under distance penalties and fall under signed bias. Distance biases must be symmetric and unknown modes rejected."
   ],
-  "Q32/test_review.py": [
+  "E32/test_review.py": [
    "即使序列有三项，查询的特征宽度为零也应报错。",
    "Reject a zero feature width even when the query sequence contains three positions."
   ],
-  "Q32/test_sign.py": [
+  "E32/test_sign.py": [
    "把未来键放大到 1000，仍须得到零权重。第 5 行的首列与自身权重比应分别是 1/e 和 e，全行和保持为 1。",
    "A future key of 1000 must still get zero mass. In row five the two first-to-self ratios must be 1/e and e, with unit row sums."
   ],
-  "Q33/corrected_test.py": [
+  "E33/corrected_test.py": [
    "线性读出的曲率若显式存在应为零，平方和的梯度再求导应为 2。重复前向核对结果，只有设置本地预算才对耗时设上限。",
    "Linear readout curvature must vanish if materialized, while differentiating the summed squared-norm gradient gives 2. Repeat forwards for consistency and enforce timing only with a configured budget."
   ],
-  "Q33/test_edges.py": [
+  "E33/test_edges.py": [
    "检查多头展开次序、不同头宽和精度下每条请求的位置查找，以及转换低精度后显式与默认位置的相位一致性。",
    "Check head expansion order, per-request positions across widths and dtypes, and equal phases for explicit and implicit positions after low-precision conversion."
   ],
-  "Q33/test_regression.py": [
+  "E33/test_regression.py": [
    "不同批次按各自乱序位置查表，结果应匹配逐批重排。默认辅助函数也应走修正后的旋转路径。",
    "Compare per-batch shuffled IDs with reordered outputs. The default helper must agree with the corrected rotation module."
   ],
-  "Q33/test_review.py": [
+  "E33/test_review.py": [
    "用两头两位置暴露旋转轴混淆，双精度下相邻位置 2²⁴ 和 2²⁴+1 仍应可区分。再核对平方和的一、二阶导数。",
    "Expose head-position confusion with two heads and two positions. Double precision must distinguish 2²⁴ from its successor and preserve the expected first and second derivatives."
   ],
-  "Q34/test_edges.py": [
+  "E34/test_edges.py": [
    "把重复坐标打乱后分别按行、列和列除以 100 查角度。重复位置应一致，键仍是查询的两倍，过大的列号应拒绝。",
    "Use shuffled duplicate coordinates with angles from row, column and column divided by 100. Duplicates must agree, keys stay twice queries and oversized columns fail."
   ],
-  "Q34/test_task.py": [
+  "E34/test_task.py": [
    "只改列号时，行对应的两维应完全不变。再检查具体角度、范数、三轴输入、空序列与坐标及宽度错误。",
    "Changing only the column must leave the row pair untouched. Check angles, norms, three-axis and empty inputs, plus invalid coordinates and widths."
   ],
-  "Q35/test_edges.py": [
+  "E35/test_edges.py": [
    "输入 (2, 5, 1, 7) 的后三项应预测 (2, 5, 1)。长度 129 超出表容量后，长度 128 的缓存和输出仍须完好。",
    "The last three tokens of (2, 5, 1, 7) must predict (2, 5, 1). A rejected length of 129 must leave the length-128 cache and output intact."
   ],
-  "Q35/test_task.py": [
+  "E35/test_task.py": [
    "各位置方案都要保持前缀输出和有限梯度。查表方案拒绝长度 129，其他方案可处理 256，并检查推理后重返训练能否反传。",
    "Check prefix consistency and finite gradients across position methods. Table lookup rejects 129 while the others handle 256, and gradients must work after returning to training."
   ],
-  "Q36/corrected_test.py": [
+  "E77/corrected_test.py": [
    "用半精度和单精度分别写入再取回键值，核对目标精度下的逐项结果、页数和长度。多段追加和不同序列的页分配也要一致。",
    "Round-trip keys and values at half and single precision, checking exact converted values, page counts and lengths across incremental appends and separate sequences."
   ],
-  "Q36/test_edges.py": [
+  "E77/test_edges.py": [
    "回收两页后让两个新序列交替写入。删除其中一个再重复删除应报错，另一个仍应读出 7、10，空闲页只有一页。",
    "Reuse two pages across interleaved sequences. Removing one twice must fail on the second attempt, leaving one free page and values 7 and 10 in the survivor."
   ],
-  "Q36/test_regression.py": [
+  "E77/test_regression.py": [
    "容量不足或键值长度不匹配时，追加不能只分配一部分页。已有数据时，失败操作连页尾未用槽也不能改写。",
    "Insufficient capacity or mismatched lengths must leave allocations intact. Failed appends to occupied pages must preserve even the unused slots."
   ],
-  "Q37/corrected_test.py": [
+  "E78/corrected_test.py": [
    "在 32 层、8 个键值头的配置下，单条长度 2048 的序列占 268435456 字节，八条等长序列共占 2 GiB，利用率为 1。",
    "For 32 layers and 8 KV heads, a 2048-token sequence uses 268435456 bytes. Eight equal lengths use 2 GiB with full utilization."
   ],
-  "Q37/test_budget.py": [
+  "E78/test_budget.py": [
    "1 GiB 正好容纳两条长度 4096 的序列，少一字节就只能放一条。再检查精度别名、填充利用率和长度校验。",
    "A 1 GiB budget fits two 4096-token sequences, but one byte less fits only one. Also check dtype aliases, padding efficiency and invalid lengths."
   ],
-  "Q37/test_edges.py": [
+  "E78/test_edges.py": [
    "长度 1、1、3 的单键值头缓存共 640 字节，截断后的平均值 213 无法反推总量。补齐后占 1152 字节，空批长度全零时利用率约定为 1。",
    "A single KV head at lengths 1, 1, 3 totals 640 bytes despite the truncated mean of 213. Padding costs 1152 bytes, and all-zero lengths have efficiency one."
   ],
-  "Q37/test_regression.py": [
+  "E78/test_regression.py": [
    "长度 10 和 20 按实际长度存储应只占补齐方案的四分之三，键值分项之和与单层用量乘层数都要还原总量。",
    "At lengths 10 and 20 compact storage must cost three quarters of padding. Both K plus V and the per-layer count times depth must reconstruct total bytes."
   ],
-  "Q38/corrected_test.py": [
+  "E64/corrected_test.py": [
    "核对保留集合刚好跨过 0.9 且删掉最小项就不够，随后重新归一化。低温应命中最大项，高温概率应更平坦。",
    "The smallest retained item must be necessary to reach mass 0.9 before renormalization. Cold sampling selects the maximum and a high temperature flattens probabilities."
   ],
-  "Q38/test_cutoff.py": [
+  "E64/test_cutoff.py": [
    "两个等分候选在阈值 0.5 时只留首项，0.51 时都留。先做 Top-k 会改变后续累计概率的分母，但采样仍应返回词表编号。",
    "Two tied candidates retain one at 0.5 and both at 0.51. Top-k changes the nucleus denominator, while returned IDs stay in vocabulary coordinates."
   ],
-  "Q38/test_edges.py": [
+  "E64/test_edges.py": [
    "即使 k 超过词表大小也要继续核采样，十个等分候选在 0.8 处正好保留八个。另查大偏移、低温并列、空候选及零温度。",
    "An oversized k must still allow nucleus filtering, retaining eight of ten equal candidates at 0.8. Check large offsets, cold ties, empty support and zero temperature."
   ],
-  "Q38/test_extreme_temperature.py": [
+  "E64/test_extreme_temperature.py": [
    "在三种精度下把温度降到 10⁻⁶⁰，单一最大项应独占概率，并列最大项仍应各得一半。",
    "At temperature 10⁻⁶⁰ across three dtypes, a sole maximum must take all mass while tied maxima split it equally."
   ],
-  "Q38/test_reference.py": [
+  "E64/test_reference.py": [
    "比较组合过滤、无过滤和词表过小时的概率归一化、批量编号范围与固定种子复现性，并检查极端输入的数值稳定性。",
    "Compare combined filters, no filtering and oversized k for normalization, valid batch IDs and seed reproducibility. Stress numerical stability on extreme inputs."
   ],
-  "Q38/test_regression.py": [
+  "E64/test_regression.py": [
    "分别把 k 设为零、p 设为负值、温度设为无穷大，构造采样器时都应拒绝。",
    "Construction must reject zero k, negative p and infinite temperature."
   ],
-  "Q38/test_review.py": [
+  "E64/test_review.py": [
    "检查一正一负的极端分数能否稳定缩放。极高温度令概率舍入为相同值时，过滤仍须依据分数排序。",
    "Check stable scaling of opposite extreme scores. When very high temperature rounds probabilities into a tie, filtering must still respect the score ranking."
   ],
-  "Q39/test_edges.py": [
+  "E65/test_edges.py": [
    "所有词都出现时，存在惩罚只平移分数而频次惩罚会区分重复次数。输入须保持原样，转回半精度溢出时报错。",
    "With every token seen, presence shifts all scores equally while frequency tracks repetitions. Preserve inputs and reject overflow on conversion back to half precision."
   ],
-  "Q39/test_example.py": [
+  "E65/test_example.py": [
    "运行示例的三种惩罚断言，交换两种惩罚顺序会分别得到 1 和 1.5。另检查空历史不改结果、负编号报错。",
    "Run the three penalty examples. Reversing penalty order gives 1 versus 1.5, empty histories preserve scores and negative IDs fail."
   ],
-  "Q39/test_ids.py": [
+  "E65/test_ids.py": [
    "在类型提升前拒绝混入布尔、小数、空值和越界编号的历史。重复三次的编号在频次与存在惩罚下分别得到 −3.5 与 −3。",
    "Reject booleans, floats, nulls and invalid history IDs before promotion. An ID seen three times scores −3.5 under frequency and −3 under presence."
   ],
-  "Q40/test_edges.py": [
+  "E66/test_edges.py": [
    "候选上界与完成序列同分时，开关提前停止都须遵循相同的决胜规则，获胜路径的对数概率应为 −ln 2。",
    "When an upper bound ties a finished beam, both stopping modes must honor the same tiebreak and return log probability −ln 2."
   ],
-  "Q40/test_example.py": [
+  "E66/test_example.py": [
    "运行示例，验证长度归一化会颠倒两条候选的顺序，提前停止与完整搜索仍一致。另查立即结束、达到长度上限和无路可走的情况。",
    "Run the example where length normalization reverses the top two paths and early stopping agrees with full search. Check immediate termination, length exhaustion and dead ends."
   ],
-  "Q40/test_support.py": [
+  "E66/test_support.py": [
    "请求三个候选但只有一个合法结束路径时，只返回编号 0 这一条，不得复制补齐。",
    "Request three results with one feasible ending and return only the single path containing ID 0."
   ],
-  "Q41/test_edges.py": [
+  "E68/test_edges.py": [
    "分两步拼成 A7 和一步生成 A7 是两条不同路径，只有后一条能结束。核对回退时的调用顺序和节点上限。",
    "Two tokens spelling A7 and a single A7 lead to different model states. Only the latter can finish, exposing backtracking order and node limits."
   ],
-  "Q41/test_example.py": [
+  "E68/test_example.py": [
    "运行受约束解码示例，检查正则完整匹配、允许词集合与两者交集。组合约束无解或节点预算类型不合法时应报错。",
    "Run constrained decoding with a full-match pattern, an allowlist and their intersection. Reject unsatisfiable combinations and invalid node-budget types."
   ],
-  "Q41/test_limits.py": [
+  "E68/test_limits.py": [
    "根节点本身消耗一次预算。允许空串时一次就能结束，要求一个字母和一位数字时，直接生成 A7 也要访问两次。",
    "The root consumes one node. An allowed empty body can finish there, while even a single A7 token needs a second visit under the letter-digit rule."
   ],
-  "Q42/test_edges.py": [
+  "E13/test_edges.py": [
    "单篇困惑度溢出后，合并两个有效词的平均损失仍可得到有限的 exp(400)。另检查极端均值、标准差和梯度，避免中间求和先溢出。",
    "Despite one infinite document perplexity, pooling two valid tokens can yield finite exp(400). Extreme means, standard deviations and gradients probe overflow in intermediate sums."
   ],
-  "Q42/test_fixed.py": [
+  "E13/test_fixed.py": [
    "区分无有效目标和损失无穷，检查同一行多篇文档、跨批次按有效词加权、非连续分数及文档编号错位。",
    "Distinguish missing targets from infinite loss. Check packed documents, cross-batch weighting by valid tokens, noncontiguous logits and misaligned document IDs."
   ],
-  "Q42/test_nonfinite.py": [
+  "E13/test_nonfinite.py": [
    "含 NaN、正无穷或全负无穷的计分行应拒绝。同一行标为忽略时，损失和梯度都应为零。",
    "Reject scored rows containing NaN, positive infinity or only negative infinities. Ignoring the same rows must give zero loss and gradients."
   ],
-  "Q42/test_shift.py": [
+  "E13/test_shift.py": [
    "滑窗移位后应统计五个目标且困惑度为 6。另查文档交界不跨篇计分，忽略行梯度为零，末尾单词文档无可计分目标。",
    "Shifted windows must retain five targets at perplexity 6. Check document boundaries, zero gradients on ignored rows and a trailing singleton with no valid target."
   ],
-  "Q43/test_edges.py": [
+  "E47/test_edges.py": [
    "先撤销缩放，再对权重与偏置的联合范数裁剪。一次更新应分别得到 −0.06 和 −0.08，随后清空梯度。",
    "Unscale before clipping the joint weight and bias norm. One step must give −0.06 and −0.08, then clear both gradients."
   ],
-  "Q43/test_example.py": [
+  "E47/test_example.py": [
    "示例要求正常更新位移受限，连续两次异常都跳过更新且不改权重与动量。缩放因子从 8 降至 2 后应能恢复更新。",
    "The example bounds a valid step, then skips two invalid steps without touching weights or momentum. Updates must resume after the scale falls from 8 to 2."
   ],
-  "Q43/test_growth.py": [
+  "E47/test_growth.py": [
    "分别制造梯度溢出和仅损失溢出，两者都须打断增长计数。缩放从 8 降到 4 后，要连续成功两次才回到 8。",
    "Overflow in either gradients or the loss alone resets growth. After dropping from 8 to 4, the scale returns to 8 only after two consecutive successes."
   ],
-  "Q44/test_cursor.py": [
+  "E54/test_cursor.py": [
    "布尔和浮点值不能充当累积次数、停止位置或恢复游标。拒绝后计数保持为零，参数没有梯度。",
    "Reject Boolean and floating-point accumulation counts, stop positions and restored cursors. Invalid controls must leave counters at zero and gradients absent."
   ],
-  "Q44/test_edges.py": [
+  "E54/test_edges.py": [
    "在首批后保存快照，从同一快照恢复两次都应得到权重 −0.2 和动量 2。后续更新不能改写快照中的梯度 8 和初始权重 0。",
    "Resume twice from the first-batch snapshot and obtain weight −0.2 and momentum 2 each time. Later updates must leave the saved gradient 8 and weight 0 intact."
   ],
-  "Q44/test_example.py": [
+  "E54/test_example.py": [
    "第六批后中断，恢复时还有两批的梯度待提交。示例对照连续训练的三次更新日志、参数和动量，并拒绝遗漏梯度的快照。",
    "Interrupt after batch six with gradients from two batches pending. The example matches three update records, parameters and momentum to uninterrupted training and rejects missing gradients."
   ],
-  "Q45/test_edges.py": [
+  "E49/test_edges.py": [
    "第三个进程虽无参数分片，仍须贡献梯度，使三份结果都为 (10.5, 58/3)。改写一份副本不能影响其他副本或内部状态。",
    "A third worker with no parameter shard still contributes gradients, producing (10.5, 58/3) everywhere. Editing one returned copy must leave peers and internal state intact."
   ],
-  "Q45/test_example.py": [
+  "E49/test_example.py": [
    "用集中式 Adam 公式核对分片实现连续两步的所有副本，第二步输入全零梯度。缺一个进程时参数和步数不能改变。",
    "Match all replicas to two centralized Adam steps, including a zero-gradient step. Missing worker data must leave parameters and step count unchanged."
   ],
-  "Q45/test_overflow.py": [
+  "E49/test_overflow.py": [
    "让最后一个参数的梯度达到 10³⁰⁰ 触发溢出，之前算好的分片也不能提交，所有参数、矩和步数保持初值。",
    "Force overflow with a final gradient of 10³⁰⁰. Even earlier shards must stay uncommitted, preserving all parameters, moments and the step count."
   ],
-  "Q46/test_edges.py": [
+  "E50/test_edges.py": [
    "把唯一的样本交给没有参数分片的进程，复制和分片模式都应得到同一次更新。所有进程都没有样本时应拒绝且不改权重。",
    "Give the only sample to the worker with no parameter shard. Both modes must match, and an entirely empty global batch must fail without changing weights."
   ],
-  "Q46/test_example.py": [
+  "E50/test_example.py": [
    "示例把四个参数分成 1 和 3 两段，比较不等本地批量下分片与复制更新。截短最后一段后，前向运算必须报错。",
    "The example splits four parameters into shards of one and three and compares updates against replication on uneven batches. Truncating the last shard must break the forward pass."
   ],
-  "Q46/test_swap.py": [
+  "E50/test_swap.py": [
    "交换两个等长分片后形状仍合法，输出却由 (5, 11) 变成 (11, 5)，说明长度检查无法发现换序。",
    "Swapping equal-sized shards preserves shape but reverses (5, 11) to (11, 5), exposing the limits of length checks."
   ],
-  "Q47/test_edges.py": [
+  "E55/test_edges.py": [
    "目录改名后模拟父目录同步失败。保存应抛错，但已可见的第 8 步不能被重试覆盖，第 7 步也仍可读取。",
    "Simulate parent-directory sync failure after rename. Saving raises an error, yet the visible step 8 resists overwrite and step 7 remains readable."
   ],
-  "Q47/test_example.py": [
+  "E55/test_example.py": [
    "示例在改名前注入中断，此时只能看到第 7 步。再次保存后核对新旧权重、游标 16 和恢复后的下一次随机抽样。",
    "Interrupt before rename so only step 7 remains visible. The successful retry checks both weight versions, cursor 16 and the next random draw."
   ],
-  "Q47/test_headers.py": [
+  "E55/test_headers.py": [
    "布尔真值不能冒充版本、游标、步号或字节数。即使重新计算了长度和摘要，状态中的布尔步号也应被拒绝。",
    "Reject true as a version, cursor, step or size. A Boolean step inside the saved state must still fail after size and digest are recomputed."
   ],
-  "Q48/test_edges.py": [
+  "E56/test_edges.py": [
    "恢复随机状态与重新设种子得到的权重都舍入为 1.89，精确值却不同。损坏的随机状态必须拒绝且不影响当前训练。",
    "Restoring RNG state and reseeding both round to weight 1.89 but differ at full precision. Reject corrupt random state without changing live training."
   ],
-  "Q48/test_example.py": [
+  "E56/test_example.py": [
    "第 8 步保存后，接下来的五次更新要逐次匹配完整快照。示例还核对过期、缺失、重复部件和版本错误都不污染现有状态。",
    "Save at step 8 and match full snapshots for each of five further updates. Stale, missing or duplicate parts and bad versions must leave live state untouched."
   ],
-  "Q48/test_order.py": [
+  "E56/test_order.py": [
    "核对下一项数据为 5，下一次扰动约为 −0.0156。数据顺序改变或版本写成布尔值时，恢复应失败且保持已有状态。",
    "The next datum must be 5 and the next perturbation about −0.0156. Changed data order and Boolean versions must fail restoration without mutation."
   ],
-  "Q49/test_edges.py": [
+  "E57/test_edges.py": [
    "未提交的第 11 步应跳过，按所需宽度分别选第 9 或 10 步，恢复游标和随机状态。隐藏临时目录不应进入失败记录。",
    "Skip uncommitted step 11 and select step 9 or 10 by required width, restoring cursor and RNG. Hidden pending directories must stay out of the failure log."
   ],
-  "Q49/test_example.py": [
+  "E57/test_example.py": [
    "示例依次排除摘要不符、内容不可解析、未提交和截短的版本，回退到第 9 步、游标 18。删除唯一有效状态后应返回无结果。",
    "The example rejects a digest mismatch, malformed data, an uncommitted version and a truncated state before recovering step 9 at cursor 18. Removing that last valid state leaves no result."
   ],
-  "Q49/test_headers.py": [
+  "E57/test_headers.py": [
    "第 1 步若把步号写成布尔值，应回退到第 0 步。旧版清单的版本也改成布尔值后，不再有可恢复的记录。",
    "A Boolean step in generation 1 forces fallback to generation 0. Giving that manifest a Boolean version leaves no recoverable state."
   ],
-  "Q50/test_edges.py": [
+  "E52/test_edges.py": [
    "迟到的零词报告仍决定同步用时，补齐后窗口改为第 8、9 步，吞吐量为每秒 2.5 个词元。另查重复、冲突报告和极大数值下的聚合。",
    "A late zero-token worker still controls elapsed time, moving the window to steps 8 and 9 at 2.5 tokens per second. Check duplicates, conflicts and aggregation near overflow."
   ],
-  "Q50/test_example.py": [
+  "E52/test_example.py": [
    "示例乱序重复提交报告，窗口只选完整步骤，先得到每秒 25 个词元和损失 2.6。补齐第 4 步后准确率变为 5/11，空分母记为缺失。",
    "With reordered and repeated reports the example initially counts only completed steps, yielding 25 tokens per second and loss 2.6. Finishing step 4 changes accuracy to 5/11, with missing accuracy for an empty denominator."
   ],
-  "Q51/test_edges.py": [
+  "E89/test_edges.py": [
    "只让投影读取每块展开后的第 5 项，两个结果应为 11 和 13。梯度只能回到第二个通道中对应的两个像素。",
    "Select only the fifth flattened coordinate per patch to obtain 11 and 13. Gradients must reach exactly two pixels of the second channel."
   ],
-  "Q51/test_example.py": [
+  "E89/test_example.py": [
    "示例用对角像素差叠加位置向量，输出 −5 和 −3，两个位置梯度都为 1。另检查彩色图形状、无法整除和图块超额的情况。",
    "The example combines diagonal pixel differences with positions for outputs −5 and −3 and unit position gradients. Check color image shapes, incomplete tiles and excess patches."
   ],
-  "Q51/test_order.py": [
+  "E89/test_order.py": [
    "用每个图块的左上像素追踪六块的行优先顺序，并拒绝边长 2.5。",
    "Trace six patches by their top-left pixels to verify row-major order and reject a patch width of 2.5."
   ],
-  "Q52/test_boundaries.py": [
+  "E85/test_boundaries.py": [
    "把六对样本分成 2、1、3，损失和两侧梯度都应匹配完整相似度矩阵。另查分块参数、温度边界与全同分时的梯度。",
    "Split six pairs into shards of 2, 1 and 3 and match the full similarity matrix for loss and both gradients. Probe block settings, temperature limits and tied scores."
   ],
-  "Q52/test_edges.py": [
+  "E85/test_edges.py": [
    "把较容易的第三对单独放在尾批，分块大小改为 1、2、3 都应得到三对等权的损失，避免给尾批过高权重。",
    "Place the easier third pair alone in the tail. Blocks of 1, 2 and 3 must give the same per-pair mean without overweighting that shard."
   ],
-  "Q52/test_example.py": [
+  "E85/test_example.py": [
    "示例先手算双向交叉熵，再把五对样本分片并与完整计算比较。每行应有梯度，单对损失为零，配对长度不齐应报错。",
    "The example checks a hand-computed symmetric loss and five sharded pairs against a dense reference. Expect gradients on every row, zero loss for one pair and rejection of unequal pair counts."
   ],
-  "Q53/test_edges.py": [
+  "E90/test_edges.py": [
    "只改一个图块并对另一块反传，前一块的梯度应为零。再与逐行投影比较，检查不同样本与图块之间是否串扰。",
    "Alter one patch and backpropagate from another, expecting zero gradient on the first. Compare with row-wise projection to detect mixing across examples or patches."
   ],
-  "Q53/test_example.py": [
+  "E90/test_example.py": [
    "示例切换线性、多层与门控投影，检查形状和梯度。第一块的第三项从 6 经门控降到约 0.71522，未知模式应拒绝。",
    "Switch among linear, multilayer and gated projections to check shapes and gradients. Gating reduces the first patch’s third coordinate from 6 to about 0.71522, and unknown modes fail."
   ],
-  "Q53/test_width.py": [
+  "E90/test_width.py": [
    "输出宽度若为 1.5、布尔值或零，构造投影层时应拒绝。",
    "Reject output widths of 1.5, a Boolean or zero during projector construction."
   ],
-  "Q54/test_edges.py": [
+  "E91/test_edges.py": [
    "三个图块标签虽被忽略，预测紧随其后的词元仍向它们各传回 −0.5 的梯度。答案自身所在位置的梯度为零。",
    "Three ignored patch labels still receive feature gradients of −0.5 through the following token prediction. The answer position itself gets zero."
   ],
-  "Q54/test_example.py": [
+  "E91/test_example.py": [
    "用示例核对占位符替换后图块标签为 −100、短行填充不可见、相邻图像按序插入。图像数量过多或不足都应报错。",
    "The example checks ignored patch labels of −100, masked padding and consecutive images inserted in order. Too many or too few images must fail."
   ],
-  "Q55/test_edges.py": [
+  "E86/test_edges.py": [
    "在分数全为 ln 3 时检查双正例行和没有正例的行，后者的三项梯度均为 3/8，不能整行丢弃。",
    "At uniform scores of ln 3, compare a row with two positives and a row with none. Each entry in the latter still gets gradient 3/8."
   ],
-  "Q55/test_example.py": [
+  "E86/test_example.py": [
    "示例用单位矩阵核对损失 2 ln(4/3) 和有限梯度。单项分数 ln 3 改标为负例时损失变成 ln 4，极端错分和配对缺失另行检查。",
    "The identity example gives loss 2 ln(4/3) and finite gradients. A negative label at score ln 3 gives ln 4, alongside checks for extreme mistakes and missing pairs."
   ],
-  "Q55/test_reduction.py": [
+  "E86/test_reduction.py": [
    "半精度累积和溢出时均值仍应为 1000，单精度极大损失也要保持有限。再用双正例区分逐对损失、单目标和两种多目标损失的梯度。",
    "Even if a half-precision sum overflows, the mean must stay at 1000, and large single-precision means must remain finite. Compare pairwise, single-target and two multi-positive gradient rules."
   ],
-  "Q56/test_edges.py": [
+  "E97/test_edges.py": [
    "只把答案从编号 2 改为 3，预测它的那一行及此前分数应保持不变。损失之差由该行两项分数决定，梯度也只落在该行。",
    "Changing the answer from ID 2 to 3 leaves the predicting row and earlier scores intact. Its two logits explain the loss difference and only this row gets a gradient."
   ],
-  "Q56/test_empty.py": [
+  "E97/test_empty.py": [
    "没有可预测目标时，即使半精度分数求和会溢出，损失也应为可反传的零，输出偏置梯度为零。",
    "With no prediction targets, even an overflowing half-precision score sum must give a differentiable zero loss and zero readout bias gradient."
   ],
-  "Q56/test_example.py": [
+  "E97/test_example.py": [
    "示例展开图像后得到四个位置，核对标签、位置和视觉梯度。替换图像不能改写更早的分数，纯文本须跳过视觉层，超长输入应拒绝。",
    "The four-position example checks labels, positions and visual gradients. Changing the image must spare earlier logits, text-only input bypasses vision and oversized sequences fail."
   ],
-  "Q56/test_labels.py": [
+  "E97/test_labels.py": [
    "文本标签须在移位前检查范围，图像精度也须匹配。图像占位处的标签被覆盖为 −100，没有目标时损失仍可反传。",
    "Range-check text labels before shifting and validate image dtype. Image slots overwrite labels with −100 and an empty target set still yields differentiable loss."
   ],
-  "Q57/test_edges.py": [
+  "E98/test_edges.py": [
    "无效视觉行填零或 NaN 都应给出相同结果。有效行得到 (0.2, 0.2) 的梯度，填充行梯度为零，所有参数梯度有限。",
    "Zero and NaN visual padding must behave alike. The valid row gets gradient (0.2, 0.2), padding gets zero and parameter gradients remain finite."
   ],
-  "Q57/test_example.py": [
+  "E98/test_example.py": [
    "零门控时示例输出等于文本，门值改成 0.2 后两条输出为 2 和 1，门梯度为 5。另查图块换序、空视觉输入和错误遮罩。",
    "The example preserves text at zero gate and returns 2 and 1 at gate 0.2 with gate gradient 5. Check patch reordering, empty visual input and a malformed mask."
   ],
-  "Q57/test_types.py": [
+  "E98/test_types.py": [
    "即使没有任何可见图块，也应拒绝不匹配的文本精度、整数视觉特征和浮点遮罩。",
    "Even with no visible patches, reject mismatched text precision, integer visual features and floating-point masks."
   ],
-  "Q57/test_validity.py": [
+  "E98/test_validity.py": [
    "只有一个图块可见时仅它收到梯度，整行不可见时文本保持不变。还要区分整批为空时没有门梯度与门值为零时仍可得到梯度 1。",
    "Only the visible patch gets gradients, and an empty row preserves text. All-empty inputs leave the gate gradient absent, while a zero gate can still get gradient 1."
   ],
-  "Q58/test_boundary_review.py": [
+  "E99/test_boundary_review.py": [
    "半精度查询和有效图块都取 300，另一个图块填 NaN 并屏蔽。读数应为 300，权重与输入梯度均为 (1, 0)，参数梯度有限。",
    "Use a half-precision query and patch of 300 with a masked NaN neighbor. Expect output 300, weights and input gradients (1, 0) and finite parameter gradients."
   ],
-  "Q58/test_constant_values.py": [
+  "E99/test_constant_values.py": [
    "把常量 7 的图块由四个增到九个，两个相同查询的读数都应始终为 7，检查聚合是否正确归一化。",
    "Increase constant patches from four to nine. Both identical queries must keep reading 7, checking normalization across patches."
   ],
-  "Q58/test_edges.py": [
+  "E99/test_edges.py": [
    "两个相同查询各自得到 (1/6, 2/6, 3/6)，只改首个值就让两个输出一起从 3 变为 4。遮罩设备不匹配时应先报错。",
    "Both queries get (1/6, 2/6, 3/6) and changing just the first value moves both outputs from 3 to 4. Reject a mask on the wrong device before reading it."
   ],
-  "Q58/test_example.py": [
+  "E99/test_example.py": [
    "两个方向相反的查询都能读到 0 和 2，均看不到 999。两个输出之和应为 2。只对第一个输出反向传播时，两个查询的梯度应分别约为 0.419974 和 0。若没有可见图块，程序应报错。",
    "Two opposite queries can both attend to values 0 and 2, with 999 masked. Their outputs must sum to 2. Backpropagating through the first output alone should give the first query a gradient near 0.419974 and the second a gradient of zero. An input with no visible patches must raise an error."
   ],
-  "Q59/test_edges.py": [
+  "E100/test_edges.py": [
    "缺失图像和真实零特征的输出都是 3，但可用标记不同。只对有效样本反传，两轮读取让零特征得到梯度 2，潜向量梯度为 1。",
    "Missing input and a real zero both produce 3 but have different availability flags. Backpropagating only valid samples gives gradient 2 to the zero feature and 1 to the latent."
   ],
-  "Q59/test_example.py": [
+  "E100/test_example.py": [
    "示例把所有图块复制一遍，首槽仍约为 2.761594。空图保留初始潜向量并标为缺失，特征宽度不符时报错。",
    "Duplicating all patches leaves the first slot near 2.761594. Empty images preserve initial latents and are flagged missing, while a wrong feature width fails."
   ],
-  "Q59/test_rounds.py": [
+  "E100/test_rounds.py": [
    "重采样轮数必须为正整数，布尔真值、1.5 和零都应拒绝。",
    "Require a positive integer round count and reject true, 1.5 and zero."
   ],
-  "Q60/test_budget.py": [
+  "E101/test_budget.py": [
    "一项图像内容加首尾标记需要三个位置，预算为 2 时应拒绝。无图可用零预算，非法标记和非整数预算仍须拦截。",
    "One content token plus two markers needs three slots, so a budget of two fails. Zero capacity works for no images, while invalid markers and noninteger budgets fail."
   ],
-  "Q60/test_edges.py": [
+  "E101/test_edges.py": [
    "最后一张图为空也必须保留结束标记。检查三段偏移、分段编号和逐段还原，预算少一格即应报错。",
    "Even an empty final image needs its closing marker. Check offsets, segment IDs and reconstructed contents, then reject a budget one slot short."
   ],
-  "Q60/test_example.py": [
+  "E101/test_example.py": [
    "示例将含空图的三段编码为九项，重复图像内容相同但段号不同。另查无图、保留标记冲突和容量不足。",
    "The example encodes three images including an empty one into nine slots and assigns distinct IDs to repeated images. Check no-image input, marker collisions and insufficient capacity."
   ],
-  "Q61/test_edges.py": [
+  "E104/test_edges.py": [
    "场景变化同分时优先较早的变化后帧，三帧编号为 0、1、5。只取一帧时场景模式取第 0 帧，均匀模式取第 2 帧。",
    "Equal scene changes favor the earlier post-change frame, giving indices 0, 1, 5. With one slot, scene sampling picks 0 and uniform sampling picks 2."
   ],
-  "Q61/test_example.py": [
+  "E104/test_example.py": [
    "示例从十一帧均匀选出 0、3、6、10，三种模式都检查固定种子与时序。短片缺位用 −1 标记，空片没有有效帧。",
    "Uniform sampling selects 0, 3, 6 and 10 from eleven frames. All modes check seeded order, missing indices of −1 and no valid frames for empty clips."
   ],
-  "Q61/test_range.py": [
+  "E104/test_range.py": [
    "在有符号和无符号 64 位整数边界附近仍应选中第 0、2 帧。相反符号的最大双精度值相减溢出时应显式报错。",
    "Near signed and unsigned 64-bit limits, scene sampling must still select frames 0 and 2. Subtracting opposite extreme doubles must signal overflow."
   ],
-  "Q62/test_edges.py": [
+  "E105/test_edges.py": [
    "相同编号序列按一段视频或两段视频解释时，第 3 项看到的前文必须不同。容量缩至 3 后分成两包，每包各有两个有效位置。",
    "Identical token streams must give the third position different visibility for one video versus two. Capacity three splits the input into two packs of two valid slots each."
   ],
-  "Q62/test_example.py": [
+  "E105/test_example.py": [
    "示例两包分别含五个和三个有效位置。核对视频、帧编号和因果遮罩不跨视频，填充行不可见，单帧超额拒绝。",
    "The example produces five and three valid positions across two packs. Verify video and frame IDs, causal isolation, invisible padding and rejection of oversized frames."
   ],
-  "Q62/test_markers.py": [
+  "E105/test_markers.py": [
    "空视频不产生位置，空帧仍产生一个有效结束标记。检查保留标记的类型、互斥性以及与内容编号冲突。",
    "An empty video adds no positions, while an empty frame still contributes one valid terminator. Check marker types and collisions with each other or content."
   ],
-  "Q63/test_edges.py": [
+  "E106/test_edges.py": [
    "在六个有效采样间插入无效 NaN，两个区间仍各含三项，输出仍为 2 和 0。首个输出的梯度只均分给前三个有效位置。",
    "Insert a masked NaN among six valid samples and keep two groups of three with outputs 2 and 0. Only the first three valid positions share the first output’s gradient."
   ],
-  "Q63/test_example.py": [
+  "E106/test_example.py": [
    "示例把有效长度 5 和 3 分为两槽，计数分别是 (2, 3) 和 (1, 2)。核对各槽均值、无效位置零梯度和空录音拒绝。",
    "The example splits lengths 5 and 3 into counts (2, 3) and (1, 2). Check slot means, zero padding gradients and rejection of an empty recording."
   ],
-  "Q63/test_partition.py": [
+  "E106/test_partition.py": [
    "遍历长度 1 至 31 的所有合法槽数，按整数除法划出的窗口逐一核对计数与均值。非整数槽数须拒绝。",
    "For lengths 1 through 31, compare counts and means at every feasible slot count with integer-division windows. Reject fractional slot counts."
   ],
-  "Q64/test_edges.py": [
+  "E107/test_edges.py": [
    "让中间帧分别超时和返回短数据，核对两种错误分类。跳过时保留编号 0、2，替换时用无效零帧占位，首帧真实全零仍有效。",
    "Distinguish a timeout from a short middle frame. Skipping preserves indices 0 and 2, while replacement marks a zero frame invalid and leaves the genuine zero first frame valid."
   ],
-  "Q64/test_example.py": [
+  "E107/test_example.py": [
    "示例七帧中两帧成功，五帧分别归入缺失、解码错误或尺寸错误。另让首帧超时，检查第二帧仍能读到字节 3、4。",
    "The example classifies five failures among seven frames as missing, decode errors or wrong sizes. A separate first-frame timeout must still allow bytes 3 and 4 from the next frame."
   ],
-  "Q64/test_input.py": [
+  "E107/test_input.py": [
    "即使片段为空也须检查总帧数与帧大小。总数 0、每帧 2 字节时返回空列表，分数、布尔值或零字节帧应拒绝。",
    "Validate frame count and size even for empty clips. Zero frames of two bytes yield an empty list, while fractions, booleans and zero-byte frames fail."
   ],
-  "Q64/test_worker.py": [
+  "E107/test_worker.py": [
    "工作进程写到一半超时或主动退出，都不能交出部分像素。检查原因码、六十万字节完整传输和无效超时参数。",
    "A timeout mid-write or worker exit must never return partial pixels. Check status codes, a complete 600000-byte transfer and invalid deadlines."
   ],
-  "Q65/test_draw.py": [
+  "E05/test_draw.py": [
    "无效抽样值必须报错且不推进状态。拒绝布尔步号后，抽样值 0 仍能读到来源 a 的第一项。",
    "Invalid draws must fail without advancing state. After rejecting a Boolean step, a draw of zero must still return the first item from source a."
   ],
-  "Q65/test_edges.py": [
+  "E05/test_edges.py": [
    "按 3 比 7 加权时，浮点数 0.3 实际略低于边界，应落到 a。当前阶段的来源耗尽后停止，不能擅自推进到下一阶段。",
    "With weights 3 to 7, the float 0.3 lies just below the exact boundary and selects a. Exhaustion stops the active stage without advancing to a later one."
   ],
-  "Q65/test_example.py": [
+  "E05/test_example.py": [
    "示例在第 10 步保存，恢复后接下来的九次抽样逐项相同，并按计划从视频切到网页。零总权重应拒绝，来源耗尽时停止。",
    "Save at step 10 and reproduce all nine subsequent draws through the transition from video to web. Reject zero total weight and stop on exhaustion."
   ],
-  "Q65/test_review.py": [
+  "E05/test_review.py": [
    "拒绝把字符串直接当作记录列表，也拒绝用字符串表示阶段起点。",
    "Reject a bare string as a source list and a string as a stage milestone."
   ],
-  "Q66/test_demonstration.py": [
+  "E06/test_demonstration.py": [
    "依次运行两组去重示例。第一组的第二批只留复数形式的文本与图像，第二组核对重复、空白、Unicode 规范化和分类丢弃率。",
    "Run both deduplication examples. The first keeps only the plural text and an image in batch two, while the second checks duplicates, blanks, Unicode normalization and per-modality drop rates."
   ],
-  "Q66/test_edges.py": [
+  "E06/test_edges.py": [
    "生成迭代器时不能提前计数，遇错时也不能吞掉后续记录。下一批应认出等价重音文本已重复，同时保留内容相同的图像字节。",
    "Creating the iterator must leave counts untouched and an error must spare later items. The next batch recognizes equivalent accented text as a duplicate while retaining matching image bytes."
   ],
-  "Q66/test_example.py": [
+  "E06/test_example.py": [
    "示例跨批处理大小写、空格和图像字节重复，四条文本保留两条。再检查重音等价文本去重和图像类型错误。",
    "The example handles cross-batch case, spacing and byte duplicates, keeping two of four texts. Check equivalent accented strings and rejection of the wrong image type."
   ],
-  "Q67/test_edges.py": [
+  "E07/test_edges.py": [
    "把来源权重从 4 比 2 缩为 2 比 1，九条入选记录和剩余记录应不变。逐个来源合并核对，重复文本的份数不能丢失。",
    "Rescale weights of 4 and 2 to 2 and 1 and preserve all nine selections and leftovers. Recombining by source must recover every duplicate occurrence."
   ],
-  "Q67/test_example.py": [
+  "E07/test_example.py": [
    "示例在不同词占比恰为 3/5 时应通过，空白、过短或低分记录另行统计。核对等额与二比一配额以及多余记录去向。",
    "The example accepts a distinct-word ratio exactly at 3/5 and accounts for invalid and low-scoring records. Check equal and two-to-one quotas plus surplus handling."
   ],
-  "Q68/test_edges.py": [
+  "E09/test_edges.py": [
    "把首篇唯一的词元从 0 换成 6，第二篇的可见均值仍应为 7、7.5，唯一有效目标是 8。真实零词元可见，尾部补零不可见。",
    "Change the first document’s sole token from 0 to 6. The second must retain visible means 7 and 7.5 and sole target 8, with real zeros visible and padding hidden."
   ],
-  "Q68/test_example.py": [
+  "E09/test_example.py": [
    "输入五篇文档，其中一篇为空。跳过空文档，把其余四篇装入两行。检查每篇的首个标签都被忽略、位置从零开始、注意力不能跨篇。单篇超过容量应报错。",
    "Of the five input documents, one is empty. Skip it and pack the other four into two rows. Check that each document starts at position zero, its first label is ignored and attention stays within the document. Reject any document that exceeds the row capacity."
   ],
-  "Q68/test_review.py": [
+  "E09/test_review.py": [
    "只改前一篇的内容，后一篇按可见词平均的读数必须仍为 8、8.5、19/3。",
    "Change only the first document and require the second document’s visible means to stay at 8, 8.5 and 19/3."
   ],
-  "Q69/test_edges.py": [
+  "E08/test_edges.py": [
    "交换规则的优先级，命中总数不变，但 C1 作出最终决定的次数由一次增至两次。",
    "Change rule priority and verify unchanged hits but one extra final decision by C1."
   ],
-  "Q69/test_example.py": [
+  "E08/test_example.py": [
    "运行过滤示例，检查单词 hold 不会误伤 household，日志记录规则与版本且不含这段正文。",
    "Run the filter example and verify that hold spares household while the log records rule and version without that text."
   ],
-  "Q69/test_review.py": [
+  "E08/test_review.py": [
    "配置多词条目、非字符串版本或不可调用的规则时都要拒绝。",
    "Reject a multiword entry, a nonstring version and a noncallable rule."
   ],
-  "Q70/test_edges.py": [
+  "E17/test_edges.py": [
    "把 NaN 从填充区移到有效区，预期从安全清零变为报错，并检查无效查询在各头都为零。",
    "Move NaN from padding to a live position and expect an error instead of a masked zero. Invalid queries must vanish across heads."
   ],
-  "Q70/test_example.py": [
+  "E17/test_example.py": [
    "让批量和头数相同，复现掩码误沿头轴广播，再改写未来值检查早期输出不受影响。",
    "Match batch and head counts to expose a mask on the wrong axis, then change future values and check earlier outputs."
   ],
-  "Q71/test_edges.py": [
+  "E30/test_edges.py": [
    "空块和含两个有效词的块都从 4 起步，下一次旋转应分别从 4 和 6 继续。",
    "Start at four with an empty chunk and a two-token chunk. The next rotations must start at four and six respectively."
   ],
-  "Q71/test_example.py": [
+  "E30/test_example.py": [
    "遍历切分点，将两段旋转结果拼回整段，检查沿用游标后相位连续。",
    "Try every split and compare rejoined rotations with a full pass to check phase continuity across chunks."
   ],
-  "Q72/test_edges.py": [
+  "E58/test_edges.py": [
    "首个编号相同也要核对整批内容，模拟文件替换失败后还应恢复上一次的权重与下一批。",
    "Compare complete batches even when first IDs match. A failed file replacement must preserve the previous weights and next batch."
   ],
-  "Q72/test_example.py": [
+  "E58/test_example.py": [
    "预取两批只提交一批后保存，恢复时应从第二批继续，最终模型与不中断训练一致。",
    "Save after prefetching two batches but committing one. Resume at batch two and match uninterrupted training."
   ],
-  "Q72/test_review.py": [
+  "E58/test_review.py": [
    "用真实的空值和缺失的尾项比较，确保只缺一项也能定位首个差异。",
    "Distinguish an actual None element from a missing tail when reporting the first mismatch."
   ],
-  "Q73/test_edges.py": [
+  "E51/test_edges.py": [
    "广播根节点不同要早于缺失尾项被发现，数值零也必须正常参加同步。",
    "Report a mismatched broadcast root before a missing tail and keep zero-valued participants in synchronization."
   ],
-  "Q73/test_example.py": [
+  "E51/test_example.py": [
    "重现一方缺数据造成的超时，再检查协调跳过能让所有参与者一致退出。",
    "Reproduce a timeout when one worker lacks data and verify coordinated skipping across all workers."
   ],
-  "Q73/test_review.py": [
+  "E51/test_review.py": [
    "两个 10 的 308 次方取平均仍须有限，避免先求和导致溢出。",
    "Averaging two values of 1e308 must preserve that finite value without overflowing the sum."
   ],
-  "Q74/test_disconnected.py": [
+  "E48/test_disconnected.py": [
    "让损失与权重断开，检查报告指出未使用参数，既无梯度也不改权重。",
    "Disconnect the loss from the weight and require an unused-parameter report, no gradient and no update."
   ],
-  "Q74/test_edges.py": [
+  "E48/test_edges.py": [
    "让第二个参数更新溢出，确认第一个也没写入，清掉梯度后再正常重试。",
    "Overflow the second parameter update and verify the first stays untouched before a clean retry."
   ],
-  "Q74/test_example.py": [
+  "E48/test_example.py": [
    "用 512 的梯度触发溢出，降尺度后重试权重应变成 0.5，另查激活、损失和梯度的错误分类。",
    "Trigger overflow with a gradient of 512, retry at lower scale to reach weight 0.5 and distinguish activation, loss and gradient failures."
   ],
-  "Q74/test_review.py": [
+  "E48/test_review.py": [
    "参数名含 gradient 也不能误判成梯度错误，失败后缩放值应保持 128。",
    "A parameter name containing gradient must not cause a gradient diagnosis or reduce the scale from 128."
   ],
-  "Q75/test_edges.py": [
+  "E37/test_edges.py": [
    "旋转比例取 1% 时，宽 64 和 128 分别旋转 0 和 2 维，另查未旋转分量的梯度。",
    "At one percent, widths 64 and 128 rotate zero and two dimensions. Check gradients on the untouched suffix too."
   ],
-  "Q75/test_private.py": [
+  "E37/test_private.py": [
    "比较各层旋转范围、共享缓存宽度和低精度梯度，检查大输入仍保持形状且无 NaN。",
    "Compare layer rotation widths, cache sizing and gradient behavior, checking shapes and NaNs on large and low-precision inputs."
   ],
-  "Q75/test_public.py": [
+  "E37/test_public.py": [
    "检查旋转保持范数、后缀不动、重复调用一致，以及显式位置与默认位置的对应。",
    "Check norm preservation, untouched suffixes, repeatability and correspondence between explicit and default positions."
   ],
-  "Q75/test_regression.py": [
+  "E37/test_regression.py": [
    "用带偏移的位置逐项核对余弦减正弦，前四维之后须保持原值，越界位置应拒绝。",
    "Check cosine minus sine at offset positions, preserve dimensions beyond the first four and reject out-of-range indices."
   ],
-  "Q75/test_review.py": [
+  "E37/test_review.py": [
    "零旋转层应返回输入，另用各行不同的绝对位置检查查表，并拒绝非法维度。",
    "Require identity for a zero-rotation layer, verify row-specific absolute positions and reject invalid dimensions."
   ],
-  "Q76/corrected_test.py": [
+  "E38/corrected_test.py": [
    "用平方范数的梯度（输入的两倍）作对照，按半精度相邻表示间距检查舍入误差。",
    "Compare squared-norm gradients with twice the input and bound FP16 rounding error by local representable spacing."
   ],
-  "Q76/test_edges.py": [
+  "E38/test_edges.py": [
    "核对位置 131072 的旋转值、零角度下传回的 20000 梯度及非法相位的拒绝。",
    "Verify rotation at position 131072, propagation of a 20000 gradient at zero angle and rejection of nonfinite phases."
   ],
-  "Q76/test_regression.py": [
+  "E38/test_regression.py": [
    "核对模块和函数的结果，分开检查两条梯度路径，并展示旋转前的半精度舍入已能造成误差。",
    "Compare module and function outputs, check both gradient paths and isolate rounding already present before rotation."
   ],
-  "Q76/test_review.py": [
+  "E38/test_review.py": [
    "两个入口都要拒绝意外广播与整数输入，并在极端相邻位置逐项核对输出及梯度。",
    "Require both interfaces to reject accidental broadcasting and integer inputs and verify values and gradients at extreme adjacent positions."
   ],
-  "Q77/test_edges.py": [
+  "E39/test_edges.py": [
    "记录外积实际收到的位置区间，只计算缺失行，相位溢出时保留已有缓存。",
    "Record the intervals entering the outer product, require only missing rows and preserve the cache on phase overflow."
   ],
-  "Q77/test_parameters.py": [
+  "E39/test_parameters.py": [
    "构造时拒绝零宽度、负初始长度以及零或非有限的频率底数。",
    "Reject zero width, negative starting length and a zero or nonfinite frequency base at construction."
   ],
-  "Q77/test_private.py": [
+  "E39/test_private.py": [
    "把缓存扩到 65536 行并测试并发请求，核对实际新增行数和分段扩容后的余弦表。",
    "Extend to 65536 rows, exercise concurrent requests and verify incremental growth and cosine values."
   ],
-  "Q77/test_public.py": [
+  "E39/test_public.py": [
    "检查按需和显式扩容都保留旧行，重复旋转结果一致并保持范数。",
    "Check that explicit and on-demand growth preserve old rows, repeatability and vector norms."
   ],
-  "Q77/test_regression.py": [
+  "E39/test_regression.py": [
    "比较扩容前后的前缀，核对两表长度和下标 13 的实际旋转值。",
    "Compare the prefix before and after growth, both table lengths and the rotation at position 13."
   ],
-  "Q78/corrected_test.py": [
+  "E40/corrected_test.py": [
    "用 8192 个微小分量算总范数，跨过阈值后梯度消失提示应解除。",
    "Compute the norm of 8192 tiny components and verify that the vanishing alert clears above threshold."
   ],
-  "Q78/test_diagnostics.py": [
+  "E40/test_diagnostics.py": [
    "核对反向旋转、分桶均方根、分头分层方差、独立告警和图中数值，用成对计时复算监测开销。",
    "Verify inverse rotation, bin RMS, head and layer variance, independent alerts, plotted values and overhead from paired timings."
   ],
-  "Q78/test_edges.py": [
+  "E40/test_edges.py": [
    "把两位置桶的键梯度差距从 100 倍提到 101 倍，只有后者应触发告警。",
    "Increase the key-gradient ratio across position bins from 100 to 101 and require an alert only at 101."
   ],
-  "Q78/test_regression.py": [
+  "E40/test_regression.py": [
    "按总范数判断微小梯度，缺失键梯度保留空值，相距很远的位置只应生成两个有数据的桶。",
    "Use total norm for vanishing detection, preserve missing key gradients and create only two populated bins for distant positions."
   ],
-  "Q78/test_review.py": [
+  "E40/test_review.py": [
    "九个位置各旋转四分之一圈，逐项比对反传梯度，查询梯度总范数为 15，键梯度均方根为 5。",
    "Check backward rotation over nine quarter turns, with query gradient norm 15 and key gradient RMS five."
   ],
-  "Q79/test_boundary_review.py": [
+  "E41/test_boundary_review.py": [
    "屏蔽行的输出与输入梯度都应为零，键值头数为零时须在除法前报错。",
    "Require zero output and input gradient on masked rows and reject zero KV heads before division."
   ],
-  "Q79/test_edges.py": [
+  "E41/test_edges.py": [
    "用两个可见键手算注意力，奇偶通道分开比对，检查角度与头分组是否对应。",
    "Compare odd and even channels against a two-key attention calculation to catch rotation and grouping mistakes."
   ],
-  "Q79/test_private.py": [
+  "E41/test_private.py": [
    "检查查询头与键值头数量各自保留，两路反传都能取得梯度。",
    "Preserve separate query and KV head counts and verify gradients in both branches."
   ],
-  "Q79/test_public.py": [
+  "E41/test_public.py": [
    "核对旋转后的形状、查询与键范数，以及八个查询头共用一个键值头的模块输出。",
    "Check shapes, query and key norms and the output of eight query heads sharing one KV head."
   ],
-  "Q79/test_review.py": [
+  "E41/test_review.py": [
    "共享一行整数位置时值张量原样返回，负下标、空行、浮点和短整型位置均应拒绝。",
    "With shared integer positions, return values unchanged. Reject negative, empty, floating and int16 indices."
   ],
-  "Q80/test_bounds.py": [
+  "E42/test_bounds.py": [
    "越界访问只计一次未命中，空查询返回零长度张量且不增加命中数。",
    "An out-of-range access counts as one miss. Empty reads return zero-length tensors without increasing hits."
   ],
-  "Q80/test_edges.py": [
+  "E42/test_edges.py": [
    "区分命中率恰为 95% 与超过 95%，并分开核算缓存的 320 万字节与返回结果的 640 万字节。",
    "Distinguish exactly 95% hits from exceeding the target and separate 3.2 MB of cache from 6.4 MB of returned data."
   ],
-  "Q80/test_parameters.py": [
+  "E42/test_parameters.py": [
    "检查零宽度、负容量及零、无穷大或 NaN 底数无法创建缓存。",
    "Reject zero width, negative capacity and a zero, infinite or NaN base at construction."
   ],
-  "Q80/test_private.py": [
+  "E42/test_private.py": [
    "并发读取后分别测量查表与重算，要求计时有效、50 次命中正确，不预设机器上的速度比。",
    "Exercise concurrent reads, require positive lookup and recomputation times and verify 50 hits without prescribing a speed ratio."
   ],
-  "Q80/test_public.py": [
+  "E42/test_public.py": [
    "检查构造参数、查表和旋转输出形状，以及清零统计后命中计数归零。",
    "Check configuration, table lookup and rotation shapes, then verify that resetting statistics clears hits."
   ],
-  "Q80/test_review.py": [
+  "E42/test_review.py": [
    "并行查表后追加一次非法请求，应记录 40 次命中和 1 次未命中，返回顺序仍与对照相同。",
    "Follow concurrent lookups with one invalid request and check ordered values, 40 hits and one miss."
   ],
-  "Q80/test_warmup.py": [
+  "E42/test_warmup.py": [
    "预热不能增加访问统计，越界预热位置应被拒绝。",
    "Warm-up must leave access counts unchanged and reject out-of-bounds positions."
   ],
-  "Q81/test_edges.py": [
+  "E36/test_edges.py": [
    "交换相对位移方向，分数应在正负 sin(1) 间切换，再核对实际前缀读出和极小底数。",
    "Reverse displacement to flip the sign of sin(1), then check prefix readouts and an underflowing base."
   ],
-  "Q81/test_private.py": [
+  "E36/test_private.py": [
    "在长度 20、前缀长 10 的交界配置中检查查询与键的旋转结果没有 NaN。",
    "Check rotated queries and keys for NaNs with a ten-token prefix in a twenty-token sequence."
   ],
-  "Q81/test_public.py": [
+  "E36/test_public.py": [
    "核对前缀旋转后的查询和键形状，以及查询向量范数。",
    "Check query and key shapes and preservation of query norm after prefix rotation."
   ],
-  "Q81/test_visibility.py": [
+  "E36/test_visibility.py": [
    "四词中前两词互相可见，各行可见数应为 2、2、3、4，改变前缀不能改变同位置的旋转。",
    "For a two-token prefix in four tokens, require visible counts 2, 2, 3, 4 and unchanged rotations at fixed positions."
   ],
-  "Q82/test_edges.py": [
+  "E43/test_edges.py": [
    "首次扩容后比较旧键与重算键的点积，检查补偿能恢复新角度，并拒绝非有限派生量。",
    "Compare stale and recomputed key scores after first extension, verify phase correction and reject nonfinite derived values."
   ],
-  "Q82/test_private.py": [
+  "E43/test_private.py": [
    "给相同输入应用不同缩放，检查线性插值与 NTK 产生的查询确实有差异。",
    "Apply the scaling methods to identical inputs and require distinct linear and NTK query rotations."
   ],
-  "Q82/test_public.py": [
+  "E43/test_public.py": [
    "检查线性缩放保持查询形状，四种缩放方法生成的查询均无 NaN。",
    "Check linear scaling preserves query shape and all four methods produce queries without NaNs."
   ],
-  "Q82/test_review.py": [
+  "E43/test_review.py": [
    "固定扩展目标为 16，只计八个目标词，短输入下动态法应与不缩放一致，并拒绝小数长度。",
    "Fix target length at 16 and score eight tokens. Dynamic scaling must match the unscaled short run and fractional lengths must fail."
   ],
-  "Q82/test_scaling_contract.py": [
+  "E43/test_scaling_contract.py": [
    "逐坐标核对角度、YaRN 频带端点和增益，验证动态缩放不受其他样本影响，并用相同后缀复算困惑度。",
    "Check angles, YaRN band edges and gain, batch independence of dynamic scaling and perplexity on matched suffixes."
   ],
-  "Q83/test_edges.py": [
+  "E44/test_edges.py": [
    "固定时钟核对每秒 512000 个词和 4 毫秒平均延迟，错误实现应在计时前被拦截。",
    "Use a controlled clock to verify 512000 tokens per second and 4 ms latency, rejecting incorrect outputs before timing."
   ],
-  "Q83/test_pairing.py": [
+  "E44/test_pairing.py": [
    "让各方法共用输入核对配对方式，检查矩阵实现确实执行并在性能报告中留下两条记录。",
    "Compare pairing on shared inputs and verify the matrix path executes with two recorded profiling events."
   ],
-  "Q83/test_private.py": [
+  "E44/test_private.py": [
    "分别运行标准和复数实现，只要求两者耗时均为正。",
    "Run standard and complex implementations and require positive elapsed times for both."
   ],
-  "Q83/test_public.py": [
+  "E44/test_public.py": [
    "检查报告含有效的正耗时与吞吐量。",
    "Require a positive elapsed time and throughput in the benchmark report."
   ],
-  "Q84/corrected_test.py": [
+  "E79/corrected_test.py": [
    "计算 INT8 的存储节省率时要计入尺度占用的字节。另查 INT4 打包后的四个字节是否依次为 248、193、148、135，并核对混合精度下的解码结果。",
    "Include scale bytes in the INT8 storage calculation. Check that INT4 packing yields the four bytes 248, 193, 148 and 135 in that order. Separately, verify decoding with mixed precision."
   ],
-  "Q84/test_boundary_review.py": [
+  "E79/test_boundary_review.py": [
    "全遮挡行的输出和查询梯度应为零，并检查半精度有限端点不会污染可见值。",
    "Check zero output and query gradient for blocked rows and isolation from extreme finite half values."
   ],
-  "Q84/test_edges.py": [
+  "E79/test_edges.py": [
    "宽 65 的相邻行不能共用末尾半字节，分批追加还会多存尺度，另查屏蔽行的无穷分数。",
    "Check nibble separation at width 65, extra scales on split appends and infinite scores in masked rows."
   ],
-  "Q84/test_followup.py": [
+  "E79/test_followup.py": [
    "把裁剪上限设为 7，普通值 7 得以保留，−700 则还原为 −7，检查输入未改写及八位裁剪。",
    "Clipping at seven preserves ordinary sevens but maps −700 to −7. Also check input preservation and INT8 clipping."
   ],
-  "Q84/test_format.py": [
+  "E79/test_format.py": [
    "把三个值编码为字节 161、140，比较错误偏移造成的偏差，再与稠密注意力核对。",
    "Encode three values as bytes 161 and 140, expose an incorrect offset and compare attention with dense evaluation."
   ],
-  "Q84/test_reference.py": [
+  "E79/test_reference.py": [
    "用短序列检查不同批量和尺度粒度下的解码误差，另算 INT4 存储节省率。将 1000 个位置分十批写入后，核对读回的键值长度、注意力输出形状以及输出中是否出现 NaN。",
    "Use short sequences to check decoding errors across batch sizes and scale granularities. Compute INT4 storage savings separately. After ten appends of 100 positions each, check the lengths of the recovered keys and values, the shape of the attention output and the absence of NaNs in that output."
   ],
-  "Q84/test_regression.py": [
+  "E79/test_regression.py": [
    "将零值、7 和 700 分块追加，检查尺度隔离、奇数宽度、半步舍入及近零误差。",
    "Append zeros, sevens and values of 700 in chunks, checking separate scales, odd widths, half-step rounding and near-zero error."
   ],
-  "Q84/test_review.py": [
+  "E79/test_review.py": [
    "构造中点舍入，使注意力读数从 3.75 降到 3.5，展示相对误差可达 1/15。",
    "Construct halfway rounding that shifts the readout from 3.75 to 3.5, giving relative error 1/15."
   ],
-  "Q85/corrected_test.py": [
+  "E80/corrected_test.py": [
    "检查自动淘汰次数、第 100 次访问触发的配额重分配，以及整批和逐层利用率。",
    "Verify eviction counts, rebalancing at access 100 and both overall and per-layer utilization."
   ],
-  "Q85/test_edges.py": [
+  "E80/test_edges.py": [
    "重分配后冷层至少留一格，回写缓存视图时也要先保护源数据再移动旧行。",
    "Leave a slot for inactive layers and preserve data from an aliased view during eviction."
   ],
-  "Q85/test_regression.py": [
+  "E80/test_regression.py": [
    "区分已写和预留空间，连续淘汰后应保留最新词，重分配仍须遵守预算与最低配额。",
    "Separate used from reserved space, keep newest entries after eviction and respect minimum quotas and budget."
   ],
-  "Q85/test_review.py": [
+  "E80/test_review.py": [
    "写入成功后即使重分配又淘汰三项，写入标志仍应为真，另查非法层号。",
    "A successful write must report true even when rebalancing then evicts three entries. Also reject invalid layer IDs."
   ],
-  "Q86/corrected_test.py": [
+  "E81/corrected_test.py": [
    "容量五的 FIFO 追加一个词应删最早的一项，键和值都按相同顺序前移。",
    "Append one token to a full five-slot FIFO and check that keys and values drop the same oldest entry."
   ],
-  "Q86/test_boundary_review.py": [
+  "E81/test_boundary_review.py": [
    "检查掩码下的前向和反传，并确认淘汰后访问计数随可见词的全局编号移动。",
    "Check masked forward and backward passes and track visible access counts by global position after eviction."
   ],
-  "Q86/test_edges.py": [
+  "E81/test_edges.py": [
    "检查频次或最近访问时间相同的淘汰顺序、保护尾部的变化和视图回写安全性。",
    "Check eviction ties, changing protected tails and safe reuse of views during FIFO shifts."
   ],
-  "Q86/test_followup.py": [
+  "E81/test_followup.py": [
    "FIFO 移位后按全局编号查找，一次命中一次未中应得 50%，命中还应改变 LRU 顺序。",
    "After a FIFO shift, one global hit and one miss must yield 50%. A hit must also update LRU order."
   ],
-  "Q86/test_regression.py": [
+  "E81/test_regression.py": [
    "向五格 FIFO 写入七项，应淘汰两项，保留全局编号 2 到 6 及匹配的键值。",
    "Write seven entries into five FIFO slots and require two evictions with matching keys and values for IDs 2 through 6."
   ],
-  "Q86/test_review.py": [
+  "E81/test_review.py": [
    "写入一万项只保留首项与最后五项，核对总淘汰数为 9994。",
    "Write ten thousand entries and keep the first and last five, verifying exactly 9994 evictions."
   ],
-  "Q87/corrected_test.py": [
+  "E82/corrected_test.py": [
    "按共享后实际存储的 160 项重新核对节省率，并在逻辑总量变化后更换分母。",
    "Recompute savings from 160 physically stored entries and update the denominator when logical usage changes."
   ],
-  "Q87/test_edges.py": [
+  "E82/test_edges.py": [
    "检查祖孙三代节点的引用计数。写入失败后不得留下新请求。另用键相同、值不同的两条序列检验共同前缀的长度。",
    "Check reference counts across three generations and verify that a failed write leaves no new request. Then compare two sequences with matching keys but different values to test the common prefix length."
   ],
-  "Q87/test_paths.py": [
+  "E82/test_paths.py": [
    "检查分叉无需遍历父子链，扩展时保护匹配路径，并按复用情况回收叶节点与空祖先。",
    "Verify forks avoid walking tree links, extensions protect matched paths and pruning reclaims eligible leaves and empty ancestors."
   ],
-  "Q87/test_regression.py": [
+  "E82/test_regression.py": [
    "删除父请求不能破坏存活分支，核对释放前后的节省率、编号复用与最终清空。",
    "Preserve live branches after parent deletion and check savings, identifier reuse and final cleanup."
   ],
-  "Q88/corrected_test.py": [
+  "E83/corrected_test.py": [
    "按相同下标保留键值，20 项剪到 5 项时压缩比为 4，未操作的缓存为 1。",
    "Keep matching key and value indices and require ratio four for 20 reduced to five, one for an untouched cache."
   ],
-  "Q88/test_boundary_review.py": [
+  "E83/test_boundary_review.py": [
    "核对屏蔽行的零梯度与输出，极大半精度分数下保留最高权重项，拒绝无穷阈值。",
    "Check zero output and gradients on blocked rows, retain the highest-weight item at extreme FP16 scores and reject infinite cutoffs."
   ],
-  "Q88/test_edges.py": [
+  "E83/test_edges.py": [
    "检查重要性恰等阈值、指定秩过大及半精度相减掩盖超限误差的情况。",
    "Test exact threshold ties, oversized rank and excess error hidden by half-precision subtraction."
   ],
-  "Q88/test_followup.py": [
+  "E83/test_followup.py": [
    "仅剪新块，联合误差 1.5 超限时旧值 9 不动，放宽上限重试后读出 4.5。",
    "Prune only the new chunk, preserve the old nine when error 1.5 is rejected and obtain 4.5 on retry."
   ],
-  "Q88/test_regression.py": [
+  "E83/test_regression.py": [
    "检查秩一恢复、全部剪空、全遮挡、校准通过与回滚，并对比真实注意力和键范数的选择。",
    "Check rank-one recovery, complete pruning, blocked rows, calibration acceptance and rollback, and disagreement with key norms."
   ],
-  "Q88/test_review.py": [
+  "E83/test_review.py": [
    "按头核对误差 1 和 0，存储由 320 降到 160 字节，并用方向相反的查询暴露校准盲点。",
    "Verify head errors of one and zero, storage reduction from 320 to 160 bytes and a blind spot under opposite queries."
   ],
-  "Q89/test_edges.py": [
+  "E84/test_edges.py": [
    "只差一格容量时核对稀疏并集第一次淘汰的位置，关闭全局前缀后步幅采样仍应生效。",
    "Vary capacity by one to locate the first union eviction and ensure stride sampling survives a disabled global prefix."
   ],
-  "Q89/test_private.py": [
+  "E84/test_private.py": [
    "检查步幅采样、掩码尺寸和空缓存，累计读入 32000 项后存储仍少于 1000 项。",
    "Check stride sampling, mask shape and empty state, then require fewer than 1000 stored entries after 32000 arrivals."
   ],
-  "Q89/test_public.py": [
+  "E84/test_public.py": [
    "核对局部十项、全局三项的保留长度、节省比例及单步注意力形状。",
    "Check ten local and three global entries, storage savings and one-step attention shape."
   ],
-  "Q89/test_review.py": [
+  "E84/test_review.py": [
    "历史查询缺少重放信息时应报错，全遮挡输出为零，当前可见四项的均值为 2.25。",
    "Reject historical queries lacking replay data, require zero for a blocked row and verify a current four-value mean of 2.25."
   ],
-  "Q89/test_union.py": [
+  "E84/test_union.py": [
    "全局、局部和步幅位置去重后再算注意力，分块结果与独立因果对照逐项一致。",
    "Deduplicate global, local and strided entries and compare chunked attention with an independent causal reference."
   ],
-  "Q90/test_edges.py": [
+  "E67/test_edges.py": [
    "终止与填充共用编号 2，第二组应生成 (1,2,2)，填充既不投票也不计长度。",
    "Share ID 2 for EOS and padding. The second group must yield (1,2,2) without counting padding as a vote or length."
   ],
-  "Q90/test_groups.py": [
+  "E67/test_groups.py": [
    "对照逐候选搜索，检查父束重排、重复惩罚只扣一次、终止冻结和按模型概率计分。",
    "Compare with scalar search for parent reordering, a single repeat penalty, frozen completions and reported model scores."
   ],
-  "Q90/test_private.py": [
+  "E67/test_private.py": [
    "覆盖多组、极端惩罚和整批提前结束，检查同分数输入得到相同结果，终止后只填零。",
    "Exercise many groups, extreme penalties and early completion, requiring matching results for identical inputs and zero padding after EOS."
   ],
-  "Q90/test_public.py": [
+  "E67/test_public.py": [
    "检查惩罚改变组间选择但允许强候选重复，零惩罚与普通束搜索一致，重复调用结果确定。",
    "Check that a strong candidate can survive a diversity penalty, zero penalty matches ordinary search and repeated calls agree."
   ],
-  "Q90/test_review.py": [
+  "E67/test_review.py": [
    "同样两个合法首词可供两个宽度为二的组使用，合为一组后却应因候选不足报错。",
    "Two legal initial tokens suffice for two groups of width two but must fail when merged into one wider group."
   ],
-  "Q91/test_edges.py": [
+  "E70/test_edges.py": [
    "固定验收随机数 0.7，温度从 1 升到 2 后，提议由拒绝变为接受并附加一个奖励词。",
    "Fix the acceptance draw at 0.7 and raise temperature from one to two. Rejection must become acceptance with a bonus token."
   ],
-  "Q91/test_numerics.py": [
+  "E70/test_numerics.py": [
    "检查概率下溢时的比值、极小残差的 1 比 3 重抽权重，以及真零词和批内填充的区别。",
    "Verify ratios under underflow, one-to-three sampling weights for a tiny residual and separation of real zeros from padding."
   ],
-  "Q91/test_private.py": [
+  "E70/test_private.py": [
    "覆盖极端分数和温度、首步拒绝与全通过等情况，逐行检查接受数和输出长度的界限。",
    "Exercise extreme scores and temperatures, immediate rejection and complete agreement, checking row counts and length bounds."
   ],
-  "Q91/test_public.py": [
+  "E70/test_public.py": [
    "两模型完全一致时应接受全部草稿并多给一词，另查不同批量与草稿长度下的合法编号。",
    "Perfect agreement must accept all drafts and add one token. Check valid IDs across batch and draft sizes."
   ],
-  "Q92/test_edges.py": [
+  "E71/test_edges.py": [
    "在权重 0、1 记录实际送入抽样器的概率，再用权重 2 检查巨大公共偏移不会抹掉分差。",
    "Capture sampling probabilities at weights zero and one, then test that a huge shared offset preserves the winner at weight two."
   ],
-  "Q92/test_private.py": [
+  "E71/test_private.py": [
    "覆盖负引导、极端温度和筛选边界，检查编号范围及首次终止后保持终止编号。",
    "Exercise negative guidance, extreme temperatures and filter limits, checking token bounds and repeated EOS after termination."
   ],
-  "Q92/test_public.py": [
+  "E71/test_public.py": [
    "运行不同引导强度及单独和组合筛选，检查输出形状、提前终止和固定种子的复现。",
    "Exercise guidance settings and individual or combined filters, checking shapes, termination and repeatability with a fixed seed."
   ],
-  "Q92/test_regression.py": [
+  "E71/test_regression.py": [
    "两行分别只选 2 和 0，终止行后续仍填 2，并拒绝没有可抽候选的输入。",
    "Force rows to select 2 and 0 respectively. Keep 2 after termination and reject empty sampling support."
   ],
-  "Q92/test_review.py": [
+  "E71/test_review.py": [
    "累计概率恰等于 0.5 时还应保留第二项，长度为零也要先拒绝非法参数和非有限引导分数。",
    "Keep the second item at cumulative probability exactly 0.5. Validate inputs and finite guidance even for a zero budget."
   ],
-  "Q93/test_edges.py": [
+  "E69/test_edges.py": [
    "零新增预算下只修复非空末词，唯一一次抽样的前两项概率应为 1/3 和 2/3。",
    "With no new tokens, repair only the nonempty suffix and check probabilities of one third and two thirds on the sole draw."
   ],
-  "Q93/test_private.py": [
+  "E69/test_private.py": [
    "覆盖未知词、稀疏编号、空白和长提示等输入，核对末词候选、长度及固定种子输出。",
    "Exercise unknown tokens, sparse IDs, whitespace and long prompts, checking candidate IDs, lengths and seeded repeatability."
   ],
-  "Q93/test_public.py": [
+  "E69/test_public.py": [
    "验证替换必须保留前缀，无候选时保留末词，并覆盖多行、大小写和特殊字符。",
    "Check prefix-compatible replacement and preservation without a candidate across batches, case differences and special characters."
   ],
-  "Q93/test_regression.py": [
+  "E69/test_regression.py": [
    "区分无法修复与无法续写，只有后者需要警告并回退，负编号不能当作倒序索引。",
    "Separate failed repair from unavailable continuation, which requires a warning and fallback. Reject negative IDs as reverse indices."
   ],
-  "Q93/test_review.py": [
+  "E69/test_review.py": [
    "索引前检查形状、类型、设备和整数预算，零预算且无词典匹配时保留提示。",
    "Validate shapes, types, device and integer budget before indexing. Preserve an unmatched prompt at zero budget."
   ],
-  "Q94/test_corrected_private.py": [
+  "E72/test_corrected_private.py": [
    "逐步核对比特单位的阈值更新，检查极端困惑度、学习率为零和不同样本分别停止时的历史。",
    "Trace bit-based threshold updates under extreme perplexities, zero learning rate and independent stopping across rows."
   ],
-  "Q94/test_edges.py": [
+  "E72/test_edges.py": [
    "目标为零比特时，等概率双词行的阈值应为 0、−10、−20，唯一候选行始终为零。",
    "At a zero-bit target the tied row must trace 0, −10, −20 while the single-candidate row stays at zero."
   ],
-  "Q94/test_paper.py": [
+  "E72/test_paper.py": [
    "用常见词与罕见词区分筛选方向，再查阈值等号、空候选回退、终止冻结和困惑度换算。",
    "Distinguish filtering directions with common and rare tokens and verify cutoff equality, fallback, EOS freezing and perplexity conversion."
   ],
-  "Q94/test_public.py": [
+  "E72/test_public.py": [
    "检查默认及自定初始阈值、逐步变化、输出和历史形状，并确认固定种子能复现两者。",
    "Check default and custom thresholds, adaptation and output shapes, then reproduce both tokens and history under a fixed seed."
   ],
-  "Q94/test_regression.py": [
+  "E72/test_regression.py": [
    "排除的词不可抽中，唯一候选为终止词时阈值应由 2 更新到 3 后冻结，全屏蔽行报错。",
    "Exclude masked tokens, freeze the threshold after its first update from two to three on EOS and reject fully masked rows."
   ],
-  "Q94/test_review.py": [
+  "E72/test_review.py": [
    "用反例分开核对候选方向和初始阈值 4 与 8，再关掉终止规则观察第三步差异。",
    "Use a counterexample to separate candidate direction from initial thresholds four and eight, then disable EOS to inspect step three."
   ],
-  "Q94/test_threshold.py": [
+  "E72/test_threshold.py": [
    "比较单双精度对阈值等号的影响，两次反馈应按截断前概率把阈值调到 2.5 再回到 3。",
    "Compare precision effects at the cutoff and use unfiltered probabilities to update the threshold to 2.5 and back to three."
   ],
-  "Q95/test_chapter.py": [
+  "E93/test_chapter.py": [
    "交换两张图检查视觉词顺序，再只扰动第二图，因果读出的前三项必须不变。",
    "Swap images to verify visual order, then perturb only image two and require the first three causal outputs to stay fixed."
   ],
-  "Q95/test_corrected_public.py": [
+  "E93/test_corrected_public.py": [
    "覆盖无图、连续占位、首尾插图与多行补齐，核对展开长度、有效表和图数不符的报错。",
    "Exercise no images, adjacent markers, boundary images and batch padding, checking lengths, validity and count mismatch errors."
   ],
-  "Q95/test_edges.py": [
+  "E93/test_edges.py": [
    "全批图数虽与占位数相等，图片分错行时仍应在第一次编码前报错。",
    "Even with matching batch totals, reject images assigned to the wrong row before the first encoder call."
   ],
-  "Q95/test_private.py": [
+  "E93/test_private.py": [
    "逐图对照投影区域，检查混合长度、重复前向和图像、视觉编码、投影及词嵌入各处的梯度。",
    "Compare projected image spans, mixed lengths, repeated runs and gradients through images, encoder, projector and text embeddings."
   ],
-  "Q95/test_regression.py": [
+  "E93/test_regression.py": [
    "保留编号为零的正文，允许词表外的图像标记，计数前先剔除无效占位。",
    "Preserve real token zero, allow an out-of-vocabulary image marker and remove padding before counting markers."
   ],
-  "Q96/test_edges.py": [
+  "E94/test_edges.py": [
    "将细条从两行增到三行，只应让池化结果上半区变亮，336 方图按步幅 16 应有 441 格。",
    "Grow a strip from two to three rows and require only the upper half to brighten. A 336 square at stride 16 gives 441 patches."
   ],
-  "Q96/test_private.py": [
+  "E94/test_private.py": [
    "检查尺度次序、输入梯度、拼接投影宽度和逐级融合层数，并核对极端尺寸下的形状。",
    "Check scale ordering, input gradients, concatenation width, hierarchical layer counts and output shape at extreme sizes."
   ],
-  "Q96/test_public.py": [
+  "E94/test_public.py": [
    "用单尺度和多尺度调用四种融合方式，核对批量、目标词元数和特征宽度。",
    "Check batch, target token count and feature width across single and multiple scales and four fusion modes."
   ],
-  "Q96/test_regression.py": [
+  "E94/test_regression.py": [
    "检查奇数补边、黑色内容和极端长宽比，每个尺度只编码一次，输出长度准确且梯度有限。",
    "Test odd padding, black image content and extreme aspect ratios with one encoding per scale, exact lengths and finite gradients."
   ],
-  "Q96/test_sizes.py": [
+  "E94/test_sizes.py": [
    "无穷大、布尔值和 2.5 都不能作为分辨率。",
    "Reject infinity, Boolean values and 2.5 as resolution sizes."
   ],
-  "Q97/test_corrected_private.py": [
+  "E87/test_corrected_private.py": [
    "检查正确配对时对比损失低于 1，掩码下损失有效，视觉、文字与图注分数都能反传。",
    "Check contrastive loss below one for aligned pairs, finite masked loss and gradients for image, text and caption scores."
   ],
-  "Q97/test_corrected_public.py": [
+  "E87/test_corrected_public.py": [
    "独立计算对比损失与图注损失，核对模块返回的总和及按标签数平均的图注梯度。",
    "Compute both losses independently and verify their sum and the caption gradient averaged over labels."
   ],
-  "Q97/test_edges.py": [
+  "E87/test_edges.py": [
    "忽略一个仍带有效掩码的标签，按词和按批平均的有效梯度幅值应分别为 1.5 和 0.75。",
    "Ignore one label despite its active mask and check gradient magnitudes of 1.5 per token versus 0.75 under batch averaging."
   ],
-  "Q97/test_regression.py": [
+  "E87/test_regression.py": [
    "检查空监督、双向难负例及候选不足的处理，并验证梯度还原后遇到溢出会跳过更新。",
    "Check missing targets, directional hard negatives, limited candidate counts, gradient unscaling and skipped overflow updates."
   ],
-  "Q97/test_review.py": [
+  "E87/test_review.py": [
    "比较两种整数标签，越界标签和有效位置的 NaN 应报错，屏蔽后的 NaN 不影响损失。",
    "Compare integer label widths, reject out-of-range labels and active NaNs, and ignore NaNs on masked positions."
   ],
-  "Q98/test_edges.py": [
+  "E95/test_edges.py": [
    "在矩形网格中只改一个通道，非零项应还原到 (16,16,1)，遮挡区均方误差为 1/8。",
    "Change one channel on a rectangular grid and locate the sole error at (16,16,1) with masked MSE of one eighth."
   ],
-  "Q98/test_task.py": [
+  "E95/test_task.py": [
    "逆排列后核对预测 (1,2,5,3) 和误差 8.5，另查全遮挡、无遮挡、非法排列与平方溢出。",
    "Verify restored predictions (1,2,5,3) and error 8.5, then test full and empty masks, invalid permutations and overflow."
   ],
-  "Q99/test_boundaries.py": [
+  "E108/test_boundaries.py": [
    "半径 20 时改动窗口外的帧不能影响输出，另查无配对行清零、混合长度和融合投影的梯度。",
    "At radius 20, changing an out-of-window frame must leave outputs unchanged. Check unpaired zeros, mixed lengths and projection gradients."
   ],
-  "Q99/test_edges.py": [
+  "E108/test_edges.py": [
    "末帧从 40 推到 41 毫秒，输出应由 (8,10,16) 变成 (8,8,18)，同时检查两路时间窗。",
    "Delay the last frame from 40 to 41 ms and require (8,10,16) to become (8,8,18), checking both temporal directions."
   ],
-  "Q99/test_private.py": [
+  "E108/test_private.py": [
    "确认音频和视频输入都收到梯度，使用掩码时融合结果不含 NaN。",
    "Require gradients on both audio and video inputs and no NaNs in masked fusion."
   ],
-  "Q99/test_public.py": [
+  "E108/test_public.py": [
    "时间拼接应输出 18 行，相加和门控各保留 10 行，最终宽度均为 512。",
    "Time concatenation yields 18 rows while addition and gating retain ten, all at width 512."
   ],
-  "Q99/test_review.py": [
+  "E108/test_review.py": [
    "隐藏宽度 7 不能平分给两个注意力头，构造时应报错。",
    "Reject hidden width seven when constructing a two-head attention module."
   ],
@@ -3348,41 +3348,41 @@
    "对照三种视觉接入方式的长度 17、8、6，再改动后图检查可见范围和配额上限。",
    "Verify the three visual input lengths 17, 8 and 6, then perturb the later image to check visibility and budget limits."
   ],
-  "V01/test_edges.py": [
+  "E92/test_edges.py": [
    "屏蔽的空值允许存在，缺少对应标记则报错，两个 1e308 的均值仍应有限。",
    "Allow a masked None but reject a missing flag. The mean of two 1e308 values must remain finite."
   ],
-  "V01/test_solution.py": [
+  "E92/test_solution.py": [
    "每两项保持原顺序分组，空组与真实均值零要区分，另查末尾单项和非法掩码。",
    "Preserve pair order and distinguish empty groups from a real mean of zero, including an odd final item and invalid masks."
   ]
  },
  "experiments": {
-  "Q04/transfer.py": [
+  "E01/transfer.py": [
    "下载器遇到另一个写者时，怎样防止两人同时续写同一个分片？这里把镜像地址检查、缓存路径和互斥锁集中起来。锁只能协调遵守同一约定的写者，缓存根目录由调用方管理。",
    "What stops two writers from resuming the same partial file? This module checks mirror addresses and cache paths and coordinates access with a lock. The scheme relies on cooperating writers and a cache root controlled by the caller."
   ],
-  "Q13/measure.py": [
+  "E62/measure.py": [
    "同一段对话用缓存和整段重算各走一遍。先检查每轮保留的词元，再读四轮总耗时的中位数。若截断后保留的词不同，两路做的工作就不同。",
    "Run the dialogue once with a cache and once with full recomputation. Compare retained token IDs after each turn before reading the median time for four turns. Different truncation histories change the work being timed."
   ],
-  "Q15/demo.py": [
+  "E14/demo.py": [
    "依次读 early、late 和 deleted 三列。第一列先屏蔽，第二列故意等归一化结束才清零，第三列删掉整列再算。第三次输入让错误路径的分母单独发生变化。",
    "Compare early, late and deleted. The first path masks before normalization, the second deliberately zeroes a weight too late, and the third removes a column. Only the faulty denominator responds to the third input."
   ],
-  "Q26/measure.py": [
+  "E46/measure.py": [
    "重算激活会省下多少内存，又会改变哪一次更新？先按同一个种子比较五步的输出、梯度、参数和动量，随后看计时。CPU 记录里的 null 表示没有测量显存。",
    "Does recomputation change an update, and how much memory does it save? Match the outputs, gradients, parameters and momentum over five seeded steps before interpreting timings. A null GPU peak in a CPU run means it was never measured."
   ],
-  "Q33/check_speed.py": [
+  "E33/check_speed.py": [
    "把数据相同、步长不同的张量送进两条旋转路径，使用同一上游梯度核对前向和反向。最后五次计时只测其中一条路径，单靠这些数字不能计算加速比。",
    "Run the two rotation paths on equal data with different strides and compare their outputs and gradients under the same upstream signal. Only one path is timed in the five trials, so these numbers alone cannot establish a speedup."
   ],
-  "Q66/worked_example.py": [
+  "E06/worked_example.py": [
    "先看两批 Red Cat 记录如何留下三项，再看 GPU Rack 示例。后一组改用图像文件的起始字节，接着检查空记录、两种重音拼法和模态与数据类型不匹配的输入。",
    "Follow the three survivors across the two Red Cat batches. The GPU Rack example uses the opening bytes of an image file and extends the checks to blanks, two Unicode spellings of an accent and mismatched types."
   ],
-  "Q94/archive_variant.py": [
+  "E72/archive_variant.py": [
    "反例。沿着候选集的截断方向检查它保留了哪一端，再比较惊讶度和困惑度的单位。用这条规则作对照，可以看到反馈方向或单位出错时，阈值为什么会朝错误的方向移动。",
    "Counterexample. Inspect which end of the sorted candidates survives. Then compare the units of surprise and perplexity. A reversed tail or a unit mismatch can drive the threshold in the wrong direction."
   ],

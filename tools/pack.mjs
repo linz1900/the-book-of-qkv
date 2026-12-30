@@ -28,7 +28,12 @@ function crawl(root,dir=''){
  }
 }
 crawl('examples')
-const db={catalog,labels:data('labels'),ranked:data('ranked'),weights:data('QKV-weights'),notes:data('edges'),terms:data('terms'),topics:data('topics'),files,articles:{},aliases:{},gallery:{},
+const legacy=data('legacy-ids')
+const engineering=ids.filter(id=>!id.startsWith('T'))
+assert.deepEqual(engineering,engineering.map((_,i)=>'E'+String(i+1).padStart(2,'0')))
+assert(Object.values(legacy).every(id=>engineering.includes(id)))
+assert.equal(new Set(Object.values(legacy)).size,Object.keys(legacy).length)
+const db={legacy,catalog,labels:data('labels'),ranked:data('ranked'),weights:data('QKV-weights'),notes:data('edges'),terms:data('terms'),topics:data('topics'),files,articles:{},aliases:{},gallery:{},
  supplements:{'assets/Upstream.txt':read('assets/Upstream.txt'),'RIGHTS.md':read('RIGHTS.md'),'verify.py':read('verify.py')}}
 const metadata={}
 for(const lang of ['en','zh']){

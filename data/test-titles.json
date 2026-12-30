@@ -1,1781 +1,1781 @@
 {
- "K01/test_edges.py": [
+ "E74/test_edges.py": [
   "重排后追加的键值落在哪行？",
   "Which Row Receives New Keys After Reordering?"
  ],
- "K01/test_review.py": [
+ "E74/test_review.py": [
   "第二层出错时两层都应回滚",
   "A Bad Pair Must Leave Both Layers Intact"
  ],
- "K01/test_solution.py": [
+ "E74/test_solution.py": [
   "交错追加和截断能否隔离请求？",
   "Isolating Requests During Appends and Truncation"
  ],
- "K02/test_edges.py": [
+ "E73/test_edges.py": [
   "均值不变时缓存也要换吗？",
   "An Unchanged Mean Can Hide a Stale Cache"
  ],
- "K02/test_review.py": [
+ "E73/test_review.py": [
   "有效零值、填充与大数相消",
   "Real Zeros, Padding and Large Cancellations"
  ],
- "K02/test_solution.py": [
+ "E73/test_solution.py": [
   "复用缓存能省几次投影？",
   "How Many Projections Does Caching Save?"
  ],
- "K03/test_edges.py": [
+ "E75/test_edges.py": [
   "结束符改成九后零仍然有效",
   "Zero Remains Valid When Nine Ends Generation"
  ],
- "K03/test_review.py": [
+ "E75/test_review.py": [
   "所有请求结束后是否立即停读？",
   "Stop Reading When All Requests Finish"
  ],
- "K03/test_solution.py": [
+ "E75/test_solution.py": [
   "请求结束后下一轮还收几个值？",
   "How Many Values Remain in the Next Round?"
  ],
- "K04/test_edges.py": [
+ "E76/test_edges.py": [
   "超长分块写入后在哪个槽回绕？",
   "Where Does an Oversized Write Wrap Around?"
  ],
- "K04/test_solution.py": [
+ "E76/test_solution.py": [
   "切分方式会改变末尾窗口吗？",
   "Does Chunking Change the Final Window?"
  ],
- "Q01/test_edges.py": [
+ "E59/test_edges.py": [
   "提前结束的行如何剥离提示？",
   "Removing Prompts from Early Completions"
  ],
- "Q01/test_example.py": [
+ "E59/test_example.py": [
   "本地模型的左填充与续写长度",
   "Left Padding and Completion Length in Local Generation"
  ],
- "Q01/test_review.py": [
+ "E59/test_review.py": [
   "结束和填充同号时如何区分？",
   "Distinguishing End Tokens from Padding with Identical IDs"
  ],
- "Q02/corrected_test.py": [
+ "E04/corrected_test.py": [
   "新旧嵌入每列的均值和标准差接近吗？",
   "Do New Embeddings Match the Original Column Means and Standard Deviations?"
  ],
- "Q02/test_edges.py": [
+ "E04/test_edges.py": [
   "单行扩表与逐元素误差累积",
   "Single-Row Expansion and Accumulated Elementwise Errors"
  ],
- "Q02/test_entrypoints.py": [
+ "E04/test_entrypoints.py": [
   "多次扩表后的参数增量与推理维度",
   "Parameter Counts and Inference Shapes After Repeated Expansion"
  ],
- "Q02/test_regression.py": [
+ "E04/test_regression.py": [
   "重载能保留旧输出权重吗？",
   "Do Old Output Weights Survive Reloading?"
  ],
- "Q02/test_review.py": [
+ "E04/test_review.py": [
   "重载后的新词编号与权重共享",
   "Token IDs and Weight Sharing After Reloading"
  ],
- "Q03/test_edges.py": [
+ "E02/test_edges.py": [
   "发现分片损坏后能否定位来源？",
   "Tracing Corruption to the Source Shard"
  ],
- "Q03/test_placement.py": [
+ "E02/test_placement.py": [
   "八字节预算能常驻几个张量？",
   "Which Tensors Fit in Eight Bytes?"
  ],
- "Q03/test_regression.py": [
+ "E02/test_regression.py": [
   "索引与分片不符时如何处理？",
   "Handling Mismatches Between Index and Shards"
  ],
- "Q04/corrected_test.py": [
+ "E01/corrected_test.py": [
   "已有前缀决定续传起点",
   "Resuming After a Partial Download"
  ],
- "Q04/test_chapter.py": [
+ "E01/test_chapter.py": [
   "响应区间错位时保留旧内容",
   "Preserving Existing Data on a Range Mismatch"
  ],
- "Q04/test_fixed.py": [
+ "E01/test_fixed.py": [
   "哪些下载结果可以替换旧文件？",
   "Which Downloads Can Replace Existing Data?"
  ],
- "Q04/test_parallel.py": [
+ "E01/test_parallel.py": [
   "并发下载如何避免重复写入？",
   "Avoiding Duplicate Writes During Concurrent Downloads"
  ],
- "Q05/corrected_test.py": [
+ "E03/corrected_test.py": [
   "旋转位置缩放配置缺了什么？",
   "Detecting Invalid Rotary Scaling Settings"
  ],
- "Q05/test_edges.py": [
+ "E03/test_edges.py": [
   "扩表是否保留原有的权重共享？",
   "Does Expansion Preserve Weight Sharing?"
  ],
- "Q05/test_growth.py": [
+ "E03/test_growth.py": [
   "增长恰好翻倍时能否通过检查？",
   "Testing the Exact Twofold Growth Limit"
  ],
- "Q05/test_regression.py": [
+ "E03/test_regression.py": [
   "位置表缩短与隐藏宽度变化",
   "Shorter Position Tables and Hidden Width Changes"
  ],
- "Q05/test_review.py": [
+ "E03/test_review.py": [
   "配置更新失败后日志会变吗？",
   "Does a Failed Update Change the Log?"
  ],
- "Q06/test_edges.py": [
+ "E12/test_edges.py": [
   "单词元损失与恢复后的下一步",
   "Single-Token Loss and the First Resumed Step"
  ],
- "Q06/test_regression.py": [
+ "E12/test_regression.py": [
   "两侧填充的标签对齐与低精度训练",
   "Label Alignment and Low-Precision Training"
  ],
- "Q06/test_review.py": [
+ "E12/test_review.py": [
   "空白指令应改用哪一栏？",
   "Choosing an Input for Blank Instructions"
  ],
- "Q06/test_review_b.py": [
+ "E12/test_review_b.py": [
   "移位后哪些相邻词元参与损失？",
   "Which Adjacent Tokens Contribute After Shifting?"
  ],
- "Q07/corrected_test.py": [
+ "E45/corrected_test.py": [
   "单步调度与验证子集的标签顺序",
   "One Scheduler Step and Validation Label Order"
  ],
- "Q07/test_edges.py": [
+ "E45/test_edges.py": [
   "末批不满时还要裁剪和更新吗？",
   "Clipping and Updating a Partial Accumulation Window"
  ],
- "Q07/test_regression.py": [
+ "E45/test_regression.py": [
   "恢复训练时跳过已处理的微批",
   "Skipping Completed Microbatches on Resume"
  ],
- "Q08/test_edges.py": [
+ "E53/test_edges.py": [
   "指标落盘失败后步号停在哪里？",
   "Which Step Survives a Failed Metrics Write?"
  ],
- "Q08/test_private.py": [
+ "E53/test_private.py": [
   "多进程下谁记指标、谁存快照？",
   "Which Workers Track Metrics and Save Checkpoints?"
  ],
- "Q08/test_public.py": [
+ "E53/test_public.py": [
   "逐步计时与平均吞吐量核算",
   "Step Timing and Mean Throughput"
  ],
- "Q08/test_recovery.py": [
+ "E53/test_recovery.py": [
   "中断后能否复现连续训练？",
   "Matching Uninterrupted Training After a Failure"
  ],
- "Q08/test_regression.py": [
+ "E53/test_regression.py": [
   "保存也失败时应报告哪个异常？",
   "Which Exception Survives a Checkpoint Failure?"
  ],
- "Q09/corrected_test.py": [
+ "E10/corrected_test.py": [
   "混合标签批次怎样填补缺失行？",
   "Filling Missing Labels in Mixed Batches"
  ],
- "Q09/test_fixed.py": [
+ "E10/test_fixed.py": [
   "忽略行的梯度是否始终为零？",
   "Do Ignored Rows Receive Zero Gradients?"
  ],
- "Q10/test_edges.py": [
+ "E11/test_edges.py": [
   "填充与词元同号时怎样算占用率？",
   "Measuring Occupancy When Tokens Share the Padding ID"
  ],
- "Q10/test_public.py": [
+ "E11/test_public.py": [
   "恰好装满、超长截断与刷新尾块",
   "Exact Fits, Truncation and Flushing the Tail"
  ],
- "Q10/test_retained.py": [
+ "E11/test_retained.py": [
   "按分隔符还原样本检查词元丢失",
   "Recovering Samples to Detect Lost Tokens"
  ],
- "Q10/test_review.py": [
+ "E11/test_review.py": [
   "丢弃比例应当除以哪个总量？",
   "Choosing the Denominator for Discarded Tokens"
  ],
- "Q100/test_boundaries.py": [
+ "E96/test_boundaries.py": [
   "对角半径与极端尺度下的梯度",
   "Diagonal Distances and Gradients at Extreme Scales"
  ],
- "Q100/test_edges.py": [
+ "E96/test_edges.py": [
   "重复采样怎样改变点云质心？",
   "How Repeated Samples Shift the Centroid"
  ],
- "Q100/test_private.py": [
+ "E96/test_private.py": [
   "变长点云的表示宽度与输入梯度",
   "Embedding Width and Gradients Across Point Counts"
  ],
- "Q100/test_public.py": [
+ "E96/test_public.py": [
   "打乱点的次序会改变嵌入吗？",
   "Does Point Order Change the Embedding?"
  ],
- "Q101/test_boundaries.py": [
+ "E109/test_boundaries.py": [
   "填充隔离与倒放视频的顺序差异",
   "Isolating Padding and Detecting Reversed Videos"
  ],
- "Q101/test_edges.py": [
+ "E109/test_edges.py": [
   "中间卷积会放过填充信号吗？",
   "Can Padding Leak Through an Intermediate Convolution?"
  ],
- "Q101/test_private.py": [
+ "E109/test_private.py": [
   "八帧视频的输入梯度",
   "Backpropagating to Eight Input Frames"
  ],
- "Q101/test_public.py": [
+ "E109/test_public.py": [
   "视频批量与输出特征宽度",
   "Video Batch Size and Output Width"
  ],
- "Q102/test_boundaries.py": [
+ "E102/test_boundaries.py": [
   "预算不足时如何约束模态分配？",
   "Modality Limits Under Tight Budgets"
  ],
- "Q102/test_edges.py": [
+ "E102/test_edges.py": [
   "图像配满后零分模态如何分配？",
   "Allocating Residual Capacity Among Zero-Score Modalities"
  ],
- "Q102/test_private.py": [
+ "E102/test_private.py": [
   "总预算利用率与图像分支梯度",
   "Budget Utilization and Image Gradients"
  ],
- "Q102/test_public.py": [
+ "E102/test_public.py": [
   "仅有图像时分配上限是否生效？",
   "Enforcing the Image-Only Allocation Limit"
  ],
- "Q103/test_corrected_public.py": [
+ "E88/test_corrected_public.py": [
   "单位嵌入与双向损失梯度",
   "Unit Embeddings and Bidirectional Loss Gradients"
  ],
- "Q103/test_edges.py": [
+ "E88/test_edges.py": [
   "困难负例会改变召回分母吗？",
   "Do Hard Negatives Change the Recall Denominator?"
  ],
- "Q103/test_empty_width.py": [
+ "E88/test_empty_width.py": [
   "零宽嵌入与空批次应拒绝",
   "Rejecting Zero-Width Embeddings and Empty Batches"
  ],
- "Q103/test_private.py": [
+ "E88/test_private.py": [
   "每行两个困难负例与前三名检索",
   "Two Hard Negatives and Top-Three Retrieval"
  ],
- "Q103/test_regression.py": [
+ "E88/test_regression.py": [
   "多一个负例会增加多少损失？",
   "How Much Loss Does Another Negative Add?"
  ],
- "Q104/test_boundaries.py": [
+ "E103/test_boundaries.py": [
   "缺少模态时融合权重跟谁走？",
   "Matching Fusion Weights to Available Modalities"
  ],
- "Q104/test_corrected_public.py": [
+ "E103/test_corrected_public.py": [
   "只改图像适配器会影响文本吗？",
   "Does Updating the Image Adapter Affect Text?"
  ],
- "Q104/test_edges.py": [
+ "E103/test_edges.py": [
   "第二次反传能否到达第一个因子？",
   "Does the Second Backward Pass Reach Both Factors?"
  ],
- "Q104/test_private.py": [
+ "E103/test_private.py": [
   "适配器的梯度隔离与秩开销",
   "Adapter Gradient Isolation and Parameter Cost by Rank"
  ],
- "Q104/test_regression.py": [
+ "E103/test_regression.py": [
   "初始增量为零时哪个因子有梯度？",
   "Which Factor Gets the First Gradient?"
  ],
- "Q11/corrected_test.py": [
+ "E61/corrected_test.py": [
   "贪心生成遇到结束符就停吗？",
   "Does Greedy Decoding Stop at the End Token?"
  ],
- "Q11/test_chapter.py": [
+ "E61/test_chapter.py": [
   "停止串重叠时何时能输出首词？",
   "Releasing the First Token with Overlapping Stop Sequences"
  ],
- "Q11/test_edges.py": [
+ "E61/test_edges.py": [
   "无可选词元与负分重复惩罚",
   "Empty Candidate Sets and Penalties on Negative Scores"
  ],
- "Q11/test_regression.py": [
+ "E61/test_regression.py": [
   "束搜索流式输出何时可以提交？",
   "When Can Beam Search Stream a Prefix?"
  ],
- "Q11/test_review_b.py": [
+ "E61/test_review_b.py": [
   "解码参数的类型与有限性检查",
   "Type and Finiteness Checks for Decoding Parameters"
  ],
- "Q12/test_denominator.py": [
+ "E60/test_denominator.py": [
   "填充比例以真实词元数为分母",
   "Counting Padding per Real Token"
  ],
- "Q12/test_edges.py": [
+ "E60/test_edges.py": [
   "自适应组批后重复提示如何归位？",
   "Restoring Duplicate Prompts After Adaptive Batching"
  ],
- "Q12/test_regression.py": [
+ "E60/test_regression.py": [
   "反转字符串能否保留末尾真实零？",
   "Preserving Genuine Trailing Zeros During Reversal"
  ],
- "Q12/test_review_b.py": [
+ "E60/test_review_b.py": [
   "有效长度为零时还原空串",
   "Decoding an Explicit Length of Zero"
  ],
- "Q13/test_edges.py": [
+ "E62/test_edges.py": [
   "缓存刚满与溢出时分别重算多少？",
   "Recomputation at Capacity and After Overflow"
  ],
- "Q13/test_entrypoints.py": [
+ "E62/test_entrypoints.py": [
   "多轮缓存复用与系统前缀保留",
   "Cache Reuse and System Prefixes Across Turns"
  ],
- "Q13/test_regression.py": [
+ "E62/test_regression.py": [
   "截断后的缓存能否对齐全量重算？",
   "Matching Truncated Caches to Full Recomputation"
  ],
- "Q13/test_review.py": [
+ "E62/test_review.py": [
   "前向中断后保留历史并重建缓存",
   "Rebuilding the Cache After a Failed Forward Pass"
  ],
- "Q13/test_review_b.py": [
+ "E62/test_review_b.py": [
   "系统前缀能否单独提供初始上下文？",
   "Can a System Prefix Supply All Initial Context?"
  ],
- "Q14/test_edges.py": [
+ "E63/test_edges.py": [
   "长提示同批时短提示还剩几步？",
   "How Longer Prompts Reduce the Batch Generation Budget"
  ],
- "Q14/test_regression.py": [
+ "E63/test_regression.py": [
   "重复生成的逐行长度与填充方向",
   "Per-Row Lengths and Padding Across Repeated Runs"
  ],
- "Q14/test_review.py": [
+ "E63/test_review.py": [
   "重跑结果从哪个词元开始不同？",
   "Finding the First Token That Differs Between Runs"
  ],
- "Q15/test_contract.py": [
+ "E14/test_contract.py": [
   "掩码、偏置与丢弃后的实际权重",
   "Masks, Biases and Weights After Dropout"
  ],
- "Q15/test_edges.py": [
+ "E14/test_edges.py": [
   "掩码相交后哪个值向量还有梯度？",
   "Which Value Receives Gradients After Masks Intersect?"
  ],
- "Q15/test_mask_boundary.py": [
+ "E14/test_mask_boundary.py": [
   "全遮行反传与半精度大分数",
   "Fully Masked Gradients and Large Half-Precision Scores"
  ],
- "Q15/test_public.py": [
+ "E14/test_public.py": [
   "异长输入的形状与方阵的因果遮挡",
   "Shapes for Unequal Lengths and Causal Masking on Square Scores"
  ],
- "Q15/test_reference.py": [
+ "E14/test_reference.py": [
   "逐项对照参考输出与注意力权重",
   "Comparing Outputs and Attention Weights Against a Reference"
  ],
- "Q15/test_review.py": [
+ "E14/test_review.py": [
   "偏置在转换或相加时溢出",
   "Bias Overflow During Conversion and Addition"
  ],
- "Q15/test_walkthrough.py": [
+ "E14/test_walkthrough.py": [
   "事后遮挡为什么会留下错误分母？",
   "How Late Masking Corrupts the Denominator"
  ],
- "Q16/test_edges.py": [
+ "E18/test_edges.py": [
   "平均权重能发现注意力头错配吗？",
   "Can Mean Weights Reveal Swapped Heads?"
  ],
- "Q16/test_inner.py": [
+ "E18/test_inner.py": [
   "六维内部表示怎样投影回五维？",
   "Projecting Six Internal Features Back to Five"
  ],
- "Q16/test_private.py": [
+ "E18/test_private.py": [
   "交叉注意力与多维掩码对照",
   "Cross-Attention and Multidimensional Masks Against PyTorch"
  ],
- "Q16/test_public.py": [
+ "E18/test_public.py": [
   "两种布局下的未来位置与填充列",
   "Future Positions and Padding Under Both Layouts"
  ],
- "Q16/test_regression.py": [
+ "E18/test_regression.py": [
   "放大输入后合并投影能否对齐？",
   "Comparing Packed Projections on Large Inputs"
  ],
- "Q16/test_review.py": [
+ "E18/test_review.py": [
   "全遮行投影后为什么还有偏置？",
   "Why Does Projection Bias Survive Full Masking?"
  ],
- "Q16/test_review_b.py": [
+ "E18/test_review_b.py": [
   "临时投影层会沿用查询精度吗？",
   "Does the Temporary Layer Preserve Query Precision?"
  ],
- "Q17/corrected_test.py": [
+ "E16/corrected_test.py": [
   "因果掩码如何叠加填充列？",
   "Combining a Causal Mask with Padding Columns"
  ],
- "Q17/test_edges.py": [
+ "E16/test_edges.py": [
   "直接加零一掩码会泄露未来吗？",
   "Can Adding a Binary Mask Leak Future Tokens?"
  ],
- "Q17/test_regression.py": [
+ "E16/test_regression.py": [
   "只遮键与同时遮查询的区别",
   "Masking Keys Alone or Also Masking Queries"
  ],
- "Q17/test_review.py": [
+ "E16/test_review.py": [
   "零长度与负长度的处理边界",
   "Zero Versus Negative Sequence Length"
  ],
- "Q18/corrected_test.py": [
+ "E15/corrected_test.py": [
   "极小分数何时给出均匀概率？",
   "When Do Tiny Scores Produce Uniform Probabilities?"
  ],
- "Q18/test_edges.py": [
+ "E15/test_edges.py": [
   "先降精度会抹平分数差吗？",
   "Can Casting Before Centering Create Ties?"
  ],
- "Q18/test_regression.py": [
+ "E15/test_regression.py": [
   "低温下普通概率与对数概率对照",
   "Comparing Probabilities and Log Probabilities at Low Temperature"
  ],
- "Q18/test_review.py": [
+ "E15/test_review.py": [
   "极低温时并列最大项如何分配？",
   "Sharing Probability Among Tied Maxima at Very Low Temperatures"
  ],
- "Q18/test_review_b.py": [
+ "E15/test_review_b.py": [
   "有限分数相减也会溢出吗？",
   "Can Subtracting Finite Scores Overflow?"
  ],
- "Q19/test_edges.py": [
+ "E20/test_edges.py": [
   "共享值投影如何累加两头梯度？",
   "Summing Two Heads’ Gradients at a Shared Value Projection"
  ],
- "Q19/test_mask_boundary.py": [
+ "E20/test_mask_boundary.py": [
   "全遮行的投影结果与反传",
   "Output Projection and Backpropagation on Fully Masked Rows"
  ],
- "Q19/test_public.py": [
+ "E20/test_public.py": [
   "共享一组键值能省多少参数？",
   "How Many Parameters Does Sharing Keys and Values Save?"
  ],
- "Q19/test_retained.py": [
+ "E20/test_retained.py": [
   "单头键值广播与因果隔离",
   "Broadcasting One Key-Value Head Without Future Leakage"
  ],
- "Q19/test_review.py": [
+ "E20/test_review.py": [
   "不同维数的全遮掩码是否等效？",
   "Do Fully Blocking Masks Agree Across Ranks?"
  ],
- "Q20/corrected_test.py": [
+ "E21/corrected_test.py": [
   "用单位基向量读出注意力权重",
   "Reading Attention Weights from Basis Vectors"
  ],
- "Q20/test_edges.py": [
+ "E21/test_edges.py": [
   "值梯度会按共享次数累加吗？",
   "Do Value Gradients Scale with the Sharing Count?"
  ],
- "Q20/test_regression.py": [
+ "E21/test_regression.py": [
   "两种实现都拒绝零个键值头",
   "Rejecting Zero Key-Value Heads in Both Implementations"
  ],
- "Q20/test_review.py": [
+ "E21/test_review.py": [
   "半精度大分数下的分组与梯度",
   "Head Groups and Gradients with Large Half-Precision Scores"
  ],
- "Q20/test_review_b.py": [
+ "E21/test_review_b.py": [
   "头数的整数限制与零宽度输入",
   "Integer Head Counts and Zero-Width Inputs"
  ],
- "Q21/corrected_test.py": [
+ "E22/corrected_test.py": [
   "注意力和残差丢弃何时生效？",
   "When Are Attention and Residual Dropout Active?"
  ],
- "Q21/test_edges.py": [
+ "E22/test_edges.py": [
   "用输出偏置区分两处丢弃",
   "Distinguishing Two Dropout Sites Using Output Bias"
  ],
- "Q21/test_regression.py": [
+ "E22/test_regression.py": [
   "整型全遮掩码下的残差梯度",
   "Residual Gradients Under an Integer Blocking Mask"
  ],
- "Q21/test_review.py": [
+ "E22/test_review.py": [
   "两处全丢弃时残差能否保留输入？",
   "Does the Residual Preserve Inputs Under Complete Dropout?"
  ],
- "Q22/test_alignment.py": [
+ "E23/test_alignment.py": [
   "长键短查询的两种因果对齐",
   "Two Causal Alignments for Short Queries and Long Keys"
  ],
- "Q22/test_edges.py": [
+ "E23/test_edges.py": [
   "内存耗尽时应该切换后端吗？",
   "Should Allocation Failures Trigger Backend Fallback?"
  ],
- "Q22/test_private.py": [
+ "E23/test_private.py": [
   "强制选定后端与自动回退对照",
   "Forced Backend Selection and Automatic Fallback"
  ],
- "Q22/test_public.py": [
+ "E23/test_public.py": [
   "记录的后端与实际执行是否一致？",
   "Matching Reported and Executed Attention Backends"
  ],
- "Q22/test_regression.py": [
+ "E23/test_regression.py": [
   "两个快速后端先后失效怎么办？",
   "Recovering When Both Accelerated Backends Fail"
  ],
- "Q22/test_review.py": [
+ "E23/test_review.py": [
   "跨后端核对两种对齐的可见键数",
   "Comparing Visible Key Counts Across Backends and Alignments"
  ],
- "Q22/test_review_b.py": [
+ "E23/test_review_b.py": [
   "极小有限偏置与负无穷的区别",
   "Distinguishing a Large Negative Bias from Negative Infinity"
  ],
- "Q23/corrected_test.py": [
+ "E26/corrected_test.py": [
   "连续五步更新后的梯度与输出",
   "Gradients and Outputs Across Five Updates"
  ],
- "Q23/test_edges.py": [
+ "E26/test_edges.py": [
   "注意力全遮后门控分支还工作吗？",
   "Do Gates Still Work When Attention Is Blocked?"
  ],
- "Q23/test_prefix.py": [
+ "E26/test_prefix.py": [
   "改变末词能否影响前缀与梯度？",
   "Checking Prefix Independence Through Outputs and Gradients"
  ],
- "Q23/test_reference.py": [
+ "E26/test_reference.py": [
   "逐位置因果性与增量生成对照",
   "Positionwise Causality and Incremental Generation"
  ],
- "Q23/test_regression.py": [
+ "E26/test_regression.py": [
   "没有可见键时解码块能否反传？",
   "Backpropagating Through a Decoder with No Visible Keys"
  ],
- "Q23/test_review_b.py": [
+ "E26/test_review_b.py": [
   "构造维度与运行时输入宽度检查",
   "Validating Layer Dimensions and Runtime Input Width"
  ],
- "Q24/test_edges.py": [
+ "E27/test_edges.py": [
   "最后一个有效源词与填充列的梯度",
   "Gradients at the Last Valid Source Token and Padding"
  ],
- "Q24/test_mask_boundary.py": [
+ "E27/test_mask_boundary.py": [
   "批量等于时间长度会混淆掩码轴吗？",
   "Disambiguating Masks When Batch and Time Lengths Match"
  ],
- "Q24/test_public.py": [
+ "E27/test_public.py": [
   "源端与目标端不等长时的两端梯度",
   "Gradients for Unequal Source and Target Lengths"
  ],
- "Q24/test_retained.py": [
+ "E27/test_retained.py": [
   "改动编码器输出会影响解码器吗？",
   "Does Changing Encoder Memory Affect the Decoder?"
  ],
- "Q24/test_review.py": [
+ "E27/test_review.py": [
   "特征宽度能被头数整除吗？",
   "Checking Feature Width Divisibility by Head Count"
  ],
- "Q24/test_review_b.py": [
+ "E27/test_review_b.py": [
   "同一份编码能否广播到两条目标？",
   "Rejecting Shared Encoder Memory Across Different Batch Sizes"
  ],
- "Q25/test_edges.py": [
+ "E24/test_edges.py": [
   "联合归一化会让梯度跨位置吗？",
   "Do Shared Normalization Axes Couple Gradients Across Positions?"
  ],
- "Q25/test_precision.py": [
+ "E24/test_precision.py": [
   "半精度大数归一化与零行反传",
   "Normalizing Large Half-Precision Values and Backpropagating Through Zeros"
  ],
- "Q25/test_public.py": [
+ "E24/test_public.py": [
   "常量输入如何区分两种归一化？",
   "Distinguishing Normalization Methods with Constant Inputs"
  ],
- "Q25/test_retained.py": [
+ "E24/test_retained.py": [
   "多轴归一化的输出与二阶梯度",
   "Outputs and Second Derivatives Across Multiple Normalized Axes"
  ],
- "Q25/test_review.py": [
+ "E24/test_review.py": [
   "极小稳定项能否保护零行梯度？",
   "Can a Tiny Epsilon Protect Zero-Row Gradients?"
  ],
- "Q25/test_review_b.py": [
+ "E24/test_review_b.py": [
   "先缩放再平方能避免溢出吗？",
   "Does Scaling Before Squaring Prevent Overflow?"
  ],
- "Q26/test_edges.py": [
+ "E46/test_edges.py": [
   "重算多记了一次批次吗？",
   "Does recomputation count a batch twice?"
  ],
- "Q26/test_public.py": [
+ "E46/test_public.py": [
   "分段数怎样影响梯度与显存？",
   "How segmentation affects gradients and memory"
  ],
- "Q26/test_retained.py": [
+ "E46/test_retained.py": [
   "浅层与深层网络的重算对照",
   "Checkpointing shallow and deep networks"
  ],
- "Q26/test_review.py": [
+ "E46/test_review.py": [
   "同一层连用两次怎样累积梯度？",
   "Gradients through two calls to one layer"
  ],
- "Q27/test_edges.py": [
+ "E19/test_edges.py": [
   "逐头掩码能凭空增加行吗？",
   "Can per-head masks add rows?"
  ],
- "Q27/test_mask_boundary.py": [
+ "E19/test_mask_boundary.py": [
   "空行梯度与半精度点积溢出",
   "Empty-row gradients and half-precision overflow"
  ],
- "Q27/test_public.py": [
+ "E19/test_public.py": [
   "自注意力与交叉注意力的输出形状",
   "Self-attention and cross-attention output shapes"
  ],
- "Q27/test_retained.py": [
+ "E19/test_retained.py": [
   "核对缩放权重与未来位置遮挡",
   "Scaled weights and causal masking"
  ],
- "Q27/test_review.py": [
+ "E19/test_review.py": [
   "不同批量的查询与键能配对吗？",
   "Can queries and keys use different batch sizes?"
  ],
- "Q28/test_edges.py": [
+ "E25/test_edges.py": [
   "空行计入平均值与大数归一化",
   "Averaging empty rows and normalizing large values"
  ],
- "Q28/test_private.py": [
+ "E25/test_private.py": [
   "归一化位置怎样影响训练？",
   "How normalization placement affects training"
  ],
- "Q28/test_public.py": [
+ "E25/test_public.py": [
   "从单个子层到残差块的梯度",
   "Gradient flow from sublayers through residual blocks"
  ],
- "Q28/test_regression.py": [
+ "E25/test_regression.py": [
   "序列为空时七项指标是多少？",
   "Seven metrics for an empty sequence"
  ],
- "Q28/test_review.py": [
+ "E25/test_review.py": [
   "单个输出的标准差与零头数",
   "Single-value deviation and invalid head counts"
  ],
- "Q28/test_review_b.py": [
+ "E25/test_review_b.py": [
   "求和为什么会掩盖投影梯度？",
   "Why summing can hide projection gradients"
  ],
- "Q29/corrected_test.py": [
+ "E28/corrected_test.py": [
   "位置编号与旋转表容量",
   "Position IDs and rotation table capacity"
  ],
- "Q29/test_chapter.py": [
+ "E28/test_chapter.py": [
   "首个分量应转向哪一维？",
   "Where does the first component rotate?"
  ],
- "Q29/test_edges.py": [
+ "E28/test_edges.py": [
   "两条请求反向查表能对齐吗？",
   "Opposite lookup orders across requests"
  ],
- "Q29/test_regression.py": [
+ "E28/test_regression.py": [
   "只转前半段会改变后半段吗？",
   "Does partial rotation change the untouched half?"
  ],
- "Q29/test_review.py": [
+ "E28/test_review.py": [
   "频率基数过小会怎样？",
   "What if the frequency base underflows?"
  ],
- "Q29/test_review_b.py": [
+ "E28/test_review_b.py": [
   "旋转前查询与键能否一一对应？",
   "Matching queries and keys before rotation"
  ],
- "Q30/test_chapter.py": [
+ "E29/test_chapter.py": [
   "分段旋转能复现整段结果吗？",
   "Chunked rotation versus a full sequence"
  ],
- "Q30/test_edges.py": [
+ "E29/test_edges.py": [
   "旧键怎样暴露位置重置错误？",
   "How a cached key reveals a position reset"
  ],
- "Q30/test_offsets.py": [
+ "E29/test_offsets.py": [
   "按请求偏移并避免重复旋转",
   "Per-request offsets without rotating cached keys twice"
  ],
- "Q30/test_public.py": [
+ "E29/test_public.py": [
   "续写时旋转能保持向量长度吗？",
   "Does rotation preserve norms during decoding?"
  ],
- "Q30/test_reference.py": [
+ "E29/test_reference.py": [
   "按公式验算相对位置点积",
   "Checking relative-position dot products by formula"
  ],
- "Q30/test_review.py": [
+ "E29/test_review.py": [
   "两种实现如何处理过小基数？",
   "Tiny frequency bases in both implementations"
  ],
- "Q31/test_edges.py": [
+ "E31/test_edges.py": [
   "序列变短后角度会还原吗？",
   "Do angles reset when the sequence shrinks?"
  ],
- "Q31/test_public.py": [
+ "E31/test_public.py": [
   "三种扩窗方案怎样改变角度？",
   "How three scaling methods change rotation angles"
  ],
- "Q31/test_retained.py": [
+ "E31/test_retained.py": [
   "缩放公式、长序列与批次隔离",
   "Scaling formulas, long sequences and batch isolation"
  ],
- "Q31/test_scales.py": [
+ "E31/test_scales.py": [
   "用复数旋转核对梯度与扩窗上限",
   "Complex rotation, gradients and window limits"
  ],
- "Q32/test_boundary_review.py": [
+ "E32/test_boundary_review.py": [
   "缩放前半精度点积会溢出吗？",
   "Can half-precision dot products overflow before scaling?"
  ],
- "Q32/test_chapter.py": [
+ "E32/test_chapter.py": [
   "清零内容分数后偏置朝哪边？",
   "Bias direction with content scores set to zero"
  ],
- "Q32/test_edges.py": [
+ "E32/test_edges.py": [
   "放大未来值会改变首位输出吗？",
   "Can a larger future value change the first output?"
  ],
- "Q32/test_reference.py": [
+ "E32/test_reference.py": [
   "逐头核对斜率与距离偏置",
   "Checking slopes and distance bias across heads"
  ],
- "Q32/test_regression.py": [
+ "E32/test_regression.py": [
   "相同内容下权重如何随距离变化？",
   "How weights vary with distance for identical content"
  ],
- "Q32/test_review.py": [
+ "E32/test_review.py": [
   "查询宽度为零能参与计算吗？",
   "Can queries have zero feature width?"
  ],
- "Q32/test_sign.py": [
+ "E32/test_sign.py": [
   "首尾权重比与未来键遮挡",
   "Endpoint weight ratios and masked future keys"
  ],
- "Q33/corrected_test.py": [
+ "E33/corrected_test.py": [
   "线性读出与平方和的二阶导数",
   "Second derivatives of linear and squared readouts"
  ],
- "Q33/test_edges.py": [
+ "E33/test_edges.py": [
   "多头展开次序与低精度相位",
   "Head ordering and low-precision phases"
  ],
- "Q33/test_regression.py": [
+ "E33/test_regression.py": [
   "乱序编号能逐批查对位置吗？",
   "Shuffled position lookups across batches"
  ],
- "Q33/test_review.py": [
+ "E33/test_review.py": [
   "大位置编号还能区分相邻两步吗？",
   "Distinguishing adjacent positions at large offsets"
  ],
- "Q34/test_edges.py": [
+ "E34/test_edges.py": [
   "乱序重复坐标怎样查找行列角度？",
   "Row and column angles for repeated coordinates"
  ],
- "Q34/test_task.py": [
+ "E34/test_task.py": [
   "改变列号会影响行分量吗？",
   "Does changing columns affect row components?"
  ],
- "Q35/test_edges.py": [
+ "E35/test_edges.py": [
   "目标错位与查表越界后的缓存",
   "Target alignment and cache integrity after overflow"
  ],
- "Q35/test_task.py": [
+ "E35/test_task.py": [
   "前缀一致性与推理后的反向传播",
   "Prefix consistency and backpropagation after inference"
  ],
- "Q36/corrected_test.py": [
+ "E77/corrected_test.py": [
   "分页写入与指定精度读回",
   "Paged writes and readback at the requested precision"
  ],
- "Q36/test_edges.py": [
+ "E77/test_edges.py": [
   "回收页再分配会串写吗？",
   "Can reused pages mix independent sequences?"
  ],
- "Q36/test_regression.py": [
+ "E77/test_regression.py": [
   "追加失败后页尾还完好吗？",
   "Does a failed append leave unused slots intact?"
  ],
- "Q37/corrected_test.py": [
+ "E78/corrected_test.py": [
   "八条等长序列占用多少缓存？",
   "Cache size for eight equal-length sequences"
  ],
- "Q37/test_budget.py": [
+ "E78/test_budget.py": [
   "显存少一字节还能放两条吗？",
   "Can two sequences fit with one byte less?"
  ],
- "Q37/test_edges.py": [
+ "E78/test_edges.py": [
   "取整后的平均用量能推出总量吗？",
   "Can a rounded average recover total memory?"
  ],
- "Q37/test_regression.py": [
+ "E78/test_regression.py": [
   "按实际长度存储能省多少？",
   "How much memory does unpadded storage save?"
  ],
- "Q38/corrected_test.py": [
+ "E64/corrected_test.py": [
   "核采样保留的集合足够小吗？",
   "Does nucleus sampling keep the smallest sufficient set?"
  ],
- "Q38/test_cutoff.py": [
+ "E64/test_cutoff.py": [
   "先取前几名会改变累计概率吗？",
   "How top-k changes cumulative probabilities"
  ],
- "Q38/test_edges.py": [
+ "E64/test_edges.py": [
   "候选上限超过词表还会截断吗？",
   "Does nucleus filtering survive an oversized top-k?"
  ],
- "Q38/test_extreme_temperature.py": [
+ "E64/test_extreme_temperature.py": [
   "极低温下并列第一怎样分配概率？",
   "Tied maxima at extremely low temperatures"
  ],
- "Q38/test_reference.py": [
+ "E64/test_reference.py": [
   "组合过滤、批量采样与种子复现",
   "Combined filters and reproducible batch sampling"
  ],
- "Q38/test_regression.py": [
+ "E64/test_regression.py": [
   "哪些采样参数应在构造时拒绝？",
   "Rejecting invalid sampling parameters at construction"
  ],
- "Q38/test_review.py": [
+ "E64/test_review.py": [
   "高温抹平概率后按什么排序？",
   "Ranking when high temperature rounds probabilities to a tie"
  ],
- "Q39/test_edges.py": [
+ "E65/test_edges.py": [
   "所有词都出现过时哪种惩罚有效？",
   "Which penalties matter once every token has appeared?"
  ],
- "Q39/test_example.py": [
+ "E65/test_example.py": [
   "交换惩罚顺序会改变分数吗？",
   "Does penalty order change the score?"
  ],
- "Q39/test_ids.py": [
+ "E65/test_ids.py": [
   "类型提升前先查历史编号",
   "Validating history IDs before type promotion"
  ],
- "Q40/test_edges.py": [
+ "E66/test_edges.py": [
   "上界同分时能提前停止吗？",
   "Can search stop when the bound ties?"
  ],
- "Q40/test_example.py": [
+ "E66/test_example.py": [
   "长度归一化会颠倒排名吗？",
   "Can length normalization reverse the ranking?"
  ],
- "Q40/test_support.py": [
+ "E66/test_support.py": [
   "只剩一条合法路径时返回几条？",
   "Returning a single legal path when three were requested"
  ],
- "Q41/test_edges.py": [
+ "E68/test_edges.py": [
   "同一段文字为何需要两条搜索路径？",
   "Two search paths for the same text"
  ],
- "Q41/test_example.py": [
+ "E68/test_example.py": [
   "正则与允许词表的交集有解吗？",
   "Can a regex and vocabulary constraint both hold?"
  ],
- "Q41/test_limits.py": [
+ "E68/test_limits.py": [
   "根节点也会消耗搜索预算吗？",
   "Does the root consume search budget?"
  ],
- "Q42/test_edges.py": [
+ "E13/test_edges.py": [
   "单篇困惑度溢出后还能汇总吗？",
   "Pooling losses when one document’s perplexity overflows"
  ],
- "Q42/test_fixed.py": [
+ "E13/test_fixed.py": [
   "拼接文档后怎样按有效词加权？",
   "Weighting valid tokens across packed documents"
  ],
- "Q42/test_nonfinite.py": [
+ "E13/test_nonfinite.py": [
   "异常分数在忽略行还会反传吗？",
   "Do ignored nonfinite scores affect gradients?"
  ],
- "Q42/test_shift.py": [
+ "E13/test_shift.py": [
   "滑窗移位会跨文档计分吗？",
   "Do shifted windows score across document boundaries?"
  ],
- "Q43/test_edges.py": [
+ "E47/test_edges.py": [
   "撤销缩放后联合裁剪权重与偏置",
   "Clipping weights and bias together after unscaling"
  ],
- "Q43/test_example.py": [
+ "E47/test_example.py": [
   "连续溢出后动量和更新能否恢复？",
   "Momentum and recovery after consecutive overflows"
  ],
- "Q43/test_growth.py": [
+ "E47/test_growth.py": [
   "异常损失也会重置增长计数吗？",
   "Does loss overflow reset the growth counter?"
  ],
- "Q44/test_cursor.py": [
+ "E54/test_cursor.py": [
   "累积次数与恢复游标必须是整数吗？",
   "Integer checks for accumulation and resume positions"
  ],
- "Q44/test_edges.py": [
+ "E54/test_edges.py": [
   "两次恢复能否复用同一份快照？",
   "Can the same snapshot be restored twice?"
  ],
- "Q44/test_example.py": [
+ "E54/test_example.py": [
   "恢复时如何保留尚未提交的梯度？",
   "Resuming with uncommitted gradients"
  ],
- "Q45/test_edges.py": [
+ "E49/test_edges.py": [
   "没有参数分片也要贡献梯度吗？",
   "Do workers without parameters still contribute gradients?"
  ],
- "Q45/test_example.py": [
+ "E49/test_example.py": [
   "分片更新与集中式更新的两步对照",
   "Two sharded steps against centralized Adam"
  ],
- "Q45/test_overflow.py": [
+ "E49/test_overflow.py": [
   "末尾溢出时能提交前面分片吗？",
   "Does a late overflow block every shard?"
  ],
- "Q46/test_edges.py": [
+ "E50/test_edges.py": [
   "唯一的样本在无参数进程上怎么办？",
   "One sample on a worker without parameters"
  ],
- "Q46/test_example.py": [
+ "E50/test_example.py": [
   "分片和批量都不等时的更新",
   "Uneven shards and unequal local batch sizes"
  ],
- "Q46/test_swap.py": [
+ "E50/test_swap.py": [
   "等长分片换序能被形状检查发现吗？",
   "Can shape checks detect swapped equal-length shards?"
  ],
- "Q47/test_edges.py": [
+ "E55/test_edges.py": [
   "改名后同步失败还能重试覆盖吗？",
   "Can retries overwrite a checkpoint after sync failure?"
  ],
- "Q47/test_example.py": [
+ "E55/test_example.py": [
   "改名前中断能看到哪个版本？",
   "Which version survives interruption before rename?"
  ],
- "Q47/test_headers.py": [
+ "E55/test_headers.py": [
   "布尔值能冒充步号和版本号吗？",
   "Can Boolean values pass as steps or versions?"
  ],
- "Q48/test_edges.py": [
+ "E56/test_edges.py": [
   "重新设种子为何看似恢复成功？",
   "Why reseeding can look like successful recovery"
  ],
- "Q48/test_example.py": [
+ "E56/test_example.py": [
   "恢复后逐次对照五次更新",
   "Comparing five updates after recovery"
  ],
- "Q48/test_order.py": [
+ "E56/test_order.py": [
   "数据换序后还能恢复抽样状态吗？",
   "Restoring sampler state after a change in data order"
  ],
- "Q49/test_edges.py": [
+ "E57/test_edges.py": [
   "按模型宽度选择可恢复版本",
   "Selecting compatible checkpoints by model width"
  ],
- "Q49/test_example.py": [
+ "E57/test_example.py": [
   "新版本损坏时逐级回退",
   "Falling back past damaged checkpoints"
  ],
- "Q49/test_headers.py": [
+ "E57/test_headers.py": [
   "步号和版本错误如何触发回退？",
   "Falling back on invalid steps and versions"
  ],
- "Q50/test_edges.py": [
+ "E52/test_edges.py": [
   "迟到的零词报告会拖慢吞吐吗？",
   "Can a late zero-token report reduce throughput?"
  ],
- "Q50/test_example.py": [
+ "E52/test_example.py": [
   "乱序和重复报告怎样进入统计窗口？",
   "Windowing out-of-order and duplicate reports"
  ],
- "Q51/test_edges.py": [
+ "E89/test_edges.py": [
   "展开通道后梯度回到哪些像素？",
   "Tracing gradients through flattened image channels"
  ],
- "Q51/test_example.py": [
+ "E89/test_example.py": [
   "图块投影与位置向量如何相加？",
   "Adding position vectors to projected image patches"
  ],
- "Q51/test_order.py": [
+ "E89/test_order.py": [
   "用左上像素追踪图块次序",
   "Tracking patch order with corner pixels"
  ],
- "Q52/test_boundaries.py": [
+ "E85/test_boundaries.py": [
   "不均匀分块能复现双向梯度吗？",
   "Matching both gradients across unequal blocks"
  ],
- "Q52/test_edges.py": [
+ "E85/test_edges.py": [
   "尾批较短会抬高样本权重吗？",
   "Does a short final batch overweight its examples?"
  ],
- "Q52/test_example.py": [
+ "E85/test_example.py": [
   "手算双向交叉熵并对照分片",
   "Bidirectional cross-entropy by hand and by shard"
  ],
- "Q53/test_edges.py": [
+ "E90/test_edges.py": [
   "改动一个图块会干扰其他图块吗？",
   "Does changing one patch affect another?"
  ],
- "Q53/test_example.py": [
+ "E90/test_example.py": [
   "线性、多层与门控投影对照",
   "Comparing linear, multilayer and gated projections"
  ],
- "Q53/test_width.py": [
+ "E90/test_width.py": [
   "投影宽度必须是正整数吗？",
   "Requiring a positive integer projection width"
  ],
- "Q54/test_edges.py": [
+ "E91/test_edges.py": [
   "忽略图块标签后梯度从哪里来？",
   "How ignored image positions still receive gradients"
  ],
- "Q54/test_example.py": [
+ "E91/test_example.py": [
   "相邻图像怎样替换文本占位符？",
   "Replacing adjacent image placeholders in text"
  ],
- "Q55/test_edges.py": [
+ "E86/test_edges.py": [
   "没有正例的整行还有梯度吗？",
   "Do rows without positives contribute gradients?"
  ],
- "Q55/test_example.py": [
+ "E86/test_example.py": [
   "同一分数改标负例会损失多少？",
   "Loss after relabeling a positive pair as negative"
  ],
- "Q55/test_reduction.py": [
+ "E86/test_reduction.py": [
   "多正例下不同损失的梯度对照",
   "Comparing loss gradients with multiple positives"
  ],
- "Q56/test_edges.py": [
+ "E97/test_edges.py": [
   "改动答案会改变预测它的分数吗？",
   "Does editing an answer change its preceding scores?"
  ],
- "Q56/test_empty.py": [
+ "E97/test_empty.py": [
   "没有目标时零损失能反传吗？",
   "Backpropagating zero loss with no targets"
  ],
- "Q56/test_example.py": [
+ "E97/test_example.py": [
   "图像展开后的因果顺序与视觉梯度",
   "Causal order and visual gradients after image expansion"
  ],
- "Q56/test_labels.py": [
+ "E97/test_labels.py": [
   "移位前核对标签范围与图像精度",
   "Label bounds and image precision before shifting"
  ],
- "Q57/test_edges.py": [
+ "E98/test_edges.py": [
   "填充图块含无效数会污染梯度吗？",
   "Can NaN padding contaminate visual gradients?"
  ],
- "Q57/test_example.py": [
+ "E98/test_example.py": [
   "打开门控后文本输出怎样变化？",
   "How opening the gate changes text outputs"
  ],
- "Q57/test_types.py": [
+ "E98/test_types.py": [
   "无可见图块还要检查类型吗？",
   "Type checks when every patch is hidden"
  ],
- "Q57/test_validity.py": [
+ "E98/test_validity.py": [
   "空图像与零门控的梯度有何不同？",
   "Gate gradients with empty images versus zero gates"
  ],
- "Q58/test_boundary_review.py": [
+ "E99/test_boundary_review.py": [
   "半精度大分数与无效图块遮挡",
   "Large half-precision scores and masked NaN patches"
  ],
- "Q58/test_constant_values.py": [
+ "E99/test_constant_values.py": [
   "复制常量图块会改变读数吗？",
   "Does duplicating constant patches change the readout?"
  ],
- "Q58/test_edges.py": [
+ "E99/test_edges.py": [
   "相同查询如何暴露归一化轴错误？",
   "How identical queries reveal the wrong normalization axis"
  ],
- "Q58/test_example.py": [
+ "E99/test_example.py": [
   "相反查询的读数与独立梯度",
   "Opposite queries and independent gradients"
  ],
- "Q59/test_edges.py": [
+ "E100/test_edges.py": [
   "缺图与真实零特征怎样区分？",
   "Distinguishing missing images from real zero features"
  ],
- "Q59/test_example.py": [
+ "E100/test_example.py": [
   "图块翻倍后潜向量会变吗？",
   "Does doubling patches change latent vectors?"
  ],
- "Q59/test_rounds.py": [
+ "E100/test_rounds.py": [
   "重采样轮数可以是小数吗？",
   "Can resampling use fractional rounds?"
  ],
- "Q60/test_budget.py": [
+ "E101/test_budget.py": [
   "首尾标记占用多少图像预算？",
   "Counting image boundaries against the token budget"
  ],
- "Q60/test_edges.py": [
+ "E101/test_edges.py": [
   "末图为空还要写结束标记吗？",
   "Closing an empty final image"
  ],
- "Q60/test_example.py": [
+ "E101/test_example.py": [
   "重复图像能否保留不同段号？",
   "Distinct segment IDs for repeated images"
  ],
- "Q61/test_edges.py": [
+ "E104/test_edges.py": [
   "场景变化同分时选哪一帧？",
   "Breaking ties between scene changes"
  ],
- "Q61/test_example.py": [
+ "E104/test_example.py": [
   "三种采样模式怎样处理短片？",
   "Three sampling modes for short clips"
  ],
- "Q61/test_range.py": [
+ "E104/test_range.py": [
   "极大数值下如何识别场景切换？",
   "Detecting scene changes at extreme numeric ranges"
  ],
- "Q62/test_edges.py": [
+ "E105/test_edges.py": [
   "视频分界如何改变可见上下文？",
   "How video boundaries change visible context"
  ],
- "Q62/test_example.py": [
+ "E105/test_example.py": [
   "打包后怎样阻止跨视频读取？",
   "Blocking attention across packed videos"
  ],
- "Q62/test_markers.py": [
+ "E105/test_markers.py": [
   "空视频和空帧各占多少位置？",
   "Counting positions for empty videos and frames"
  ],
- "Q63/test_edges.py": [
+ "E106/test_edges.py": [
   "中间插入无效采样会改变分槽吗？",
   "Do invalid interior samples shift pooling boundaries?"
  ],
- "Q63/test_example.py": [
+ "E106/test_example.py": [
   "有效音频长度不同时怎样取均值？",
   "Pooling recordings with different valid lengths"
  ],
- "Q63/test_partition.py": [
+ "E106/test_partition.py": [
   "逐一验算所有合法分槽边界",
   "Checking every legal pooling boundary"
  ],
- "Q64/test_edges.py": [
+ "E107/test_edges.py": [
   "中间帧失败时跳过还是补零？",
   "Skipping or replacing a failed middle frame"
  ],
- "Q64/test_example.py": [
+ "E107/test_example.py": [
   "首帧超时后还能读取下一帧吗？",
   "Reading the next frame after a timeout"
  ],
- "Q64/test_input.py": [
+ "E107/test_input.py": [
   "空片段也要校验帧数与大小吗？",
   "Frame count and size checks for empty clips"
  ],
- "Q64/test_worker.py": [
+ "E107/test_worker.py": [
   "写到一半超时会交出残帧吗？",
   "Can a timeout expose a partial frame?"
  ],
- "Q65/test_draw.py": [
+ "E05/test_draw.py": [
   "拒绝非法抽样值会消耗记录吗？",
   "Does rejecting an invalid draw consume a record?"
  ],
- "Q65/test_edges.py": [
+ "E05/test_edges.py": [
   "浮点边界与阶段内来源耗尽",
   "Floating-point cutoffs and source exhaustion within a stage"
  ],
- "Q65/test_example.py": [
+ "E05/test_example.py": [
   "恢复后能否按计划切换来源？",
   "Scheduled source changes after resuming"
  ],
- "Q65/test_review.py": [
+ "E05/test_review.py": [
   "来源列表与阶段起点的类型检查",
   "Validating source lists and stage boundaries"
  ],
- "Q66/test_demonstration.py": [
+ "E06/test_demonstration.py": [
   "用两组样例核对去重和丢弃率",
   "Deduplication examples and drop rates by modality"
  ],
- "Q66/test_edges.py": [
+ "E06/test_edges.py": [
   "惰性读取遇错会吞掉后续记录吗？",
   "Does lazy iteration lose records after an error?"
  ],
- "Q66/test_example.py": [
+ "E06/test_example.py": [
   "跨批识别等价文本与重复图像",
   "Detecting equivalent text and duplicate images across batches"
  ],
- "Q67/test_edges.py": [
+ "E07/test_edges.py": [
   "等比缩放权重会改变入选记录吗？",
   "Does rescaling source weights change the selected records?"
  ],
- "Q67/test_example.py": [
+ "E07/test_example.py": [
   "词汇多样性门槛与来源配额",
   "Vocabulary diversity thresholds and source quotas"
  ],
- "Q68/test_edges.py": [
+ "E09/test_edges.py": [
   "真实零词元和补零如何区分？",
   "Distinguishing token zero from padding"
  ],
- "Q68/test_example.py": [
+ "E09/test_example.py": [
   "篇首标签与跨篇注意力隔离",
   "Opening labels and cross-document attention"
  ],
- "Q68/test_review.py": [
+ "E09/test_review.py": [
   "改写前文会改变下一篇的读数吗？",
   "Does editing one document affect the next?"
  ],
- "Q69/test_edges.py": [
+ "E08/test_edges.py": [
   "规则优先级如何改变最终裁决？",
   "How rule priority changes the final decision"
  ],
- "Q69/test_example.py": [
+ "E08/test_example.py": [
   "整词匹配与日志脱敏",
   "Whole-word matching and log redaction"
  ],
- "Q69/test_review.py": [
+ "E08/test_review.py": [
   "拒绝无效词条、版本和规则",
   "Rejecting invalid entries, versions and rules"
  ],
- "Q70/test_edges.py": [
+ "E17/test_edges.py": [
   "无效查询与填充区的非数值",
   "Invalid queries and NaNs in padding"
  ],
- "Q70/test_example.py": [
+ "E17/test_example.py": [
   "掩码究竟沿哪个轴广播？",
   "Which axis does the mask broadcast over?"
  ],
- "Q71/test_edges.py": [
+ "E30/test_edges.py": [
   "空块会推进旋转游标吗？",
   "Does an empty chunk advance the rotation cursor?"
  ],
- "Q71/test_example.py": [
+ "E30/test_example.py": [
   "分段旋转能否保持相位连续？",
   "Does phase stay continuous across chunks?"
  ],
- "Q72/test_edges.py": [
+ "E58/test_edges.py": [
   "保存失败后还能恢复上次快照吗？",
   "Can a failed save preserve the previous checkpoint?"
  ],
- "Q72/test_example.py": [
+ "E58/test_example.py": [
   "预取两批后从哪一批恢复？",
   "Which prefetched batch resumes first?"
  ],
- "Q72/test_review.py": [
+ "E58/test_review.py": [
   "区分真实空值与缺失尾项",
   "Distinguishing null values from missing entries"
  ],
- "Q73/test_edges.py": [
+ "E51/test_edges.py": [
   "广播根节点冲突与零值同步",
   "Conflicting broadcast roots and synchronization of zeros"
  ],
- "Q73/test_example.py": [
+ "E51/test_example.py": [
   "缺数据时如何协调跳过同步？",
   "Coordinating a skipped step when data is missing"
  ],
- "Q73/test_review.py": [
+ "E51/test_review.py": [
   "两个极大数的平均值会溢出吗？",
   "Can averaging two large values overflow?"
  ],
- "Q74/test_disconnected.py": [
+ "E48/test_disconnected.py": [
   "损失为何没有传回梯度？",
   "Why does the weight receive no gradient?"
  ],
- "Q74/test_edges.py": [
+ "E48/test_edges.py": [
   "一项溢出能否阻止整批更新？",
   "Does one overflow cancel every parameter update?"
  ],
- "Q74/test_example.py": [
+ "E48/test_example.py": [
   "梯度溢出后降低尺度再试",
   "Retrying with a smaller gradient scale"
  ],
- "Q74/test_review.py": [
+ "E48/test_review.py": [
   "参数名会干扰错误分类吗？",
   "Can a parameter name mislead error classification?"
  ],
- "Q75/test_edges.py": [
+ "E37/test_edges.py": [
   "极小旋转比例如何取整？",
   "Rounding very small rotary fractions"
  ],
- "Q75/test_private.py": [
+ "E37/test_private.py": [
   "逐层旋转范围与低精度梯度",
   "Layerwise rotary widths and low-precision gradients"
  ],
- "Q75/test_public.py": [
+ "E37/test_public.py": [
   "旋转保范与后缀不变性",
   "Preserving vector norms and unrotated suffixes"
  ],
- "Q75/test_regression.py": [
+ "E37/test_regression.py": [
   "带位置偏移的旋转符号与边界",
   "Rotation signs and bounds at offset positions"
  ],
- "Q75/test_review.py": [
+ "E37/test_review.py": [
   "零旋转层与逐行位置查表",
   "Zero rotation and per-row position lookup"
  ],
- "Q76/corrected_test.py": [
+ "E38/corrected_test.py": [
   "用平方范数核对半精度梯度",
   "Checking half-precision gradients against the squared norm"
  ],
- "Q76/test_edges.py": [
+ "E38/test_edges.py": [
   "远端位置、零角度与异常相位",
   "Distant positions, zero angles and invalid phases"
  ],
- "Q76/test_regression.py": [
+ "E38/test_regression.py": [
   "区分输入舍入与旋转误差",
   "Separating input rounding from rotation error"
  ],
- "Q76/test_review.py": [
+ "E38/test_review.py": [
   "相邻极端位置的输出与梯度",
   "Outputs and gradients at adjacent extreme positions"
  ],
- "Q77/test_edges.py": [
+ "E39/test_edges.py": [
   "只补缺失行，溢出时保留旧表",
   "Computing missing rows and preserving caches on overflow"
  ],
- "Q77/test_parameters.py": [
+ "E39/test_parameters.py": [
   "拒绝非法缓存宽度、长度和底数",
   "Rejecting invalid cache widths, lengths and bases"
  ],
- "Q77/test_private.py": [
+ "E39/test_private.py": [
   "并发扩容会重复计算缓存行吗？",
   "Does concurrent expansion recompute cache rows?"
  ],
- "Q77/test_public.py": [
+ "E39/test_public.py": [
   "两种扩容方式能否保留旧行？",
   "Do both expansion modes preserve existing rows?"
  ],
- "Q77/test_regression.py": [
+ "E39/test_regression.py": [
   "扩容后核对双表与指定位置旋转",
   "Checking both expanded tables and a sample rotation"
  ],
- "Q78/corrected_test.py": [
+ "E40/corrected_test.py": [
   "微小梯度的总范数会越过阈值吗？",
   "Can tiny gradients together exceed the threshold?"
  ],
- "Q78/test_diagnostics.py": [
+ "E40/test_diagnostics.py": [
   "分桶梯度、分层方差与监测开销",
   "Gradient buckets, layer variance and monitoring overhead"
  ],
- "Q78/test_edges.py": [
+ "E40/test_edges.py": [
   "梯度差距恰好百倍会告警吗？",
   "Does a hundredfold gradient gap trigger an alert?"
  ],
- "Q78/test_regression.py": [
+ "E40/test_regression.py": [
   "缺失梯度与稀疏位置分桶",
   "Missing gradients and sparse position buckets"
  ],
- "Q78/test_review.py": [
+ "E40/test_review.py": [
   "手算四分之一圈旋转的反传",
   "Checking gradients through a quarter turn"
  ],
- "Q79/test_boundary_review.py": [
+ "E41/test_boundary_review.py": [
   "屏蔽行的输出和梯度是否归零？",
   "Do masked rows have zero output and gradient?"
  ],
- "Q79/test_edges.py": [
+ "E41/test_edges.py": [
   "分头核对旋转角度与注意力",
   "Checking rotary angles and attention per head"
  ],
- "Q79/test_private.py": [
+ "E41/test_private.py": [
   "查询与键的头数及反传梯度",
   "Head counts and gradients for queries and keys"
  ],
- "Q79/test_public.py": [
+ "E41/test_public.py": [
   "八个查询头共享一组键值",
   "Eight query heads sharing one key–value head"
  ],
- "Q79/test_review.py": [
+ "E41/test_review.py": [
   "共享位置索引与值张量不变性",
   "Shared positions and unchanged value tensors"
  ],
- "Q80/test_bounds.py": [
+ "E42/test_bounds.py": [
   "空查询与越界访问怎样计数？",
   "Counting empty queries and out-of-range accesses"
  ],
- "Q80/test_edges.py": [
+ "E42/test_edges.py": [
   "命中率门槛与缓存字节数",
   "Hit-rate thresholds and cache memory use"
  ],
- "Q80/test_parameters.py": [
+ "E42/test_parameters.py": [
   "缓存容量与频率底数的合法范围",
   "Valid cache capacities and frequency bases"
  ],
- "Q80/test_private.py": [
+ "E42/test_private.py": [
   "并发读取后比较查表与重算耗时",
   "Timing lookup and recomputation after concurrent reads"
  ],
- "Q80/test_public.py": [
+ "E42/test_public.py": [
   "查表形状与命中计数清零",
   "Lookup shapes and resetting hit counts"
  ],
- "Q80/test_review.py": [
+ "E42/test_review.py": [
   "并行查表的顺序与命中统计",
   "Result order and hit counts under concurrent lookup"
  ],
- "Q80/test_warmup.py": [
+ "E42/test_warmup.py": [
   "预热会计入访问次数吗？",
   "Do warmups count as cache accesses?"
  ],
- "Q81/test_edges.py": [
+ "E36/test_edges.py": [
   "反转相对位移会改变分数符号吗？",
   "Does reversing displacement flip the score?"
  ],
- "Q81/test_private.py": [
+ "E36/test_private.py": [
   "前缀交界处的旋转会产生 NaN 吗？",
   "Checking rotations for NaNs at the prefix boundary"
  ],
- "Q81/test_public.py": [
+ "E36/test_public.py": [
   "前缀旋转的形状与查询范数",
   "Prefix rotation shapes and query norms"
  ],
- "Q81/test_visibility.py": [
+ "E36/test_visibility.py": [
   "前缀互见会改变旋转位置吗？",
   "Does prefix visibility change rotary positions?"
  ],
- "Q82/test_edges.py": [
+ "E43/test_edges.py": [
   "扩容后旧键能否补偿到新相位？",
   "Correcting cached keys after a phase change"
  ],
- "Q82/test_private.py": [
+ "E43/test_private.py": [
   "线性与 NTK 缩放的查询差异",
   "Comparing queries under linear and NTK scaling"
  ],
- "Q82/test_public.py": [
+ "E43/test_public.py": [
   "四种缩放方法的形状与数值检查",
   "Checking four scaling methods for NaNs and shape"
  ],
- "Q82/test_review.py": [
+ "E43/test_review.py": [
   "短输入的动态缩放与评分范围",
   "Dynamic scaling and scoring on short inputs"
  ],
- "Q82/test_scaling_contract.py": [
+ "E43/test_scaling_contract.py": [
   "逐维角度与 YaRN 频带边界",
   "Per-coordinate angles and YaRN frequency boundaries"
  ],
- "Q83/test_edges.py": [
+ "E44/test_edges.py": [
   "固定时钟复算吞吐与延迟",
   "Checking throughput and latency with a fixed clock"
  ],
- "Q83/test_pairing.py": [
+ "E44/test_pairing.py": [
   "相同输入下比较配对与矩阵旋转",
   "Comparing pairing and matrix rotation on identical inputs"
  ],
- "Q83/test_private.py": [
+ "E44/test_private.py": [
   "标准与复数旋转的独立计时",
   "Timing standard and complex rotations separately"
  ],
- "Q83/test_public.py": [
+ "E44/test_public.py": [
   "报告中的耗时与吞吐量是否有效？",
   "Validating reported durations and throughput"
  ],
- "Q84/corrected_test.py": [
+ "E79/corrected_test.py": [
   "INT8 的尺度开销与 INT4 的打包字节",
   "INT8 scale overhead and INT4 byte packing"
  ],
- "Q84/test_boundary_review.py": [
+ "E79/test_boundary_review.py": [
   "全遮挡行的零输出与零梯度",
   "Zero outputs and gradients for fully masked rows"
  ],
- "Q84/test_edges.py": [
+ "E79/test_edges.py": [
   "奇数行宽的半字节能跨行吗？",
   "Can odd-width rows share a trailing nibble?"
  ],
- "Q84/test_followup.py": [
+ "E79/test_followup.py": [
   "离群值裁剪会改写输入吗？",
   "Does clipping outliers modify the input?"
  ],
- "Q84/test_format.py": [
+ "E79/test_format.py": [
   "编码偏移如何影响注意力读数？",
   "How encoding offsets affect attention outputs"
  ],
- "Q84/test_reference.py": [
+ "E79/test_reference.py": [
   "量化误差、存储节省与千词序列读回",
   "Quantization error, storage savings and a 1,000-token readout"
  ],
- "Q84/test_regression.py": [
+ "E79/test_regression.py": [
   "分块尺度隔离与半步舍入",
   "Isolating chunk scales and rounding halfway values"
  ],
- "Q84/test_review.py": [
+ "E79/test_review.py": [
   "中点舍入会改变多少注意力输出？",
   "How much does midpoint rounding change attention?"
  ],
- "Q85/corrected_test.py": [
+ "E80/corrected_test.py": [
   "第一百次访问触发配额重分配",
   "Rebalancing quotas on the hundredth access"
  ],
- "Q85/test_edges.py": [
+ "E80/test_edges.py": [
   "冷层最低配额与视图回写",
   "Cold-layer minimum quotas and safe view writeback"
  ],
- "Q85/test_regression.py": [
+ "E80/test_regression.py": [
   "预留空间与实际用量如何区分？",
   "Distinguishing reserved capacity from actual usage"
  ],
- "Q85/test_review.py": [
+ "E80/test_review.py": [
   "重分配淘汰会改变写入标志吗？",
   "Can rebalancing evictions change the write flag?"
  ],
- "Q86/corrected_test.py": [
+ "E81/corrected_test.py": [
   "先进先出时键值能否同步移位？",
   "Keeping keys and values aligned during FIFO eviction"
  ],
- "Q86/test_boundary_review.py": [
+ "E81/test_boundary_review.py": [
   "淘汰后访问计数跟随哪个词？",
   "Tracking access counts across eviction"
  ],
- "Q86/test_edges.py": [
+ "E81/test_edges.py": [
   "淘汰同分时的顺序与尾部保护",
   "Breaking eviction ties and protecting recent entries"
  ],
- "Q86/test_followup.py": [
+ "E81/test_followup.py": [
   "全局编号查找与最近访问顺序",
   "Global ID lookup and recency order"
  ],
- "Q86/test_regression.py": [
+ "E81/test_regression.py": [
   "七项写入五格后保留哪些键值？",
   "Which five key–value pairs survive seven writes?"
  ],
- "Q86/test_review.py": [
+ "E81/test_review.py": [
   "写入一万项后首尾保留哪些词？",
   "Which tokens survive a ten-thousand-entry write?"
  ],
- "Q87/corrected_test.py": [
+ "E82/corrected_test.py": [
   "共享节省率的分母如何变化？",
   "Choosing the denominator for prefix-sharing savings"
  ],
- "Q87/test_edges.py": [
+ "E82/test_edges.py": [
   "三代节点的引用计数与写入失败后的清理",
   "Reference counts across three generations and failed writes"
  ],
- "Q87/test_paths.py": [
+ "E82/test_paths.py": [
   "分叉开销、路径保护与叶节点回收",
   "Fork cost, path protection and leaf reclamation"
  ],
- "Q87/test_regression.py": [
+ "E82/test_regression.py": [
   "删除父请求会破坏存活分支吗？",
   "Do surviving branches outlive the parent request?"
  ],
- "Q88/corrected_test.py": [
+ "E83/corrected_test.py": [
   "键值同步剪枝与压缩比",
   "Pruning matching key–value pairs and measuring compression"
  ],
- "Q88/test_boundary_review.py": [
+ "E83/test_boundary_review.py": [
   "极大半精度分数与全遮挡行",
   "Large half-precision scores and fully masked rows"
  ],
- "Q88/test_edges.py": [
+ "E83/test_edges.py": [
   "阈值相等与半精度误差漏判",
   "Equality at the threshold and missed half-precision errors"
  ],
- "Q88/test_followup.py": [
+ "E83/test_followup.py": [
   "新块剪枝超限后能否安全重试？",
   "Retrying a pruned chunk after exceeding the error limit"
  ],
- "Q88/test_regression.py": [
+ "E83/test_regression.py": [
   "低秩恢复与两种重要性排序",
   "Low-rank reconstruction and two importance rankings"
  ],
- "Q88/test_review.py": [
+ "E83/test_review.py": [
   "反向查询能否暴露校准盲点？",
   "Can an opposite query expose calibration blind spots?"
  ],
- "Q89/test_edges.py": [
+ "E84/test_edges.py": [
   "稀疏位置并集首次何时淘汰？",
   "When does the sparse union first evict an entry?"
  ],
- "Q89/test_private.py": [
+ "E84/test_private.py": [
   "长序列的步幅采样与容量上限",
   "Strided sampling and storage limits on long sequences"
  ],
- "Q89/test_public.py": [
+ "E84/test_public.py": [
   "局部窗口与全局前缀节省多少空间？",
   "Memory savings from local windows and global prefixes"
  ],
- "Q89/test_review.py": [
+ "E84/test_review.py": [
   "历史重放缺失与当前可见词均值",
   "Missing replay data and the visible-token mean"
  ],
- "Q89/test_union.py": [
+ "E84/test_union.py": [
   "去重后的分块注意力与因果对照",
   "Comparing deduplicated chunked attention with a causal reference"
  ],
- "Q90/test_edges.py": [
+ "E67/test_edges.py": [
   "终止和填充共用编号时如何计票？",
   "Counting votes when padding shares the end token"
  ],
- "Q90/test_groups.py": [
+ "E67/test_groups.py": [
   "父束重排与多样性惩罚计分",
   "Parent beam reordering and diversity penalties"
  ],
- "Q90/test_private.py": [
+ "E67/test_private.py": [
   "极端惩罚下的同分选择与提前终止",
   "Tie handling and early stopping under extreme penalties"
  ],
- "Q90/test_public.py": [
+ "E67/test_public.py": [
   "惩罚能否阻止强候选跨组重复？",
   "Can a strong candidate survive penalties across groups?"
  ],
- "Q90/test_review.py": [
+ "E67/test_review.py": [
   "合并分组后候选为何不足？",
   "Why can merging groups exhaust the candidates?"
  ],
- "Q91/test_edges.py": [
+ "E70/test_edges.py": [
   "升高温度会改变草稿验收吗？",
   "Does raising temperature change draft acceptance?"
  ],
- "Q91/test_numerics.py": [
+ "E70/test_numerics.py": [
   "概率下溢与微小残差重抽样",
   "Probability underflow and resampling tiny residuals"
  ],
- "Q91/test_private.py": [
+ "E70/test_private.py": [
   "首步拒绝与全部通过的长度边界",
   "Length bounds after immediate rejection or full acceptance"
  ],
- "Q91/test_public.py": [
+ "E70/test_public.py": [
   "模型一致时为何多生成一个词？",
   "Why matching models emit an extra token"
  ],
- "Q92/test_edges.py": [
+ "E71/test_edges.py": [
   "引导权重与巨大公共偏移",
   "Guidance weights under large shared offsets"
  ],
- "Q92/test_private.py": [
+ "E71/test_private.py": [
   "负引导与极端温度下的终止行为",
   "Stopping under negative guidance and extreme temperatures"
  ],
- "Q92/test_public.py": [
+ "E71/test_public.py": [
   "组合筛选与固定种子的复现",
   "Combining filters and reproducing seeded samples"
  ],
- "Q92/test_regression.py": [
+ "E71/test_regression.py": [
   "逐行终止与候选耗尽处理",
   "Per-row stopping and exhausted candidate sets"
  ],
- "Q92/test_review.py": [
+ "E71/test_review.py": [
   "累计概率刚好等于阈值时留几项？",
   "Which candidates survive an exact probability threshold?"
  ],
- "Q93/test_edges.py": [
+ "E69/test_edges.py": [
   "零新增预算还能修复末词吗？",
   "Can the final token change with zero generation budget?"
  ],
- "Q93/test_private.py": [
+ "E69/test_private.py": [
   "未知词与稀疏编号下的末词候选",
   "Final-token candidates with unknown words and sparse IDs"
  ],
- "Q93/test_public.py": [
+ "E69/test_public.py": [
   "替换末词时能否保留前缀？",
   "Preserving the prefix during final-token replacement"
  ],
- "Q93/test_regression.py": [
+ "E69/test_regression.py": [
   "区分末词不可修复与无法续写",
   "Distinguishing failed token repair from failed continuation"
  ],
- "Q93/test_review.py": [
+ "E69/test_review.py": [
   "索引前的输入与预算检查",
   "Validating inputs and budgets before indexing"
  ],
- "Q94/test_corrected_private.py": [
+ "E72/test_corrected_private.py": [
   "按比特更新阈值与逐行停止",
   "Updating thresholds in bits and stopping individual rows"
  ],
- "Q94/test_edges.py": [
+ "E72/test_edges.py": [
   "零比特目标下的两条阈值轨迹",
   "Two threshold trajectories with a zero-bit target"
  ],
- "Q94/test_paper.py": [
+ "E72/test_paper.py": [
   "用常见词与罕见词验证筛选方向",
   "Checking filter direction with common and rare tokens"
  ],
- "Q94/test_public.py": [
+ "E72/test_public.py": [
   "初始阈值与采样历史的复现",
   "Initial thresholds and reproducible sampling histories"
  ],
- "Q94/test_regression.py": [
+ "E72/test_regression.py": [
   "终止词出现后阈值何时冻结？",
   "When does the threshold freeze after termination?"
  ],
- "Q94/test_review.py": [
+ "E72/test_review.py": [
   "阈值单位与终止后的反馈",
   "Threshold units and feedback after termination"
  ],
- "Q94/test_threshold.py": [
+ "E72/test_threshold.py": [
   "精度边界与截断前的概率反馈",
   "Precision boundaries and feedback from untruncated probabilities"
  ],
- "Q95/test_chapter.py": [
+ "E93/test_chapter.py": [
   "调换图片顺序与因果可见范围",
   "Swapping images and checking causal visibility"
  ],
- "Q95/test_corrected_public.py": [
+ "E93/test_corrected_public.py": [
   "多行图像占位的展开与补齐",
   "Expanding and padding image markers across rows"
  ],
- "Q95/test_edges.py": [
+ "E93/test_edges.py": [
   "图像总数相同为何仍会报错？",
   "Why matching image totals can still fail"
  ],
- "Q95/test_private.py": [
+ "E93/test_private.py": [
   "逐图投影与跨模态梯度",
   "Per-image projections and cross-modal gradients"
  ],
- "Q95/test_regression.py": [
+ "E93/test_regression.py": [
   "区分零号正文和无效占位",
   "Distinguishing token zero from masked image markers"
  ],
- "Q96/test_edges.py": [
+ "E94/test_edges.py": [
   "细条加宽会点亮哪些池化格？",
   "Which pooled cells brighten as a stripe widens?"
  ],
- "Q96/test_private.py": [
+ "E94/test_private.py": [
   "尺度次序、投影宽度与融合层数",
   "Scale order, projection width and fusion depth"
  ],
- "Q96/test_public.py": [
+ "E94/test_public.py": [
   "四种融合方式的输出形状",
   "Output shapes for four fusion methods"
  ],
- "Q96/test_regression.py": [
+ "E94/test_regression.py": [
   "奇数补边与极端长宽比下的编码",
   "Encoding odd padding and extreme aspect ratios"
  ],
- "Q96/test_sizes.py": [
+ "E94/test_sizes.py": [
   "哪些数值不能作为分辨率？",
   "Which values are invalid resolutions?"
  ],
- "Q97/test_corrected_private.py": [
+ "E87/test_corrected_private.py": [
   "图文配对损失与三路梯度",
   "Image–text matching loss and three gradient paths"
  ],
- "Q97/test_corrected_public.py": [
+ "E87/test_corrected_public.py": [
   "分别核对对比损失与图注损失",
   "Checking contrastive and caption losses separately"
  ],
- "Q97/test_edges.py": [
+ "E87/test_edges.py": [
   "按词与按批平均怎样改变梯度？",
   "How token and batch averaging change gradients"
  ],
- "Q97/test_regression.py": [
+ "E87/test_regression.py": [
   "空监督、难负例与梯度溢出",
   "Empty supervision, hard negatives and gradient overflow"
  ],
- "Q97/test_review.py": [
+ "E87/test_review.py": [
   "标签越界与掩码下的非数值",
   "Out-of-range labels and masked NaNs"
  ],
- "Q98/test_edges.py": [
+ "E95/test_edges.py": [
   "矩形网格中的单通道还原",
   "Restoring a single channel on a rectangular grid"
  ],
- "Q98/test_task.py": [
+ "E95/test_task.py": [
   "逆排列与遮挡区域的重建误差",
   "Inverse permutations and reconstruction error on masked patches"
  ],
- "Q99/test_boundaries.py": [
+ "E108/test_boundaries.py": [
   "窗口外的帧能否影响融合结果？",
   "Can frames outside the window affect fusion?"
  ],
- "Q99/test_edges.py": [
+ "E108/test_edges.py": [
   "末帧后移一毫秒的对齐变化",
   "How a one-millisecond shift changes frame alignment"
  ],
- "Q99/test_private.py": [
+ "E108/test_private.py": [
   "音视频双路反传与掩码",
   "Audio and video gradients under masking"
  ],
- "Q99/test_public.py": [
+ "E108/test_public.py": [
   "三种融合方式分别输出多少行？",
   "Output lengths for three fusion methods"
  ],
- "Q99/test_review.py": [
+ "E108/test_review.py": [
   "隐藏宽度能否平分给注意力头？",
   "Can the heads evenly divide the hidden width?"
  ],
@@ -1799,11 +1799,11 @@
   "三种视觉接入的长度与可见性",
   "Sequence length and visibility across three visual interfaces"
  ],
- "V01/test_edges.py": [
+ "E92/test_edges.py": [
   "空值掩码与极大数的均值",
   "Missing-value masks and averaging very large numbers"
  ],
- "V01/test_solution.py": [
+ "E92/test_solution.py": [
   "区分空组与均值为零的组",
   "Distinguishing empty groups from groups with zero mean"
  ]

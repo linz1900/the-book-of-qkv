@@ -45,14 +45,14 @@ const checks=[
  ['F125',[3,2],'Δy = [5, 10]'],['F127',[8,4,3],'= 36 · mn = 32'],['F128',[6,2],'× 2 = 16'],
  ['F148',[],'loss 0.693 ∂loss / ∂Δ -0.3'],['F150',[1,0],'chosen -0.5 rejected 0.5'],['F150',[1,1],'chosen 0 rejected 0'],
  ['F261',[0,0],'accuracy (%) 99 recall (%) 0'],
- ['Q06',[1,0],'P₂ → A₁'],['Q06',[1,1],'P₁ → A₁'],['Q45',[-2,.01],'Mean g 0 Moments 0 0 Weight 1 1'],
- ['Q49',[3,1],'Restore step 9'],['Q49',[4,1],'Restore step 10'],['Q49',[4,0],'Restore step 9'],
- ['Q52',[],'Offset 3 · 2 × 3 = 6'],['Q54',[],'Labels -100 -100 -100 8'],
- ['Q61',[2,5],'Indices 0 1 -1 -1 -1'],['Q61',[0,5],'Indices -1 -1 -1 -1 -1 Valid 0 0 0 0 0'],
- ['Q87',[1,0],'8 → 4'],['Q87',[0,0],'6 → 4'],
- ['Q95',[2,0],'Second image starts at 3'],['Q95',[2,1],'Second image starts at 4'],
- ['Q97',[3,.5,0],'Divisor 2 Caption loss 2'],['Q97',[3,.5,1],'Divisor 4 Caption loss 1'],
- ['Q99',[40,20],'y = [8, 10, 16]'],['Q99',[41,20],'y = [8, 8, 18]']
+ ['E12',[1,0],'P₂ → A₁'],['E12',[1,1],'P₁ → A₁'],['E49',[-2,.01],'Mean g 0 Moments 0 0 Weight 1 1'],
+ ['E57',[3,1],'Restore step 9'],['E57',[4,1],'Restore step 10'],['E57',[4,0],'Restore step 9'],
+ ['E85',[],'Offset 3 · 2 × 3 = 6'],['E91',[],'Labels -100 -100 -100 8'],
+ ['E104',[2,5],'Indices 0 1 -1 -1 -1'],['E104',[0,5],'Indices -1 -1 -1 -1 -1 Valid 0 0 0 0 0'],
+ ['E82',[1,0],'8 → 4'],['E82',[0,0],'6 → 4'],
+ ['E93',[2,0],'Second image starts at 3'],['E93',[2,1],'Second image starts at 4'],
+ ['E87',[3,.5,0],'Divisor 2 Caption loss 2'],['E87',[3,.5,1],'Divisor 4 Caption loss 1'],
+ ['E108',[40,20],'y = [8, 10, 16]'],['E108',[41,20],'y = [8, 8, 18]']
 ]
 for(const [id,v,expected] of checks){
  const p=plot(id,1,v),text=(p.read+' '+p.svg.replace(/<[^>]+>/g,' ')).replace(/\s+/g,' ')

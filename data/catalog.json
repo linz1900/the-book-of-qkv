@@ -892,7 +892,7 @@
   ]
  },
  {
-  "id": "Q04",
+  "id": "E01",
   "zh": "模型下载中断后，哪些字节能继续用？",
   "en": "Resuming a model download at the right byte",
   "group": [
@@ -918,7 +918,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q03",
+  "id": "E02",
   "zh": "分片都在，怎样证明权重加载完整？",
   "en": "Matching checkpoint tensors to their shards",
   "group": [
@@ -944,7 +944,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q05",
+  "id": "E03",
   "zh": "改过模型配置后，哪些权重还能复用？",
   "en": "Adapting a checkpoint after a configuration change",
   "group": [
@@ -970,7 +970,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q02",
+  "id": "E04",
   "zh": "加入多模态标记后如何保留既有词向量？",
   "en": "Extending a vocabulary without moving old embeddings",
   "group": [
@@ -996,7 +996,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q65",
+  "id": "E05",
   "zh": "数据源会耗尽，怎样按阶段权重继续抽样？",
   "en": "Sampling from finite sources on a schedule",
   "group": [
@@ -1022,7 +1022,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q66",
+  "id": "E06",
   "zh": "如何对分批到达的训练样本去重？",
   "en": "Removing duplicates across batches",
   "group": [
@@ -1048,7 +1048,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q67",
+  "id": "E07",
   "zh": "按词汇多样性筛选后，怎样保持来源比例？",
   "en": "Preserving source ratios after lexical filtering",
   "group": [
@@ -1073,7 +1073,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q69",
+  "id": "E08",
   "zh": "不记录原文，怎样复核数据过滤决定？",
   "en": "Auditing filter decisions without logging content",
   "group": [
@@ -1098,7 +1098,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q68",
+  "id": "E09",
   "zh": "多篇文档共用一行，怎样阻止跨篇预测？",
   "en": "Preventing cross-document prediction in a packed row",
   "group": [
@@ -1124,7 +1124,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q09",
+  "id": "E10",
   "zh": "补齐变长序列时，哪些位置参与训练？",
   "en": "Dynamic padding and supervision",
   "group": [
@@ -1150,7 +1150,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q10",
+  "id": "E11",
   "zh": "怎样在线打包短句而不丢掉尾块？",
   "en": "Online packing without losing the tail",
   "group": [
@@ -1175,7 +1175,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q06",
+  "id": "E12",
   "zh": "微调时第一条回答应该由哪个位置预测？",
   "en": "Supervising the first answer token",
   "group": [
@@ -1201,7 +1201,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q42",
+  "id": "E13",
   "zh": "多篇文档打包后，困惑度应如何汇总？",
   "en": "Perplexity across packed documents",
   "group": [
@@ -1227,7 +1227,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q15",
+  "id": "E14",
   "zh": "如何让注意力只汇总可见位置的值？",
   "en": "Reading only the visible values",
   "group": [
@@ -1254,7 +1254,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q18",
+  "id": "E15",
   "zh": "大幅度分数如何稳定转换成概率？",
   "en": "Stable probabilities and log probabilities",
   "group": [
@@ -1280,7 +1280,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q17",
+  "id": "E16",
   "zh": "因果掩码和填充掩码如何合并？",
   "en": "Combining causal and padding masks",
   "group": [
@@ -1306,7 +1306,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q70",
+  "id": "E17",
   "zh": "注意力掩码形状正确，为什么仍会泄漏？",
   "en": "A broadcast that silently switches batch and head",
   "group": [
@@ -1332,7 +1332,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q16",
+  "id": "E18",
   "zh": "如何拆分多头，又保持原来的序列顺序？",
   "en": "Splitting heads without reordering tokens",
   "group": [
@@ -1358,7 +1358,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q27",
+  "id": "E19",
   "zh": "头宽独立指定后，投影层要怎么改？",
   "en": "Choosing a head width independently",
   "group": [
@@ -1384,7 +1384,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q19",
+  "id": "E20",
   "zh": "多查询头怎样共用一份键和值？",
   "en": "Sharing keys and values across query heads",
   "group": [
@@ -1410,7 +1410,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q20",
+  "id": "E21",
   "zh": "分组查询怎样把每个头接到正确的键值组？",
   "en": "Mapping query heads to contiguous KV groups",
   "group": [
@@ -1436,7 +1436,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q21",
+  "id": "E22",
   "zh": "两处 dropout 分别改变了哪一步计算？",
   "en": "Two dropout sites in one attention layer",
   "group": [
@@ -1462,7 +1462,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q22",
+  "id": "E23",
   "zh": "切换注意力后端，怎样保持同一可见范围？",
   "en": "Preserving visibility when attention backends change",
   "group": [
@@ -1488,7 +1488,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q25",
+  "id": "E24",
   "zh": "RMSNorm 应沿哪些维度调整特征尺度？",
   "en": "Normalizing only the specified trailing axes",
   "group": [
@@ -1514,7 +1514,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q28",
+  "id": "E25",
   "zh": "归一化的位置怎样影响残差与梯度？",
   "en": "Comparing normalization positions",
   "group": [
@@ -1540,7 +1540,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q23",
+  "id": "E26",
   "zh": "怎样搭一个不会读取未来的解码器块？",
   "en": "A decoder block that cannot read the future",
   "group": [
@@ -1566,7 +1566,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q24",
+  "id": "E27",
   "zh": "解码器怎样读原文又不泄漏未来译文？",
   "en": "Reading a source sequence without leaking target tokens",
   "group": [
@@ -1592,7 +1592,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q29",
+  "id": "E28",
   "zh": "怎样把词元位置编码进查询和键？",
   "en": "Which channels form a rotary pair?",
   "group": [
@@ -1618,7 +1618,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q30",
+  "id": "E29",
   "zh": "已有历史缓存时，新词应该从哪里开始旋转？",
   "en": "Continuing a rotation after a cached prefix",
   "group": [
@@ -1644,7 +1644,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q71",
+  "id": "E30",
   "zh": "分段续写时，RoPE 的位置从哪里接上？",
   "en": "Carrying rotary positions across chunks",
   "group": [
@@ -1670,7 +1670,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q31",
+  "id": "E31",
   "zh": "扩展上下文时怎样保留短句的旋转结果？",
   "en": "Extending a window without changing short requests",
   "group": [
@@ -1697,7 +1697,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q32",
+  "id": "E32",
   "zh": "如何让 ALiBi 降低远处词元的权重？",
   "en": "The sign of a distance penalty",
   "group": [
@@ -1723,7 +1723,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q33",
+  "id": "E33",
   "zh": "怎样定位 RoPE 中位置轴与头轴的错位？",
   "en": "When a position index lands on the head axis",
   "group": [
@@ -1749,7 +1749,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q34",
+  "id": "E34",
   "zh": "图像的行列坐标如何分别参与旋转？",
   "en": "Rotating rows and columns independently",
   "group": [
@@ -1774,7 +1774,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q35",
+  "id": "E35",
   "zh": "如何公平比较四种位置编码？",
   "en": "Comparing four ways to encode position",
   "group": [
@@ -1802,7 +1802,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q81",
+  "id": "E36",
   "zh": "双向前缀和因果续写如何共享位置编号？",
   "en": "Continuous positions across a bidirectional prefix",
   "group": [
@@ -1828,7 +1828,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q75",
+  "id": "E37",
   "zh": "每层只旋转部分通道，哪些缓存能共用？",
   "en": "Sharing rotary tables across layers",
   "group": [
@@ -1854,7 +1854,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q76",
+  "id": "E38",
   "zh": "怎样避免半精度把相邻位置合并？",
   "en": "Preserving neighboring positions in half precision",
   "group": [
@@ -1880,7 +1880,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q77",
+  "id": "E39",
   "zh": "长对话超出旋转表后，如何增量扩容？",
   "en": "Extending a rotary cache without changing its prefix",
   "group": [
@@ -1906,7 +1906,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q78",
+  "id": "E40",
   "zh": "如何定位穿过 RoPE 的异常梯度？",
   "en": "Tracing gradients through rotary embeddings",
   "group": [
@@ -1932,7 +1932,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q79",
+  "id": "E41",
   "zh": "共享键值时，RoPE 应在分组前还是分组后做？",
   "en": "Rotating shared keys before expanding query groups",
   "group": [
@@ -1959,7 +1959,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q80",
+  "id": "E42",
   "zh": "怎样让并发请求复用同一张旋转表？",
   "en": "Sharing a rotary table across concurrent lookups",
   "group": [
@@ -1985,7 +1985,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q82",
+  "id": "E43",
   "zh": "上下文扩展后，RoPE 应该怎样缩放？",
   "en": "Comparing rotary scaling rules on the same targets",
   "group": [
@@ -2012,7 +2012,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q83",
+  "id": "E44",
   "zh": "怎样确认 RoPE 加速测试测的是同一件事？",
   "en": "Benchmarking equivalent rotary implementations",
   "group": [
@@ -2038,7 +2038,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q07",
+  "id": "E45",
   "zh": "多卡累积梯度时，在哪一步裁剪？",
   "en": "Clipping a synchronized update",
   "group": [
@@ -2064,7 +2064,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q26",
+  "id": "E46",
   "zh": "如何靠重算激活降显存并核对梯度？",
   "en": "Recomputing activations and checking gradients",
   "group": [
@@ -2091,7 +2091,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q43",
+  "id": "E47",
   "zh": "混合精度训练遇到溢出时应跳过哪些操作？",
   "en": "Skipping an entire optimizer update on overflow",
   "group": [
@@ -2117,7 +2117,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q74",
+  "id": "E48",
   "zh": "混合精度训练中，第一处坏数在哪里？",
   "en": "Locating the first nonfinite value in mixed precision",
   "group": [
@@ -2143,7 +2143,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q45",
+  "id": "E49",
   "zh": "ZeRO-2 怎样让每个参数只更新一次？",
   "en": "Assigning each Adam update to exactly one rank",
   "group": [
@@ -2169,7 +2169,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q46",
+  "id": "E50",
   "zh": "FSDP 如何把分片还原成同一个线性层？",
   "en": "Reconstructing a linear layer from parameter shards",
   "group": [
@@ -2195,7 +2195,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q73",
+  "id": "E51",
   "zh": "多卡训练卡住，最早是哪次通信没对上？",
   "en": "Finding the first unmatched collective",
   "group": [
@@ -2221,7 +2221,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q50",
+  "id": "E52",
   "zh": "多卡日志乱序又重发，怎样算全局指标？",
   "en": "Global metrics under late and repeated reports",
   "group": [
@@ -2246,7 +2246,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q08",
+  "id": "E53",
   "zh": "训练中断时，最后一次有效更新是哪一步？",
   "en": "Recovering the last completed training step",
   "group": [
@@ -2272,7 +2272,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q44",
+  "id": "E54",
   "zh": "梯度还没累积完就中断，怎样接着训练？",
   "en": "Resuming in the middle of a gradient accumulation window",
   "group": [
@@ -2298,7 +2298,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q47",
+  "id": "E55",
   "zh": "保存中途崩溃，读者会读到半份检查点吗？",
   "en": "Publishing an entire checkpoint in one rename",
   "group": [
@@ -2324,7 +2324,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q48",
+  "id": "E56",
   "zh": "如何保证恢复后下一步训练不走样？",
   "en": "Recovering the same next training step",
   "group": [
@@ -2350,7 +2350,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q49",
+  "id": "E57",
   "zh": "怎样找到最近一个真正能恢复的检查点？",
   "en": "Falling back to the newest usable checkpoint",
   "group": [
@@ -2376,7 +2376,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q72",
+  "id": "E58",
   "zh": "数据已经预取，恢复训练该从哪一批开始？",
   "en": "Resuming after the last committed batch",
   "group": [
@@ -2402,7 +2402,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q01",
+  "id": "E59",
   "zh": "如何让长短不同的提示词一起生成？",
   "en": "Generating from uneven prompts",
   "group": [
@@ -2427,7 +2427,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q12",
+  "id": "E60",
   "zh": "按长度组批后，结果如何交还原请求？",
   "en": "Returning length-sorted batches to their callers",
   "group": [
@@ -2452,7 +2452,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q11",
+  "id": "E61",
   "zh": "怎样在流式生成中完整隐藏停止词？",
   "en": "Keeping stop sequences out of a stream",
   "group": [
@@ -2478,7 +2478,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q13",
+  "id": "E62",
   "zh": "多轮对话截断后，旧缓存还能用吗？",
   "en": "Reusing a conversation cache after truncation",
   "group": [
@@ -2505,7 +2505,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q14",
+  "id": "E63",
   "zh": "设置相同种子后，如何定位生成差异？",
   "en": "Locating the first difference between generation runs",
   "group": [
@@ -2531,7 +2531,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q38",
+  "id": "E64",
   "zh": "温度、Top-k 和 Top-p 应按什么顺序使用？",
   "en": "Temperature, top-k and the boundary of the nucleus",
   "group": [
@@ -2557,7 +2557,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q39",
+  "id": "E65",
   "zh": "重复惩罚怎样处理负分和多次出现的词？",
   "en": "Penalizing repeated tokens with signed logits",
   "group": [
@@ -2582,7 +2582,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q40",
+  "id": "E66",
   "zh": "用了长度惩罚，束搜索何时能提前结束？",
   "en": "A safe stopping bound for length-normalized beam search",
   "group": [
@@ -2608,7 +2608,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q90",
+  "id": "E67",
   "zh": "怎样让不同束组探索不同的续写？",
   "en": "Encouraging different continuations across beam groups",
   "group": [
@@ -2634,7 +2634,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q41",
+  "id": "E68",
   "zh": "怎样让模型只生成符合格式的编号？",
   "en": "Decoding an identifier under a whole-string constraint",
   "group": [
@@ -2660,7 +2660,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q93",
+  "id": "E69",
   "zh": "提示词停在半个单词时如何续写？",
   "en": "Completing a prompt that ends inside a token",
   "group": [
@@ -2686,7 +2686,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q91",
+  "id": "E70",
   "zh": "推测采样拒绝草稿后该从哪里补抽？",
   "en": "Sampling the residual after rejecting a draft",
   "group": [
@@ -2712,7 +2712,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q92",
+  "id": "E71",
   "zh": "怎样放大提示词对采样结果的影响？",
   "en": "Amplifying a conditioning signal before sampling",
   "group": [
@@ -2738,7 +2738,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q94",
+  "id": "E72",
   "zh": "如何根据上一步采样更新下一步的阈值？",
   "en": "Updating a surprise threshold after each draw",
   "group": [
@@ -2764,7 +2764,7 @@
   "signatureAt": 2
  },
  {
-  "id": "K02",
+  "id": "E73",
   "zh": "逐词解码能省掉哪些重复计算？",
   "en": "Counting projections during incremental decoding",
   "group": [
@@ -2789,7 +2789,7 @@
   "signatureAt": 1
  },
  {
-  "id": "K01",
+  "id": "E74",
   "zh": "批次换序时怎样保持各层缓存对齐？",
   "en": "Reordering a multilayer cache",
   "group": [
@@ -2814,7 +2814,7 @@
   "signatureAt": 1
  },
  {
-  "id": "K03",
+  "id": "E75",
   "zh": "批内请求提前结束时，怎样安全移除？",
   "en": "Removing finished requests from a batch",
   "group": [
@@ -2839,7 +2839,7 @@
   "signatureAt": 1
  },
  {
-  "id": "K04",
+  "id": "E76",
   "zh": "窗口滑动后，新词的位置从哪里算？",
   "en": "Absolute positions in a sliding window",
   "group": [
@@ -2864,7 +2864,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q36",
+  "id": "E77",
   "zh": "序列跨页增长时如何追加和回收 KV？",
   "en": "Appending and reclaiming pages in a KV cache",
   "group": [
@@ -2890,7 +2890,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q37",
+  "id": "E78",
   "zh": "一张显卡还能容纳多少条序列？",
   "en": "Estimating how many sequences fit in a KV budget",
   "group": [
@@ -2916,7 +2916,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q84",
+  "id": "E79",
   "zh": "量化后的 KV 如何追加、解码和核算空间？",
   "en": "Packing and restoring quantized key and value caches",
   "group": [
@@ -2941,7 +2941,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q85",
+  "id": "E80",
   "zh": "如何给多层 KV 缓存分配统一预算？",
   "en": "Allocating a global cache budget across layers",
   "group": [
@@ -2967,7 +2967,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q86",
+  "id": "E81",
   "zh": "输入无限延长时，缓存应该淘汰谁？",
   "en": "Evicting entries from a bounded stream",
   "group": [
@@ -2992,7 +2992,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q87",
+  "id": "E82",
   "zh": "分支共享前缀时，什么时候才能释放缓存？",
   "en": "Releasing a shared prefix after a fork",
   "group": [
@@ -3018,7 +3018,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q88",
+  "id": "E83",
   "zh": "删减 KV 后，怎样判断输出还可信？",
   "en": "Testing the error of a lossy cache",
   "group": [
@@ -3043,7 +3043,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q89",
+  "id": "E84",
   "zh": "稀疏注意力如何避免重复读取同一位置？",
   "en": "Counting each sparse attention position once",
   "group": [
@@ -3069,7 +3069,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q52",
+  "id": "E85",
   "zh": "各卡样本数不同，CLIP 正例该指向哪一列？",
   "en": "Global positive indices for uneven CLIP batches",
   "group": [
@@ -3095,7 +3095,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q55",
+  "id": "E86",
   "zh": "一张图有多个正确标题，损失怎么计算？",
   "en": "Independent image–text decisions with multiple positives",
   "group": [
@@ -3121,7 +3121,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q97",
+  "id": "E87",
   "zh": "图文配对和图注生成怎样共用一次训练？",
   "en": "Balancing retrieval against caption generation",
   "group": [
@@ -3147,7 +3147,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q103",
+  "id": "E88",
   "zh": "检索训练选出的难负例，都进入损失了吗？",
   "en": "Which negatives actually reach the retrieval loss?",
   "group": [
@@ -3173,7 +3173,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q51",
+  "id": "E89",
   "zh": "怎样把一张图按固定次序切成视觉词元？",
   "en": "Projecting image patches in row-major order",
   "group": [
@@ -3199,7 +3199,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q53",
+  "id": "E90",
   "zh": "怎样改变视觉特征的宽度而不打乱图块？",
   "en": "Changing feature width without mixing patches",
   "group": [
@@ -3225,7 +3225,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q54",
+  "id": "E91",
   "zh": "图像占位符展开后，文本标签怎么对齐？",
   "en": "Keeping text supervision aligned when an image expands",
   "group": [
@@ -3251,7 +3251,7 @@
   "signatureAt": 1
  },
  {
-  "id": "V01",
+  "id": "E92",
   "zh": "词元池化时，如何区分真实的零与填充？",
   "en": "Pooling tokens without losing real zeros",
   "group": [
@@ -3276,7 +3276,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q95",
+  "id": "E93",
   "zh": "一行里有多张图，怎样展开并重新组批？",
   "en": "Expanding interleaved images without losing a real zero",
   "group": [
@@ -3302,7 +3302,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q96",
+  "id": "E94",
   "zh": "不同分辨率的图块，哪些位置可以融合？",
   "en": "Matching grids at different resolutions",
   "group": [
@@ -3328,7 +3328,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q98",
+  "id": "E95",
   "zh": "遮住图块后，怎样把预测放回原位置？",
   "en": "Restoring masked patches to their original coordinates",
   "group": [
@@ -3353,7 +3353,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q100",
+  "id": "E96",
   "zh": "点云换个存储顺序，编码结果应该变吗？",
   "en": "What should survive a permutation of a point cloud?",
   "group": [
@@ -3379,7 +3379,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q56",
+  "id": "E97",
   "zh": "怎样让解码器在一段文字中读到图片？",
   "en": "A causal decoder that reads image patches",
   "group": [
@@ -3405,7 +3405,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q57",
+  "id": "E98",
   "zh": "怎样让文本读取图片，又不增加文本长度？",
   "en": "Reading visual features without extending the text",
   "group": [
@@ -3431,7 +3431,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q58",
+  "id": "E99",
   "zh": "如何用可学习查询把图块压成固定长度？",
   "en": "Compressing a variable patch grid with learned queries",
   "group": [
@@ -3457,7 +3457,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q59",
+  "id": "E100",
   "zh": "同一组潜向量怎样反复读取变长输入？",
   "en": "Reusing a visual source across latent updates",
   "group": [
@@ -3483,7 +3483,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q60",
+  "id": "E101",
   "zh": "多张图合成一条序列后，如何找回每张图？",
   "en": "Preserving image boundaries in a single token stream",
   "group": [
@@ -3508,7 +3508,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q102",
+  "id": "E102",
   "zh": "有限的词元预算怎样分给多种模态？",
   "en": "Allocating a fixed number of multimodal tokens",
   "group": [
@@ -3533,7 +3533,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q104",
+  "id": "E103",
   "zh": "怎样让不同模态各自微调同一套主干？",
   "en": "Giving each modality its own low-rank update",
   "group": [
@@ -3559,7 +3559,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q61",
+  "id": "E104",
   "zh": "视频帧数不够时，如何返回固定长度的样本？",
   "en": "Returning a fixed frame count for a short clip",
   "group": [
@@ -3585,7 +3585,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q62",
+  "id": "E105",
   "zh": "固定容量装包时怎样避免拆开一帧？",
   "en": "Packing video tokens without splitting frames",
   "group": [
@@ -3610,7 +3610,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q63",
+  "id": "E106",
   "zh": "音频帧数不能整除目标长度，尾帧放哪里？",
   "en": "Assigning every audio frame to exactly one output slot",
   "group": [
@@ -3635,7 +3635,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q64",
+  "id": "E107",
   "zh": "解码器报错或卡住时，如何保住其余视频帧？",
   "en": "Isolating a stalled or corrupt frame decoder",
   "group": [
@@ -3661,7 +3661,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q99",
+  "id": "E108",
   "zh": "音频和视频采样频率不同，怎样对齐？",
   "en": "Reading between two clocks",
   "group": [
@@ -3686,7 +3686,7 @@
   "signatureAt": 1
  },
  {
-  "id": "Q101",
+  "id": "E109",
   "zh": "同一段视频倒放，模型如何识别运动方向？",
   "en": "Can a temporal encoder distinguish a clip from its reverse?",
   "group": [

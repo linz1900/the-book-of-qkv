@@ -187,439 +187,439 @@
     "模型评估",
     "Evaluation"
   ],
-  "K01": [
+  "E74": [
     "缓存重排",
     "Cache reorder"
   ],
-  "K02": [
+  "E73": [
     "逐词解码",
     "Incremental"
   ],
-  "K03": [
+  "E75": [
     "请求移除",
     "Compaction"
   ],
-  "K04": [
+  "E76": [
     "窗口偏移",
     "Window offset"
   ],
-  "V01": [
+  "E92": [
     "词元池化",
     "Token pooling"
   ],
-  "Q01": [
+  "E59": [
     "变长生成",
     "Padded decode"
   ],
-  "Q02": [
+  "E04": [
     "扩充词表",
     "Vocab growth"
   ],
-  "Q03": [
+  "E02": [
     "分片核对",
     "Shard checks"
   ],
-  "Q04": [
+  "E01": [
     "断点下载",
     "Resume files"
   ],
-  "Q05": [
+  "E03": [
     "权重迁移",
     "Weight reuse"
   ],
-  "Q06": [
+  "E12": [
     "回答对齐",
     "Answer shift"
   ],
-  "Q07": [
+  "E45": [
     "梯度裁剪",
     "Grad clipping"
   ],
-  "Q08": [
+  "E53": [
     "更新断点",
     "Step recovery"
   ],
-  "Q09": [
+  "E10": [
     "填充与损失",
     "Padded loss"
   ],
-  "Q10": [
+  "E11": [
     "在线装包",
     "Packing"
   ],
-  "Q11": [
+  "E61": [
     "停止词",
     "Stop strings"
   ],
-  "Q12": [
+  "E60": [
     "长度分批",
     "Bucketing"
   ],
-  "Q13": [
+  "E62": [
     "截断与复用",
     "Cache reuse"
   ],
-  "Q14": [
+  "E63": [
     "复现生成",
     "Determinism"
   ],
-  "Q15": [
+  "E14": [
     "可见性与值",
     "Masked sum"
   ],
-  "Q16": [
+  "E18": [
     "多头拆分",
     "Split heads"
   ],
-  "Q17": [
+  "E16": [
     "合并掩码",
     "Mask merge"
   ],
-  "Q18": [
+  "E15": [
     "稳定归一化",
     "Softmax"
   ],
-  "Q19": [
+  "E20": [
     "多查询",
     "MQA"
   ],
-  "Q20": [
+  "E21": [
     "分组查询",
     "GQA"
   ],
-  "Q21": [
+  "E22": [
     "两处随机丢弃",
     "Dropout"
   ],
-  "Q22": [
+  "E23": [
     "注意力后端",
     "Backends"
   ],
-  "Q23": [
+  "E26": [
     "解码块",
     "Decoder block"
   ],
-  "Q24": [
+  "E27": [
     "编码与解码",
     "Enc–dec"
   ],
-  "Q25": [
+  "E24": [
     "均方根尺度",
     "RMSNorm"
   ],
-  "Q26": [
+  "E46": [
     "重算与梯度",
     "Checkpointing"
   ],
-  "Q27": [
+  "E19": [
     "自定头宽",
     "Head width"
   ],
-  "Q28": [
+  "E25": [
     "归一化次序",
     "Norm order"
   ],
-  "Q29": [
+  "E28": [
     "旋转位置",
     "RoPE"
   ],
-  "Q30": [
+  "E29": [
     "旋转与缓存",
     "RoPE offset"
   ],
-  "Q31": [
+  "E31": [
     "长度扩展",
     "RoPE growth"
   ],
-  "Q32": [
+  "E32": [
     "距离偏置",
     "ALiBi"
   ],
-  "Q33": [
+  "E33": [
     "旋转轴",
     "RoPE axes"
   ],
-  "Q34": [
+  "E34": [
     "二维位置",
     "2D RoPE"
   ],
-  "Q35": [
+  "E35": [
     "编码对照",
     "PE controls"
   ],
-  "Q36": [
+  "E77": [
     "分页追加",
     "KV pages"
   ],
-  "Q37": [
+  "E78": [
     "单卡容量",
     "KV capacity"
   ],
-  "Q38": [
+  "E64": [
     "采样顺序",
     "Top-k & p"
   ],
-  "Q39": [
+  "E65": [
     "重复惩罚",
     "Repetition"
   ],
-  "Q40": [
+  "E66": [
     "束搜索终止",
     "Beam stopping"
   ],
-  "Q41": [
+  "E68": [
     "约束生成",
     "Constraints"
   ],
-  "Q42": [
+  "E13": [
     "困惑度",
     "Perplexity"
   ],
-  "Q43": [
+  "E47": [
     "溢出跳步",
     "Overflow"
   ],
-  "Q44": [
+  "E54": [
     "累积中断",
     "Mid-step"
   ],
-  "Q45": [
+  "E49": [
     "状态分片",
     "ZeRO-2"
   ],
-  "Q46": [
+  "E50": [
     "线性层分片",
     "FSDP"
   ],
-  "Q47": [
+  "E55": [
     "原子保存",
     "Atomic save"
   ],
-  "Q48": [
+  "E56": [
     "恢复一致性",
     "Next step"
   ],
-  "Q49": [
+  "E57": [
     "有效断点",
     "Valid snapshot"
   ],
-  "Q50": [
+  "E52": [
     "分布式日志",
     "Metrics"
   ],
-  "Q51": [
+  "E89": [
     "切分图块",
     "Patchify"
   ],
-  "Q52": [
+  "E85": [
     "跨卡配对",
     "Pair offsets"
   ],
-  "Q53": [
+  "E90": [
     "视觉投影",
     "Projection"
   ],
-  "Q54": [
+  "E91": [
     "图文标签",
     "Image labels"
   ],
-  "Q55": [
+  "E86": [
     "多个正例",
     "Multi-positive"
   ],
-  "Q56": [
+  "E97": [
     "插入图片",
     "Image tokens"
   ],
-  "Q57": [
+  "E98": [
     "跨模态读取",
     "Cross-attn"
   ],
-  "Q58": [
+  "E99": [
     "查询压缩",
     "Query pooling"
   ],
-  "Q59": [
+  "E100": [
     "迭代读取",
     "Latent reads"
   ],
-  "Q60": [
+  "E101": [
     "图片边界",
     "Image spans"
   ],
-  "Q61": [
+  "E104": [
     "视频采帧",
     "Sample frames"
   ],
-  "Q62": [
+  "E105": [
     "逐帧装包",
     "Frame packing"
   ],
-  "Q63": [
+  "E106": [
     "音频池化",
     "Audio pooling"
   ],
-  "Q64": [
+  "E107": [
     "解码故障",
     "Decode faults"
   ],
-  "Q65": [
+  "E05": [
     "来源配比",
     "Data mixing"
   ],
-  "Q66": [
+  "E06": [
     "在线去重",
     "Deduplication"
   ],
-  "Q67": [
+  "E07": [
     "来源筛选",
     "Filtering"
   ],
-  "Q68": [
+  "E09": [
     "文档隔离",
     "Document mask"
   ],
-  "Q69": [
+  "E08": [
     "过滤复核",
     "Filter audit"
   ],
-  "Q70": [
+  "E17": [
     "掩码泄漏",
     "Mask leak"
   ],
-  "Q71": [
+  "E30": [
     "续写位置",
     "Chunk offset"
   ],
-  "Q72": [
+  "E58": [
     "预取恢复",
     "Prefetch"
   ],
-  "Q73": [
+  "E51": [
     "通信顺序",
     "Collectives"
   ],
-  "Q74": [
+  "E48": [
     "首个坏数",
     "First NaN"
   ],
-  "Q75": [
+  "E37": [
     "部分旋转",
     "Partial RoPE"
   ],
-  "Q76": [
+  "E38": [
     "旋转精度",
     "RoPE precision"
   ],
-  "Q77": [
+  "E39": [
     "扩充旋转表",
     "Table growth"
   ],
-  "Q78": [
+  "E40": [
     "旋转梯度",
     "RoPE gradient"
   ],
-  "Q79": [
+  "E41": [
     "旋转与分组",
     "RoPE + GQA"
   ],
-  "Q80": [
+  "E42": [
     "旋转表复用",
     "Table sharing"
   ],
-  "Q81": [
+  "E36": [
     "前缀位置",
     "Prefix LM"
   ],
-  "Q82": [
+  "E43": [
     "位置缩放",
     "RoPE scaling"
   ],
-  "Q83": [
+  "E44": [
     "旋转测速",
     "RoPE timing"
   ],
-  "Q84": [
+  "E79": [
     "缓存量化",
     "Quantized KV"
   ],
-  "Q85": [
+  "E80": [
     "缓存预算",
     "KV budget"
   ],
-  "Q86": [
+  "E81": [
     "缓存淘汰",
     "KV eviction"
   ],
-  "Q87": [
+  "E82": [
     "前缀共享",
     "Shared pages"
   ],
-  "Q88": [
+  "E83": [
     "缓存裁剪",
     "KV pruning"
   ],
-  "Q89": [
+  "E84": [
     "稀疏可见集",
     "Sparse keys"
   ],
-  "Q90": [
+  "E67": [
     "多样化束搜索",
     "Diverse beams"
   ],
-  "Q91": [
+  "E70": [
     "草稿拒绝",
     "Speculation"
   ],
-  "Q92": [
+  "E71": [
     "条件引导",
     "Guidance"
   ],
-  "Q93": [
+  "E69": [
     "词内续写",
     "Word prefix"
   ],
-  "Q94": [
+  "E72": [
     "动态阈值",
     "Adaptive cut"
   ],
-  "Q95": [
+  "E93": [
     "多图组批",
     "Multi-image"
   ],
-  "Q96": [
+  "E94": [
     "多尺度融合",
     "Multi-scale"
   ],
-  "Q97": [
+  "E87": [
     "图文双任务",
     "Joint training"
   ],
-  "Q98": [
+  "E95": [
     "遮挡重建",
     "Masked patches"
   ],
-  "Q99": [
+  "E108": [
     "时间对齐",
     "A/V alignment"
   ],
-  "Q100": [
+  "E96": [
     "点云顺序",
     "Point clouds"
   ],
-  "Q101": [
+  "E109": [
     "视频方向",
     "Time order"
   ],
-  "Q102": [
+  "E102": [
     "模态预算",
     "Token budget"
   ],
-  "Q103": [
+  "E88": [
     "难负例",
     "Hard negatives"
   ],
-  "Q104": [
+  "E103": [
     "多模态适配",
     "Adapters"
   ]

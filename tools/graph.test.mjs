@@ -43,22 +43,22 @@ test('reconstruct the recommendations from all four matrices, including every wh
 
 test('a new topic can connect chapters with no pre-existing note',()=>{
   const custom=structuredClone(weights)
-  custom.Q.Q15={onlyTestConcept:3}
-  custom.K.Q15={secondTestConcept:2}
-  assert.deepEqual(rankBook(custom,nodes).ranked.Q15,[])
-  custom.K.Q87={onlyTestConcept:3}
+  custom.Q.E14={onlyTestConcept:3}
+  custom.K.E14={secondTestConcept:2}
+  assert.deepEqual(rankBook(custom,nodes).ranked.E14,[])
+  custom.K.E82={onlyTestConcept:3}
   const result=rankBook(custom,nodes).ranked
-  assert.deepEqual(result.Q15,[{id:'Q87',kind:'QK',score:1,level:3}])
-  assert.equal(result.Q87[0].id,'Q15')
-  assert.equal(result.Q87[0].kind,'KQ')
-  assert.equal(result.Q87[0].score,0.97)
+  assert.deepEqual(result.E14,[{id:'E82',kind:'QK',score:1,level:3}])
+  assert.equal(result.E82[0].id,'E14')
+  assert.equal(result.E82[0].kind,'KQ')
+  assert.equal(result.E82[0].score,0.97)
 })
 
 test('reject partial imports, subsection IDs and invalid values',()=>{
   for(const change of [
-    v=>delete v.Q.Q15,v=>v.K['Q15/refs']={a:1},v=>v.Q.Q15={},
-    v=>v.K.Q15={bad:4},v=>v.Q.Q15={bad:'3'},v=>v.K.Q15={constructor:2},
-    v=>v.Q.Q15={'':2},v=>v.Q.Q15=Array(4).fill(1),v=>v.extras={}
+    v=>delete v.Q.E14,v=>v.K['E14/refs']={a:1},v=>v.Q.E14={},
+    v=>v.K.E14={bad:4},v=>v.Q.E14={bad:'3'},v=>v.K.E14={constructor:2},
+    v=>v.Q.E14={'':2},v=>v.Q.E14=Array(4).fill(1),v=>v.extras={}
   ]){
     const copy=structuredClone(weights)
     change(copy)

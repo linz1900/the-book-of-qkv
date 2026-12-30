@@ -523,195 +523,195 @@ const notes = {
   "用当前词预测下一个词。最后一个有效词没有后继，它和填充位置的目标都记为 −100，计算损失时跳过。",
   "Each token predicts its successor. The last real token and all padding positions get the ignored target −100."
  ],
- "K01": [
+ "E74": [
   "先交换请求，再让第二层漏换。缓存形状仍然合法，但同一行在两层里对应了不同的请求。",
   "Swap the requests, then skip layer two. The shapes still match, even though the same row now refers to different requests in the two layers."
  ],
- "K02": [
+ "E73": [
   "计入一次前缀计算。无缓存时每步重投影已有位置，有缓存时每步只投影一个新位置。这里数的是位置数，不是运行时间。",
   "Both counts include the initial prefix pass. A cached step projects just one new position. The bars count projected positions, not elapsed time."
  ],
- "K03": [
+ "E75": [
   "删掉一个请求并倒序排列余下请求。索引指向原批次中的行，所有层的键和值都要按相同顺序取出。",
   "Remove one request and reverse the survivors. The indices address rows in the original batch and must be applied to keys and values at every layer."
  ],
- "Q02": [
+ "E04": [
   "开启重复申请后，有一个词已经有编号。新编号从原词表末尾接着排，旧编号保持不变。",
   "With repetition enabled, one request already has an ID. Append only new IDs after the existing vocabulary."
  ],
- "Q03": [
+ "E02": [
   "每个输出有三个权重和一个偏置。图中按字节计数，未计入文件头、梯度和优化器状态。",
   "Each output needs three weights and one bias. Byte counts exclude file headers, gradients and optimizer state."
  ],
- "Q05": [
+ "E03": [
   "新表的首尾映射到原坐标 0 和 2。中间坐标落在两个整数之间时，按距离对相邻两项加权。",
   "The new endpoints map to source coordinates 0 and 2. Fractional coordinates interpolate between the two nearest entries."
  ],
- "Q08": [
+ "E53": [
   "每批共 8 个位置。两根条都表示每秒处理量，只有第二根扣除了填充。",
   "Each batch has eight slots. Both bars report slots per second, but the second excludes padding."
  ],
- "Q101": [
+ "E109": [
   "相邻帧先做后值减前值，再给第二段变化两倍权重。倒放同时改变差分的符号和顺序。",
   "Subtract each frame from its successor, then give the second change twice the weight. Reversing the clip flips the signs and the order."
  ],
- "Q102": [
+ "E102": [
   "第三列没有可用位置，权重再大也分不到配额。前两列容量都用完后，继续增加预算只会增加闲置。",
   "Column three has no capacity, regardless of its weight. Once the first two columns fill up, extra budget stays unused."
  ],
- "Q103": [
+ "E88": [
   "每行的正确匹配都在对角线上。把 k 从 1 调到 2，观察两个查询中有多少能找回正确图注。",
   "Correct matches lie on the diagonal. Increase k from one to two and count how many queries retrieve their paired captions."
  ],
- "Q104": [
+ "E103": [
   "两条分支的同一维按 α 和 1 − α 加权相加。先试两个端点，再试等权混合。",
   "Mix corresponding coordinates with weights α and 1 − α. Check the two endpoints before trying an even split."
  ],
- "Q11": [
+ "E61": [
   "收到 8 时先等一个词。后面是 5 就补发 8，是 9 就停止。输入结束时要释放未匹配的前缀。",
   "Hold 8 until the next token arrives. A 5 releases it, a 9 completes the stop sequence. Flush an unmatched prefix at end of input."
  ],
- "Q12": [
+ "E60": [
   "每一批补齐到本批最长序列。按长度排序后，用逆置换把结果送回原请求。",
   "Pad each batch to its own longest sequence. After sorting by length, use the inverse permutation to return results to the original callers."
  ],
- "Q14": [
+ "E63": [
   "这是一个演示用的随机数发生器。状态小于 128 时选 A，否则选 B。切回同一个种子可以重放六次抽样。",
   "This toy generator picks A below 128 and B otherwise. Returning to the same seed replays all six draws."
  ],
- "Q16": [
+ "E18": [
   "只改变第二个头的查询。两个头各自归一化，最后沿特征维拼接，所以输出的第一个分量不变。",
   "Change only the second query. Each head normalizes separately, so the first coordinate of the concatenated output stays fixed."
  ],
- "Q17": [
+ "E16": [
   "把填充列移到最左边。此时第一个查询没有可见的键，需要显式处理全屏蔽行。",
   "Move padding to the first column. The first query now has no visible keys, so this row needs explicit handling."
  ],
- "Q18": [
+ "E15": [
   "同时平移两个分数不会改变它们的差。先减最大值能让最大指数项等于 1，避免计算大正数的指数。",
   "A shared shift preserves the score gap. Subtracting the maximum makes the largest exponential one and prevents overflow."
  ],
- "Q19": [
+ "E20": [
   "只改第一个查询，比较两行权重。再改共享值的第二项，观察两路输出如何按各自的权重变化。",
   "Change the first query and compare the two weight rows. Then edit the shared second value and watch both outputs react in proportion to their weights."
  ],
- "Q24": [
+ "E27": [
   "本例将当前译文值、可见译文均值和有效原文均值相加。缩短原文有效长度，观察 99 何时退出计算。",
   "This example adds the current target value, the visible target mean and the valid source mean. Shorten the source to see when 99 drops out."
  ],
- "Q25": [
+ "E24": [
   "两个分量共享同一个均方根分母，第二个分量额外乘 2。把两个输入都设为零，检查 ε 的作用。",
   "Both features share one RMS denominator. The second has a gain of two. Set both inputs to zero to test the role of ε."
  ],
- "Q26": [
+ "E46": [
   "反向传播需要中间值。拉大保存间隔后，未保存的值要从上一个检查点重新计算。",
   "Backpropagation needs intermediate values. Wider checkpoint spacing requires reconstructing more values from the last saved checkpoint."
  ],
- "Q27": [
+ "E19": [
   "拼接后的宽度决定输出投影矩阵的行数。模型宽度固定为 24，因此输出宽度不随头数改变。",
   "Concatenated width determines the row count of the output matrix. Its output width stays fixed at the model dimension of 24."
  ],
- "Q28": [
+ "E25": [
   "三行使用相同的残差输入和子层。把第二个分量调到 1，两维相等时最容易看出哪条路径保留了输入。",
   "All three variants share the residual input and sublayer. Set the second feature to one to see which paths preserve a constant input."
  ],
- "Q39": [
+ "E65": [
   "三种惩罚各自作用于同一原始分数。改变出现次数，区分只看是否出现和按次数累加的规则。",
   "Each penalty acts independently on the original logit. Vary the count to distinguish a one-time adjustment from a cumulative one."
  ],
- "Q40": [
+ "E66": [
   "两条路径的对数概率和分别为 −1.2 和 −1.6。各自除以长度的 α 次方后，较大者胜出。",
   "The log probability sums are −1.2 and −1.6. Divide each by its length raised to α, then select the higher result."
  ],
- "Q41": [
+ "E68": [
   "每一步只允许固定格式中的一个候选。即使 A 的原始分数最高，第二步也必须选数字。",
   "Only one candidate fits each position. A has the highest raw score, but the second position requires a digit."
  ],
- "Q46": [
+ "E50": [
   "每个分片持有矩阵的一行。按原行序拼接后分别与同一输入向量点乘，得到输出的两个分量。",
   "Each shard holds one matrix row. Restore the row order and take each row’s dot product with the same input vector."
  ],
- "Q47": [
+ "E55": [
   "依次经历暂存、校验和发布。观察新读者何时第一次能读到版本 8。",
   "Step through staging, verification and publication. Watch for the first point at which a new reader sees version eight."
  ],
- "Q50": [
+ "E52": [
   "第一个进程仅有 1 个样本且预测正确，第二个有 9 个。直接平均两个准确率会放大第一个样本的影响。",
   "The first rank has one correct example. The second has nine examples. Averaging rank accuracies gives the first example disproportionate influence."
  ],
- "Q53": [
+ "E90": [
   "每个投影分量乘以同列门值。第三列用两个输入之差决定门值，试着让两者相等。",
   "Multiply each projection by its corresponding gate. The third gate depends on the difference between inputs. Try equal inputs."
  ],
- "Q56": [
+ "E97": [
   "将图块的三个特征投影到与文本相同的两维，再插到两个文本向量之间。",
   "Project the three patch features to the two-dimensional text width, then insert the result between the two text vectors."
  ],
- "Q60": [
+ "E101": [
   "每张图的开头和结尾各占一个位置。第二张图的起点要把第一张图的两个分隔符都算上。",
   "Each image has two boundary tokens. Include both when locating the start of the second image."
  ],
- "Q62": [
+ "E105": [
   "从左到右尝试装入下一帧。剩余空间不足时另开一包，不能把一帧切成两段。",
   "Pack frames in order. If the next frame does not fit, start a new pack and keep that frame intact."
  ],
- "Q64": [
+ "E107": [
   "损坏的媒体用零向量占位，并把有效标记设为 0。这样后面的图文配对不会错位。",
   "Replace the broken media item with zeros and clear its validity flag. Later image–caption pairs keep their original row indices."
  ],
- "Q65": [
+ "E05": [
   "来源 B 的权重固定为 1。竖线落在分界点左侧时选 A，恰好落在分界点上时选 B。",
   "Source B has unit weight. The marker selects A strictly to the left of the boundary and B at the boundary or beyond."
  ],
- "Q66": [
+ "E06": [
   "第二批再次出现 A 和 img。清空历史会重复写入这两项，空键仍然跳过。",
   "A and img recur in batch two. Resetting history emits both twice. Empty keys remain excluded."
  ],
- "Q67": [
+ "E07": [
   "固定总词数为 5，保留比例至少为 0.6 的样本。比较 2 个和 3 个不同词的结果。",
   "Keep five words in total and require a distinct-word ratio of at least 0.6. Compare two unique words with three."
  ],
- "Q69": [
+ "E08": [
   "取值 0 表示无命中，1 表示复核，2 表示隔离，3 表示两者同时命中。观察冲突时采用的决定。",
   "Zero means no match. One triggers review, two triggers quarantine and three triggers both. Check which action wins a conflict."
  ],
- "Q70": [
+ "E17": [
   "只改变第三个值。正确的因果遮挡会让前两行保持不变，关闭遮挡后再做一次对照。",
   "Edit only the third value. Causal masking should leave the first two rows unchanged. Repeat with the mask disabled."
  ],
- "Q72": [
+ "E58": [
   "灰色位置尚未进入对应阶段。预取可能领先于提交，恢复时应从第一条未提交记录读起。",
   "Dim cells have not reached the indicated stage. Prefetch can run ahead of commits. Resume at the first uncommitted record."
  ],
- "Q73": [
+ "E51": [
   "按列核对各进程调用的集体通信操作。遇到顺序不一致或某一端提前结束时，记下最早分歧的位置。",
   "Compare collective operations column by column. Find the earliest different operation or premature end of a trace."
  ],
- "Q79": [
+ "E41": [
   "前两个查询共享键 0，后两个共享键 1。给两个角度增加相同的量，分组和点积都保持不变。",
   "The first pair shares key zero and the second pair shares key one. Shift both angles equally to preserve the groups and dot products."
  ],
- "Q88": [
+ "E83": [
   "其余值都为 1。删去中间项并重新归一化后，误差由它的权重和它与 1 的差共同决定。",
   "The other values are all one. After pruning and renormalization, error depends on both the removed weight and its value’s distance from one."
  ],
- "Q89": [
+ "E84": [
   "同一个位置可能同时命中全局、窗口和步长规则。实际读取的是这些位置的并集，每个键只读一次。",
   "A position can match the global, local and stride rules together. Take their union so each key is read only once."
  ],
- "Q90": [
+ "E67": [
   "第一组已经选择候选 0。第二组只扣减这个候选的得分，比较惩罚等于和略大于 0.3 时的结果。",
   "Group one chose candidate zero. Penalize only that candidate in group two. Compare a penalty of 0.3 with one just above it."
  ],
- "Q91": [
+ "E70": [
   "随机数小于 0.625 时接受草稿。拒绝时从正残差归一化后的分布重抽，本例只有词 1 还有质量。",
   "Accept the draft below 0.625. Otherwise sample from the normalized positive residual. Only token one retains mass here."
  ],
- "Q92": [
+ "E71": [
   "先沿条件与无条件分数的差调整 logits，再除以温度。将引导系数设为 0 时，两项概率相等。",
   "Adjust logits along the conditional minus unconditional direction, then divide by temperature. Zero guidance makes both options equally likely."
  ],
- "Q93": [
+ "E69": [
   "␣ 表示前导空格。第三个词缺少这个空格，因此即使权重最大，也不能参与本次抽样。",
   "The symbol ␣ marks a leading space. The third token lacks it and cannot be sampled, despite its large weight."
  ]
@@ -750,7 +750,7 @@ function figure(id,lang,values){
   let n=ctl('有效长度|Valid length',2,5,5),s=['A','B','C','D','E'];
   rows(['输入|Inputs',a(5).map(i=>i<n?s[i]:0)],['目标|Targets',a(5).map(i=>i+1<n?s[i+1]:-100),a(5).map(i=>i+1<n?1:-1)]);
   R('向前移动一个位置|Shift targets one token','N = '+n+'   →   '+(n-1)+T(' 个有效预测',' valid predictions'));break}
- case 'Q06':{
+ case 'E12':{
   let n=ctl('回答长度|Answer tokens',1,3,1),early=flag('在模型外也左移|Shift outside the model too'),s=['P₁','P₂','A₁','A₂','A₃'].slice(0,n+2)
   let labels=s.map((word,i)=>i<2?-100:word)
   const left=x=>x.slice(1).concat(-100)
@@ -759,99 +759,99 @@ function figure(id,lang,values){
   rows(['输入|Inputs',s],['传入标签|Labels',labels,labels.map(v=>v===-100?-1:0)],['预测目标|Targets',used,used.map(v=>v===-100?-1:early?2:1)])
   R('第一项回答由谁预测？|Who predicts the first answer token?',(early?'P₁':'P₂')+' → A₁')
   desc=T('前两项是提示。模型内部会将标签左移一次。若传入前也左移，预测 A₁ 时就少看了 P₂。','The first two tokens form the prompt. The model shifts labels once. A second shift outside the model hides P₂ when predicting A₁.');break}
- case 'K01':{
+ case 'E74':{
    let rev=flag('交换 A 和 B|Swap A and B'),bad=flag('演示第二层漏换|Miss the second layer'),a=rev?[1,0]:[0,1],d=rev&&!bad?a:[0,1]
    rows(['请求|Request',a.map(i=>'AB'[i])],['层 1|Layer 1',a.map(i=>i?'(2,20)':'(1,10)'),[1,1]],['层 2|Layer 2',d.map(i=>i?'(4,40)':'(3,30)'),d[0]!==a[0]?[2,2]:[1,1]])
    R('回退后交换两行|Swap both rows after rollback','['+a+'] → '+(d[0]===a[0]?T('两层对齐','Layers agree'):T('第二层身份错误','Wrong owner in layer two')))
    break}
- case 'K03':{let k=ctl('移除的行|Remove row',0,2,1),rev=flag('颠倒剩余顺序|Reverse survivors'),b=[0,1,2].filter(i=>i!==k);if(rev)b.reverse();rows(['原请求|Requests',['A','B','C'],[0,1,2].map(i=>i===k?2:0)],['重排后|Reordered',b.map(i=>'ABC'[i])],['缓存行|KV rows',b.map(i=>'KV' + i),[1,1]]);R('请求和缓存使用同一个索引|Reorder requests and KV together','index_select = ['+b.join(', ')+']');break}
- case 'K02':{let n=ctl('前缀长度|Prefix length',1,12,3),m=ctl('新增步数|New steps',1,6,1);bars(['逐步重算|Recompute','复用缓存|With cache'],[n*(m+1)+m*(m+1)/2,n+m]);R('投影次数比较|Projection count','Δ = '+(n*m+m*(m-1)/2));break}
- case 'Q02':{let n=ctl('申请新增词数|Requested',1,7,2),d=ctl('重复申请|Repeated request',0,1,1),k=n-d;rows(['原词表|Old IDs',[0,1]],['扩表后|New IDs',a(k+2),a(k+2).map(i=>i<2?0:1)]);R('旧编号不能移动|Preserve all old IDs','V = 2 + '+k+' = '+(k+2));break}
- case 'Q03':{let n=ctl('每个参数的字节数|Bytes per parameter',1,4,2),r=ctl('输出宽度|Output width',1,8,2);bars(['W','b','合计|Total'],[r*3*n,r*n,r*4*n]);R('按张量计算纯权重大小|Raw parameter storage',r+' × (3 + 1) × '+n+' = '+(4*r*n)+' B');break}
- case 'Q05':{let n=ctl('新长度|New length',2,9,5),j=a(n).map(i=>i*2/(n-1));rows(['原表|Original',[0,10,30]],['旧坐标|Source index',j.map(f)],['新表|Resized',j.map(x=>f(x<=1?10*x:10+20*(x-1))),j.map(x=>x%1?1:0)]);R('对齐两端后做线性插值|Interpolate with fixed endpoints','[0, 10, 30] → '+n);break}
- case 'Q08':{let n=ctl('填充位置|Padding slots',0,8,2),t=ctl('耗时（毫秒）|Time (ms)',100,500,200,10);bars(['全部位置|All slots','有效词元|Valid tokens'],[8000/t,(8-n)*1000/t]);R('每秒处理多少个有效词元？|Useful throughput',f((8-n)*1000/t)+' tokens/s');break}
- case 'Q14':{let seed=ctl('初始种子|Seed',0,255,42),s=seed,b=N(6).map(()=>s=(s*5+1)%256);rows(['状态|State',b],['结果|Draw',b.map(x=>x<128?'A':'B'),b.map(x=>x<128?1:2)]);R('相同种子重放同一串抽样|Repeat a seeded draw','x ← (5x + 1) mod 256');break}
- case 'Q21':{let i=ctl('保留第一个权重|Keep weight 1',0,1,1),j=flag('保留第二个权重|Keep weight 2'),k=flag('保留残差分支|Keep branch'),v=2*i+6*j;desc=T('原权重各为一半，值为 2 和 6。保留的权重翻倍，随后保留的分支再乘 2。这里使用单位投影、零偏置和残差输入 10。','Both weights start at one half. The values are 2 and 6. Kept weights double, then a surviving branch doubles again. Use identity projection, no bias and residual input 10.');bars(['注意力输出|Attention','残差分支|Branch','加上输入|With input'],[v,2*k*v,10+2*k*v]);R('两次丢弃的保留率均为一半|Two independent masks at p = 0.5','10 + '+v+' × 2 × '+k+' = '+(10+2*k*v));break}
- case 'Q25':{let x=ctl('第一维|First entry',-8,8,3),y=ctl('第二维|Second entry',-8,8,4),r=Math.sqrt((x*x+y*y)/2+1e-6);bars(['x₁','x₂','x₁ / r','2x₂ / r'],[x,y,x/r,2*y/r]);R('均方根与增益分开看|Separate RMS and gain','r = '+f(r)+'    ·    ε = 10⁻⁶');break}
- case 'Q26':{let n=ctl('保存间隔|Checkpoint interval',1,4,2);let labels=['x','x²','x⁴','x⁸','x¹⁶'],kept=a(5).map(i=>!(i%n)||i===4);rows(['前向|Forward',labels],['保留|Saved',labels.map((x,i)=>kept[i]?x:'·'),kept.map(x=>x?1:-1)],['重算|Recompute',labels.map((x,i)=>!kept[i]?x:'·'),kept.map(x=>!x?2:-1)]);R('四次连续平方|Four successive squarings',T('中间值重算次数 ','Extra intermediate evaluations ')+kept.filter(x=>!x).length);break}
- case 'Q32':{let s=ctl('斜率|Slope',0,1,.5,.05),n=ctl('查询位置|Query index',1,6,2),v=a(n+1).map(i=>-s*(n-i));rows(['键位置|Key',a(n+1)],['偏置|Bias',v.map(f)],['权重|Weight',S(v).map(f),v.map(()=>1)]);R('原始分数都为零时的距离惩罚|Distance penalty with equal logits','p₀ / p'+n+' = '+f(E(-s*n)));break}
- case 'Q39':{let z=ctl('原始分数|Original logit',-4,4,-2,.5),n=ctl('出现次数|Count',0,6,3);bars(['原值|Original','重复|Repetition','频率|Frequency','存在|Presence'],[z,n?(z>0?z/2:z*2):z,z-.5*n,z-(n?1:0)]);R('三个策略独立应用|Three alternative penalties','θ = 2    ·    α = 0.5    ·    β = 1');break}
- case 'Q40':{let a=ctl('长度惩罚 α|Length exponent α',0,2,1,.05),x=-1.2/2**a,y=-1.6/4**a;bars(['2 个词元|2 tokens','4 个词元|4 tokens'],[x,y]);R('比较长度归一化后的分数|Length-normalized path scores','argmax → '+(x>y?2:4)+T(' 个词元',' tokens'));break}
- case 'Q41':{let n=ctl('生成位置|Position',1,3,2)-1;rows(['候选|Options',['A','7','EOS']],['分数|Score',[9,3,5]],['约束后|Masked',[9,3,5].map((x,i)=>i===n?x:'−∞'),a(3).map(i=>i===n?1:-1)]);R('先按格式屏蔽，再选最大值|Mask before taking the maximum','A → 7 → EOS');break}
- case 'Q45':{
+ case 'E75':{let k=ctl('移除的行|Remove row',0,2,1),rev=flag('颠倒剩余顺序|Reverse survivors'),b=[0,1,2].filter(i=>i!==k);if(rev)b.reverse();rows(['原请求|Requests',['A','B','C'],[0,1,2].map(i=>i===k?2:0)],['重排后|Reordered',b.map(i=>'ABC'[i])],['缓存行|KV rows',b.map(i=>'KV' + i),[1,1]]);R('请求和缓存使用同一个索引|Reorder requests and KV together','index_select = ['+b.join(', ')+']');break}
+ case 'E73':{let n=ctl('前缀长度|Prefix length',1,12,3),m=ctl('新增步数|New steps',1,6,1);bars(['逐步重算|Recompute','复用缓存|With cache'],[n*(m+1)+m*(m+1)/2,n+m]);R('投影次数比较|Projection count','Δ = '+(n*m+m*(m-1)/2));break}
+ case 'E04':{let n=ctl('申请新增词数|Requested',1,7,2),d=ctl('重复申请|Repeated request',0,1,1),k=n-d;rows(['原词表|Old IDs',[0,1]],['扩表后|New IDs',a(k+2),a(k+2).map(i=>i<2?0:1)]);R('旧编号不能移动|Preserve all old IDs','V = 2 + '+k+' = '+(k+2));break}
+ case 'E02':{let n=ctl('每个参数的字节数|Bytes per parameter',1,4,2),r=ctl('输出宽度|Output width',1,8,2);bars(['W','b','合计|Total'],[r*3*n,r*n,r*4*n]);R('按张量计算纯权重大小|Raw parameter storage',r+' × (3 + 1) × '+n+' = '+(4*r*n)+' B');break}
+ case 'E03':{let n=ctl('新长度|New length',2,9,5),j=a(n).map(i=>i*2/(n-1));rows(['原表|Original',[0,10,30]],['旧坐标|Source index',j.map(f)],['新表|Resized',j.map(x=>f(x<=1?10*x:10+20*(x-1))),j.map(x=>x%1?1:0)]);R('对齐两端后做线性插值|Interpolate with fixed endpoints','[0, 10, 30] → '+n);break}
+ case 'E53':{let n=ctl('填充位置|Padding slots',0,8,2),t=ctl('耗时（毫秒）|Time (ms)',100,500,200,10);bars(['全部位置|All slots','有效词元|Valid tokens'],[8000/t,(8-n)*1000/t]);R('每秒处理多少个有效词元？|Useful throughput',f((8-n)*1000/t)+' tokens/s');break}
+ case 'E63':{let seed=ctl('初始种子|Seed',0,255,42),s=seed,b=N(6).map(()=>s=(s*5+1)%256);rows(['状态|State',b],['结果|Draw',b.map(x=>x<128?'A':'B'),b.map(x=>x<128?1:2)]);R('相同种子重放同一串抽样|Repeat a seeded draw','x ← (5x + 1) mod 256');break}
+ case 'E22':{let i=ctl('保留第一个权重|Keep weight 1',0,1,1),j=flag('保留第二个权重|Keep weight 2'),k=flag('保留残差分支|Keep branch'),v=2*i+6*j;desc=T('原权重各为一半，值为 2 和 6。保留的权重翻倍，随后保留的分支再乘 2。这里使用单位投影、零偏置和残差输入 10。','Both weights start at one half. The values are 2 and 6. Kept weights double, then a surviving branch doubles again. Use identity projection, no bias and residual input 10.');bars(['注意力输出|Attention','残差分支|Branch','加上输入|With input'],[v,2*k*v,10+2*k*v]);R('两次丢弃的保留率均为一半|Two independent masks at p = 0.5','10 + '+v+' × 2 × '+k+' = '+(10+2*k*v));break}
+ case 'E24':{let x=ctl('第一维|First entry',-8,8,3),y=ctl('第二维|Second entry',-8,8,4),r=Math.sqrt((x*x+y*y)/2+1e-6);bars(['x₁','x₂','x₁ / r','2x₂ / r'],[x,y,x/r,2*y/r]);R('均方根与增益分开看|Separate RMS and gain','r = '+f(r)+'    ·    ε = 10⁻⁶');break}
+ case 'E46':{let n=ctl('保存间隔|Checkpoint interval',1,4,2);let labels=['x','x²','x⁴','x⁸','x¹⁶'],kept=a(5).map(i=>!(i%n)||i===4);rows(['前向|Forward',labels],['保留|Saved',labels.map((x,i)=>kept[i]?x:'·'),kept.map(x=>x?1:-1)],['重算|Recompute',labels.map((x,i)=>!kept[i]?x:'·'),kept.map(x=>!x?2:-1)]);R('四次连续平方|Four successive squarings',T('中间值重算次数 ','Extra intermediate evaluations ')+kept.filter(x=>!x).length);break}
+ case 'E32':{let s=ctl('斜率|Slope',0,1,.5,.05),n=ctl('查询位置|Query index',1,6,2),v=a(n+1).map(i=>-s*(n-i));rows(['键位置|Key',a(n+1)],['偏置|Bias',v.map(f)],['权重|Weight',S(v).map(f),v.map(()=>1)]);R('原始分数都为零时的距离惩罚|Distance penalty with equal logits','p₀ / p'+n+' = '+f(E(-s*n)));break}
+ case 'E65':{let z=ctl('原始分数|Original logit',-4,4,-2,.5),n=ctl('出现次数|Count',0,6,3);bars(['原值|Original','重复|Repetition','频率|Frequency','存在|Presence'],[z,n?(z>0?z/2:z*2):z,z-.5*n,z-(n?1:0)]);R('三个策略独立应用|Three alternative penalties','θ = 2    ·    α = 0.5    ·    β = 1');break}
+ case 'E66':{let a=ctl('长度惩罚 α|Length exponent α',0,2,1,.05),x=-1.2/2**a,y=-1.6/4**a;bars(['2 个词元|2 tokens','4 个词元|4 tokens'],[x,y]);R('比较长度归一化后的分数|Length-normalized path scores','argmax → '+(x>y?2:4)+T(' 个词元',' tokens'));break}
+ case 'E68':{let n=ctl('生成位置|Position',1,3,2)-1;rows(['候选|Options',['A','7','EOS']],['分数|Score',[9,3,5]],['约束后|Masked',[9,3,5].map((x,i)=>i===n?x:'−∞'),a(3).map(i=>i===n?1:-1)]);R('先按格式屏蔽，再选最大值|Mask before taking the maximum','A → 7 → EOS');break}
+ case 'E49':{
   let n=ctl('进程 1 的梯度|Gradient on rank 1',-8,8,4),r=ctl('学习率|Learning rate',.01,.5,.01,.01),g=(2+n)/2,step=g/(Math.abs(g)+1e-8)
   rows(['局部梯度|Local g',[2,n]],['归约均值|Mean g',[g]],['校正矩|Moments',[f(g),f(g*g)],[1,1]],['参数|Weight',[1,f(1-r*step)],[0,2]])
   R('先归约，再做第一次 Adam 更新|Average before the first Adam step','w = 1 − '+r+' × '+f(step)+' = '+f(1-r*step))
   desc=T('两个进程的梯度先取均值 g。拥有该参数的进程将初始矩置零，第一步的校正矩为 g 和 g²。让两个梯度抵消，核对参数是否保持为 1。','Average the two local gradients to get g. With zero initial moments, the owner obtains corrected moments g and g² on step one. Cancel the gradients and check that the weight stays at 1.');break}
- case 'Q46':{let x=ctl('输入第一项|First entry',-4,5,2);rows(['分片 0|Shard 0',[1,2]],['分片 1|Shard 1',[3,4]],['输出|Output',[x+2,3*x+4],[1,1]]);R('拼回矩阵后再投影|Gather the rows before projection','W × ['+x+', 1]ᵀ = ['+(x+2)+', '+(3*x+4)+']ᵀ');break}
- case 'Q49':{
+ case 'E50':{let x=ctl('输入第一项|First entry',-4,5,2);rows(['分片 0|Shard 0',[1,2]],['分片 1|Shard 1',[3,4]],['输出|Output',[x+2,3*x+4],[1,1]]);R('拼回矩阵后再投影|Gather the rows before projection','W × ['+x+', 1]ᵀ = ['+(x+2)+', '+(3*x+4)+']ᵀ');break}
+ case 'E57':{
   let v=ctl('第 10 步的模型宽度|Width at step 10',1,6,3),ok=ctl('第 10 步的摘要吻合|Digest matches at step 10',0,1,1),take=v===4&&ok
   rows(['步数|Step',[11,10,9]],['已提交|Committed',['–','✓','✓'],[2,1,1]],['摘要|Digest',['—',ok?'✓':'×','✓'],[-1,ok?1:2,1]],['宽度|Width',['—',v,4],[-1,v===4?1:2,1]])
   R('从最近的兼容版本恢复|Recover the newest compatible checkpoint',T('恢复第 ','Restore step ')+(take?10:9)+T(' 步',''))
   desc=T('此处模型宽度为 4。第 11 步尚未提交。即使第 10 步的摘要吻合，形状不合适也必须继续往前查。','The model requires width 4. Step 11 has no commit marker. Even a matching digest at step 10 cannot make an incompatible shape loadable.');break}
- case 'Q47':{let v=ctl('写入阶段|Write stage',0,3,2),bad=id==='Q49',r=bad?9:7;rows(['状态|Step',T(['开始','暂存','校验','替换'],['Start','Stage','Verify','Publish']),a(4).map(i=>i===v?2:i<v?0:-1)],['正式版本|Published',a(4).map(i=>i>v?'·':i<3?r:r+1)],[T('新读者','New reader'),[v===3?r+1:r],[1]]);R('未发布的候选版本不可见|A staged file is not a committed version',T('当前可读版本 ','Committed version ')+(v===3?r+1:r));break}
- case 'Q50':{let v=ctl('第二张卡答对数|Correct on rank 2',0,9,3);bars(['逐卡平均|Rank mean','合并计数|Global'],[50*(1+v/9),10*(1+v)],'%');R('样本数分别为 1 和 9|Uneven batches of 1 and 9','(1 + '+v+') / 10 = '+f((1+v)/10));break}
- case 'Q52':{
+ case 'E55':{let v=ctl('写入阶段|Write stage',0,3,2),bad=id==='E57',r=bad?9:7;rows(['状态|Step',T(['开始','暂存','校验','替换'],['Start','Stage','Verify','Publish']),a(4).map(i=>i===v?2:i<v?0:-1)],['正式版本|Published',a(4).map(i=>i>v?'·':i<3?r:r+1)],[T('新读者','New reader'),[v===3?r+1:r],[1]]);R('未发布的候选版本不可见|A staged file is not a committed version',T('当前可读版本 ','Committed version ')+(v===3?r+1:r));break}
+ case 'E52':{let v=ctl('第二张卡答对数|Correct on rank 2',0,9,3);bars(['逐卡平均|Rank mean','合并计数|Global'],[50*(1+v/9),10*(1+v)],'%');R('样本数分别为 1 和 9|Uneven batches of 1 and 9','(1 + '+v+') / 10 = '+f((1+v)/10));break}
+ case 'E85':{
   let m=ctl('进程 1 的图文对数|Pairs on rank 1',1,4,1),r=ctl('进程编号|Rank',0,2,2),ns=[2,m,3],b=sum(ns.slice(0,r)),cols=a(sum(ns))
   rows(['进程|Rank',cols.map(i=>i<2?0:i<2+m?1:2)],['全局列|Column',cols,cols.map(i=>i>=b&&i<b+ns[r]?1:-1)],['正例列|Positives',a(ns[r],b),a(ns[r]).map(()=>1)])
   R('正例的列号从哪里开始？|Where do the positive columns begin?',T('正确偏移 ','Offset ')+b+'    ·    '+r+' × '+ns[r]+' = '+r*ns[r])
   desc=T('绿色部分是当前进程的正例。起始列等于它之前的真实批长之和。只有各批等长时才总能用进程号乘本地批长。','Green marks this rank’s positives. The offset is the sum of preceding unpadded batch sizes. Multiplying rank by local size works for every rank with equal batches.');break}
- case 'Q55':{
+ case 'E86':{
   let n=ctl('匹配对的赔率|Odds for a match',1,9,3),second=ctl('第二句也匹配|Second caption matches',0,1,1),p=L(n),pos=[1,second,0],z=[p,p,-p]
   let lo=z.map((x,i)=>Math.log1p(E(pos[i]?-x:x)))
   rows(['分数|Score',z.map(f)],['匹配|Match',pos,pos.map(q=>q?1:2)],['逐对损失|Pair loss',lo.map(f)])
   R('同一张图有几条正确图注？|How many captions match the image?','L = '+f(sum(lo))+' / 1 = '+f(sum(lo)))
   desc=T('一张图、三条图注。分数不变，若把第二个正例误标为负例，损失增加多少？分母是图像数。','One image and three captions. Hold the scores fixed and change the second match to a negative. How much does the loss rise? Divide by the image count.');break}
- case 'Q97':{
+ case 'E87':{
   let z=ctl('第二条图注的有效长度|Valid tokens in caption 2',1,6,3),w=ctl('图注系数|Caption weight',0,2,.5,.1),per=flag('按词平均|Average over tokens'),d=per?1+z:2
   let loss=(1+z)/d
   rows(['长度|Lengths',[1,z]],['损失和|Loss sums',[1,z]],['分母|Divisor',[d],[2]],['图注项|Caption loss',[f(loss)],[1]])
   R('固定每词损失，改变分母|Change the denominator at fixed token loss','ln 2 + '+w+' × '+f(loss)+' = '+f(L(2)+w*loss))
   desc=T('两对图文的检索分数都相同，检索损失为 ln 2。设每个有效词的损失为 1。切换分母时，图注总损失不变。','Two matched pairs have tied retrieval scores, giving retrieval loss ln 2. Each valid token costs 1. Switching divisors leaves the sum of caption losses unchanged.');break}
- case 'Q53':{let a=ctl('第一维|First entry',0,8,2),b=ctl('第二维|Second entry',0,8,4);rows(['线性|Linear',[a,b,a+b]],['门值|Gate',[.5,.5,f(1/(1+E(b-a)))]],['输出|Output',[a/2,b/2,f((a+b)/(1+E(b-a)))],[1,1,1]]);R('门控改变投影强度|Gates scale the projection','σ('+a+' − '+b+') = '+f(1/(1+E(b-a))));break}
- case 'Q54':{
+ case 'E90':{let a=ctl('第一维|First entry',0,8,2),b=ctl('第二维|Second entry',0,8,4);rows(['线性|Linear',[a,b,a+b]],['门值|Gate',[.5,.5,f(1/(1+E(b-a)))]],['输出|Output',[a/2,b/2,f((a+b)/(1+E(b-a)))],[1,1,1]]);R('门控改变投影强度|Gates scale the projection','σ('+a+' − '+b+') = '+f(1/(1+E(b-a))));break}
+ case 'E91':{
   let n=ctl('图块数量|Patches',1,5,2),b=[4,...a(n,91),8],m=b.map(v=>v>10?2:1)
   rows(['输入|Input',[4,-1,8]],['展开|Expanded',b,m],['标签|Labels',b.map((v,i)=>i===b.length-1?8:-100),m],['有效位|Valid',b.map(()=>1)])
   R('图块不计损失，仍可被读取|Ignored for loss, visible in attention','T = 2 + '+n+' = '+b.length)
   desc=T('首词 4 的原始标签已经是 −100。图块也不参与损失。只有最后的 8 受到监督。','The initial token 4 was already ignored. Patches are ignored too. Only the final token 8 is a supervised target.');break}
- case 'Q95':{
+ case 'E93':{
   let n=ctl('图像 A 长度|Image A length',1,5,2),rev=flag('交换图片|Swap images'),x=a(n,1).map(i=>'A'+i),y=['B1','B2','B3']
   let b=[0,...rev?y:x,...rev?x:y,7]
   rows(['输入|Input',[0,-1,-1,7]],['位置|Position',a(b.length)],['展开|Expanded',b,b.map(q=>typeof q==='number'?0:q[0]==='A'?1:2)],['有效位|Valid',b.map(()=>1)])
   R('零号词也占一个位置|Token zero occupies a real slot','T = '+b.length+'   ·   '+T('第二张图起点 ','Second image starts at ')+(1+(rev?3:n)))
   desc=T('显式给出有效位，保留词元 0。交换图片只能改变分段起点和内容，不能改变总长度。','Explicit validity preserves token 0. Swapping images may move their boundary and change the contents, but must preserve total length.');break}
- case 'Q56':{let c=ctl('图块第三维|Third entry',-3,5,1);rows(['原图块|Patch',[2,3,c]],['投影|Projection',[2+c,3-c],[1,1]],['序列|Sequence',['[1, 0]','['+(2+c)+', '+(3-c)+']','[0, 1]'],[0,1,0]]);R('把视觉向量插入文本|Insert the visual vector','[a + c, b − c]');break}
- case 'Q60':{let n=ctl('第一张图的长度|First image length',1,5,2),v=['S',...a(n,4),'E','S',9,'E'];rows(['索引|Index',a(v.length)],['内容|Content',v,v.map((_,i)=>i<n+2?1:2)]);R('两张图各有一对起止标记|Two images and their delimiters',T('第二张图的起点 ','Second start index ')+(n+2));break}
- case 'Q61':{
+ case 'E97':{let c=ctl('图块第三维|Third entry',-3,5,1);rows(['原图块|Patch',[2,3,c]],['投影|Projection',[2+c,3-c],[1,1]],['序列|Sequence',['[1, 0]','['+(2+c)+', '+(3-c)+']','[0, 1]'],[0,1,0]]);R('把视觉向量插入文本|Insert the visual vector','[a + c, b − c]');break}
+ case 'E101':{let n=ctl('第一张图的长度|First image length',1,5,2),v=['S',...a(n,4),'E','S',9,'E'];rows(['索引|Index',a(v.length)],['内容|Content',v,v.map((_,i)=>i<n+2?1:2)]);R('两张图各有一对起止标记|Two images and their delimiters',T('第二张图的起点 ','Second start index ')+(n+2));break}
+ case 'E104':{
   let n=ctl('可用帧数|Available frames',0,11,2),k=ctl('请求帧数|Requested frames',1,9,5),c=Math.min(n,k)
   let b=a(k).map(i=>i>=c?-1:c===1?Math.floor((n-1)/2):Math.floor((n-1)*i/(c-1)))
   rows(['原始帧|Original',n?a(n):['∅'],a(n).map(i=>b.includes(i)?1:-1)],['索引|Indices',b,b.map(i=>i<0?2:1)],['有效位|Valid',b.map(i=>Number(i>=0))])
   R('短视频中哪些帧是补位？|Which frames are padding?',c>1?'floor('+ (n-1)+'i / '+(c-1)+')':c?T('取中间帧，偶数时靠左','Pick the left middle frame'):T('没有可读帧','No frames to read'))
   desc=T('−1 是填充标志。先取出真实帧，再补全零帧。不能用 −1 直接索引视频。','The index −1 marks padding. Gather real frames first, then append zero frames. Never index the video with −1.');break}
- case 'Q62':{let x=ctl('每包容量|Capacity',3,8,5),j=0,h=0,m=[];[3,2,3].forEach(z=>{if(h+z>x){j++;h=0}h+=z;m.push(j+1)});rows(['帧开销|Frame cost',[3,2,3]],['分包|Pack',m,m]);R('按原顺序装入完整帧|Keep frames intact','N = '+(j+1));break}
- case 'Q64':{let i=ctl('损坏样本下标|Broken index',0,2,1);rows(['媒体|Media',a(3).map(k=>k===i?'[0,0]':'img'+k),a(3).map(k=>k===i?2:1)],['文本|Caption',['T0','T1','T2']],['有效|Valid',a(3).map(k=>Number(k!==i))]);R('保留占位行以免错配|Preserve row alignment','valid = 2 / 3');break}
- case 'Q65':{let w=ctl('来源 A 的权重|Weight A',1,9,3),u=ctl('随机数|Uniform draw',0,.99,.75,.01),cut=w/(w+1);svg+=rect(32,80,536*cut,48,mint,0)+rect(32+536*cut,80,536*(1-cut),48,peach,0)+txt(32+268*cut,110,'A')+txt(300+268*cut,110,'B')+ln(32+536*u,45,32+536*u,155,ink,3)+txt(32+536*u,179,f(u));R('按累计权重选择数据源|Choose by cumulative mass','P(A) = '+f(cut)+'   →   '+(u<cut?'A':'B'));break}
- case 'Q66':{let reset=flag('批间清空历史|Reset between batches');rows(['批次|Batch',[1,1,2,2,2,2]],['比较键|Key',['A','img','A','img','∅','B']],['写入|Emit',[1,1,reset,reset,0,1],[1,1,reset?1:2,reset?1:2,-1,1]]);R('保留第一批的历史|Retain batch history','A = gpu rack    ·    B = gpu racks    ·    N = '+(3+2*reset));break}
- case 'Q67':{let k=ctl('不同词数|Distinct words',1,5,3),v=a(5).map(i=>'ABCDE'[i%k]);rows(['输入|Input',v,v.map((_,i)=>i<k?1:2)],['去重|Unique',v.slice(0,k)]);R('阈值包含等号|Inclusive threshold',k+' / 5 = '+k/5+'   →   '+(k>=3?T('保留','Keep'):T('排除','Drop')));break}
- case 'Q69':{let i=ctl('规则命中情况|Rule matches',0,3,3);rows(['CHECK',[i&1?'✓':'–'],[i&1]],['HOLD',[i&2?'✓':'–'],[i&2]]);R('优先处理隔离规则|Quarantine has priority',i&2?T('隔离','Quarantine'):i&1?T('复核','Review'):T('通过','Accept'));break}
- case 'Q72':{let c=ctl('已提交样本数|Committed',0,5,2);rows(['顺序|Order',[4,1,3,0,2]],['已预取|Fetched',[4,1,3,0,2],a(5).map(i=>i<Math.min(c+2,5)?0:-1)],['已提交|Committed',[4,1,3,0,2],a(5).map(i=>i<c?1:-1)]);R('恢复从提交游标开始|Restart at the committed cursor',T('下一批 ','Next batch ')+'['+[4,1,3,0,2].slice(c,c+2)+']');break}
- case 'Q73':{let k=ctl('日志版本|Trace',0,2,0),b=[['R','R','–'],['R','B','–'],['R','B','R']][k],v=['R','B','R'],j=v.findIndex((x,i)=>x!==b[i]);rows(['rank 0',v],['rank 1',b,v.map((_,i)=>i===j?2:1)]);R('找出首个分歧|First mismatched collective','R = reduce    ·    B = broadcast    ·    i = '+(j<0?'—':j));break}
+ case 'E105':{let x=ctl('每包容量|Capacity',3,8,5),j=0,h=0,m=[];[3,2,3].forEach(z=>{if(h+z>x){j++;h=0}h+=z;m.push(j+1)});rows(['帧开销|Frame cost',[3,2,3]],['分包|Pack',m,m]);R('按原顺序装入完整帧|Keep frames intact','N = '+(j+1));break}
+ case 'E107':{let i=ctl('损坏样本下标|Broken index',0,2,1);rows(['媒体|Media',a(3).map(k=>k===i?'[0,0]':'img'+k),a(3).map(k=>k===i?2:1)],['文本|Caption',['T0','T1','T2']],['有效|Valid',a(3).map(k=>Number(k!==i))]);R('保留占位行以免错配|Preserve row alignment','valid = 2 / 3');break}
+ case 'E05':{let w=ctl('来源 A 的权重|Weight A',1,9,3),u=ctl('随机数|Uniform draw',0,.99,.75,.01),cut=w/(w+1);svg+=rect(32,80,536*cut,48,mint,0)+rect(32+536*cut,80,536*(1-cut),48,peach,0)+txt(32+268*cut,110,'A')+txt(300+268*cut,110,'B')+ln(32+536*u,45,32+536*u,155,ink,3)+txt(32+536*u,179,f(u));R('按累计权重选择数据源|Choose by cumulative mass','P(A) = '+f(cut)+'   →   '+(u<cut?'A':'B'));break}
+ case 'E06':{let reset=flag('批间清空历史|Reset between batches');rows(['批次|Batch',[1,1,2,2,2,2]],['比较键|Key',['A','img','A','img','∅','B']],['写入|Emit',[1,1,reset,reset,0,1],[1,1,reset?1:2,reset?1:2,-1,1]]);R('保留第一批的历史|Retain batch history','A = gpu rack    ·    B = gpu racks    ·    N = '+(3+2*reset));break}
+ case 'E07':{let k=ctl('不同词数|Distinct words',1,5,3),v=a(5).map(i=>'ABCDE'[i%k]);rows(['输入|Input',v,v.map((_,i)=>i<k?1:2)],['去重|Unique',v.slice(0,k)]);R('阈值包含等号|Inclusive threshold',k+' / 5 = '+k/5+'   →   '+(k>=3?T('保留','Keep'):T('排除','Drop')));break}
+ case 'E08':{let i=ctl('规则命中情况|Rule matches',0,3,3);rows(['CHECK',[i&1?'✓':'–'],[i&1]],['HOLD',[i&2?'✓':'–'],[i&2]]);R('优先处理隔离规则|Quarantine has priority',i&2?T('隔离','Quarantine'):i&1?T('复核','Review'):T('通过','Accept'));break}
+ case 'E58':{let c=ctl('已提交样本数|Committed',0,5,2);rows(['顺序|Order',[4,1,3,0,2]],['已预取|Fetched',[4,1,3,0,2],a(5).map(i=>i<Math.min(c+2,5)?0:-1)],['已提交|Committed',[4,1,3,0,2],a(5).map(i=>i<c?1:-1)]);R('恢复从提交游标开始|Restart at the committed cursor',T('下一批 ','Next batch ')+'['+[4,1,3,0,2].slice(c,c+2)+']');break}
+ case 'E51':{let k=ctl('日志版本|Trace',0,2,0),b=[['R','R','–'],['R','B','–'],['R','B','R']][k],v=['R','B','R'],j=v.findIndex((x,i)=>x!==b[i]);rows(['rank 0',v],['rank 1',b,v.map((_,i)=>i===j?2:1)]);R('找出首个分歧|First mismatched collective','R = reduce    ·    B = broadcast    ·    i = '+(j<0?'—':j));break}
 
- case 'Q84':{let x=ctl('低四位原值|Low value',-7,7,-7),y=ctl('高四位原值|High value',-7,7,2),offset=ctl('编码偏移|Offset',7,8,7),v=x+offset+16*(y+offset);desc=T('第一项放在低四位，二进制从高位向低位显示。教学示例偏移 7，完整模块偏移 8，编解码须采用同一约定。','First input goes to the low nibble. Bits read high to low. The small example uses +7 and the full module uses +8. Match the decoder to the encoding.');rows(['原值|Input',[x,y]],['偏移编码|Codes',[x+offset,y+offset]],['位|Bits',v.toString(2).padStart(8,'0').split(''),[0,0,0,0,1,1,1,1]]);R('第一项放在低四位|First item in the low nibble',v+' = '+(x+offset)+' + 16 × '+(y+offset));break}
- case 'Q87':{
+ case 'E79':{let x=ctl('低四位原值|Low value',-7,7,-7),y=ctl('高四位原值|High value',-7,7,2),offset=ctl('编码偏移|Offset',7,8,7),v=x+offset+16*(y+offset);desc=T('第一项放在低四位，二进制从高位向低位显示。教学示例偏移 7，完整模块偏移 8，编解码须采用同一约定。','First input goes to the low nibble. Bits read high to low. The small example uses +7 and the full module uses +8. Match the decoder to the encoding.');rows(['原值|Input',[x,y]],['偏移编码|Codes',[x+offset,y+offset]],['位|Bits',v.toString(2).padStart(8,'0').split(''),[0,0,0,0,1,1,1,1]]);R('第一项放在低四位|First item in the low nibble',v+' = '+(x+offset)+' + 16 × '+(y+offset));break}
+ case 'E82':{
   let parent=ctl('保留父序列|Retain parent',0,1,1),aGone=flag('删除第一条分支|Delete first branch'),n=1+parent+(aGone?0:1)
   let logical=2*parent+(aGone?3:6),stored=aGone?3:4
   rows(['父序列|Parent',parent?[1,2]:['—'],[1,1]],['分支 A|Branch A',aGone?['—']:[1,2,3],[1,1,2]],['分支 B|Branch B',[1,2,4],[1,1,2]],['前缀引用|Prefix refs',[n]])
   R('最后一个引用消失前保留公共前缀|Retain a prefix while referenced',logical+' → '+stored+'   ·   '+f(100*(1-stored/logical))+'%')
   desc=T('前两格只存一份。去掉父序列后，两个分支仍能读出前缀。再删除 A，只有位置 3 可以释放。','The first two slots are stored once. Removing the parent leaves both branches able to read the prefix. Removing A then frees only the entry holding 3.');break}
- case 'Q88':{let v=ctl('中间值|Middle value',1,40,20),p=ctl('中间权重|Middle weight',0,.3,.05,.01);bars(['原始|Original','删除后|Pruned','绝对误差|Error'],[1+p*(v-1),1,p*(v-1)]);R('小权重也可能有很大贡献|A small weight can still matter','Δ = '+f(p*(v-1)));break}
- case 'Q89':{let n=ctl('窗口|Window',1,8,3),s=ctl('步长|Stride',2,6,4),x=a(10),m=x.map(i=>Number(i<2)+Number(i>=10-n)+Number(i%s===0)); rows(['位置|Position',x],['规则命中数|Matches',m,m.map(q=>q?Math.min(q,2):-1)],['去重后|Unique',x.filter(i=>m[i])]);R('保留前两个位置并合并窗口与步长|Keep two global slots, a window and strided keys','N = '+m.filter(Boolean).length);break}
- case 'Q90':{let x=ctl('多样性惩罚|Diversity penalty',.1,2,.5,.1);bars(['A₀','A₁','B₀','B₁'],[3,2.7,3-x,2.7]);R('第一组选中 0，第二组会改选吗？|Does the second group change its pick?','[3 − '+x+', 2.7, 1]   →   '+(3-x>=2.7?'0':'1'));break}
- case 'Q91':{let u=ctl('均匀随机数|Uniform draw',0,.99,.7,.005);rows(['q',[.8,.2]],['p',[.5,.5]],['(p − q)⁺',[0,.3],[-1,1]]);R('草稿给出候选 0|Draft proposes token 0','u = '+f(u)+'   ·   p₀/q₀ = 0.625   →   '+(u<.625?T('接受 0','accept 0'):T('拒绝并补抽 1','reject, resample 1')));break}
- case 'Q92':{let w=ctl('引导系数|Guidance',0,4,2,.1),t=ctl('温度|Temperature',.5,3,2,.1);rows(['u',[1,1]],['c',[2,0]],['u+w(c−u)',[f(1+w),f(1-w)]],['概率|Probability',S([(1+w)/t,(1-w)/t]).map(f),[1,1]]);R('改变条件引导强度|Change guidance strength','Δ = '+f(2*w/t));break}
- case 'Q93':{let u=ctl('均匀随机数|Uniform draw',0,.99,.6,.01);rows(['候选|Tokens',['␣car','␣cat','cat']],['权重|Weights',[1,3,99]],['匹配 ␣ca|Match ␣ca',[.25,.75,0],[u<.25?1:0,u>=.25?1:0,-1]]);R('空格也属于前缀|Leading space belongs to the prefix','→ '+(u<.25?'␣car':'␣cat'));break}
- case 'Q94':{let mu=ctl('阈值 μ|Cutoff μ',1,4,2.5,.05), b=[1,2,3,3],m=b.map(x=>x<=mu?2**(-x):0),z=sum(m);rows(['信息量|Bits',b],['原概率|Original',b.map(x=>2**(-x))],['截断后|Filtered',m.map(x=>f(x/z)),m.map(x=>x?1:-1)]);R('保留信息量不超过上限的词|Keep tokens within the cutoff','τ = 2 bit   ·   η = 0.5    →   k = '+m.filter(Boolean).length+'    ·    μ′ = '+f(mu+.5));desc=T('假设抽到第一个词，原始信息量为 1 比特。更新使阈值放宽 0.5。','Assume token 0 was drawn. Its original surprise is one bit, so the cutoff rises by 0.5.');break}
- case 'Q99':{
+ case 'E83':{let v=ctl('中间值|Middle value',1,40,20),p=ctl('中间权重|Middle weight',0,.3,.05,.01);bars(['原始|Original','删除后|Pruned','绝对误差|Error'],[1+p*(v-1),1,p*(v-1)]);R('小权重也可能有很大贡献|A small weight can still matter','Δ = '+f(p*(v-1)));break}
+ case 'E84':{let n=ctl('窗口|Window',1,8,3),s=ctl('步长|Stride',2,6,4),x=a(10),m=x.map(i=>Number(i<2)+Number(i>=10-n)+Number(i%s===0)); rows(['位置|Position',x],['规则命中数|Matches',m,m.map(q=>q?Math.min(q,2):-1)],['去重后|Unique',x.filter(i=>m[i])]);R('保留前两个位置并合并窗口与步长|Keep two global slots, a window and strided keys','N = '+m.filter(Boolean).length);break}
+ case 'E67':{let x=ctl('多样性惩罚|Diversity penalty',.1,2,.5,.1);bars(['A₀','A₁','B₀','B₁'],[3,2.7,3-x,2.7]);R('第一组选中 0，第二组会改选吗？|Does the second group change its pick?','[3 − '+x+', 2.7, 1]   →   '+(3-x>=2.7?'0':'1'));break}
+ case 'E70':{let u=ctl('均匀随机数|Uniform draw',0,.99,.7,.005);rows(['q',[.8,.2]],['p',[.5,.5]],['(p − q)⁺',[0,.3],[-1,1]]);R('草稿给出候选 0|Draft proposes token 0','u = '+f(u)+'   ·   p₀/q₀ = 0.625   →   '+(u<.625?T('接受 0','accept 0'):T('拒绝并补抽 1','reject, resample 1')));break}
+ case 'E71':{let w=ctl('引导系数|Guidance',0,4,2,.1),t=ctl('温度|Temperature',.5,3,2,.1);rows(['u',[1,1]],['c',[2,0]],['u+w(c−u)',[f(1+w),f(1-w)]],['概率|Probability',S([(1+w)/t,(1-w)/t]).map(f),[1,1]]);R('改变条件引导强度|Change guidance strength','Δ = '+f(2*w/t));break}
+ case 'E69':{let u=ctl('均匀随机数|Uniform draw',0,.99,.6,.01);rows(['候选|Tokens',['␣car','␣cat','cat']],['权重|Weights',[1,3,99]],['匹配 ␣ca|Match ␣ca',[.25,.75,0],[u<.25?1:0,u>=.25?1:0,-1]]);R('空格也属于前缀|Leading space belongs to the prefix','→ '+(u<.25?'␣car':'␣cat'));break}
+ case 'E72':{let mu=ctl('阈值 μ|Cutoff μ',1,4,2.5,.05), b=[1,2,3,3],m=b.map(x=>x<=mu?2**(-x):0),z=sum(m);rows(['信息量|Bits',b],['原概率|Original',b.map(x=>2**(-x))],['截断后|Filtered',m.map(x=>f(x/z)),m.map(x=>x?1:-1)]);R('保留信息量不超过上限的词|Keep tokens within the cutoff','τ = 2 bit   ·   η = 0.5    →   k = '+m.filter(Boolean).length+'    ·    μ′ = '+f(mu+.5));desc=T('假设抽到第一个词，原始信息量为 1 比特。更新使阈值放宽 0.5。','Assume token 0 was drawn. Its original surprise is one bit, so the cutoff rises by 0.5.');break}
+ case 'E108':{
   let end=ctl('末帧时间（毫秒）|Final frame (ms)',39,42,40),w=ctl('窗口半径|Radius',20,40,20),time=[0,end],audio=[0,20,40],A=[2,6,10],V=[4,8]
   const avg=v=>sum(v)/v.length
   let fwd=audio.map(t=>avg(V.filter((_,j)=>Math.abs(t-time[j])<=w))),rev=time.map(t=>avg(A.filter((_,j)=>Math.abs(t-audio[j])<=w)))
@@ -859,11 +859,11 @@ function figure(id,lang,values){
   rows(['音频时间|Audio ms',audio],['正向|A → V',fwd.map(f)],['反向|V → A',rev.map(f)],['相加|Sum',both.map(f),[0,1,2]])
   R('把最后一帧推迟一毫秒|Delay the last frame by one millisecond','V = [0, '+end+'] ms    ·    y = ['+both.map(f).join(', ')+']')
   desc=T('音频值为 2、6、10，视频值为 4、8。两个方向都对可见项取均值。相加前找最近帧，等距时取前者。','Audio values are 2, 6, 10 and video values are 4, 8. Both directions average the visible entries. Before adding, use the nearest frame, taking the earlier one on ties.');break}
- case 'Q100':{let d=ctl('整体平移|Translation',-8,8,0),rev=flag('交换输入顺序|Swap points'),b=[1+d,5+d];if(rev)b.reverse();rows(['x',b],['去中心|Centered',b.map(x=>x-3-d)],['归一化|Normalized',b.map(x=>(x-3-d)/2)],['最大池化|Max pool',[1,1],[1,1]]);R('用 [x, −x] 作为点特征|Use [x, −x] as point features','r = 2');break}
- case 'Q101':{let k=flag('倒放|Reverse'),x=k?[4,2,1]:[1,2,4],v=[x[1]-x[0],x[2]-x[1]];rows(['帧|Frames',x],['差分|Change',v],['权重|Weights',['1/3','2/3']]);R('倒放会改变运动方向|Reversing the clip changes motion','y = '+f((v[0]+2*v[1])/3));break}
- case 'Q102':{let k=ctl('总预算|Total budget',2,12,7),b=Math.min(k,10)-2,n=Math.min(1,Math.floor(b/4)+(b%4>2?1:0));rows(['容量|Capacity',[8,2,0]],['权重|Weights',[3,1,9]],['分配|Assigned',[1+b-n,1+n,0],[1,1,-1]]);R('每个非空模态先分一个位置|Reserve one slot per active modality',T('闲置 ','Unused ')+Math.max(0,k-10));break}
- case 'Q103':{let k=ctl('k',1,2,1);rows(['A →',[.6,.8],[k===2?1:0,2]],['B →',[.8,.6],[2,k===2?1:0]]);R('两条正确图注都排在第二名|Both positives rank second','R@'+k+' = '+(k===1?0:1));break}
- case 'Q104':{let p=ctl('图像权重|Image weight',0,1,.5,.05);rows(['图像|Image',[2,5]],['音频|Audio',[5,3]],['融合|Mixed',[f(5-3*p),f(3+2*p)],[1,1]]);R('混合两条低秩分支|Mix the adapter outputs','α = '+p+'    ·    1 − α = '+f(1-p));break}
+ case 'E96':{let d=ctl('整体平移|Translation',-8,8,0),rev=flag('交换输入顺序|Swap points'),b=[1+d,5+d];if(rev)b.reverse();rows(['x',b],['去中心|Centered',b.map(x=>x-3-d)],['归一化|Normalized',b.map(x=>(x-3-d)/2)],['最大池化|Max pool',[1,1],[1,1]]);R('用 [x, −x] 作为点特征|Use [x, −x] as point features','r = 2');break}
+ case 'E109':{let k=flag('倒放|Reverse'),x=k?[4,2,1]:[1,2,4],v=[x[1]-x[0],x[2]-x[1]];rows(['帧|Frames',x],['差分|Change',v],['权重|Weights',['1/3','2/3']]);R('倒放会改变运动方向|Reversing the clip changes motion','y = '+f((v[0]+2*v[1])/3));break}
+ case 'E102':{let k=ctl('总预算|Total budget',2,12,7),b=Math.min(k,10)-2,n=Math.min(1,Math.floor(b/4)+(b%4>2?1:0));rows(['容量|Capacity',[8,2,0]],['权重|Weights',[3,1,9]],['分配|Assigned',[1+b-n,1+n,0],[1,1,-1]]);R('每个非空模态先分一个位置|Reserve one slot per active modality',T('闲置 ','Unused ')+Math.max(0,k-10));break}
+ case 'E88':{let k=ctl('k',1,2,1);rows(['A →',[.6,.8],[k===2?1:0,2]],['B →',[.8,.6],[2,k===2?1:0]]);R('两条正确图注都排在第二名|Both positives rank second','R@'+k+' = '+(k===1?0:1));break}
+ case 'E103':{let p=ctl('图像权重|Image weight',0,1,.5,.05);rows(['图像|Image',[2,5]],['音频|Audio',[5,3]],['融合|Mixed',[f(5-3*p),f(3+2*p)],[1,1]]);R('混合两条低秩分支|Mix the adapter outputs','α = '+p+'    ·    1 − α = '+f(1-p));break}
 
  case 'F03':{
  let x=ctl('第一行的第一个输入|First feature in row 1',0,6,2),y=ctl('第一行的第二个输入|Second feature in row 1',0,6,3);
@@ -886,64 +886,64 @@ function figure(id,lang,values){
  let p=samples.map(([x,y])=>net(x,y)[1]),er=p.map((t,i)=>A(t-samples[i][2]));
  rows(['x',['00','01','10','11']],['目标|Target',[0,1,1,0]],['预测|Predicted',p.map(f),er.map(x=>x<.01?1:2)]);
  R('按代码顺序训练异或网络|Train XOR in the same sample order',T('最大绝对误差 ','Max absolute error ')+f(Math.max(...er))+'   ·   '+er.filter(x=>x<.01).length+' / 4   < 0.01');break}
- case 'Q16':{
+ case 'E18':{
  let t=ctl('第二个头的查询|Head 2 query',-3,3,-1,.5),w=S([0,t*L(3)]);
  rows(['K',[0,'ln 3']],['H₁',[.25,.75]],['H₂',w.map(f)],['拼接|Concat',[5,f(10+8*w[1])],[1,2]]);
  R('各头分别计算，沿特征轴拼接|Compute separately, concatenate features','H₁ = 2 × 0.25 + 6 × 0.75   ·   H₂ = 10 × '+f(w[0])+' + 18 × '+f(w[1]));break}
- case 'Q17':{
+ case 'E16':{
  let pos=ctl('填充列|Padded column',0,3,1),q=flag('同时屏蔽填充查询|Block padded queries');
  rows(...a(4).map(i=>{let m=a(4).map(j=>+(j>i||j===pos||(q&&i===pos)));return ['Q'+i,m,m.map(x=>x?-1:1)]}));
  R('因果约束与填充约束取并集|Combine causal and padding exclusions',T('1 表示屏蔽，0 表示可见。','1 blocks a key. 0 allows it. ')+T('完全屏蔽的行数 ','Fully blocked rows ')+(q||pos===0?1:0));break}
- case 'Q18':{
+ case 'E15':{
  let x=ctl('整体平移|Shared offset',-1000,1000,1000,10),v=ctl('两项之差|Gap',0,9,1,.5),p=S([x,x+v]);
  rows(['输入|Scores',[x,x+v]],['减最大值|Shift',[-v,0]],['exp',[f(E(-v)),1]],['概率|Weights',p.map(f),[1,1]]);
  R('同时平移两项，概率会变吗？|Does a shared offset change softmax?',T('直接求指数（FP64）','Direct exponential (FP64) ')+(!Number.isFinite(E(x+v))?T('溢出','overflows'):E(x+v)===0?T('全为零','underflows to zero'):T('可归一化','can be normalized')));break}
- case 'Q19':{
+ case 'E20':{
  let q=ctl('第一个头的查询|First query',-2,2,1,.25),v=ctl('共享的第二个值|Shared second value',0,10,6),x=S([0,q*L(3)])[1],y=.25;
  rows(['共享 V|Shared V',[2,v]],['H₁',[f(1-x),f(x)]],['H₂',[.75,.25]],['输出|Output',[f(2+(v-2)*x),f(2+(v-2)*y)],[1,1]]);
  R('同一组键值，不同的查询|Two queries share the same keys and values','K = [0, ln 3]   ·   Q = ['+q+', −1]');break}
- case 'Q22':{
+ case 'E23':{
  let j=ctl('被挡住的列|Blocked column',0,2,1),inv=ctl('转换掩码语义|Invert exclusions',0,1,1),v=[2,8,20],m=a(3).map(i=>+(i===j)),ok=m.map(i=>inv?1-i:i),result=sum(v.filter((_,i)=>ok[i]))/sum(ok);
  rows(['V',v],['屏蔽表|Block',m],['允许表|Allow',ok,ok.map(x=>x?1:-1)]);
  R('把屏蔽表交给接受允许表的后端|Pass exclusions to a keep-mask backend',T('参考输出 ','Reference ')+(30-v[j])/2+'   ·   '+T('后端输出 ','Backend ')+result);break}
- case 'Q24':{
+ case 'E27':{
  let i=ctl('译文位置|Target position',0,1,1),n=ctl('有效原文长度|Source length',0,3,2),src=[2,6,99],x=[1,3];
  rows(['译文|Target',x,x.map((_,j)=>j<=i?1:-1)],['原文|Source',src,src.map((_,j)=>j<n?1:-1)]);
  R('原文和译文各有一张可见表|Source and target use different masks',n?x[i]+' + '+(i+1)+' + '+f(sum(src.slice(0,n))/n)+' = '+f(x[i]+i+1+sum(src.slice(0,n))/n):T('原文为空，本例拒绝输入。','The example rejects an empty source.'));break}
- case 'Q27':{
+ case 'E19':{
  let h=ctl('头数|Head count',1,8,4),w=ctl('每头宽度|Head width',1,12,8),n=w*h;
  bars(['d_model','H × d_head','Wₒ '+T('输出','out')],[24,n,24]);
  R('拼接后需要多宽的输出投影？|How wide is the output projection?','[B, T, '+n+'] × ['+n+', 24] → [B, T, 24]    ·    '+(n*24)+T(' 个权重',' weights'));break}
- case 'Q28':{
+ case 'E25':{
  let x=[1,ctl('第二个分量|Second feature',-3,6,3,.5)],norm=x=>{let m=sum(x)/2;return x.map(t=>(t-m)/Math.sqrt((x[0]-m)**2+1e-8))},twice=v=>v.map(t=>2*t),plus=v=>v.map((t,i)=>t+x[i]);
  rows(['x',x],['Pre',plus(twice(norm(x))).map(f)],['Post',norm(plus(twice(x))).map(f)],['Sandwich',plus(norm(twice(norm(x)))).map(f)]);
  R('在三种位置插入归一化|Move normalization around the residual','F(x) = 2x     ·     ε = 10⁻⁸');break}
- case 'Q11':{
+ case 'E61':{
  let n=ctl('收到的词数|Tokens received',0,6,4),end=flag('输入结束|Flush at end'),v=[4,8,5,8,9,7],stop=n>=5,pending=n>0&&!stop&&v[n-1]===8&&!end,sent=stop?3:n-Number(pending);
  rows(['到达|Arrived',v.map((x,i)=>i<n?x:'·')],['缓存|Buffer',v.map((x,i)=>pending&&i===n-1?x:'·')],['已发出|Sent',v.map((x,i)=>i<sent?x:'·'),a(6).map(i=>i<sent?1:-1)]);
  R('等待停止序列的后半段|Hold back a possible stop prefix','stop = [8, 9]   ·   '+(stop?T('已停止，忽略后续词','Stopped, ignore the rest'):pending?T('暂存 8','Holding 8'):T('没有待定词','No pending token')));break}
- case 'Q12':{
+ case 'E60':{
  let batch=ctl('每批条数|Batch size',1,4,2),v=[1,5,2,4],s=[0,2,3,1],ordered=s.map(i=>v[i]);
  function waste(x){let t=0;for(let i=0;i<x.length;i+=batch){let z=x.slice(i,i+batch);t+=Math.max(...z)*z.length-sum(z)}return t}
  let fmt=x=>x.map((v,i)=>Math.floor(i/batch)%2?2:1);
  rows(['原顺序|Original',v,fmt(v)],['排序后|Sorted',ordered,fmt(ordered)],['请求号|Request',s],['还原顺序|Inverse',a(4).map(i=>s.indexOf(i))]);
  R('先按长度组批，再还原顺序|Batch by length and restore request order',T('填充数 ','Padding ')+waste(v)+' → '+waste(ordered));break}
- case 'Q70':{
+ case 'E17':{
  let x=ctl('未来的值|Future value',-100,100,100,5),bad=flag('遗漏因果掩码|Omit causal mask'),avg=(8+x)/3;
  rows(['值|Values',[2,6,x]],['正确|Causal',[2,4,f(avg)]],['实测|Observed',bad?[f(avg),f(avg),f(avg)]:[2,4,f(avg)],bad?[2,2,1]:[1,1,1]]);
  R('改变未来，检查前两行|Change the future and watch the first two rows',T('第 2 行与参考值之差 ','Difference in row 2 ')+f(bad?avg-4:0));break}
- case 'Q79':{
+ case 'E41':{
  let theta=ctl('查询旋转角度|Query angle',0,180,90,5),phi=ctl('键旋转角度|Key angle',0,180,90,5),a0=(theta-phi)*Math.PI/180,one=f(2*Math.cos(a0)),two=f(3*Math.sin(a0));
  rows(['查询头|Q head',a(4)],['共享键|K head',[0,0,1,1],[1,1,2,2]],['点积|Dot',[one,one,two,two]]);
  R('旋转后，每两个头仍共用一个键|A rotated key is still shared by two heads','θQ − θK = '+(theta-phi)+'°');break}
 
 
- case 'Q30':{
+ case 'E29':{
   let p=ctl('已缓存词数|Cached tokens',0,8,3),n=ctl('新块长度|Chunk length',1,5,2),ids=a(n,p),r=ids.map(i=>i%4);
   rows(['块内下标|Local index',a(n)],['绝对位置|Position',ids,ids.map(()=>1)],['cos',r.map(i=>[1,0,-1,0][i])],['sin',r.map(i=>[0,1,0,-1][i])]);
   R('从缓存末尾接着旋转|Rotate the next chunk','position_ids = ['+ids.join(', ')+']    ·    θ = position × π/2');
   desc=T('每个新词都从 [1, 0] 出发。下两行给出旋转后的两维。只移动缓存长度，观察块内同一列的方向。','Each new token starts at [1, 0]. The bottom rows show its rotated coordinates. Change only the cache length and follow a single column.');break}
- case 'Q31':{
+ case 'E31':{
   let n=ctl('本次有效长度|Effective length',1,16,8),j=flag('坐标对编号|Pair index'),w=j ? .01 : 1,m=n>4,
   z=[w,w/(m?4:1),w/(m?n/4:1),w/(m&&j?4:1)];
   let names=[T('原频率','Original'),T('线性','Linear'),T('动态','Dynamic'),'NTK'];
@@ -953,41 +953,41 @@ function figure(id,lang,values){
   });
   R('越过训练窗口后，频率如何变？|Frequencies beyond the training window','L = '+n+'    ·    ω = '+w+'    ·    '+T('动态倍率 ','Dynamic factor ')+f(Math.max(1,n/4)));
   desc=T('原窗口长 4，最大倍率 4，头宽为 4。小例按当前长度计算动态倍率。切换到第 1 对坐标，再看 NTK 的变化。','Window 4, maximum factor 4, head width 4. This experiment uses the current length for dynamic scaling. Switch to pair 1 to inspect NTK.');break}
- case 'Q33':{
+ case 'E33':{
   let n=ctl('序列长度|Sequence length',2,3,3),bad=flag('误把头轴当位置轴|Use head as position'),v=a(n),ang=['0°','90°','180°'],one=['(1, 0)','(0, 1)','(−1, 0)'],two=['(2, 0)','(0, 2)','(−2, 0)'],err=bad&&n!==2;
   rows(['位置|Position',v],['应有角度|Expected',v.map(i=>ang[i])],...([one,two].map((t,h)=>[T('头 ','Head ')+h,v.map(i=>err?'×':t[bad?h:i]),v.map(i=>bad&&(err||i!==h)?2:1)])));
   R('位置表如何广播到两个头？|Broadcast angles to two heads',err?T('位置轴长 3，无法匹配头轴长 2','Length 3 cannot broadcast to 2 heads'):bad?T('形状匹配，但同一列用了两个角度','Shapes match, but each column uses two angles'):'[B, L, 1, d/2] → [B, L, H, d/2]');
   desc=T('同一列的两个头应共用角度。把长度改成 2，再启用错误布局，观察哪两个结果变了。','Both heads in a column should share an angle. Set the length to 2 and enable the wrong layout to find the two incorrect results.');break}
- case 'Q75':{
+ case 'E37':{
   let r=ctl('旋转占比|Rotary fraction',.25,1,.5,.25),p=ctl('位置|Position',0,6,1),m=2*Math.floor(2*r),x=[1,0,3,4],y=x.slice();
   for(let j=0;j<m;j+=2){let t=p*10000**(-j/m),c=Math.cos(t),s=Math.sin(t);y[j]=x[j]*c-x[j+1]*s;y[j+1]=x[j]*s+x[j+1]*c}
   rows(['原向量|Input',x],['通道|Channels',a(4).map(i=>i<m?'旋转|Rotate':'保留|Keep'),a(4).map(i=>i<m?1:-1)],['结果|Output',y.map(f),a(4).map(i=>i<m?1:0)]);
   R('哪些通道会改变？|Which channels rotate?','m = '+m+'    ·    Σ yᵢ² = '+f(sum(y.map(v=>v*v))));
   desc=T('按小例的约定，旋转宽度向下取偶数，相邻坐标配对。把比例从 0.5 调到 0.75，观察宽度是否改变。','This example rounds the width down to an even number and pairs adjacent coordinates. Compare fractions 0.5 and 0.75.');break}
- case 'Q76':{
+ case 'E38':{
   let k=ctl('位置 n = 2ᵏ，调节 k|Exponent k in n = 2ᵏ',8,17,17),n=2**k,b=n/8,p=b-.125,h=k>=12?b:p;
   rows(['位置|Position',[n-1,n]],['高精度角度|Exact angle',[p,b],[1,1]],['FP16',[h,b],[h===b?2:1,h===b?2:1]],['两者角差|Angle gap',[b-p,b-h],[1,h===b?2:1]]);
   R('半精度会把两个角度合并吗？|Can FP16 merge neighboring angles?','cos(Δθ) = '+Math.cos(.125).toFixed(6)+'    ·    FP16 → '+Math.cos(b-h).toFixed(6));
   desc=T('每步 0.125 弧度。末行左边是精确角差，右边是先将两个角度舍入到 FP16 再相减。这里保留整数位置。','Each step adds 0.125 radians. The last row compares the exact gap on the left with the gap after rounding each angle to FP16 on the right. Positions stay integral.');break}
- case 'Q77':{
+ case 'E39':{
   let last=ctl('最后请求的位置|Last requested position',0,12,9),n=2,pos=[3,2,last],added=[],cap=[];
   for(let p of pos){let size=p<n?n:Math.max(2*n,p+1);added.push(size-n);cap.push(size);n=size}
   rows(['请求位置|Request',pos],['新增行数|Rows added',added,added.map(x=>x?2:1)],['表长|Table size',cap]);
   R('位置命中和按需扩容|Cache hits and table growth','2 → '+cap.join(' → '));
   desc=T('起初有第 0、1 行。缺行时取旧长度的两倍与请求位置加一中的较大值。最后分别请求位置 3、4、9。','Rows 0 and 1 are ready. On a miss, use the larger of twice the old length and the requested index plus one. Try final indices 3, 4 and 9.');break}
- case 'Q78':{
+ case 'E40':{
   let d=ctl('前向角度（度）|Forward angle (°)',0,360,90,15),t=d*Math.PI/180,c=Math.cos(t),s=Math.sin(t),h=1e-5,
   loss=(x,y)=>3*(c*x-s*y)+4*(s*x+c*y),g=[3*c+4*s,-3*s+4*c],
   fd=[(loss(1+h,2)-loss(1-h,2))/(2*h),(loss(1,2+h)-loss(1,2-h))/(2*h)],e=Math.max(...g.map((v,i)=>A(v-fd[i])));
   rows(['上游梯度|Upstream',[3,4]],['解析梯度|Analytic',g.map(f),[1,1]],['中心差分|Finite diff.',fd.map(f),[1,1]]);
   R('反向传播把梯度转回去|Rotate the gradient back','‖g‖ = '+f(Math.hypot(...g))+'    ·    max Δ = '+e.toExponential(2));
   desc=T('在 (1, 2) 处，每次只改变一个输入坐标，前后各移动 0.00001。比较两种方法算出的梯度，最大绝对差应小于 0.000001。','At (1, 2), change one coordinate at a time by ±0.00001. The largest absolute difference between the two gradient estimates should stay below 0.000001.');break}
- case 'Q80':{
+ case 'E42':{
   let p=ctl('第一项与末项的编号|First and last ID',0,3,3),q=ctl('中间项的编号|Middle ID',0,3,0),ids=[p,q,p],src=a(4);
   rows(['缓存表|Cache',src,src.map(i=>ids.includes(i)?1:-1)],['读取顺序|Read order',ids,[1,2,1]],['cos',ids.map(i=>f(Math.cos(i)))],['sin',ids.map(i=>f(Math.sin(i)))]);
   R('重复编号也要按原序返回|Preserve repeated indices and order',T('不同表行 ','Distinct rows ')+new Set(ids).size+'    ·    '+T('输出行数 3','Output rows 3'));
   desc=T('缓存表共有 4 行，每行存一对余弦和正弦。让中间项也读取相同编号，检查输出是否仍有三列。','The cache holds four cosine and sine pairs. Set the middle ID to match the others and verify that all three output columns remain.');break}
- case 'Q81':{
+ case 'E36':{
   let p=ctl('双向前缀长度|Bidirectional prefix length',0,4,2),counts=[];
   for(let j=0;j<4;j++)svg+=txt(135+76*j,22,'K'+j,j<p?teal:ink);
   svg+=txt(493,22,T('可见数','Visible'));
@@ -1003,31 +1003,31 @@ function figure(id,lang,values){
   }
   R('前缀边界只改变可见性|Only visibility changes at the prefix boundary','positions = [0, 1, 2, 3]    ·    '+T('每行 ','Counts ')+ '['+counts.join(', ')+']');
   desc=T('行是查询，列是键。绿色方块允许双向访问，蓝色方块按因果顺序开放。把前缀长度调到 0 或 4，位置编号都不变。','Rows are queries and columns are keys. Green cells form a bidirectional prefix. Blue cells follow causal order. Positions stay fixed even at prefix lengths 0 and 4.');break}
- case 'Q82':{
+ case 'E43':{
   let p=ctl('位置编号|Position',0,12,6),s=ctl('扩展倍率|Length factor',1,4,2),slow=p/100,
   z=[p,slow],u=[p/s,slow/s],v=[p,slow/s],fmt=x=>Number(x.toFixed(6));
   rows(['坐标对|Pair',['0','1']],['外推|Extrapolate',z.map(fmt),[1,0]],['线性插值|Linear',u.map(fmt),[0,2]],['静态 NTK|Static NTK',v.map(fmt),[1,2]]);
   R('缩放对两组角度的影响|Scaling changes the two angles differently','d = 4    ·    θ₀ = 10000    ·    θNTK = '+(10000*s*s));
   desc=T('每格是旋转的弧度数。观察最后一行，第一对坐标和直接外推一致，第二对和线性插值一致。这里头宽固定为 4。','Angles are in radians. With head width 4, the first NTK pair agrees with extrapolation and the second agrees with linear interpolation.');break}
- case 'Q83':{
+ case 'E44':{
   let x=ctl('第一维 x|First coordinate x',-4,4,3),y=ctl('第二维 y|Second coordinate y',-4,4,4),ms=ctl('总耗时（毫秒）|Total time (ms)',2,16,8),z=[-y,x];
   rows(['输入|Input',[x,y]],['矩阵乘法|Matrix',[0*x-y,x+0*y],[1,1]],['复数乘法|Complex',z,[1,1]],['直接旋转|Direct',z,[1,1]]);
   R('先核对输出，再计算吞吐量|Check the output before measuring throughput','2 × 4096 / ('+ms+' ms) = '+f(8192000/ms)+' tokens/s');
   desc=T('统一旋转 90°，三种写法都应得到 (−y, x)。两次各处理 4096 个词元。耗时由滑块指定，只用来验证计量公式。','A 90° rotation should give (−y, x) in all three forms. Two runs process 4,096 tokens each. The time is illustrative and only tests the rate calculation.');break}
- case 'Q71':{
+ case 'E30':{
   let k=ctl('第一段长度|First chunk length',1,3,2),reset=flag('第二段从零开始|Restart chunk two at zero'),idx=a(4),pos=idx.map(i=>reset&&i>=k?i-k:i),v=['(1, 0)','(0, 1)','(−1, 0)','(0, −1)'],h=idx.map(i=>i<k?0:reset?2:1);
   rows(['分段|Chunk',idx.map(i=>i<k?'A':'B'),h],['使用位置|Position',pos,h],['整段旋转|Full pass',v],['分段旋转|Chunked',pos.map(i=>v[i]),h]);
   R('接缝处的方向能否对齐？|Do the rotations agree across the split?','offset = '+(reset?0:k)+'    ·    '+(reset?T('首次不一致的位置 ','First mismatch at ')+k:T('四个位置完全一致','All four positions agree')));
   desc=T('四个输入都是 (1, 0)，每步转 90°。切换第二段的起点，比较后两行。实际有补位时，偏移量只计入有效词元。','Each input is (1, 0). One step rotates by 90°. Change the second offset and compare the last two rows. With padding, only valid tokens advance the offset.');break}
 
- case 'Q07':{
+ case 'E45':{
   let cap=ctl('裁剪上限|Norm limit',.5,7,2.5,.5),lr=ctl('学习率|Learning rate',0,.3,.1,.025),k=Math.min(1,cap/5);
   svg+=ln(14,114,236,114)+ln(125,10,125,218)+circle(125,114,cap*14,'none',line,1.5);
   svg+=arrow(125,114,167,58,blue,6)+arrow(125,114,125+42*k,114-56*k,coral,3);
   svg+=txt(402,51,T('平均梯度','Mean gradient')+'   [3, 4]',blue,17)+txt(402,102,T('裁剪后','Clipped')+'   ['+f(3*k)+', '+f(4*k)+']',coral,17)+txt(402,159,T('新权重','Weights')+'   ['+f(1-3*k*lr)+', '+f(1-4*k*lr)+']',ink,17);
   desc=T('两批梯度分别是 [6,0] 和 [0,8]。先求平均，再按同一比例缩短两个分量。初始权重是 [1,1]。','Average [6,0] and [0,8] before scaling both coordinates together. Initial weights are [1,1].');
   R('先累积，再按范数裁剪|Clip the averaged gradient','‖g‖ = 5   ·   k = min(1, '+cap+' / 5) = '+f(k));break}
- case 'Q09':{
+ case 'E10':{
   let n=ctl('第二条有效长度|Second length',1,3,1),left=flag('左侧填充|Left padding'),w=Math.max(n,2),ids=[],ms=[],ys=[],colors=[];
   for(let [x,y] of [[[4,0],[-100,0]],[[7,0,8].slice(0,n),[7,0,8].slice(0,n)]])for(let j of a(w)){
    let t=j-(left?w-x.length:0),ok=t>=0&&t<x.length;
@@ -1036,7 +1036,7 @@ function figure(id,lang,values){
   rows(['样本|Sample',a(2*w).map(j=>j<w?'A':'B')],['词元|IDs',ids,colors],['有效|Valid',ms,colors],['标签|Labels',ys,ys.map(t=>t===-100?-1:1)]);
   desc=T('绿色的 0 是真实词元。灰色的 0 是填充。A 的首词可以被读取，但它的标签被手动屏蔽。','Green zeros are real tokens. Gray zeros are padding. The first token of A remains visible with its target excluded.');
   R('词元为零，标签需要屏蔽吗？|Does token zero need a mask?',T('有效位置 ','Valid positions ')+sum(ms)+' / '+2*w);break}
- case 'Q10':{
+ case 'E11':{
   let w=ctl('每块容量|Block width',2,8,5),blocks=[],b=[];
   for(let x of [[1,2],[3,4],[5]]){
    if(b.length&&b.length+1+x.length>w){blocks.push(b);b=[]}
@@ -1046,12 +1046,12 @@ function figure(id,lang,values){
   rows(...blocks.map((b,i)=>[T('块 ','Block ')+(i+1),a(w).map(j=>b[j]??0),a(w).map(j=>j>=b.length?-1:b[j]===9?2:1)]));
   desc=T('只在同一块的两条样本之间写入 9。橙色的分隔符占用容量，灰色的填充留在块尾。','Insert 9 only between samples sharing a block. Orange separators use capacity. Gray zeros pad the tail.');
   R('每块能放多少实际内容？|How much of each block is content?',T('内容利用率 ','Content ')+f(500/slots)+'%   ·   '+T('含分隔符 ','With separators ')+f(100*used/slots)+'%');break}
- case 'Q13':{
+ case 'E62':{
   let w=ctl('窗口长度|Window',1,6,3),n=ctl('已读词元|Tokens read',1,6,4),x=a(n,1),z=x.slice(-w),old=x.map((_,i)=>sum(x.slice(0,i+1))).slice(-w),fresh=z.map((_,i)=>sum(z.slice(0,i+1)));
   rows(['完整输入|All tokens',x,x.map(i=>i<=n-w?-1:1)],['保留|Retained',z],['直接截取|Sliced sums',old,old.map((v,j)=>v===fresh[j]?1:2)],['重建|Rebuilt',fresh,fresh.map(()=>1)]);
   desc=T('用前缀和模拟依赖上下文的缓存。直接截取会把已移除词元的贡献带到新窗口。','Prefix sums stand in for context-dependent states. A sliced sum still includes the removed prefix.');
   R('截短上下文时为什么要重建？|Why rebuild after truncation?',T('重建次数 ','Rebuilds ')+Math.max(0,n-w)+'   ·   Δ = '+(old[0]-fresh[0]));break}
- case 'Q36':{
+ case 'E77':{
   let n=ctl('已写入位置数|Positions written',0,6,3),i=ctl('查询逻辑下标|Logical index',0,5,2),page=2-Math.floor(i/2),slot=i%2;
   for(let j of a(3)){
    let y=48+j*60;svg+=txt(108,y+6,T('物理页 ','Page ')+j);
@@ -1061,28 +1061,28 @@ function figure(id,lang,values){
   }
   desc=T('每页有两个槽，从空闲栈末尾依次取页 2、1、0。括号里是该位置的键和值。','Each page has two slots. Pop pages 2, 1 and 0 from the free stack. Parentheses hold the key and value.');
   R('从逻辑位置找到物理页和槽位|Translate a logical position',T('空闲页 ','Free pages ')+(3-Math.ceil(n/2))+'   ·   t'+i+' → '+(i<n?T('页 ','page ')+page+T('，槽 ',' / slot ')+slot:T('尚未写入','not written')));break}
- case 'Q42':{
+ case 'E13':{
   let p=ctl('末词概率|Final probability',0,1,.125,.025),n=ctl('有效目标数|Valid targets',0,2,2),ps=[.5,0,p],v=[n>0,false,n>1],bits=ps.map((x,i)=>v[i]?x?f(-L(x)):'∞':'·'),out=n===0?'None':n===1?'2':p?f(E((-L(.5)-L(p))/2)):'∞';
   rows(['标签|Label',[n>0?8:-100,-100,n>1?6:-100]],['概率|Probability',ps.map(f),v.map(k=>k?1:-1)],['−ln p',bits,v.map(k=>k?1:-1)]);
   desc=T('先去掉忽略项，再平均负对数概率，最后取指数。零概率只有在标签有效时才使结果变为无穷。','Exclude masked labels before averaging negative log probabilities and exponentiating. A zero probability matters only for a valid target.');
   R('忽略项如何影响困惑度？|Which tokens count toward perplexity?','N = '+n+'   ·   PPL = '+out);break}
- case 'Q43':{
+ case 'E47':{
   let g=ctl('放大后的梯度|Scaled gradient',-16,16,12),bad=flag('下一步溢出|Overflow on step two'),clip=Math.max(-1,Math.min(1,g/8)),w=1-.1*clip,last=bad?w:w-.1*clip;
   rows(['更新|Step',[1,2]],['原始读数|Scaled',[g,bad?'∞':g],[0,bad?2:0]],['还原并裁剪|Clipped',[f(clip),bad?'·':f(clip)]],['权重|Weight',[f(w),f(last)],[1,bad?2:1]]);
   desc=T('先除以 8，再把梯度限制到 [−1,1]。若第二次出现无穷值，保留第一次的权重并减半倍率。','Divide by 8 before clipping to [−1,1]. An infinite second gradient preserves the first update and halves the scale.');
   R('反缩放和裁剪的顺序|Unscale before clipping','η = 0.1   ·   '+T('下次倍率 ','Next scale ')+(bad?4:8));break}
- case 'Q44':{
+ case 'E54':{
   let stop=ctl('中断前批数|Batches before pause',0,3,2),lost=flag('只恢复权重|Restore weights only'),g=[2,4,6,8],used=lost?g.slice(stop):g,avg=sum(used)/4,ok=used.length===4;
   rows(['小批梯度|Gradients',g,g.map((v,i)=>i<stop?lost?-1:2:1)],['断点累加和|Saved sum',[sum(g.slice(0,stop))]],['已收批数|Collected',[used.length],[ok?1:2]],['权重|Weight',[ok?f(1-.1*avg):1],[ok?1:2]]);
   desc=T('每四批才更新一次。橙色是断点前保留的梯度，灰色是丢失的梯度。计数不足四批时，不执行更新。','One update needs four batches. Orange gradients survive the pause and gray ones are lost. A partial group cannot trigger an update.');
   R('中断后能否凑齐四批梯度？|Can the restored accumulator finish its group?',ok?'w = 1 − 0.1 × 5 = 0.5':T('仍待累积 ','Remaining batches ')+(4-used.length));break}
- case 'Q48':{
+ case 'E56':{
   let opt=ctl('优化器步号|Optimizer step',6,9,7),v=ctl('格式版本|Format version',1,2,1),k=ctl('游标步号|Cursor step',6,9,8),b=[8,opt,k,8],ok=b.every(n=>n===8)&&v===1;
   rows(['组件|Component',T(['权重','动量','游标','随机状态'],['Weights','Momentum','Cursor','RNG'])],['快照步号|Step',b,b.map(n=>n===8?1:2)],['格式|Format',['v'+v],[v===1?1:2]]);
   desc=T('此处只演示快照准入检查。支持的格式版本是 1，四份状态应全部来自第 8 步。','This experiment isolates snapshot validation. Only version 1 is supported and all four states must come from step 8.');
   R('哪些状态属于同一次更新？|Which states share one update?',ok?T('可以恢复第 8 步','Restore step 8'):v!==1?T('拒绝恢复，版本不兼容','Rejected due to incompatible version'):T('拒绝恢复，步号不同','Rejected due to mismatched steps'));break}
 
- case 'Q58':{
+ case 'E99':{
   let q=ctl('第一条查询|First query',-2,2,1,.25),z=ctl('第二个图块值|Second patch',0,4,2,.5),result=[];
   for(let [i,v] of [q,-q].entries()){
    let y=55+i*103,p=S([0,v*z])[1],end=125+309*(1-p);result.push(z*p);
@@ -1091,7 +1091,7 @@ function figure(id,lang,values){
   }
   desc=T('第一块取值为 0，第二块取值可调。两条查询互为相反数。橙色长度表示给第二块的权重。','The first patch is zero. Move the second patch value and compare opposite queries. Orange shows the weight on the second patch.');
   R('同一张图，两条查询各读到什么？|Two queries over the same patches','y₁ + y₂ = '+f(result[0]+result[1]));break}
- case 'Q59':{
+ case 'E100':{
   let rounds=ctl('读取轮数|Read rounds',1,4,2),count=ctl('有效图块数|Valid patches',0,3,2),x=[[],[2],[0,2],[0,1,2]][count],h=[0,-1],states=[[0],[-1]];
   for(let i of a(rounds))for(let j of a(2)){
    if(count){
@@ -1102,7 +1102,7 @@ function figure(id,lang,values){
   rows(['轮次|Round',a(rounds+1)],['h₁',states[0],a(rounds+1).map(i=>i>0&&count?1:0)],['h₂',states[1],a(rounds+1).map(i=>i>0&&count?2:0)]);
   desc=T('第 0 轮是可学习的初值。每轮用上轮结果查询同一组图块，再把读到的向量加回去。空输入保留初值。','Round 0 holds the learned starting values. Each round queries the same patches with the previous state and adds the readout. Empty inputs retain the initial values.');
   R('潜向量如何逐轮更新？|How do latent states evolve?','x = ['+x.join(', ')+']   ·   present = '+(count?'True':'False'));break}
- case 'Q63':{
+ case 'E106':{
   let m=ctl('目标位置数|Output slots',1,5,2),tail=ctl('末帧值|Last value',0,20,10),x=[2,4,6,8,tail],edges=a(m+1).map(i=>Math.floor(i*5/m));
   svg+=txt(104,54,T('音频帧','Frames'),ink,15,600,'end')+txt(104,167,T('均值','Means'),ink,15,600,'end');
   for(let i of a(m)){
@@ -1114,7 +1114,7 @@ function figure(id,lang,values){
   }
   desc=T('目标区间的左右端点向下取整。最后一个右端点总是 5，拖动末帧值可以核对它的贡献。','Floor both interval boundaries. The final boundary is always 5. Adjust the last frame to check its contribution.');
   R('五帧不能整除时怎么分组？|Pool five frames without dropping the tail',T('分组边界 ','Boundaries ')+'['+edges.join(', ')+']');break}
- case 'Q68':{
+ case 'E09':{
   let b=ctl('第二篇起点|Second document starts at',1,4,2),q=ctl('查看查询下标|Inspect query',0,4,2),tokens=[4,5,8,9,2],seen=[];
   svg+=txt(62,26,T('查询','Query'))+txt(178,26,T('标签','Label'))+txt(350,26,T('可见键的下标','Visible key indices'));
   for(let i of a(5)){
@@ -1128,7 +1128,7 @@ function figure(id,lang,values){
   svg+=ln(15,31+36*b,529,31+36*b,coral,1.5)+ln(225+60*b,31,225+60*b,214,coral,1.5);
   desc=T('固定词元为 [4,5,8,9,2]。每篇的首标签设为 −100。左右两篇还须分别做因果遮挡，避免后文读到前篇。','Tokens are [4,5,8,9,2]. Ignore the first target of each document and apply separate causal masks to prevent cross-document reads.');
   R('拼接文档后谁能看见谁？|Visibility across a document boundary','q'+q+' → ['+seen.join(', ')+']');break}
- case 'Q74':{
+ case 'E48':{
   let g=ctl('原始梯度|Unscaled gradient',480,544,512),power=ctl('倍率指数|Scale exponent',5,8,7),scale=2**power,values=[g*scale,g*scale/2],ok=values[0]<=65504;
   svg+=txt(277,28,T('缩放梯度与 FP16 上限','Scaled gradients and the FP16 limit'),ink,16);
   let w=398/140000,cut=137+65504*w;
@@ -1139,18 +1139,18 @@ function figure(id,lang,values){
   svg+=ln(cut,44,cut,177,ink,2,'4 4')+txt(cut,203,'65 504',ink,15);
   desc=T('上条用当前倍率，下条试算减半后的结果。教学示例按 FP16 最大有限值判断溢出。初值为 1，学习率为 1/1024。','Compare the chosen scale with half that scale. The small example checks the maximum finite FP16 value. Start from 1 with learning rate 1/1024.');
   R('这一轮能否安全更新？|Can this step update the weight?',(ok?T('更新','Update'):T('跳过','Skip'))+'   ·   w = '+f(ok?1-g/1024:1)+'   ·   '+T('下次倍率 ','Next scale ')+(ok?scale:scale/2));break}
- case 'Q85':{
+ case 'E80':{
   let budget=ctl('总字节预算|Byte budget',64,640,256,32),n=ctl('已写入位置数|Steps written',1,7,5),limit=Math.floor(budget/128),start=Math.max(0,n-limit),states=a(n).map(i=>i<start?-1:1);
   rows(...a(4).map(j=>[T('层 ','Layer ')+j,a(n).map(i=>i<start?'·':i),states]));
   desc=T('每层每步写入两份缓存，各有两个头、每头四个半精度值，共 32 字节。灰格是已淘汰的位置。','Each layer stores two KV arrays with two heads of four half-precision values, or 32 bytes per step. Gray slots have been evicted.');
   R('四层共用一笔缓存预算|Split one KV budget across four layers',limit?T('每层容量 ','Slots per layer ')+limit+'   ·   '+128*Math.min(n,limit)+' / '+budget+' B':T('拒绝写入，四层至少需要 128 B','Reject the write. Four layers require at least 128 B.'));break}
- case 'Q86':{
+ case 'E81':{
   let t=ctl('位置 2 的最近访问时刻|Last access at index 2',1,10,3),c=ctl('位置 3 的累计访问数|Hits at index 3',1,9,1),times=[0,8,t,9,10],counts=[0,5,4,c,0],idx=[1,2,3];
   let oldest=idx.slice().sort((i,j)=>times[i]-times[j]||i-j)[0],least=idx.slice().sort((i,j)=>counts[i]-counts[j]||times[i]-times[j]||i-j)[0],keys=[1,oldest,least];
   rows(['位置|Index',a(5),[-1,0,0,0,-1]],['上次访问|Last access',times,a(5).map(i=>i===oldest?2:i===0||i===4?-1:0)],['次数|Hits',counts,a(5).map(i=>i===least?1:i===0||i===4?-1:0)],['淘汰|Evict',keys.map((v,j)=>['FIFO','LRU','LFU'][j]+' → '+v),[0,2,1]]);
   desc=T('位置 0、4 受保护。访问次数并列时先淘汰更久未用的位置。时间也相同则选下标较小的一个。','Indices 0 and 4 are protected. Break frequency ties by older access time, then by the smaller index.');
   R('同一份日志，三种淘汰选择|Three eviction policies on one trace','FIFO = 1   ·   LRU = '+oldest+'   ·   LFU = '+least);break}
- case 'Q96':{
+ case 'E94':{
   let p=ctl('细尺度权重|Fine weight',0,1,.6,.05),j=ctl('查看区域下标|Region to inspect',0,3,0),x=a(16,1),v=[];
   for(let i of a(16)){
    let r=Math.floor(i/4),k=i%4,zone=2*Math.floor(r/2)+Math.floor(k/2),u=15+43*k,y=41+43*r;
@@ -1259,7 +1259,7 @@ window.mountPlot=function mountPlot(plotId,el,zh){
      group.setAttribute('role','group');group.setAttribute('aria-label',name);
      const set=make('div',group,'set');
      const options=seq(max-min+1).map(k=>{
-       const numeric=['F13','F212','F24','F25','F72','Q24','Q31'];
+       const numeric=['F13','F212','F24','F25','F72','E27','E31'];
        const toggle=min===0&&max===1&&!numeric.includes(plotId);
        const choice=make('button',set,null,toggle?(k?T('是','Yes'):T('否','No')):k+min);
        choice.type='button';

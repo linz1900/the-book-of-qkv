@@ -1,0 +1,2 @@
+2.9.1+cpu 1 threads cpu seed 198
+E42 D64 L2048 B2 T128; cached versus recomputing selected phases, repeat=200, runs=6, warmup=10. mutex bounds checks counted in lookup, not direct. us {'lookup': [45.17236, 44.673895, 42.55891, 113.538495, 113.4207, 58.356245], 'direct': [87.110405, 155.434005, 88.153605, 122.74734, 82.48586, 135.291085]} {'lookup': 51.7643025, 'direct': 105.45047249999999}

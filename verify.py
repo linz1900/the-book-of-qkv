@@ -1,6 +1,6 @@
 """Run the book's examples from isolated working directories.
 
-python verify.py Q15 Q87 T16 F02
+python verify.py E14 E82 T16 F02
 python verify.py --all
 The full run with --all can take a long time. See README.md.
 """
@@ -26,7 +26,7 @@ def commands(folder, include_large):
     if key == 'model':
         return [['tiny_transformer.py','--load'],['interventions.py'],['compare_paths.py']]
     args = ['-m','pytest','-p','no:cacheprovider','-q','-rs']
-    if key == 'Q32' and not include_large:
+    if key == 'E32' and not include_large:
         args += ['-k','not test_very_long_sequence']
     return [args]
 
@@ -40,7 +40,7 @@ def run(directory, full):
                PYTHONDONTWRITEBYTECODE='1')
     env.pop('PYTHONOPTIMIZE', None)
     env.pop('PYTEST_ADDOPTS', None)
-    if directory.name in {'Q10','Q31','Q32'}:
+    if directory.name in {'E11','E31','E32'}:
         env['RUN_LARGE']='1'
     with tempfile.TemporaryDirectory() as temp:
         work = Path(temp)/directory.name
@@ -55,10 +55,10 @@ def run(directory, full):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('ids', nargs='*', help='e.g. Q15 Q87 F02 T12 T16')
+    parser.add_argument('ids', nargs='*', help='e.g. E14 E82 F02 T12 T16')
     parser.add_argument('--all', action='store_true', help='run every directory sequentially')
     parser.add_argument('--include-8192',action='store_true',
-                        help='Q32 dense bias uses 8 GiB before intermediates')
+                        help='E32 dense bias uses 8 GiB before intermediates')
     args=parser.parse_args()
     valid = {p.name:p for p in ROOT.iterdir() if p.is_dir()}
     keys = sorted(valid) if args.all else [('model' if k.upper()=='T12' or k.lower()=='model' else k.upper()) for k in args.ids]

@@ -2301,7 +2301,7 @@
   "number": 3
  },
  {
-  "node": "Q04",
+  "node": "E01",
   "id": "R408",
   "locator": "RFC 9110 §§14.4, 15.3.7.3",
   "claim": "Content-Range 与组合分段响应所需强验证器",
@@ -2313,7 +2313,7 @@
   "number": 1
  },
  {
-  "node": "Q04",
+  "node": "E01",
   "id": "R151",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q04",
@@ -2325,19 +2325,19 @@
   "number": ""
  },
  {
-  "node": "Q04",
+  "node": "E01",
   "id": "R152",
   "author": "QKV",
-  "title": "Q04 · Python",
+  "title": "E01 · Python",
   "year": "2",
-  "url": "examples/Q04/",
+  "url": "examples/E01/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q03",
+  "node": "E02",
   "id": "R153",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q03",
@@ -2349,12 +2349,12 @@
   "number": ""
  },
  {
-  "node": "Q03",
+  "node": "E02",
   "id": "R154",
   "author": "QKV",
-  "title": "Q03 · Python",
+  "title": "E02 · Python",
   "year": "2",
-  "url": "examples/Q03/",
+  "url": "examples/E02/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2362,7 +2362,7 @@
  },
  {
   "id": "R140",
-  "node": "Q03",
+  "node": "E02",
   "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
   "locator": "Saving a General Checkpoint",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -2373,7 +2373,7 @@
   "number": ""
  },
  {
-  "node": "Q05",
+  "node": "E03",
   "id": "R155",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q05",
@@ -2385,19 +2385,19 @@
   "number": ""
  },
  {
-  "node": "Q05",
+  "node": "E03",
   "id": "R156",
   "author": "QKV",
-  "title": "Q05 · Python",
+  "title": "E03 · Python",
   "year": "2",
-  "url": "examples/Q05/",
+  "url": "examples/E03/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q05",
+  "node": "E03",
   "id": "R055",
   "locator": "Fig. 1 and §2, Position Interpolation",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -2409,7 +2409,7 @@
   "number": ""
  },
  {
-  "node": "Q02",
+  "node": "E04",
   "id": "R411",
   "locator": "PreTrainedModel.resize_token_embeddings · mean_resizing",
   "claim": "接口可用旧嵌入的均值和协方差初始化新增行",
@@ -2421,7 +2421,7 @@
   "number": 1
  },
  {
-  "node": "Q02",
+  "node": "E04",
   "id": "R157",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q02",
@@ -2433,19 +2433,19 @@
   "number": ""
  },
  {
-  "node": "Q02",
+  "node": "E04",
   "id": "R158",
   "author": "QKV",
-  "title": "Q02 · Python",
+  "title": "E04 · Python",
   "year": "2",
-  "url": "examples/Q02/",
+  "url": "examples/E04/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q65",
+  "node": "E05",
   "id": "R159",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q65",
@@ -2457,12 +2457,12 @@
   "number": ""
  },
  {
-  "node": "Q65",
+  "node": "E05",
   "id": "R160",
   "author": "QKV",
-  "title": "Q65 · Python",
+  "title": "E05 · Python",
   "year": "2",
-  "url": "examples/Q65/",
+  "url": "examples/E05/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2470,7 +2470,7 @@
  },
  {
   "id": "R036",
-  "node": "Q65",
+  "node": "E05",
   "url": "https://arxiv.org/pdf/2305.10429",
   "author": "Xie et al.",
   "title": "DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining",
@@ -2481,7 +2481,7 @@
   "number": ""
  },
  {
-  "node": "Q66",
+  "node": "E06",
   "id": "R161",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q66",
@@ -2493,12 +2493,12 @@
   "number": ""
  },
  {
-  "node": "Q66",
+  "node": "E06",
   "id": "R162",
   "author": "QKV",
-  "title": "Q66 · Python",
+  "title": "E06 · Python",
   "year": "2",
-  "url": "examples/Q66/",
+  "url": "examples/E06/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2506,7 +2506,7 @@
  },
  {
   "id": "R037",
-  "node": "Q66",
+  "node": "E06",
   "url": "https://aclanthology.org/2022.acl-long.577.pdf",
   "author": "Lee et al.",
   "title": "Deduplicating Training Data Makes Language Models Better",
@@ -2517,7 +2517,7 @@
   "number": ""
  },
  {
-  "node": "Q67",
+  "node": "E07",
   "id": "R163",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q67",
@@ -2529,19 +2529,19 @@
   "number": ""
  },
  {
-  "node": "Q67",
+  "node": "E07",
   "id": "R164",
   "author": "QKV",
-  "title": "Q67 · Python",
+  "title": "E07 · Python",
   "year": "2",
-  "url": "examples/Q67/",
+  "url": "examples/E07/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q69",
+  "node": "E08",
   "id": "R165",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q69",
@@ -2553,19 +2553,19 @@
   "number": ""
  },
  {
-  "node": "Q69",
+  "node": "E08",
   "id": "R166",
   "author": "QKV",
-  "title": "Q69 · Python",
+  "title": "E08 · Python",
   "year": "2",
-  "url": "examples/Q69/",
+  "url": "examples/E08/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q68",
+  "node": "E09",
   "id": "R167",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q68",
@@ -2577,12 +2577,12 @@
   "number": ""
  },
  {
-  "node": "Q68",
+  "node": "E09",
   "id": "R168",
   "author": "QKV",
-  "title": "Q68 · Python",
+  "title": "E09 · Python",
   "year": "2",
-  "url": "examples/Q68/",
+  "url": "examples/E09/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2590,7 +2590,7 @@
  },
  {
   "id": "R015",
-  "node": "Q68",
+  "node": "E09",
   "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CrossEntropyLoss.html",
   "author": "PyTorch",
   "title": "CrossEntropyLoss",
@@ -2601,7 +2601,7 @@
   "number": ""
  },
  {
-  "node": "Q09",
+  "node": "E10",
   "id": "R169",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q09",
@@ -2613,12 +2613,12 @@
   "number": ""
  },
  {
-  "node": "Q09",
+  "node": "E10",
   "id": "R170",
   "author": "QKV",
-  "title": "Q09 · Python",
+  "title": "E10 · Python",
   "year": "2",
-  "url": "examples/Q09/",
+  "url": "examples/E10/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2626,7 +2626,7 @@
  },
  {
   "id": "R015",
-  "node": "Q09",
+  "node": "E10",
   "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.CrossEntropyLoss.html",
   "author": "PyTorch",
   "title": "CrossEntropyLoss",
@@ -2637,7 +2637,7 @@
   "number": ""
  },
  {
-  "node": "Q10",
+  "node": "E11",
   "id": "R171",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q10",
@@ -2649,19 +2649,19 @@
   "number": ""
  },
  {
-  "node": "Q10",
+  "node": "E11",
   "id": "R172",
   "author": "QKV",
-  "title": "Q10 · Python",
+  "title": "E11 · Python",
   "year": "2",
-  "url": "examples/Q10/",
+  "url": "examples/E11/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q06",
+  "node": "E12",
   "id": "R015",
   "locator": "CrossEntropyLoss · ignore_index",
   "claim": "被忽略的类别标签不贡献该项输入梯度",
@@ -2673,7 +2673,7 @@
   "number": 1
  },
  {
-  "node": "Q06",
+  "node": "E12",
   "id": "R173",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q06",
@@ -2685,19 +2685,19 @@
   "number": ""
  },
  {
-  "node": "Q06",
+  "node": "E12",
   "id": "R174",
   "author": "QKV",
-  "title": "Q06 · Python",
+  "title": "E12 · Python",
   "year": "2",
-  "url": "examples/Q06/",
+  "url": "examples/E12/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q42",
+  "node": "E13",
   "id": "R042",
   "locator": "Perplexity of fixed-length models · definition",
   "claim": "负对数似然先按有效目标求均值再取指数",
@@ -2709,7 +2709,7 @@
   "number": 1
  },
  {
-  "node": "Q42",
+  "node": "E13",
   "id": "R175",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q42",
@@ -2721,19 +2721,19 @@
   "number": ""
  },
  {
-  "node": "Q42",
+  "node": "E13",
   "id": "R176",
   "author": "QKV",
-  "title": "Q42 · Python",
+  "title": "E13 · Python",
   "year": "2",
-  "url": "examples/Q42/",
+  "url": "examples/E13/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q15",
+  "node": "E14",
   "id": "R044",
   "locator": "§3.2.1, Eq. 1",
   "claim": "缩放点积、按键归一化再对值求加权和",
@@ -2745,7 +2745,7 @@
   "number": 1
  },
  {
-  "node": "Q15",
+  "node": "E14",
   "id": "R050",
   "locator": "scaled_dot_product_attention · attn_mask, is_causal",
   "claim": "布尔为真表示可见，浮点掩码相加，非方阵因果约束左上对齐",
@@ -2757,7 +2757,7 @@
   "number": 2
  },
  {
-  "node": "Q15",
+  "node": "E14",
   "id": "R177",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q15",
@@ -2769,19 +2769,19 @@
   "number": ""
  },
  {
-  "node": "Q15",
+  "node": "E14",
   "id": "R178",
   "author": "QKV",
-  "title": "Q15 · Python",
+  "title": "E14 · Python",
   "year": "2",
-  "url": "examples/Q15/",
+  "url": "examples/E14/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q18",
+  "node": "E15",
   "id": "R179",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q18",
@@ -2793,12 +2793,12 @@
   "number": ""
  },
  {
-  "node": "Q18",
+  "node": "E15",
   "id": "R180",
   "author": "QKV",
-  "title": "Q18 · Python",
+  "title": "E15 · Python",
   "year": "2",
-  "url": "examples/Q18/",
+  "url": "examples/E15/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2806,7 +2806,7 @@
  },
  {
   "id": "R052",
-  "node": "Q18",
+  "node": "E15",
   "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Softmax.html",
   "author": "PyTorch",
   "title": "Softmax",
@@ -2817,7 +2817,7 @@
   "number": ""
  },
  {
-  "node": "Q17",
+  "node": "E16",
   "id": "R181",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q17",
@@ -2829,19 +2829,19 @@
   "number": ""
  },
  {
-  "node": "Q17",
+  "node": "E16",
   "id": "R182",
   "author": "QKV",
-  "title": "Q17 · Python",
+  "title": "E16 · Python",
   "year": "2",
-  "url": "examples/Q17/",
+  "url": "examples/E16/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q17",
+  "node": "E16",
   "id": "R050",
   "locator": "scaled_dot_product_attention · attn_mask, is_causal",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -2853,7 +2853,7 @@
   "number": ""
  },
  {
-  "node": "Q70",
+  "node": "E17",
   "id": "R183",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q70",
@@ -2865,19 +2865,19 @@
   "number": ""
  },
  {
-  "node": "Q70",
+  "node": "E17",
   "id": "R184",
   "author": "QKV",
-  "title": "Q70 · Python",
+  "title": "E17 · Python",
   "year": "2",
-  "url": "examples/Q70/",
+  "url": "examples/E17/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q70",
+  "node": "E17",
   "id": "R216",
   "locator": "General semantics · trailing dimensions",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -2889,7 +2889,7 @@
   "number": ""
  },
  {
-  "node": "Q16",
+  "node": "E18",
   "id": "R044",
   "locator": "§3.2.2, Multi-Head Attention",
   "claim": "逐头读出在特征方向拼接后再投影",
@@ -2901,7 +2901,7 @@
   "number": 1
  },
  {
-  "node": "Q16",
+  "node": "E18",
   "id": "R185",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q16",
@@ -2913,19 +2913,19 @@
   "number": ""
  },
  {
-  "node": "Q16",
+  "node": "E18",
   "id": "R186",
   "author": "QKV",
-  "title": "Q16 · Python",
+  "title": "E18 · Python",
   "year": "2",
-  "url": "examples/Q16/",
+  "url": "examples/E18/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q27",
+  "node": "E19",
   "id": "R187",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q27",
@@ -2937,12 +2937,12 @@
   "number": ""
  },
  {
-  "node": "Q27",
+  "node": "E19",
   "id": "R188",
   "author": "QKV",
-  "title": "Q27 · Python",
+  "title": "E19 · Python",
   "year": "2",
-  "url": "examples/Q27/",
+  "url": "examples/E19/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -2950,7 +2950,7 @@
  },
  {
   "id": "R044",
-  "node": "Q27",
+  "node": "E19",
   "url": "https://arxiv.org/pdf/1706.03762",
   "locator": "§3.1 · Decoder",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -2961,7 +2961,7 @@
   "number": ""
  },
  {
-  "node": "Q19",
+  "node": "E20",
   "id": "R401",
   "locator": "Abstract and §3, Multi-Query Attention",
   "claim": "多查询注意力让不同查询头共享一组键和值",
@@ -2973,7 +2973,7 @@
   "number": 1
  },
  {
-  "node": "Q19",
+  "node": "E20",
   "id": "R189",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q19",
@@ -2985,19 +2985,19 @@
   "number": ""
  },
  {
-  "node": "Q19",
+  "node": "E20",
   "id": "R190",
   "author": "QKV",
-  "title": "Q19 · Python",
+  "title": "E20 · Python",
   "year": "2",
-  "url": "examples/Q19/",
+  "url": "examples/E20/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q20",
+  "node": "E21",
   "id": "R063",
   "locator": "Fig. 2, §2",
   "claim": "每组查询头共享一个键头与值头",
@@ -3009,7 +3009,7 @@
   "number": 1
  },
  {
-  "node": "Q20",
+  "node": "E21",
   "id": "R191",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q20",
@@ -3021,19 +3021,19 @@
   "number": ""
  },
  {
-  "node": "Q20",
+  "node": "E21",
   "id": "R192",
   "author": "QKV",
-  "title": "Q20 · Python",
+  "title": "E21 · Python",
   "year": "2",
-  "url": "examples/Q20/",
+  "url": "examples/E21/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q21",
+  "node": "E22",
   "id": "R034",
   "locator": "Dropout · training and evaluation",
   "claim": "训练时存活元素按保留概率倒数缩放，评估时恒等",
@@ -3045,7 +3045,7 @@
   "number": 1
  },
  {
-  "node": "Q21",
+  "node": "E22",
   "id": "R193",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q21",
@@ -3057,19 +3057,19 @@
   "number": ""
  },
  {
-  "node": "Q21",
+  "node": "E22",
   "id": "R194",
   "author": "QKV",
-  "title": "Q21 · Python",
+  "title": "E22 · Python",
   "year": "2",
-  "url": "examples/Q21/",
+  "url": "examples/E22/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q22",
+  "node": "E23",
   "id": "R050",
   "locator": "scaled_dot_product_attention · is_causal",
   "claim": "非方阵因果掩码采用左上对齐",
@@ -3081,7 +3081,7 @@
   "number": 1
  },
  {
-  "node": "Q22",
+  "node": "E23",
   "id": "R195",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q22",
@@ -3093,19 +3093,19 @@
   "number": ""
  },
  {
-  "node": "Q22",
+  "node": "E23",
   "id": "R196",
   "author": "QKV",
-  "title": "Q22 · Python",
+  "title": "E23 · Python",
   "year": "2",
-  "url": "examples/Q22/",
+  "url": "examples/E23/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q25",
+  "node": "E24",
   "id": "R025",
   "locator": "§4, RMSNorm, Eq. 4",
   "claim": "用均方根缩放，无减均值操作",
@@ -3117,7 +3117,7 @@
   "number": 1
  },
  {
-  "node": "Q25",
+  "node": "E24",
   "id": "R197",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q25",
@@ -3129,19 +3129,19 @@
   "number": ""
  },
  {
-  "node": "Q25",
+  "node": "E24",
   "id": "R198",
   "author": "QKV",
-  "title": "Q25 · Python",
+  "title": "E24 · Python",
   "year": "2",
-  "url": "examples/Q25/",
+  "url": "examples/E24/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q28",
+  "node": "E25",
   "id": "R409",
   "locator": "§3.3, Table 1 and Fig. 1",
   "claim": "残差块内的前置归一化与相加后的后置归一化",
@@ -3153,7 +3153,7 @@
   "number": 1
  },
  {
-  "node": "Q28",
+  "node": "E25",
   "id": "R199",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q28",
@@ -3165,19 +3165,19 @@
   "number": ""
  },
  {
-  "node": "Q28",
+  "node": "E25",
   "id": "R200",
   "author": "QKV",
-  "title": "Q28 · Python",
+  "title": "E25 · Python",
   "year": "2",
-  "url": "examples/Q28/",
+  "url": "examples/E25/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q23",
+  "node": "E26",
   "id": "R402",
   "locator": "§2, GEGLU and SwiGLU definitions",
   "claim": "一支线性投影，另一支经激活后逐元素相乘",
@@ -3189,7 +3189,7 @@
   "number": 1
  },
  {
-  "node": "Q23",
+  "node": "E26",
   "id": "R201",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q23",
@@ -3201,19 +3201,19 @@
   "number": ""
  },
  {
-  "node": "Q23",
+  "node": "E26",
   "id": "R202",
   "author": "QKV",
-  "title": "Q23 · Python",
+  "title": "E26 · Python",
   "year": "2",
-  "url": "examples/Q23/",
+  "url": "examples/E26/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q24",
+  "node": "E27",
   "id": "R044",
   "locator": "§3.2.3",
   "claim": "解码器产生查询，编码器提供键值，解码器自注意力阻止未来词",
@@ -3225,7 +3225,7 @@
   "number": 1
  },
  {
-  "node": "Q24",
+  "node": "E27",
   "id": "R203",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q24",
@@ -3237,19 +3237,19 @@
   "number": ""
  },
  {
-  "node": "Q24",
+  "node": "E27",
   "id": "R204",
   "author": "QKV",
-  "title": "Q24 · Python",
+  "title": "E27 · Python",
   "year": "2",
-  "url": "examples/Q24/",
+  "url": "examples/E27/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q29",
+  "node": "E28",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "二维旋转、推广至多对坐标",
@@ -3261,7 +3261,7 @@
   "number": 1
  },
  {
-  "node": "Q29",
+  "node": "E28",
   "id": "R205",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q29",
@@ -3273,19 +3273,19 @@
   "number": ""
  },
  {
-  "node": "Q29",
+  "node": "E28",
   "id": "R206",
   "author": "QKV",
-  "title": "Q29 · Python",
+  "title": "E28 · Python",
   "year": "2",
-  "url": "examples/Q29/",
+  "url": "examples/E28/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q30",
+  "node": "E29",
   "id": "R047",
   "locator": "§3.2, relative-position inner product",
   "claim": "相对旋转角来自键和查询的相位差",
@@ -3297,7 +3297,7 @@
   "number": 1
  },
  {
-  "node": "Q30",
+  "node": "E29",
   "id": "R207",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q30",
@@ -3309,19 +3309,19 @@
   "number": ""
  },
  {
-  "node": "Q30",
+  "node": "E29",
   "id": "R208",
   "author": "QKV",
-  "title": "Q30 · Python",
+  "title": "E29 · Python",
   "year": "2",
-  "url": "examples/Q30/",
+  "url": "examples/E29/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q71",
+  "node": "E30",
   "id": "R209",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q71",
@@ -3333,19 +3333,19 @@
   "number": ""
  },
  {
-  "node": "Q71",
+  "node": "E30",
   "id": "R210",
   "author": "QKV",
-  "title": "Q71 · Python",
+  "title": "E30 · Python",
   "year": "2",
-  "url": "examples/Q71/",
+  "url": "examples/E30/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q71",
+  "node": "E30",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3357,7 +3357,7 @@
   "number": ""
  },
  {
-  "node": "Q31",
+  "node": "E31",
   "id": "R055",
   "locator": "Fig. 1 and §2, Position Interpolation",
   "claim": "将位置按比例压回训练窗口",
@@ -3369,7 +3369,7 @@
   "number": 1
  },
  {
-  "node": "Q31",
+  "node": "E31",
   "id": "R211",
   "locator": "§3.1, Appendix A.2, Eq. 22",
   "claim": "改变频率底数，保留最高频率",
@@ -3381,7 +3381,7 @@
   "number": 2
  },
  {
-  "node": "Q31",
+  "node": "E31",
   "id": "R212",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q31",
@@ -3393,19 +3393,19 @@
   "number": ""
  },
  {
-  "node": "Q31",
+  "node": "E31",
   "id": "R213",
   "author": "QKV",
-  "title": "Q31 · Python",
+  "title": "E31 · Python",
   "year": "2",
-  "url": "examples/Q31/",
+  "url": "examples/E31/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q32",
+  "node": "E32",
   "id": "R054",
   "locator": "§3, Fig. 3",
   "claim": "可见的过去位置受到随距离线性增加的惩罚，斜率随头而异",
@@ -3417,7 +3417,7 @@
   "number": 1
  },
  {
-  "node": "Q32",
+  "node": "E32",
   "id": "R214",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q32",
@@ -3429,19 +3429,19 @@
   "number": ""
  },
  {
-  "node": "Q32",
+  "node": "E32",
   "id": "R215",
   "author": "QKV",
-  "title": "Q32 · Python",
+  "title": "E32 · Python",
   "year": "2",
-  "url": "examples/Q32/",
+  "url": "examples/E32/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q33",
+  "node": "E33",
   "id": "R216",
   "locator": "General semantics · trailing dimensions",
   "claim": "广播从尾轴起检查尺寸兼容性",
@@ -3453,7 +3453,7 @@
   "number": 1
  },
  {
-  "node": "Q33",
+  "node": "E33",
   "id": "R217",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q33",
@@ -3465,19 +3465,19 @@
   "number": ""
  },
  {
-  "node": "Q33",
+  "node": "E33",
   "id": "R218",
   "author": "QKV",
-  "title": "Q33 · Python",
+  "title": "E33 · Python",
   "year": "2",
-  "url": "examples/Q33/",
+  "url": "examples/E33/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q34",
+  "node": "E34",
   "id": "R219",
   "locator": "Axial frequency, p. 6, Eqs. 12–13",
   "claim": "轴向二维旋转分别为横纵坐标分配频带",
@@ -3489,19 +3489,19 @@
   "number": 1
  },
  {
-  "node": "Q34",
+  "node": "E34",
   "id": "R220",
   "author": "QKV",
-  "title": "Q34 · Python",
+  "title": "E34 · Python",
   "year": "2",
-  "url": "examples/Q34/",
+  "url": "examples/E34/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q35",
+  "node": "E35",
   "id": "R044",
   "locator": "§3.5, Positional Encoding",
   "claim": "正弦和余弦位置编码与可学习位置嵌入",
@@ -3513,7 +3513,7 @@
   "number": 1
  },
  {
-  "node": "Q35",
+  "node": "E35",
   "id": "R047",
   "locator": "§3.2, Rotary position embedding",
   "claim": "对查询和键旋转，频率选取",
@@ -3525,7 +3525,7 @@
   "number": 2
  },
  {
-  "node": "Q35",
+  "node": "E35",
   "id": "R054",
   "locator": "Fig. 3, Attention with Linear Biases",
   "claim": "在可见的过去位置施加线性距离惩罚，不为本例斜率背书",
@@ -3537,37 +3537,37 @@
   "number": 3
  },
  {
-  "node": "Q35",
+  "node": "E35",
   "id": "R221",
   "author": "QKV",
   "title": "Previous-symbol experiment",
   "year": "2",
-  "url": "lab/Q35/alibi.json",
-  "locator": "lab/Q35/alibi.json / lab/Q35/rope.json / lab/Q35/sine.json / lab/Q35/table.json",
+  "url": "lab/E35/alibi.json",
+  "locator": "lab/E35/alibi.json / lab/E35/rope.json / lab/E35/sine.json / lab/E35/table.json",
   "claim": "相同输入上四种位置方法的 100 步训练结果",
   "role": "local",
   "records": [
-   "lab/Q35/alibi.json",
-   "lab/Q35/rope.json",
-   "lab/Q35/sine.json",
-   "lab/Q35/table.json"
+   "lab/E35/alibi.json",
+   "lab/E35/rope.json",
+   "lab/E35/sine.json",
+   "lab/E35/table.json"
   ],
   "number": 4
  },
  {
-  "node": "Q35",
+  "node": "E35",
   "id": "R222",
   "author": "QKV",
-  "title": "Q35 · Python",
+  "title": "E35 · Python",
   "year": "2",
-  "url": "examples/Q35/",
+  "url": "examples/E35/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q81",
+  "node": "E36",
   "id": "R223",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q81",
@@ -3579,19 +3579,19 @@
   "number": ""
  },
  {
-  "node": "Q81",
+  "node": "E36",
   "id": "R224",
   "author": "QKV",
-  "title": "Q81 · Python",
+  "title": "E36 · Python",
   "year": "2",
-  "url": "examples/Q81/",
+  "url": "examples/E36/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q81",
+  "node": "E36",
   "id": "R050",
   "locator": "scaled_dot_product_attention · attn_mask, is_causal",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3603,7 +3603,7 @@
   "number": ""
  },
  {
-  "node": "Q75",
+  "node": "E37",
   "id": "R225",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q75",
@@ -3615,19 +3615,19 @@
   "number": ""
  },
  {
-  "node": "Q75",
+  "node": "E37",
   "id": "R226",
   "author": "QKV",
-  "title": "Q75 · Python",
+  "title": "E37 · Python",
   "year": "2",
-  "url": "examples/Q75/",
+  "url": "examples/E37/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q75",
+  "node": "E37",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3639,7 +3639,7 @@
   "number": ""
  },
  {
-  "node": "Q76",
+  "node": "E38",
   "id": "R227",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q76",
@@ -3651,19 +3651,19 @@
   "number": ""
  },
  {
-  "node": "Q76",
+  "node": "E38",
   "id": "R228",
   "author": "QKV",
-  "title": "Q76 · Python",
+  "title": "E38 · Python",
   "year": "2",
-  "url": "examples/Q76/",
+  "url": "examples/E38/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q76",
+  "node": "E38",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3675,7 +3675,7 @@
   "number": ""
  },
  {
-  "node": "Q77",
+  "node": "E39",
   "id": "R229",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q77",
@@ -3687,19 +3687,19 @@
   "number": ""
  },
  {
-  "node": "Q77",
+  "node": "E39",
   "id": "R230",
   "author": "QKV",
-  "title": "Q77 · Python",
+  "title": "E39 · Python",
   "year": "2",
-  "url": "examples/Q77/",
+  "url": "examples/E39/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q77",
+  "node": "E39",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3711,23 +3711,23 @@
   "number": ""
  },
  {
-  "node": "Q78",
+  "node": "E40",
   "id": "R231",
   "author": "QKV",
   "title": "Monitoring rotary gradients on CPU",
   "year": "2",
-  "url": "lab/Q78/independent.txt",
-  "locator": "lab/Q78/independent.txt / lab/Q78/monitor.txt",
+  "url": "lab/E40/independent.txt",
+  "locator": "lab/E40/independent.txt / lab/E40/monitor.txt",
   "claim": "监控梯度的额外时间",
   "role": "local",
   "records": [
-   "lab/Q78/independent.txt",
-   "lab/Q78/monitor.txt"
+   "lab/E40/independent.txt",
+   "lab/E40/monitor.txt"
   ],
   "number": 1
  },
  {
-  "node": "Q78",
+  "node": "E40",
   "id": "R232",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q78",
@@ -3739,19 +3739,19 @@
   "number": ""
  },
  {
-  "node": "Q78",
+  "node": "E40",
   "id": "R233",
   "author": "QKV",
-  "title": "Q78 · Python",
+  "title": "E40 · Python",
   "year": "2",
-  "url": "examples/Q78/",
+  "url": "examples/E40/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q79",
+  "node": "E41",
   "id": "R234",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q79",
@@ -3763,19 +3763,19 @@
   "number": ""
  },
  {
-  "node": "Q79",
+  "node": "E41",
   "id": "R235",
   "author": "QKV",
-  "title": "Q79 · Python",
+  "title": "E41 · Python",
   "year": "2",
-  "url": "examples/Q79/",
+  "url": "examples/E41/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q79",
+  "node": "E41",
   "id": "R063",
   "locator": "Fig. 2, §2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3787,7 +3787,7 @@
   "number": ""
  },
  {
-  "node": "Q79",
+  "node": "E41",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3799,24 +3799,24 @@
   "number": ""
  },
  {
-  "node": "Q80",
+  "node": "E42",
   "id": "R236",
   "author": "QKV",
   "title": "Rotary cache lookup and recomputation",
   "year": "2",
-  "url": "lab/Q80/independent.txt",
-  "locator": "lab/Q80/independent.txt / lab/Q80/measure.txt / lab/Q80/walltime-failure.log",
+  "url": "lab/E42/independent.txt",
+  "locator": "lab/E42/independent.txt / lab/E42/measure.txt / lab/E42/walltime-failure.log",
   "claim": "查表和重算的时间",
   "role": "local",
   "records": [
-   "lab/Q80/independent.txt",
-   "lab/Q80/measure.txt",
-   "lab/Q80/walltime-failure.log"
+   "lab/E42/independent.txt",
+   "lab/E42/measure.txt",
+   "lab/E42/walltime-failure.log"
   ],
   "number": 1
  },
  {
-  "node": "Q80",
+  "node": "E42",
   "id": "R237",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q80",
@@ -3828,19 +3828,19 @@
   "number": ""
  },
  {
-  "node": "Q80",
+  "node": "E42",
   "id": "R238",
   "author": "QKV",
-  "title": "Q80 · Python",
+  "title": "E42 · Python",
   "year": "2",
-  "url": "examples/Q80/",
+  "url": "examples/E42/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q82",
+  "node": "E43",
   "id": "R211",
   "locator": "§§3.2–3.3, Eqs. 10–15",
   "claim": "按训练窗口中的旋转圈数插值，温度调节与通道插值应区分",
@@ -3852,23 +3852,23 @@
   "number": 1
  },
  {
-  "node": "Q82",
+  "node": "E43",
   "id": "R239",
   "author": "QKV",
   "title": "Rotary scaling on the same eight targets",
   "year": "2",
-  "url": "lab/Q82/fixed16.txt",
-  "locator": "lab/Q82/fixed16.txt / lab/Q82/results.txt",
+  "url": "lab/E43/fixed16.txt",
+  "locator": "lab/E43/fixed16.txt / lab/E43/results.txt",
   "claim": "直接外推与四种缩放策略在八个相同目标上的对照",
   "role": "local",
   "records": [
-   "lab/Q82/fixed16.txt",
-   "lab/Q82/results.txt"
+   "lab/E43/fixed16.txt",
+   "lab/E43/results.txt"
   ],
   "number": 2
  },
  {
-  "node": "Q82",
+  "node": "E43",
   "id": "R240",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q82",
@@ -3880,19 +3880,19 @@
   "number": ""
  },
  {
-  "node": "Q82",
+  "node": "E43",
   "id": "R241",
   "author": "QKV",
-  "title": "Q82 · Python",
+  "title": "E43 · Python",
   "year": "2",
-  "url": "examples/Q82/",
+  "url": "examples/E43/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q83",
+  "node": "E44",
   "id": "R242",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q83",
@@ -3904,19 +3904,19 @@
   "number": ""
  },
  {
-  "node": "Q83",
+  "node": "E44",
   "id": "R243",
   "author": "QKV",
-  "title": "Q83 · Python",
+  "title": "E44 · Python",
   "year": "2",
-  "url": "examples/Q83/",
+  "url": "examples/E44/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q83",
+  "node": "E44",
   "id": "R047",
   "locator": "§3.2.1–3.2.2",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -3928,7 +3928,7 @@
   "number": ""
  },
  {
-  "node": "Q07",
+  "node": "E45",
   "id": "R415",
   "locator": "clip_grad_norm_ · total norm",
   "claim": "联合范数约束全部参数的梯度",
@@ -3940,7 +3940,7 @@
   "number": 1
  },
  {
-  "node": "Q07",
+  "node": "E45",
   "id": "R244",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q07",
@@ -3952,19 +3952,19 @@
   "number": ""
  },
  {
-  "node": "Q07",
+  "node": "E45",
   "id": "R245",
   "author": "QKV",
-  "title": "Q07 · Python",
+  "title": "E45 · Python",
   "year": "2",
-  "url": "examples/Q07/",
+  "url": "examples/E45/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q26",
+  "node": "E46",
   "id": "R132",
   "locator": "torch.utils.checkpoint.checkpoint · RNG state",
   "claim": "保留边界并重算，随机数状态影响一致性",
@@ -3976,22 +3976,22 @@
   "number": 1
  },
  {
-  "node": "Q26",
+  "node": "E46",
   "id": "R246",
   "author": "QKV",
   "title": "Recomputing a checkpointed segment",
   "year": "2",
-  "url": "verification/measurements/Q26-measure.json",
-  "locator": "verification/measurements/Q26-measure.json",
+  "url": "verification/measurements/E46-measure.json",
+  "locator": "verification/measurements/E46-measure.json",
   "claim": "分段重算与直接计算的五步对照",
   "role": "local",
   "records": [
-   "verification/measurements/Q26-measure.json"
+   "verification/measurements/E46-measure.json"
   ],
   "number": 2
  },
  {
-  "node": "Q26",
+  "node": "E46",
   "id": "R247",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q26",
@@ -4003,19 +4003,19 @@
   "number": ""
  },
  {
-  "node": "Q26",
+  "node": "E46",
   "id": "R248",
   "author": "QKV",
-  "title": "Q26 · Python",
+  "title": "E46 · Python",
   "year": "2",
-  "url": "examples/Q26/",
+  "url": "examples/E46/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q43",
+  "node": "E47",
   "id": "R030",
   "locator": "Gradient accumulation and unscaled gradients",
   "claim": "每个优化器在一次有效更新中只解除一次缩放",
@@ -4027,7 +4027,7 @@
   "number": 1
  },
  {
-  "node": "Q43",
+  "node": "E47",
   "id": "R249",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q43",
@@ -4039,19 +4039,19 @@
   "number": ""
  },
  {
-  "node": "Q43",
+  "node": "E47",
   "id": "R250",
   "author": "QKV",
-  "title": "Q43 · Python",
+  "title": "E47 · Python",
   "year": "2",
-  "url": "examples/Q43/",
+  "url": "examples/E47/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q74",
+  "node": "E48",
   "id": "R251",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q74",
@@ -4063,12 +4063,12 @@
   "number": ""
  },
  {
-  "node": "Q74",
+  "node": "E48",
   "id": "R252",
   "author": "QKV",
-  "title": "Q74 · Python",
+  "title": "E48 · Python",
   "year": "2",
-  "url": "examples/Q74/",
+  "url": "examples/E48/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4076,7 +4076,7 @@
  },
  {
   "id": "R030",
-  "node": "Q74",
+  "node": "E48",
   "url": "https://docs.pytorch.org/docs/2.9/notes/amp_examples.html",
   "author": "PyTorch",
   "title": "Automatic Mixed Precision examples",
@@ -4087,7 +4087,7 @@
   "number": ""
  },
  {
-  "node": "Q45",
+  "node": "E49",
   "id": "R138",
   "locator": "ZeRO-DP · optimizer and gradient partitioning, stages 1–2",
   "claim": "第二阶段累积分片优化器状态与梯度",
@@ -4099,7 +4099,7 @@
   "number": 1
  },
  {
-  "node": "Q45",
+  "node": "E49",
   "id": "R253",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q45",
@@ -4111,19 +4111,19 @@
   "number": ""
  },
  {
-  "node": "Q45",
+  "node": "E49",
   "id": "R254",
   "author": "QKV",
-  "title": "Q45 · Python",
+  "title": "E49 · Python",
   "year": "2",
-  "url": "examples/Q45/",
+  "url": "examples/E49/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q46",
+  "node": "E50",
   "id": "R403",
   "locator": "ShardingStrategy.FULL_SHARD",
   "claim": "前向前聚合分片，前向后重新分片",
@@ -4135,7 +4135,7 @@
   "number": 1
  },
  {
-  "node": "Q46",
+  "node": "E50",
   "id": "R255",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q46",
@@ -4147,19 +4147,19 @@
   "number": ""
  },
  {
-  "node": "Q46",
+  "node": "E50",
   "id": "R256",
   "author": "QKV",
-  "title": "Q46 · Python",
+  "title": "E50 · Python",
   "year": "2",
-  "url": "examples/Q46/",
+  "url": "examples/E50/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q73",
+  "node": "E51",
   "id": "R257",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q73",
@@ -4171,12 +4171,12 @@
   "number": ""
  },
  {
-  "node": "Q73",
+  "node": "E51",
   "id": "R258",
   "author": "QKV",
-  "title": "Q73 · Python",
+  "title": "E51 · Python",
   "year": "2",
-  "url": "examples/Q73/",
+  "url": "examples/E51/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4184,7 +4184,7 @@
  },
  {
   "id": "R137",
-  "node": "Q73",
+  "node": "E51",
   "url": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.parallel.DistributedDataParallel.html",
   "locator": "Note on loss reduction",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4195,7 +4195,7 @@
   "number": ""
  },
  {
-  "node": "Q50",
+  "node": "E52",
   "id": "R259",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q50",
@@ -4207,19 +4207,19 @@
   "number": ""
  },
  {
-  "node": "Q50",
+  "node": "E52",
   "id": "R260",
   "author": "QKV",
-  "title": "Q50 · Python",
+  "title": "E52 · Python",
   "year": "2",
-  "url": "examples/Q50/",
+  "url": "examples/E52/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q08",
+  "node": "E53",
   "id": "R261",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q08",
@@ -4231,12 +4231,12 @@
   "number": ""
  },
  {
-  "node": "Q08",
+  "node": "E53",
   "id": "R262",
   "author": "QKV",
-  "title": "Q08 · Python",
+  "title": "E53 · Python",
   "year": "2",
-  "url": "examples/Q08/",
+  "url": "examples/E53/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4244,7 +4244,7 @@
  },
  {
   "id": "R140",
-  "node": "Q08",
+  "node": "E53",
   "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
   "locator": "Saving a General Checkpoint",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4255,7 +4255,7 @@
   "number": ""
  },
  {
-  "node": "Q44",
+  "node": "E54",
   "id": "R263",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q44",
@@ -4267,12 +4267,12 @@
   "number": ""
  },
  {
-  "node": "Q44",
+  "node": "E54",
   "id": "R264",
   "author": "QKV",
-  "title": "Q44 · Python",
+  "title": "E54 · Python",
   "year": "2",
-  "url": "examples/Q44/",
+  "url": "examples/E54/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4280,7 +4280,7 @@
  },
  {
   "id": "R030",
-  "node": "Q44",
+  "node": "E54",
   "url": "https://docs.pytorch.org/docs/2.9/notes/amp_examples.html",
   "author": "PyTorch",
   "title": "Automatic Mixed Precision examples",
@@ -4291,7 +4291,7 @@
   "number": ""
  },
  {
-  "node": "Q47",
+  "node": "E55",
   "id": "R141",
   "locator": "os.replace",
   "claim": "成功的同一文件系统重命名具有原子性",
@@ -4303,7 +4303,7 @@
   "number": 1
  },
  {
-  "node": "Q47",
+  "node": "E55",
   "id": "R265",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q47",
@@ -4315,19 +4315,19 @@
   "number": ""
  },
  {
-  "node": "Q47",
+  "node": "E55",
   "id": "R266",
   "author": "QKV",
-  "title": "Q47 · Python",
+  "title": "E55 · Python",
   "year": "2",
-  "url": "examples/Q47/",
+  "url": "examples/E55/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q48",
+  "node": "E56",
   "id": "R267",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q48",
@@ -4339,12 +4339,12 @@
   "number": ""
  },
  {
-  "node": "Q48",
+  "node": "E56",
   "id": "R268",
   "author": "QKV",
-  "title": "Q48 · Python",
+  "title": "E56 · Python",
   "year": "2",
-  "url": "examples/Q48/",
+  "url": "examples/E56/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4352,7 +4352,7 @@
  },
  {
   "id": "R140",
-  "node": "Q48",
+  "node": "E56",
   "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
   "locator": "Saving a General Checkpoint",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4363,7 +4363,7 @@
   "number": ""
  },
  {
-  "node": "Q49",
+  "node": "E57",
   "id": "R269",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q49",
@@ -4375,12 +4375,12 @@
   "number": ""
  },
  {
-  "node": "Q49",
+  "node": "E57",
   "id": "R270",
   "author": "QKV",
-  "title": "Q49 · Python",
+  "title": "E57 · Python",
   "year": "2",
-  "url": "examples/Q49/",
+  "url": "examples/E57/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4388,7 +4388,7 @@
  },
  {
   "id": "R140",
-  "node": "Q49",
+  "node": "E57",
   "url": "https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html",
   "locator": "Saving a General Checkpoint",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4399,7 +4399,7 @@
   "number": ""
  },
  {
-  "node": "Q72",
+  "node": "E58",
   "id": "R271",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q72",
@@ -4411,12 +4411,12 @@
   "number": ""
  },
  {
-  "node": "Q72",
+  "node": "E58",
   "id": "R272",
   "author": "QKV",
-  "title": "Q72 · Python",
+  "title": "E58 · Python",
   "year": "2",
-  "url": "examples/Q72/",
+  "url": "examples/E58/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4424,7 +4424,7 @@
  },
  {
   "id": "R701",
-  "node": "Q72",
+  "node": "E58",
   "url": "https://raw.githubusercontent.com/pytorch/pytorch/v2.9.0/torch/utils/data/distributed.py",
   "locator": "DistributedSampler.__iter__ (lines 107–124), set_epoch (lines 130–140)",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4435,7 +4435,7 @@
   "number": ""
  },
  {
-  "node": "Q01",
+  "node": "E59",
   "id": "R273",
   "locator": "GenerationConfig · num_beams, num_return_sequences, max_new_tokens",
   "claim": "生成时新词预算不含提示长度，返回序列数按单个输入计算",
@@ -4447,19 +4447,19 @@
   "number": 1
  },
  {
-  "node": "Q01",
+  "node": "E59",
   "id": "R274",
   "author": "QKV",
-  "title": "Q01 · Python",
+  "title": "E59 · Python",
   "year": "2",
-  "url": "examples/Q01/",
+  "url": "examples/E59/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q12",
+  "node": "E60",
   "id": "R275",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q12",
@@ -4471,19 +4471,19 @@
   "number": ""
  },
  {
-  "node": "Q12",
+  "node": "E60",
   "id": "R276",
   "author": "QKV",
-  "title": "Q12 · Python",
+  "title": "E60 · Python",
   "year": "2",
-  "url": "examples/Q12/",
+  "url": "examples/E60/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q11",
+  "node": "E61",
   "id": "R277",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q11",
@@ -4495,19 +4495,19 @@
   "number": ""
  },
  {
-  "node": "Q11",
+  "node": "E61",
   "id": "R278",
   "author": "QKV",
-  "title": "Q11 · Python",
+  "title": "E61 · Python",
   "year": "2",
-  "url": "examples/Q11/",
+  "url": "examples/E61/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q11",
+  "node": "E61",
   "id": "R273",
   "locator": "GenerationConfig · num_beams, num_return_sequences, max_new_tokens",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4519,7 +4519,7 @@
   "number": ""
  },
  {
-  "node": "Q13",
+  "node": "E62",
   "id": "R062",
   "locator": "Cache storage implementation",
   "claim": "逐步把当前键和值与缓存历史相接",
@@ -4531,22 +4531,22 @@
   "number": 1
  },
  {
-  "node": "Q13",
+  "node": "E62",
   "id": "R279",
   "author": "QKV",
   "title": "Reusing a conversation history",
   "year": "2",
-  "url": "verification/measurements/Q13-measure.json",
-  "locator": "verification/measurements/Q13-measure.json",
+  "url": "verification/measurements/E62-measure.json",
+  "locator": "verification/measurements/E62-measure.json",
   "claim": "四轮对话的输入长度与耗时",
   "role": "local",
   "records": [
-   "verification/measurements/Q13-measure.json"
+   "verification/measurements/E62-measure.json"
   ],
   "number": 2
  },
  {
-  "node": "Q13",
+  "node": "E62",
   "id": "R280",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q13",
@@ -4558,19 +4558,19 @@
   "number": ""
  },
  {
-  "node": "Q13",
+  "node": "E62",
   "id": "R281",
   "author": "QKV",
-  "title": "Q13 · Python",
+  "title": "E62 · Python",
   "year": "2",
-  "url": "examples/Q13/",
+  "url": "examples/E62/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q14",
+  "node": "E63",
   "id": "R405",
   "locator": "Reproducibility · introductory note",
   "claim": "不同版本、平台和设备不保证完全复现",
@@ -4582,7 +4582,7 @@
   "number": 1
  },
  {
-  "node": "Q14",
+  "node": "E63",
   "id": "R282",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q14",
@@ -4594,19 +4594,19 @@
   "number": ""
  },
  {
-  "node": "Q14",
+  "node": "E63",
   "id": "R283",
   "author": "QKV",
-  "title": "Q14 · Python",
+  "title": "E63 · Python",
   "year": "2",
-  "url": "examples/Q14/",
+  "url": "examples/E63/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q38",
+  "node": "E64",
   "id": "R056",
   "locator": "Eq. 2 · Nucleus Sampling",
   "claim": "累计概率至少达到 p 的最小候选集",
@@ -4618,7 +4618,7 @@
   "number": 1
  },
  {
-  "node": "Q38",
+  "node": "E64",
   "id": "R284",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q38",
@@ -4630,19 +4630,19 @@
   "number": ""
  },
  {
-  "node": "Q38",
+  "node": "E64",
   "id": "R285",
   "author": "QKV",
-  "title": "Q38 · Python",
+  "title": "E64 · Python",
   "year": "2",
-  "url": "examples/Q38/",
+  "url": "examples/E64/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q39",
+  "node": "E65",
   "id": "R286",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q39",
@@ -4654,19 +4654,19 @@
   "number": ""
  },
  {
-  "node": "Q39",
+  "node": "E65",
   "id": "R287",
   "author": "QKV",
-  "title": "Q39 · Python",
+  "title": "E65 · Python",
   "year": "2",
-  "url": "examples/Q39/",
+  "url": "examples/E65/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q40",
+  "node": "E66",
   "id": "R288",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q40",
@@ -4678,12 +4678,12 @@
   "number": ""
  },
  {
-  "node": "Q40",
+  "node": "E66",
   "id": "R289",
   "author": "QKV",
-  "title": "Q40 · Python",
+  "title": "E66 · Python",
   "year": "2",
-  "url": "examples/Q40/",
+  "url": "examples/E66/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4691,7 +4691,7 @@
  },
  {
   "id": "R058",
-  "node": "Q40",
+  "node": "E66",
   "url": "https://aclanthology.org/D17-1227.pdf",
   "author": "Huang, Zhao & Ma",
   "title": "When to Finish? Optimal Beam Search for Neural Text Generation (modulo beam size)",
@@ -4702,7 +4702,7 @@
   "number": ""
  },
  {
-  "node": "Q90",
+  "node": "E67",
   "id": "R060",
   "locator": "§3, Diverse Beam Search",
   "claim": "将束划组并依据早先组作多样化处理",
@@ -4714,7 +4714,7 @@
   "number": 1
  },
  {
-  "node": "Q90",
+  "node": "E67",
   "id": "R290",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q90",
@@ -4726,19 +4726,19 @@
   "number": ""
  },
  {
-  "node": "Q90",
+  "node": "E67",
   "id": "R291",
   "author": "QKV",
-  "title": "Q90 · Python",
+  "title": "E67 · Python",
   "year": "2",
-  "url": "examples/Q90/",
+  "url": "examples/E67/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q41",
+  "node": "E68",
   "id": "R292",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q41",
@@ -4750,12 +4750,12 @@
   "number": ""
  },
  {
-  "node": "Q41",
+  "node": "E68",
   "id": "R293",
   "author": "QKV",
-  "title": "Q41 · Python",
+  "title": "E68 · Python",
   "year": "2",
-  "url": "examples/Q41/",
+  "url": "examples/E68/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4763,7 +4763,7 @@
  },
  {
   "id": "R059",
-  "node": "Q41",
+  "node": "E68",
   "url": "https://arxiv.org/pdf/2307.09702",
   "author": "Willard & Louf",
   "title": "Efficient Guided Generation for Large Language Models",
@@ -4774,7 +4774,7 @@
   "number": ""
  },
  {
-  "node": "Q93",
+  "node": "E69",
   "id": "R294",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q93",
@@ -4786,12 +4786,12 @@
   "number": ""
  },
  {
-  "node": "Q93",
+  "node": "E69",
   "id": "R295",
   "author": "QKV",
-  "title": "Q93 · Python",
+  "title": "E69 · Python",
   "year": "2",
-  "url": "examples/Q93/",
+  "url": "examples/E69/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4799,7 +4799,7 @@
  },
  {
   "id": "R059",
-  "node": "Q93",
+  "node": "E69",
   "url": "https://arxiv.org/pdf/2307.09702",
   "author": "Willard & Louf",
   "title": "Efficient Guided Generation for Large Language Models",
@@ -4810,7 +4810,7 @@
   "number": ""
  },
  {
-  "node": "Q91",
+  "node": "E70",
   "id": "R057",
   "locator": "Algorithm 1, Speculative Decoding",
   "claim": "按目标与草稿概率之比验收，拒绝后归一化正差补抽",
@@ -4822,7 +4822,7 @@
   "number": 1
  },
  {
-  "node": "Q91",
+  "node": "E70",
   "id": "R296",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q91",
@@ -4834,19 +4834,19 @@
   "number": ""
  },
  {
-  "node": "Q91",
+  "node": "E70",
   "id": "R297",
   "author": "QKV",
-  "title": "Q91 · Python",
+  "title": "E70 · Python",
   "year": "2",
-  "url": "examples/Q91/",
+  "url": "examples/E70/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q92",
+  "node": "E71",
   "id": "R416",
   "locator": "§2.2, Classifier-Free Guidance of Language Models",
   "claim": "在语言模型输出分数空间施加有条件和无条件引导",
@@ -4858,7 +4858,7 @@
   "number": 1
  },
  {
-  "node": "Q92",
+  "node": "E71",
   "id": "R298",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q92",
@@ -4870,19 +4870,19 @@
   "number": ""
  },
  {
-  "node": "Q92",
+  "node": "E71",
   "id": "R299",
   "author": "QKV",
-  "title": "Q92 · Python",
+  "title": "E71 · Python",
   "year": "2",
-  "url": "examples/Q92/",
+  "url": "examples/E71/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q94",
+  "node": "E72",
   "id": "R300",
   "locator": "Algorithm 2, p. 21",
   "claim": "删除高于阈值的候选，初始上限为两倍目标交叉熵，使用反馈调整",
@@ -4894,7 +4894,7 @@
   "number": 1
  },
  {
-  "node": "Q94",
+  "node": "E72",
   "id": "R301",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q94",
@@ -4906,31 +4906,31 @@
   "number": ""
  },
  {
-  "node": "Q94",
+  "node": "E72",
   "id": "R302",
   "author": "QKV",
-  "title": "Q94 · Python",
+  "title": "E72 · Python",
   "year": "2",
-  "url": "examples/Q94/",
+  "url": "examples/E72/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "K02",
+  "node": "E73",
   "id": "R303",
   "author": "QKV",
-  "title": "K02 · Python",
+  "title": "E73 · Python",
   "year": "2",
-  "url": "examples/K02/",
+  "url": "examples/E73/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "K02",
+  "node": "E73",
   "id": "R062",
   "locator": "Cache storage implementation",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4942,19 +4942,19 @@
   "number": ""
  },
  {
-  "node": "K01",
+  "node": "E74",
   "id": "R304",
   "author": "QKV",
-  "title": "K01 · Python",
+  "title": "E74 · Python",
   "year": "2",
-  "url": "examples/K01/",
+  "url": "examples/E74/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "K01",
+  "node": "E74",
   "id": "R062",
   "locator": "Cache storage implementation",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4966,12 +4966,12 @@
   "number": ""
  },
  {
-  "node": "K03",
+  "node": "E75",
   "id": "R305",
   "author": "QKV",
-  "title": "K03 · Python",
+  "title": "E75 · Python",
   "year": "2",
-  "url": "examples/K03/",
+  "url": "examples/E75/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -4979,7 +4979,7 @@
  },
  {
   "id": "R143",
-  "node": "K03",
+  "node": "E75",
   "url": "https://www.usenix.org/system/files/osdi22-yu.pdf",
   "locator": "§3, S1, Iteration-level scheduling, Fig. 4",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -4990,7 +4990,7 @@
   "number": ""
  },
  {
-  "node": "K04",
+  "node": "E76",
   "id": "R306",
   "locator": "§2, Rolling Buffer Cache, Fig. 2",
   "claim": "滚动缓冲区以绝对位置模窗口宽度选择物理槽位",
@@ -5002,19 +5002,19 @@
   "number": 1
  },
  {
-  "node": "K04",
+  "node": "E76",
   "id": "R307",
   "author": "QKV",
-  "title": "K04 · Python",
+  "title": "E76 · Python",
   "year": "2",
-  "url": "examples/K04/",
+  "url": "examples/E76/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q36",
+  "node": "E77",
   "id": "R144",
   "locator": "PagedAttention · block table",
   "claim": "逻辑位置经块表映射到可不连续的物理块",
@@ -5026,7 +5026,7 @@
   "number": 1
  },
  {
-  "node": "Q36",
+  "node": "E77",
   "id": "R308",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q36",
@@ -5038,19 +5038,19 @@
   "number": ""
  },
  {
-  "node": "Q36",
+  "node": "E77",
   "id": "R309",
   "author": "QKV",
-  "title": "Q36 · Python",
+  "title": "E77 · Python",
   "year": "2",
-  "url": "examples/Q36/",
+  "url": "examples/E77/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q37",
+  "node": "E78",
   "id": "R310",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q37",
@@ -5062,19 +5062,19 @@
   "number": ""
  },
  {
-  "node": "Q37",
+  "node": "E78",
   "id": "R311",
   "author": "QKV",
-  "title": "Q37 · Python",
+  "title": "E78 · Python",
   "year": "2",
-  "url": "examples/Q37/",
+  "url": "examples/E78/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q37",
+  "node": "E78",
   "id": "R144",
   "locator": "PagedAttention · block table",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5086,7 +5086,7 @@
   "number": ""
  },
  {
-  "node": "Q84",
+  "node": "E79",
   "id": "R312",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q84",
@@ -5098,19 +5098,19 @@
   "number": ""
  },
  {
-  "node": "Q84",
+  "node": "E79",
   "id": "R313",
   "author": "QKV",
-  "title": "Q84 · Python",
+  "title": "E79 · Python",
   "year": "2",
-  "url": "examples/Q84/",
+  "url": "examples/E79/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q85",
+  "node": "E80",
   "id": "R314",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q85",
@@ -5122,19 +5122,19 @@
   "number": ""
  },
  {
-  "node": "Q85",
+  "node": "E80",
   "id": "R315",
   "author": "QKV",
-  "title": "Q85 · Python",
+  "title": "E80 · Python",
   "year": "2",
-  "url": "examples/Q85/",
+  "url": "examples/E80/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q85",
+  "node": "E80",
   "id": "R062",
   "locator": "Cache storage implementation",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5146,7 +5146,7 @@
   "number": ""
  },
  {
-  "node": "Q86",
+  "node": "E81",
   "id": "R316",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q86",
@@ -5158,19 +5158,19 @@
   "number": ""
  },
  {
-  "node": "Q86",
+  "node": "E81",
   "id": "R317",
   "author": "QKV",
-  "title": "Q86 · Python",
+  "title": "E81 · Python",
   "year": "2",
-  "url": "examples/Q86/",
+  "url": "examples/E81/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q87",
+  "node": "E82",
   "id": "R144",
   "locator": "PagedAttention · memory sharing across sequences",
   "claim": "不同序列间可以按块共享 KV 存储",
@@ -5182,7 +5182,7 @@
   "number": 1
  },
  {
-  "node": "Q87",
+  "node": "E82",
   "id": "R318",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q87",
@@ -5194,19 +5194,19 @@
   "number": ""
  },
  {
-  "node": "Q87",
+  "node": "E82",
   "id": "R319",
   "author": "QKV",
-  "title": "Q87 · Python",
+  "title": "E82 · Python",
   "year": "2",
-  "url": "examples/Q87/",
+  "url": "examples/E82/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q88",
+  "node": "E83",
   "id": "R320",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q88",
@@ -5218,19 +5218,19 @@
   "number": ""
  },
  {
-  "node": "Q88",
+  "node": "E83",
   "id": "R321",
   "author": "QKV",
-  "title": "Q88 · Python",
+  "title": "E83 · Python",
   "year": "2",
-  "url": "examples/Q88/",
+  "url": "examples/E83/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q89",
+  "node": "E84",
   "id": "R322",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q89",
@@ -5242,12 +5242,12 @@
   "number": ""
  },
  {
-  "node": "Q89",
+  "node": "E84",
   "id": "R323",
   "author": "QKV",
-  "title": "Q89 · Python",
+  "title": "E84 · Python",
   "year": "2",
-  "url": "examples/Q89/",
+  "url": "examples/E84/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -5255,7 +5255,7 @@
  },
  {
   "id": "R065",
-  "node": "Q89",
+  "node": "E84",
   "url": "https://arxiv.org/pdf/2004.05150",
   "author": "Beltagy, Peters & Cohan",
   "title": "Longformer: The Long-Document Transformer",
@@ -5266,7 +5266,7 @@
   "number": ""
  },
  {
-  "node": "Q52",
+  "node": "E85",
   "id": "R110",
   "locator": "§2.3, Fig. 3",
   "claim": "成对样本使用对角标签，两个方向的交叉熵",
@@ -5278,7 +5278,7 @@
   "number": 1
  },
  {
-  "node": "Q52",
+  "node": "E85",
   "id": "R324",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q52",
@@ -5290,19 +5290,19 @@
   "number": ""
  },
  {
-  "node": "Q52",
+  "node": "E85",
   "id": "R325",
   "author": "QKV",
-  "title": "Q52 · Python",
+  "title": "E85 · Python",
   "year": "2",
-  "url": "examples/Q52/",
+  "url": "examples/E85/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q55",
+  "node": "E86",
   "id": "R326",
   "locator": "Algorithm 1",
   "claim": "逐对 sigmoid 目标，算法示例为 n×n 配对，矩形推广是本书约定",
@@ -5314,7 +5314,7 @@
   "number": 1
  },
  {
-  "node": "Q55",
+  "node": "E86",
   "id": "R327",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q55",
@@ -5326,19 +5326,19 @@
   "number": ""
  },
  {
-  "node": "Q55",
+  "node": "E86",
   "id": "R328",
   "author": "QKV",
-  "title": "Q55 · Python",
+  "title": "E86 · Python",
   "year": "2",
-  "url": "examples/Q55/",
+  "url": "examples/E86/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q97",
+  "node": "E87",
   "id": "R329",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q97",
@@ -5350,19 +5350,19 @@
   "number": ""
  },
  {
-  "node": "Q97",
+  "node": "E87",
   "id": "R330",
   "author": "QKV",
-  "title": "Q97 · Python",
+  "title": "E87 · Python",
   "year": "2",
-  "url": "examples/Q97/",
+  "url": "examples/E87/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q97",
+  "node": "E87",
   "id": "R110",
   "locator": "§2.3, Fig. 3",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5374,7 +5374,7 @@
   "number": ""
  },
  {
-  "node": "Q103",
+  "node": "E88",
   "id": "R331",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q103",
@@ -5386,12 +5386,12 @@
   "number": ""
  },
  {
-  "node": "Q103",
+  "node": "E88",
   "id": "R332",
   "author": "QKV",
-  "title": "Q103 · Python",
+  "title": "E88 · Python",
   "year": "2",
-  "url": "examples/Q103/",
+  "url": "examples/E88/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
@@ -5399,7 +5399,7 @@
  },
  {
   "id": "R108",
-  "node": "Q103",
+  "node": "E88",
   "url": "https://arxiv.org/pdf/2002.05709",
   "locator": "Eq. 1, Algorithm 1, §5.1",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5410,7 +5410,7 @@
   "number": ""
  },
  {
-  "node": "Q51",
+  "node": "E89",
   "id": "R106",
   "locator": "§3.1, Eq. 1 and Fig. 1",
   "claim": "把图像切成块，展平并线性投影",
@@ -5422,7 +5422,7 @@
   "number": 1
  },
  {
-  "node": "Q51",
+  "node": "E89",
   "id": "R333",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q51",
@@ -5434,19 +5434,19 @@
   "number": ""
  },
  {
-  "node": "Q51",
+  "node": "E89",
   "id": "R334",
   "author": "QKV",
-  "title": "Q51 · Python",
+  "title": "E89 · Python",
   "year": "2",
-  "url": "examples/Q51/",
+  "url": "examples/E89/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q53",
+  "node": "E90",
   "id": "R335",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q53",
@@ -5458,19 +5458,19 @@
   "number": ""
  },
  {
-  "node": "Q53",
+  "node": "E90",
   "id": "R336",
   "author": "QKV",
-  "title": "Q53 · Python",
+  "title": "E90 · Python",
   "year": "2",
-  "url": "examples/Q53/",
+  "url": "examples/E90/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q53",
+  "node": "E90",
   "id": "R112",
   "locator": "Fig. 1, Eq. 1",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5482,7 +5482,7 @@
   "number": ""
  },
  {
-  "node": "Q54",
+  "node": "E91",
   "id": "R337",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q54",
@@ -5494,19 +5494,19 @@
   "number": ""
  },
  {
-  "node": "Q54",
+  "node": "E91",
   "id": "R338",
   "author": "QKV",
-  "title": "Q54 · Python",
+  "title": "E91 · Python",
   "year": "2",
-  "url": "examples/Q54/",
+  "url": "examples/E91/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q54",
+  "node": "E91",
   "id": "R112",
   "locator": "Fig. 1, Eq. 1",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5518,7 +5518,7 @@
   "number": ""
  },
  {
-  "node": "V01",
+  "node": "E92",
   "id": "R412",
   "locator": "zip · default behavior",
   "claim": "普通 zip 在较短输入耗尽时停止",
@@ -5530,19 +5530,19 @@
   "number": 1
  },
  {
-  "node": "V01",
+  "node": "E92",
   "id": "R339",
   "author": "QKV",
-  "title": "V01 · Python",
+  "title": "E92 · Python",
   "year": "2",
-  "url": "examples/V01/",
+  "url": "examples/E92/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q95",
+  "node": "E93",
   "id": "R340",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q95",
@@ -5554,19 +5554,19 @@
   "number": ""
  },
  {
-  "node": "Q95",
+  "node": "E93",
   "id": "R341",
   "author": "QKV",
-  "title": "Q95 · Python",
+  "title": "E93 · Python",
   "year": "2",
-  "url": "examples/Q95/",
+  "url": "examples/E93/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q95",
+  "node": "E93",
   "id": "R112",
   "locator": "Fig. 1, Eq. 1",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5578,7 +5578,7 @@
   "number": ""
  },
  {
-  "node": "Q96",
+  "node": "E94",
   "id": "R342",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q96",
@@ -5590,19 +5590,19 @@
   "number": ""
  },
  {
-  "node": "Q96",
+  "node": "E94",
   "id": "R343",
   "author": "QKV",
-  "title": "Q96 · Python",
+  "title": "E94 · Python",
   "year": "2",
-  "url": "examples/Q96/",
+  "url": "examples/E94/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q96",
+  "node": "E94",
   "id": "R106",
   "locator": "§3.1, Eq. 1 and Fig. 1",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5614,7 +5614,7 @@
   "number": ""
  },
  {
-  "node": "Q98",
+  "node": "E95",
   "id": "R109",
   "locator": "§3, Simple implementation",
   "claim": "对可见图块编码，补齐遮挡标记后逆置换",
@@ -5626,19 +5626,19 @@
   "number": 1
  },
  {
-  "node": "Q98",
+  "node": "E95",
   "id": "R344",
   "author": "QKV",
-  "title": "Q98 · Python",
+  "title": "E95 · Python",
   "year": "2",
-  "url": "examples/Q98/",
+  "url": "examples/E95/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q100",
+  "node": "E96",
   "id": "R107",
   "locator": "§4.2, Fig. 2, Eq. 1",
   "claim": "逐点变换后用对称归约获得顺序不变表示",
@@ -5650,7 +5650,7 @@
   "number": 1
  },
  {
-  "node": "Q100",
+  "node": "E96",
   "id": "R345",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q100",
@@ -5662,19 +5662,19 @@
   "number": ""
  },
  {
-  "node": "Q100",
+  "node": "E96",
   "id": "R346",
   "author": "QKV",
-  "title": "Q100 · Python",
+  "title": "E96 · Python",
   "year": "2",
-  "url": "examples/Q100/",
+  "url": "examples/E96/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q56",
+  "node": "E97",
   "id": "R112",
   "locator": "Fig. 1, Eq. 1",
   "claim": "LLaVA 用可训练投影连接视觉表示和语言嵌入空间",
@@ -5686,7 +5686,7 @@
   "number": 1
  },
  {
-  "node": "Q56",
+  "node": "E97",
   "id": "R347",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q56",
@@ -5698,19 +5698,19 @@
   "number": ""
  },
  {
-  "node": "Q56",
+  "node": "E97",
   "id": "R348",
   "author": "QKV",
-  "title": "Q56 · Python",
+  "title": "E97 · Python",
   "year": "2",
-  "url": "examples/Q56/",
+  "url": "examples/E97/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q57",
+  "node": "E98",
   "id": "R051",
   "locator": "forward · key_padding_mask",
   "claim": "二元填充遮罩的 True 表示忽略",
@@ -5722,7 +5722,7 @@
   "number": 1
  },
  {
-  "node": "Q57",
+  "node": "E98",
   "id": "R349",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q57",
@@ -5734,19 +5734,19 @@
   "number": ""
  },
  {
-  "node": "Q57",
+  "node": "E98",
   "id": "R350",
   "author": "QKV",
-  "title": "Q57 · Python",
+  "title": "E98 · Python",
   "year": "2",
-  "url": "examples/Q57/",
+  "url": "examples/E98/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q58",
+  "node": "E99",
   "id": "R113",
   "locator": "§3.1, Model Architecture",
   "claim": "可学习查询通过交叉注意力读取冻结图像特征",
@@ -5758,7 +5758,7 @@
   "number": 1
  },
  {
-  "node": "Q58",
+  "node": "E99",
   "id": "R351",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q58",
@@ -5770,19 +5770,19 @@
   "number": ""
  },
  {
-  "node": "Q58",
+  "node": "E99",
   "id": "R352",
   "author": "QKV",
-  "title": "Q58 · Python",
+  "title": "E99 · Python",
   "year": "2",
-  "url": "examples/Q58/",
+  "url": "examples/E99/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q59",
+  "node": "E100",
   "id": "R353",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q59",
@@ -5794,19 +5794,19 @@
   "number": ""
  },
  {
-  "node": "Q59",
+  "node": "E100",
   "id": "R354",
   "author": "QKV",
-  "title": "Q59 · Python",
+  "title": "E100 · Python",
   "year": "2",
-  "url": "examples/Q59/",
+  "url": "examples/E100/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q59",
+  "node": "E100",
   "id": "R113",
   "locator": "§3.1, Model Architecture",
   "claim": "延伸阅读。具体的输入、边界与结论见随书实现和对照。",
@@ -5818,7 +5818,7 @@
   "number": ""
  },
  {
-  "node": "Q60",
+  "node": "E101",
   "id": "R355",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q60",
@@ -5830,19 +5830,19 @@
   "number": ""
  },
  {
-  "node": "Q60",
+  "node": "E101",
   "id": "R356",
   "author": "QKV",
-  "title": "Q60 · Python",
+  "title": "E101 · Python",
   "year": "2",
-  "url": "examples/Q60/",
+  "url": "examples/E101/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q102",
+  "node": "E102",
   "id": "R357",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q102",
@@ -5854,19 +5854,19 @@
   "number": ""
  },
  {
-  "node": "Q102",
+  "node": "E102",
   "id": "R358",
   "author": "QKV",
-  "title": "Q102 · Python",
+  "title": "E102 · Python",
   "year": "2",
-  "url": "examples/Q102/",
+  "url": "examples/E102/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q104",
+  "node": "E103",
   "id": "R084",
   "locator": "§4.1, Low-Rank-Parametrized Update Matrices",
   "claim": "冻结预训练权重，学习两低秩因子，初始化一因子为零",
@@ -5878,7 +5878,7 @@
   "number": 1
  },
  {
-  "node": "Q104",
+  "node": "E103",
   "id": "R359",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q104",
@@ -5890,19 +5890,19 @@
   "number": ""
  },
  {
-  "node": "Q104",
+  "node": "E103",
   "id": "R360",
   "author": "QKV",
-  "title": "Q104 · Python",
+  "title": "E103 · Python",
   "year": "2",
-  "url": "examples/Q104/",
+  "url": "examples/E103/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q61",
+  "node": "E104",
   "id": "R404",
   "locator": "Single element indexing",
   "claim": "NumPy 负下标从末尾开始",
@@ -5914,7 +5914,7 @@
   "number": 1
  },
  {
-  "node": "Q61",
+  "node": "E104",
   "id": "R361",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q61",
@@ -5926,19 +5926,19 @@
   "number": ""
  },
  {
-  "node": "Q61",
+  "node": "E104",
   "id": "R362",
   "author": "QKV",
-  "title": "Q61 · Python",
+  "title": "E104 · Python",
   "year": "2",
-  "url": "examples/Q61/",
+  "url": "examples/E104/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q62",
+  "node": "E105",
   "id": "R363",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q62",
@@ -5950,19 +5950,19 @@
   "number": ""
  },
  {
-  "node": "Q62",
+  "node": "E105",
   "id": "R364",
   "author": "QKV",
-  "title": "Q62 · Python",
+  "title": "E105 · Python",
   "year": "2",
-  "url": "examples/Q62/",
+  "url": "examples/E105/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q63",
+  "node": "E106",
   "id": "R365",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q63",
@@ -5974,19 +5974,19 @@
   "number": ""
  },
  {
-  "node": "Q63",
+  "node": "E106",
   "id": "R366",
   "author": "QKV",
-  "title": "Q63 · Python",
+  "title": "E106 · Python",
   "year": "2",
-  "url": "examples/Q63/",
+  "url": "examples/E106/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q64",
+  "node": "E107",
   "id": "R367",
   "locator": "Process.join, Process.terminate, Process.kill",
   "claim": "等待超时和终止进程接口的语义；重试与状态码是本书设定",
@@ -5998,7 +5998,7 @@
   "number": 1
  },
  {
-  "node": "Q64",
+  "node": "E107",
   "id": "R368",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q64",
@@ -6010,19 +6010,19 @@
   "number": ""
  },
  {
-  "node": "Q64",
+  "node": "E107",
   "id": "R369",
   "author": "QKV",
-  "title": "Q64 · Python",
+  "title": "E107 · Python",
   "year": "2",
-  "url": "examples/Q64/",
+  "url": "examples/E107/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q99",
+  "node": "E108",
   "id": "R370",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q99",
@@ -6034,19 +6034,19 @@
   "number": ""
  },
  {
-  "node": "Q99",
+  "node": "E108",
   "id": "R371",
   "author": "QKV",
-  "title": "Q99 · Python",
+  "title": "E108 · Python",
   "year": "2",
-  "url": "examples/Q99/",
+  "url": "examples/E108/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",
   "number": ""
  },
  {
-  "node": "Q101",
+  "node": "E109",
   "id": "R372",
   "author": "JonnesLin / MLE-Leetcode Contributors",
   "title": "mle-leetcode · Q101",
@@ -6058,12 +6058,12 @@
   "number": ""
  },
  {
-  "node": "Q101",
+  "node": "E109",
   "id": "R373",
   "author": "QKV",
-  "title": "Q101 · Python",
+  "title": "E109 · Python",
   "year": "2",
-  "url": "examples/Q101/",
+  "url": "examples/E109/",
   "locator": "",
   "claim": "随书实现及测试，保留署名与运行记录",
   "role": "companion",

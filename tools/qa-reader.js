@@ -131,7 +131,7 @@
       const dest=document.querySelector('#because .readlink')
       eq('target',dest?.hash,'#/'+lang+'/'+links[j].id)
       for(const el of list(document,'#network a')){
-        if(!/^#\/(zh|en)\/[TQKV][0-9]+$/.test(el.hash))fail('invalid vertex '+el.hash)
+        if(!/^#\/(zh|en)\/[TE][0-9]+$/.test(el.hash))fail('invalid vertex '+el.hash)
       }
       if(!document.querySelector('#because p')?.textContent)fail('no reason')
     }
@@ -174,7 +174,7 @@
       await at('fileWeights').onchange({target:at('fileWeights')})
     }
     const example=structuredClone(db.weights)
-    await route('en','Q15')
+    await route('en','E14')
     const getDest=()=>document.querySelector('#because .readlink')?.hash
     const previous=getDest()
     at('moreLinks').click()
@@ -187,33 +187,33 @@
     at('moreLinks').click()
     eq('plus disabled at ten',at('topK').value,'10')
     limit(10);limit(2.5);eq('no fractions',at('topK').value,'10')
-    await route('en','Q87')
+    await route('en','E82')
     eq('K across pages',at('topK').value,'10')
-    eq('no padding',list(document,'#paths button').length,Math.min(10,db.ranked.Q87.length))
-    await route('en','Q15')
+    eq('no padding',list(document,'#paths button').length,Math.min(10,db.ranked.E82.length))
+    await route('en','E14')
     at('weightsToggle').click()
     // No shared terms at all.
-    example.Q.Q15={onlyTestConcept:3};example.K.Q15={secondTestConcept:2}
+    example.Q.E14={onlyTestConcept:3};example.K.E14={secondTestConcept:2}
     await pick(JSON.stringify(example))
     eq('empty map',at('paths').querySelectorAll('button').length,0)
-    example.K.Q87={onlyTestConcept:3}
+    example.K.E82={onlyTestConcept:3}
     await pick(JSON.stringify(example))
-    eq('import',getDest(),'#/en/Q87')
+    eq('import',getDest(),'#/en/E82')
     eq('single match',at('paths').querySelectorAll('button').length,1)
     await pick('{invalid')
-    eq('bad file kept current',getDest(),'#/en/Q87')
-    delete example.Q.Q15
+    eq('bad file kept current',getDest(),'#/en/E82')
+    delete example.Q.E14
     await pick(JSON.stringify(example))
-    eq('missing ID rejected',getDest(),'#/en/Q87')
-    await route('zh','Q15')
-    eq('switch languages after load',getDest(),'#/zh/Q87')
+    eq('missing ID rejected',getDest(),'#/en/E82')
+    await route('zh','E14')
+    eq('switch languages after load',getDest(),'#/zh/E82')
     at('resetWeights').click()
     eq('restore defaults',getDest(),previous.replace('/en/','/zh/'))
     await pick(JSON.stringify(db.weights))
     eq('reimport default',getDest(),previous.replace('/en/','/zh/'))
     at('resetWeights').click()
     eq('K across imports and languages',at('topK').value,'10')
-    eq('default rank restored',list(document,'#paths button').length,Math.min(10,db.ranked.Q15.length))
+    eq('default rank restored',list(document,'#paths button').length,Math.min(10,db.ranked.E14.length))
     status.current='Top-K + JSON + reset'
     await delay(120);
     status.phase=errors.length?'FAIL':'PASS';

@@ -187,11 +187,11 @@
   "第一题有两个版本，B 相对 A 的分差是 1 和 0。第二题只有一个版本，分差是 −1。按行平均与先按题平均，结论相同吗？",
   "On two versions of one question, B scores 1 and 0 more than A. On the only version of another, B scores 1 less. Does averaging rows agree with weighting questions equally?"
  ],
- "Q15": [
+ "E14": [
   "已经屏蔽了第三列。只改变第三个值，输出保持不变。怎样检验第三个键是否还在影响另外两个值的权重？",
   "The third column is masked. Changing its value leaves the output unchanged. How can you test whether its key still affects the weights of the other two values?"
  ],
- "Q87": [
+ "E82": [
   "请求 (1, 2, 3) 和 (1, 2, 4) 独立到达，没有声明父子关系。它们能复用哪些存储？要允许安全回收，缓存需要记录什么？",
   "Requests (1, 2, 3) and (1, 2, 4) arrive independently with no declared parent. Which storage can they reuse, and what must the cache record to reclaim it safely?"
  ]

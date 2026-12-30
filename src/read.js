@@ -8,6 +8,8 @@ const order=db.catalog.map(x=>x.id),meta=Object.fromEntries(db.catalog.map(x=>[x
 let zh=false,language='en',key='',track='',nav=[],navtargets=[]
 const t=(z,e)=>zh?z:e
 const safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+// Only external inputs can contain pre-migration problem numbers.
+const legacyId=id=>Object.hasOwn(db.legacy,id)?db.legacy[id]:id
 const route=(id,anchor='',lang=language)=>'#/'+lang+'/'+id+(anchor?'/'+anchor:'')
 const getTitle=id=>meta[id]?.[language]||db.articles[language][id].match(/<h1>(.*?)<\/h1>/)[1]
 const label=id=>db.labels[id]?.[+!zh]||getTitle(id)
@@ -66,6 +68,16 @@ by('fileWeights').onchange=async e=>{
   if(file.size>2097152)throw new Error('2 MB')
   const weights=JSON.parse((await file.text()).replace(/^\uFEFF/,''))
   if(token!==serial)return
+  for(const role of ['Q','K']){
+   const rows=weights[role]
+   for(const old of Object.keys(db.legacy)){
+    if(!Object.hasOwn(rows,old))continue
+    const id=legacyId(old)
+    if(Object.hasOwn(rows,id))throw Error('Duplicate ID: '+id)
+    rows[id]=rows[old]
+    delete rows[old]
+   }
+  }
   const {ranked}=rankBook(weights,order)
   custom={weights,ranked}
   notice=''
@@ -178,7 +190,7 @@ all('.dismiss').forEach(b=>b.onclick=()=>closeDrawers(true));
 const parts=['theory','engineering','references','questions']
 const partName=part=>part==='questions'?t('问题索引','Problems'):part==='theory'?t('理论篇','Theory'):part==='engineering'?t('工程篇','Engineering'):t('参考文献','References')
 let lastChapter
-try{lastChapter=localStorage.getItem('qkv.lastChapter')}catch{}
+try{lastChapter=legacyId(localStorage.getItem('qkv.lastChapter'))}catch{}
 function directory(part){
  if(!parts.includes(part))part='theory'
  const groups={theory:[],engineering:[],references:db.catalog,questions:Object.entries(db.topics).map(([anchor,row])=>({...row,anchor,group:[meta[row.id].zh,meta[row.id].en]}))}
@@ -285,7 +297,10 @@ function scrollToPart(target){
 function resolve(raw){
  let [_,lang,id,anchor]=raw.split('/')
  if(!raw)return {id:'home',lang:'en',anchor:''}
+ id=legacyId(id)
+ if(anchor)anchor=anchor.replace(/\b[QKV]\d{2,3}\b/g,legacyId)
  if(!raw.startsWith('/')){
+   raw=legacyId(raw)
    lang=raw==='zh'?'zh':language
    if(raw==='home'||Object.hasOwn(db.articles.en,raw)){id=raw}
    else if(Object.hasOwn(db.topics,raw)){id=db.topics[raw].id;anchor=raw}
@@ -391,7 +406,8 @@ function corpus(){
 }
 function listResults(){
  const term=query.value.trim().toLowerCase();out.replaceChildren()
- const fits=id=>!bucket||id[0]===bucket||(bucket==='E'&&/^[QKV]/.test(id))
+ const number=legacyId(term.toUpperCase()).toLowerCase()
+ const fits=id=>!bucket||id[0]===bucket
  const add=(id,tag,title,dest='',active=false)=>{
   const a=document.createElement('a'),small=document.createElement('small')
   a.href=route(id,dest);small.textContent=tag
@@ -411,7 +427,7 @@ function listResults(){
   const shortlist=new Set()
   for(const row of db.catalog){
    const part=row.group[+!zh],id=row.id
-   if(!fits(id)||!([id,row[language],part,label(id)].join(' ').toLowerCase().includes(term)))continue
+   if(!fits(id)||!(id.toLowerCase()===number||[id,row[language],part,label(id)].join(' ').toLowerCase().includes(term)))continue
    if(group!==part){group=part;header(part)}
    add(id,id,row[language],'',id===key);shortlist.add(id)
   }
@@ -450,7 +466,7 @@ function showFinder(which){
  mode=which;bucket=''
  const title=mode==='figs'?t('交互图解','Figures')+' · '+db.gallery[language].length:mode==='toc'?t('全书目录','Contents')+' · '+order.length:t('搜索全书','Search book')
  by('search_title').textContent=title
- query.value='';query.placeholder=mode==='figs'?t('搜索图名或编号','Find by figure or number'):mode==='toc'?t('输入章节名或题号，如 Q15','Title or number, e.g. Q15'):t('搜索概念、问题、代码…','Find a topic, question or code…')
+ query.value='';query.placeholder=mode==='figs'?t('搜索图名或编号','Find by figure or number'):mode==='toc'?t('输入章节名或题号，如 E14','Title or number, e.g. E14'):t('搜索概念、问题、代码…','Find a topic, question or code…')
  by('filters').replaceChildren()
  for(const [k,s] of [['',t('全部','All')],['T',t('理论','Theory')],['E',t('工程','Engineering')]]){
   const b=document.createElement('button');b.textContent=s;b.setAttribute('aria-pressed',k==='')

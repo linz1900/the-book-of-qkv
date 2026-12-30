@@ -232,17 +232,17 @@
     "输入原始分数、均匀混合标签及硬标签加权平均的分母。"
    ],
    [
-    "Q68",
+    "E09",
     "CrossEntropyLoss · input, class indices, reduction, label_smoothing",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q09",
+    "E10",
     "CrossEntropyLoss · input, class indices, reduction, label_smoothing",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q06",
+    "E12",
     "CrossEntropyLoss · ignore_index",
     "被忽略的类别标签不贡献该项输入梯度"
    ]
@@ -392,7 +392,7 @@
     "训练时保留项乘 1/(1−p)，从而保持期望。"
    ],
    [
-    "Q21",
+    "E22",
     "Dropout · training and evaluation",
     "训练时存活元素按保留概率倒数缩放，评估时恒等"
    ]
@@ -498,7 +498,7 @@
     "省去减均值，按均方根缩放。"
    ],
    [
-    "Q25",
+    "E24",
     "§4, RMSNorm, Eq. 4",
     "用均方根缩放，无减均值操作"
    ]
@@ -651,17 +651,17 @@
     "有效批次内保持缩放一致，完成后反缩放、裁剪和跳步。"
    ],
    [
-    "Q43",
+    "E47",
     "Gradient accumulation and unscaled gradients",
     "每个优化器在一次有效更新中只解除一次缩放"
    ],
    [
-    "Q74",
+    "E48",
     "Gradient clipping · Gradient accumulation",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q44",
+    "E54",
     "Gradient clipping · Gradient accumulation",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -718,7 +718,7 @@
     "DoReMi 以代理模型优化域权重再用于训练大模型。下文重加权推导是本书例子。"
    ],
    [
-    "Q65",
+    "E05",
     "Fig. 1 and §1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -736,7 +736,7 @@
     "研究训练与验证集重合对评估的影响。本书十题重见的数字是独立构造。"
    ],
    [
-    "Q66",
+    "E06",
     "§6.1, Fig. 2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -847,27 +847,27 @@
     "Transformer 的编码器–解码器注意力由解码器发出查询，编码器输出提供键值。"
    ],
    [
-    "Q15",
+    "E14",
     "§3.2.1, Eq. 1",
     "缩放点积、按键归一化再对值求加权和"
    ],
    [
-    "Q16",
+    "E18",
     "§3.2.2, Multi-Head Attention",
     "逐头读出在特征方向拼接后再投影"
    ],
    [
-    "Q27",
+    "E19",
     "§3.1 · Decoder",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q24",
+    "E27",
     "§3.2.3",
     "解码器产生查询，编码器提供键值，解码器自注意力阻止未来词"
    ],
    [
-    "Q35",
+    "E35",
     "§3.5, Positional Encoding",
     "正弦和余弦位置编码与可学习位置嵌入"
    ]
@@ -885,7 +885,7 @@
     "困惑度定义、重叠窗口的重复目标屏蔽。具体计数按本书逐行移位后核对。"
    ],
    [
-    "Q42",
+    "E13",
     "Perplexity of fixed-length models · definition",
     "负对数似然先按有效目标求均值再取指数"
    ]
@@ -970,47 +970,47 @@
     "位置决定查询和键在每个二维子空间的旋转角度，相减后得到相对位置。"
    ],
    [
-    "Q29",
+    "E28",
     "§3.2.1–3.2.2",
     "二维旋转、推广至多对坐标"
    ],
    [
-    "Q30",
+    "E29",
     "§3.2, relative-position inner product",
     "相对旋转角来自键和查询的相位差"
    ],
    [
-    "Q71",
+    "E30",
     "§3.2.1–3.2.2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q35",
+    "E35",
     "§3.2, Rotary position embedding",
     "对查询和键旋转，频率选取"
    ],
    [
-    "Q75",
+    "E37",
     "§3.2.1–3.2.2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q76",
+    "E38",
     "§3.2.1–3.2.2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q77",
+    "E39",
     "§3.2.1–3.2.2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q79",
+    "E41",
     "§3.2.1–3.2.2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q83",
+    "E44",
     "§3.2.1–3.2.2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1028,7 +1028,7 @@
     "沿给定维度将指数值按其总和归一化。"
    ],
    [
-    "Q18",
+    "E15",
     "Softmax, definition and dim",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1072,22 +1072,22 @@
     "布尔真表示允许参与，浮点偏置加在已缩放的分数上，先遮挡再归一化，按传入概率丢弃。还核对了轴顺序和掩码广播。"
    ],
    [
-    "Q15",
+    "E14",
     "scaled_dot_product_attention · attn_mask, is_causal",
     "布尔为真表示可见，浮点掩码相加，非方阵因果约束左上对齐"
    ],
    [
-    "Q17",
+    "E16",
     "scaled_dot_product_attention · attn_mask, is_causal",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q22",
+    "E23",
     "scaled_dot_product_attention · is_causal",
     "非方阵因果掩码采用左上对齐"
    ],
    [
-    "Q81",
+    "E36",
     "scaled_dot_product_attention · attn_mask, is_causal",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1105,7 +1105,7 @@
     "此接口布尔真禁止关注该位置，与函数式缩放点积接口的布尔约定相反。"
    ],
    [
-    "Q57",
+    "E98",
     "forward · key_padding_mask",
     "二元填充遮罩的 True 表示忽略"
    ]
@@ -1123,12 +1123,12 @@
     "ALiBi 在因果注意力分数中加入按头设定斜率的线性距离偏置。"
    ],
    [
-    "Q32",
+    "E32",
     "§3, Fig. 3",
     "可见的过去位置受到随距离线性增加的惩罚，斜率随头而异"
    ],
    [
-    "Q35",
+    "E35",
     "Fig. 3, Attention with Linear Biases",
     "在可见的过去位置施加线性距离惩罚，不为本例斜率背书"
    ]
@@ -1146,12 +1146,12 @@
     "位置插值压缩位置下标，将长序列映射到原训练范围。"
    ],
    [
-    "Q05",
+    "E03",
     "Fig. 1 and §2, Position Interpolation",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q31",
+    "E31",
     "Fig. 1 and §2, Position Interpolation",
     "将位置按比例压回训练窗口"
    ]
@@ -1169,7 +1169,7 @@
     "核采样取累计质量达到阈值的最小候选集。另核对了固定个数截断与温度采样的定义。"
    ],
    [
-    "Q38",
+    "E64",
     "Eq. 2 · Nucleus Sampling",
     "累计概率至少达到 p 的最小候选集"
    ]
@@ -1187,7 +1187,7 @@
     "并行核对草稿，在前缀上按目标与草稿的概率比接受，拒绝后从差值正部归一化重采样。"
    ],
    [
-    "Q91",
+    "E70",
     "Algorithm 1, Speculative Decoding",
     "按目标与草稿概率之比验收，拒绝后归一化正差补抽"
    ]
@@ -1205,7 +1205,7 @@
     "按组搜索，后一组在同一步重复前组所选词时接受惩罚。"
    ],
    [
-    "Q90",
+    "E67",
     "§3, Diverse Beam Search",
     "将束划组并依据早先组作多样化处理"
    ]
@@ -1223,7 +1223,7 @@
     "累计对数概率不会增加时，可以用未完成项的上界判断停止。该保证仅限于给定束宽仍保留的候选。"
    ],
    [
-    "Q40",
+    "E66",
     "Eq. 2, Theorem 1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1241,12 +1241,12 @@
     "用状态机约束词元，检查一个候选覆盖的全部字符。"
    ],
    [
-    "Q41",
+    "E68",
     "§§2–3, Algorithm 2 and finite-state transitions",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q93",
+    "E69",
     "§§2–3, Algorithm 2 and finite-state transitions",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1277,22 +1277,22 @@
     "增量解码按层保存已有键和值，用新查询访问可见历史。"
    ],
    [
-    "Q13",
+    "E62",
     "Cache storage implementation",
     "逐步把当前键和值与缓存历史相接"
    ],
    [
-    "K02",
+    "E73",
     "Cache storage implementation",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "K01",
+    "E74",
     "Cache storage implementation",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q85",
+    "E80",
     "Cache storage implementation",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1310,12 +1310,12 @@
     "多查询共用一组键值，分组查询按组共享。四头比例是本章按字节数计算的例子。"
    ],
    [
-    "Q20",
+    "E21",
     "Fig. 2, §2",
     "每组查询头共享一个键头与值头"
    ],
    [
-    "Q79",
+    "E41",
     "Fig. 2, §2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1346,7 +1346,7 @@
     "Longformer 的滑动窗口、间隔连接和全局注意力。单向覆盖范围由本章计算。"
    ],
    [
-    "Q89",
+    "E84",
     "§3.1, Fig. 2",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1621,7 +1621,7 @@
     "LoRA 的低秩更新、按秩缩放、高斯与零矩阵的初始化、部署时将增量并入权重。"
    ],
    [
-    "Q104",
+    "E103",
     "§4.1, Low-Rank-Parametrized Update Matrices",
     "冻结预训练权重，学习两低秩因子，初始化一因子为零"
    ]
@@ -1922,12 +1922,12 @@
     "ViT 将图块线性投影并加入位置嵌入，以额外的分类词元汇总信息用于分类。"
    ],
    [
-    "Q51",
+    "E89",
     "§3.1, Eq. 1 and Fig. 1",
     "把图像切成块，展平并线性投影"
    ],
    [
-    "Q96",
+    "E94",
     "§3.1, Eq. 1 and Fig. 1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1945,7 +1945,7 @@
     "PointNet 用最大池化等对称聚合从逐点特征得到与输入点顺序无关的表示。"
    ],
    [
-    "Q100",
+    "E96",
     "§4.2, Fig. 2, Eq. 1",
     "逐点变换后用对称归约获得顺序不变表示"
    ]
@@ -1963,7 +1963,7 @@
     "SimCLR 对同一样本的两种视图计算对比目标，使用温度调整余弦相似度并排除自身项。"
    ],
    [
-    "Q103",
+    "E88",
     "Eq. 1, Algorithm 1, §5.1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -1981,7 +1981,7 @@
     "MAE 的编码器仅处理可见块，解码器重建像素，损失在被遮住的块上计算。"
    ],
    [
-    "Q98",
+    "E95",
     "§3, Simple implementation",
     "对可见图块编码，补齐遮挡标记后逆置换"
    ]
@@ -2012,12 +2012,12 @@
     "CLIP 把图文映射至共享空间，平均图找文和文找图的损失，推断时可用类别文本构造分类器。"
    ],
    [
-    "Q52",
+    "E85",
     "§2.3, Fig. 3",
     "成对样本使用对角标签，两个方向的交叉熵"
    ],
    [
-    "Q97",
+    "E87",
     "§2.3, Fig. 3",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -2035,22 +2035,22 @@
     "LLaVA 初版用可训练的线性投影将视觉特征连接到语言模型的词嵌入空间。"
    ],
    [
-    "Q53",
+    "E90",
     "Fig. 1, Eq. 1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q54",
+    "E91",
     "Fig. 1, Eq. 1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q95",
+    "E93",
     "Fig. 1, Eq. 1",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q56",
+    "E97",
     "Fig. 1, Eq. 1",
     "LLaVA 用可训练投影连接视觉表示和语言嵌入空间"
    ]
@@ -2068,12 +2068,12 @@
     "BLIP-2 的 Q-Former 用可学习查询提取视觉特征，论文实验采用 32 个查询，并把投影结果前置于文本。"
    ],
    [
-    "Q58",
+    "E99",
     "§3.1, Model Architecture",
     "可学习查询通过交叉注意力读取冻结图像特征"
    ],
    [
-    "Q59",
+    "E100",
     "§3.1, Model Architecture",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -2325,7 +2325,7 @@
     "激活检查点在反向传播重算中间值，随机操作的重算一致性取决于随机状态的保存和恢复。"
    ],
    [
-    "Q26",
+    "E46",
     "torch.utils.checkpoint.checkpoint · RNG state",
     "保留边界并重算，随机数状态影响一致性"
    ]
@@ -2395,7 +2395,7 @@
     "PyTorch DDP 默认对不同进程的梯度求平均，损失的本地归约方式影响全局尺度。"
    ],
    [
-    "Q73",
+    "E51",
     "Note on loss reduction",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -2413,7 +2413,7 @@
     "分布式采样器按需要从序列头部补齐索引、按进程交错取样并通过 set_epoch 设置轮次。"
    ],
    [
-    "Q72",
+    "E58",
     "DistributedSampler.__iter__ (lines 107–124), set_epoch (lines 130–140)",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -2431,7 +2431,7 @@
     "ZeRO 逐阶段划分优化器状态、梯度和参数，常驻量需与临时通信缓冲区区分。"
    ],
    [
-    "Q45",
+    "E49",
     "ZeRO-DP · optimizer and gradient partitioning, stages 1–2",
     "第二阶段累积分片优化器状态与梯度"
    ]
@@ -2462,22 +2462,22 @@
     "训练恢复用的通用检查点同时保存模型和优化器状态。"
    ],
    [
-    "Q03",
+    "E02",
     "Saving a General Checkpoint",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q08",
+    "E53",
     "Saving a General Checkpoint",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q48",
+    "E56",
     "Saving a General Checkpoint",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q49",
+    "E57",
     "Saving a General Checkpoint",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -2508,7 +2508,7 @@
     "POSIX 上成功的同文件系统重命名操作是原子的。该文档没有给出断电后的持久性保证。"
    ],
    [
-    "Q47",
+    "E55",
     "os.replace",
     "成功的同一文件系统重命名具有原子性"
    ]
@@ -2526,7 +2526,7 @@
     "Orca 在迭代边界调度请求，运行中的批次可以在迭代之间改变。"
    ],
    [
-    "K03",
+    "E75",
     "§3, S1, Iteration-level scheduling, Fig. 4",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -2544,17 +2544,17 @@
     "PagedAttention 通过块表把请求的逻辑块映射到物理块，支持基于引用计数的共享。"
    ],
    [
-    "Q36",
+    "E77",
     "PagedAttention · block table",
     "逻辑位置经块表映射到可不连续的物理块"
    ],
    [
-    "Q37",
+    "E78",
     "PagedAttention · block table",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q87",
+    "E82",
     "PagedAttention · memory sharing across sequences",
     "不同序列间可以按块共享 KV 存储"
    ]
@@ -2645,7 +2645,7 @@
   "https://www.rfc-editor.org/rfc/rfc9110.html",
   [
    [
-    "Q04",
+    "E01",
     "RFC 9110 §§14.4, 15.3.7.3",
     "Content-Range 与组合分段响应所需强验证器"
    ]
@@ -2658,7 +2658,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q04_Robust_Model_Download",
   [
    [
-    "Q04",
+    "E01",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2666,12 +2666,12 @@
  ],
  "R152": [
   "QKV",
-  "Q04 · Python",
+  "E01 · Python",
   "2",
-  "examples/Q04/",
+  "examples/E01/",
   [
    [
-    "Q04",
+    "E01",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2684,7 +2684,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q03_Checkpoint_Auto_Loading",
   [
    [
-    "Q03",
+    "E02",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2692,12 +2692,12 @@
  ],
  "R154": [
   "QKV",
-  "Q03 · Python",
+  "E02 · Python",
   "2",
-  "examples/Q03/",
+  "examples/E02/",
   [
    [
-    "Q03",
+    "E02",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2710,7 +2710,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q05_Config_Modification_Safe_Loading",
   [
    [
-    "Q05",
+    "E03",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2718,12 +2718,12 @@
  ],
  "R156": [
   "QKV",
-  "Q05 · Python",
+  "E03 · Python",
   "2",
-  "examples/Q05/",
+  "examples/E03/",
   [
    [
-    "Q05",
+    "E03",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2736,7 +2736,7 @@
   "https://huggingface.co/docs/transformers/v4.57.3/en/main_classes/model",
   [
    [
-    "Q02",
+    "E04",
     "PreTrainedModel.resize_token_embeddings · mean_resizing",
     "接口可用旧嵌入的均值和协方差初始化新增行"
    ]
@@ -2749,7 +2749,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q02_Special_Token_Addition",
   [
    [
-    "Q02",
+    "E04",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2757,12 +2757,12 @@
  ],
  "R158": [
   "QKV",
-  "Q02 · Python",
+  "E04 · Python",
   "2",
-  "examples/Q02/",
+  "examples/E04/",
   [
    [
-    "Q02",
+    "E04",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2775,7 +2775,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_8_Data_Engineering/Q65_Multi_Source_Data_Mixer",
   [
    [
-    "Q65",
+    "E05",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2783,12 +2783,12 @@
  ],
  "R160": [
   "QKV",
-  "Q65 · Python",
+  "E05 · Python",
   "2",
-  "examples/Q65/",
+  "examples/E05/",
   [
    [
-    "Q65",
+    "E05",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2801,7 +2801,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_8_Data_Engineering/Q66_Online_Deduplication",
   [
    [
-    "Q66",
+    "E06",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2809,12 +2809,12 @@
  ],
  "R162": [
   "QKV",
-  "Q66 · Python",
+  "E06 · Python",
   "2",
-  "examples/Q66/",
+  "examples/E06/",
   [
    [
-    "Q66",
+    "E06",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2827,7 +2827,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_8_Data_Engineering/Q67_Quality_Filtering_Scoring",
   [
    [
-    "Q67",
+    "E07",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2835,12 +2835,12 @@
  ],
  "R164": [
   "QKV",
-  "Q67 · Python",
+  "E07 · Python",
   "2",
-  "examples/Q67/",
+  "examples/E07/",
   [
    [
-    "Q67",
+    "E07",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2853,7 +2853,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_8_Data_Engineering/Q69_Safety_Compliance_Filtering",
   [
    [
-    "Q69",
+    "E08",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2861,12 +2861,12 @@
  ],
  "R166": [
   "QKV",
-  "Q69 · Python",
+  "E08 · Python",
   "2",
-  "examples/Q69/",
+  "examples/E08/",
   [
    [
-    "Q69",
+    "E08",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2879,7 +2879,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_8_Data_Engineering/Q68_Sample_Packing_Collator",
   [
    [
-    "Q68",
+    "E09",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2887,12 +2887,12 @@
  ],
  "R168": [
   "QKV",
-  "Q68 · Python",
+  "E09 · Python",
   "2",
-  "examples/Q68/",
+  "examples/E09/",
   [
    [
-    "Q68",
+    "E09",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2905,7 +2905,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q09_Dynamic_Padding_Collator",
   [
    [
-    "Q09",
+    "E10",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2913,12 +2913,12 @@
  ],
  "R170": [
   "QKV",
-  "Q09 · Python",
+  "E10 · Python",
   "2",
-  "examples/Q09/",
+  "examples/E10/",
   [
    [
-    "Q09",
+    "E10",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2931,7 +2931,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q10_Online_Sequence_Packing",
   [
    [
-    "Q10",
+    "E11",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2939,12 +2939,12 @@
  ],
  "R172": [
   "QKV",
-  "Q10 · Python",
+  "E11 · Python",
   "2",
-  "examples/Q10/",
+  "examples/E11/",
   [
    [
-    "Q10",
+    "E11",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2957,7 +2957,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q06_SFT_Training_Trainer",
   [
    [
-    "Q06",
+    "E12",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2965,12 +2965,12 @@
  ],
  "R174": [
   "QKV",
-  "Q06 · Python",
+  "E12 · Python",
   "2",
-  "examples/Q06/",
+  "examples/E12/",
   [
    [
-    "Q06",
+    "E12",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -2983,7 +2983,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q42_Perplexity_Packed_Sequences",
   [
    [
-    "Q42",
+    "E13",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -2991,12 +2991,12 @@
  ],
  "R176": [
   "QKV",
-  "Q42 · Python",
+  "E13 · Python",
   "2",
-  "examples/Q42/",
+  "examples/E13/",
   [
    [
-    "Q42",
+    "E13",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3009,7 +3009,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q15_Scaled_Dot_Product_Attention",
   [
    [
-    "Q15",
+    "E14",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3017,12 +3017,12 @@
  ],
  "R178": [
   "QKV",
-  "Q15 · Python",
+  "E14 · Python",
   "2",
-  "examples/Q15/",
+  "examples/E14/",
   [
    [
-    "Q15",
+    "E14",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3035,7 +3035,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q18_Numerically_Stable_Softmax",
   [
    [
-    "Q18",
+    "E15",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3043,12 +3043,12 @@
  ],
  "R180": [
   "QKV",
-  "Q18 · Python",
+  "E15 · Python",
   "2",
-  "examples/Q18/",
+  "examples/E15/",
   [
    [
-    "Q18",
+    "E15",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3061,7 +3061,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q17_Causal_Mask_Construction",
   [
    [
-    "Q17",
+    "E16",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3069,12 +3069,12 @@
  ],
  "R182": [
   "QKV",
-  "Q17 · Python",
+  "E16 · Python",
   "2",
-  "examples/Q17/",
+  "examples/E16/",
   [
    [
-    "Q17",
+    "E16",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3087,7 +3087,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_9_Debugging_Consistency/Q70_Attention_Mask_Bug",
   [
    [
-    "Q70",
+    "E17",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3095,12 +3095,12 @@
  ],
  "R184": [
   "QKV",
-  "Q70 · Python",
+  "E17 · Python",
   "2",
-  "examples/Q70/",
+  "examples/E17/",
   [
    [
-    "Q70",
+    "E17",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3113,12 +3113,12 @@
   "https://docs.pytorch.org/docs/2.9/notes/broadcasting.html",
   [
    [
-    "Q70",
+    "E17",
     "General semantics · trailing dimensions",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ],
    [
-    "Q33",
+    "E33",
     "General semantics · trailing dimensions",
     "广播从尾轴起检查尺寸兼容性"
    ]
@@ -3131,7 +3131,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q16_Multi_Head_Attention",
   [
    [
-    "Q16",
+    "E18",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3139,12 +3139,12 @@
  ],
  "R186": [
   "QKV",
-  "Q16 · Python",
+  "E18 · Python",
   "2",
-  "examples/Q16/",
+  "examples/E18/",
   [
    [
-    "Q16",
+    "E18",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3157,7 +3157,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q27_Advanced_Multi_Head_Attention",
   [
    [
-    "Q27",
+    "E19",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3165,12 +3165,12 @@
  ],
  "R188": [
   "QKV",
-  "Q27 · Python",
+  "E19 · Python",
   "2",
-  "examples/Q27/",
+  "examples/E19/",
   [
    [
-    "Q27",
+    "E19",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3183,7 +3183,7 @@
   "https://arxiv.org/pdf/1911.02150",
   [
    [
-    "Q19",
+    "E20",
     "Abstract and §3, Multi-Query Attention",
     "多查询注意力让不同查询头共享一组键和值"
    ]
@@ -3196,7 +3196,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q19_Multi_Query_Attention_MQA",
   [
    [
-    "Q19",
+    "E20",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3204,12 +3204,12 @@
  ],
  "R190": [
   "QKV",
-  "Q19 · Python",
+  "E20 · Python",
   "2",
-  "examples/Q19/",
+  "examples/E20/",
   [
    [
-    "Q19",
+    "E20",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3222,7 +3222,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q20_Grouped_Query_Attention_GQA",
   [
    [
-    "Q20",
+    "E21",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3230,12 +3230,12 @@
  ],
  "R192": [
   "QKV",
-  "Q20 · Python",
+  "E21 · Python",
   "2",
-  "examples/Q20/",
+  "examples/E21/",
   [
    [
-    "Q20",
+    "E21",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3248,7 +3248,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q21_Attention_Residual_Dropout",
   [
    [
-    "Q21",
+    "E22",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3256,12 +3256,12 @@
  ],
  "R194": [
   "QKV",
-  "Q21 · Python",
+  "E22 · Python",
   "2",
-  "examples/Q21/",
+  "examples/E22/",
   [
    [
-    "Q21",
+    "E22",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3274,7 +3274,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q22_FlashAttention_Compatibility_Layer",
   [
    [
-    "Q22",
+    "E23",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3282,12 +3282,12 @@
  ],
  "R196": [
   "QKV",
-  "Q22 · Python",
+  "E23 · Python",
   "2",
-  "examples/Q22/",
+  "examples/E23/",
   [
    [
-    "Q22",
+    "E23",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3300,7 +3300,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q25_RMSNorm_Implementation",
   [
    [
-    "Q25",
+    "E24",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3308,12 +3308,12 @@
  ],
  "R198": [
   "QKV",
-  "Q25 · Python",
+  "E24 · Python",
   "2",
-  "examples/Q25/",
+  "examples/E24/",
   [
    [
-    "Q25",
+    "E24",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3326,7 +3326,7 @@
   "https://proceedings.mlr.press/v119/xiong20b/xiong20b.pdf",
   [
    [
-    "Q28",
+    "E25",
     "§3.3, Table 1 and Fig. 1",
     "残差块内的前置归一化与相加后的后置归一化"
    ]
@@ -3339,7 +3339,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q28_Transformer_Normalization_Strategies",
   [
    [
-    "Q28",
+    "E25",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3347,12 +3347,12 @@
  ],
  "R200": [
   "QKV",
-  "Q28 · Python",
+  "E25 · Python",
   "2",
-  "examples/Q28/",
+  "examples/E25/",
   [
    [
-    "Q28",
+    "E25",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3365,7 +3365,7 @@
   "https://arxiv.org/pdf/2002.05202",
   [
    [
-    "Q23",
+    "E26",
     "§2, GEGLU and SwiGLU definitions",
     "一支线性投影，另一支经激活后逐元素相乘"
    ]
@@ -3378,7 +3378,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q23_Decoder_Only_Transformer_Block",
   [
    [
-    "Q23",
+    "E26",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3386,12 +3386,12 @@
  ],
  "R202": [
   "QKV",
-  "Q23 · Python",
+  "E26 · Python",
   "2",
-  "examples/Q23/",
+  "examples/E26/",
   [
    [
-    "Q23",
+    "E26",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3404,7 +3404,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q24_Encoder_Decoder_Transformer_Block",
   [
    [
-    "Q24",
+    "E27",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3412,12 +3412,12 @@
  ],
  "R204": [
   "QKV",
-  "Q24 · Python",
+  "E27 · Python",
   "2",
-  "examples/Q24/",
+  "examples/E27/",
   [
    [
-    "Q24",
+    "E27",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3430,7 +3430,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q29_RoPE_Rotary_Position_Embedding",
   [
    [
-    "Q29",
+    "E28",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3438,12 +3438,12 @@
  ],
  "R206": [
   "QKV",
-  "Q29 · Python",
+  "E28 · Python",
   "2",
-  "examples/Q29/",
+  "examples/E28/",
   [
    [
-    "Q29",
+    "E28",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3456,7 +3456,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q30_RoPE_With_Position_Offset",
   [
    [
-    "Q30",
+    "E29",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3464,12 +3464,12 @@
  ],
  "R208": [
   "QKV",
-  "Q30 · Python",
+  "E29 · Python",
   "2",
-  "examples/Q30/",
+  "examples/E29/",
   [
    [
-    "Q30",
+    "E29",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3482,7 +3482,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_9_Debugging_Consistency/Q71_RoPE_Position_Offset_Bug",
   [
    [
-    "Q71",
+    "E30",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3490,12 +3490,12 @@
  ],
  "R210": [
   "QKV",
-  "Q71 · Python",
+  "E30 · Python",
   "2",
-  "examples/Q71/",
+  "examples/E30/",
   [
    [
-    "Q71",
+    "E30",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3508,12 +3508,12 @@
   "https://arxiv.org/pdf/2309.00071",
   [
    [
-    "Q31",
+    "E31",
     "§3.1, Appendix A.2, Eq. 22",
     "改变频率底数，保留最高频率"
    ],
    [
-    "Q82",
+    "E43",
     "§§3.2–3.3, Eqs. 10–15",
     "按训练窗口中的旋转圈数插值，温度调节与通道插值应区分"
    ]
@@ -3526,7 +3526,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q31_RoPE_Context_Extension_Scaling",
   [
    [
-    "Q31",
+    "E31",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3534,12 +3534,12 @@
  ],
  "R213": [
   "QKV",
-  "Q31 · Python",
+  "E31 · Python",
   "2",
-  "examples/Q31/",
+  "examples/E31/",
   [
    [
-    "Q31",
+    "E31",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3552,7 +3552,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q32_ALiBi_Attention_Bias",
   [
    [
-    "Q32",
+    "E32",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3560,12 +3560,12 @@
  ],
  "R215": [
   "QKV",
-  "Q32 · Python",
+  "E32 · Python",
   "2",
-  "examples/Q32/",
+  "examples/E32/",
   [
    [
-    "Q32",
+    "E32",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3578,7 +3578,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q33_RoPE_Shape_Bug_Debugging",
   [
    [
-    "Q33",
+    "E33",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3586,12 +3586,12 @@
  ],
  "R218": [
   "QKV",
-  "Q33 · Python",
+  "E33 · Python",
   "2",
-  "examples/Q33/",
+  "examples/E33/",
   [
    [
-    "Q33",
+    "E33",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3604,7 +3604,7 @@
   "https://arxiv.org/pdf/2403.13298",
   [
    [
-    "Q34",
+    "E34",
     "Axial frequency, p. 6, Eqs. 12–13",
     "轴向二维旋转分别为横纵坐标分配频带"
    ]
@@ -3612,12 +3612,12 @@
  ],
  "R220": [
   "QKV",
-  "Q34 · Python",
+  "E34 · Python",
   "2",
-  "examples/Q34/",
+  "examples/E34/",
   [
    [
-    "Q34",
+    "E34",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3627,23 +3627,23 @@
   "QKV",
   "Previous-symbol experiment",
   "2",
-  "lab/Q35/alibi.json",
+  "lab/E35/alibi.json",
   [
    [
-    "Q35",
-    "lab/Q35/alibi.json / lab/Q35/rope.json / lab/Q35/sine.json / lab/Q35/table.json",
+    "E35",
+    "lab/E35/alibi.json / lab/E35/rope.json / lab/E35/sine.json / lab/E35/table.json",
     "相同输入上四种位置方法的 100 步训练结果"
    ]
   ]
  ],
  "R222": [
   "QKV",
-  "Q35 · Python",
+  "E35 · Python",
   "2",
-  "examples/Q35/",
+  "examples/E35/",
   [
    [
-    "Q35",
+    "E35",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3656,7 +3656,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q81_RoPE_Bidirectional_Sequences",
   [
    [
-    "Q81",
+    "E36",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3664,12 +3664,12 @@
  ],
  "R224": [
   "QKV",
-  "Q81 · Python",
+  "E36 · Python",
   "2",
-  "examples/Q81/",
+  "examples/E36/",
   [
    [
-    "Q81",
+    "E36",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3682,7 +3682,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q75_RoPE_Variable_Rotary_Dimensions",
   [
    [
-    "Q75",
+    "E37",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3690,12 +3690,12 @@
  ],
  "R226": [
   "QKV",
-  "Q75 · Python",
+  "E37 · Python",
   "2",
-  "examples/Q75/",
+  "examples/E37/",
   [
    [
-    "Q75",
+    "E37",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3708,7 +3708,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q76_RoPE_Numerical_Stability_FP16",
   [
    [
-    "Q76",
+    "E38",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3716,12 +3716,12 @@
  ],
  "R228": [
   "QKV",
-  "Q76 · Python",
+  "E38 · Python",
   "2",
-  "examples/Q76/",
+  "examples/E38/",
   [
    [
-    "Q76",
+    "E38",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3734,7 +3734,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q77_RoPE_Dynamic_Sequence_Extension",
   [
    [
-    "Q77",
+    "E39",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3742,12 +3742,12 @@
  ],
  "R230": [
   "QKV",
-  "Q77 · Python",
+  "E39 · Python",
   "2",
-  "examples/Q77/",
+  "examples/E39/",
   [
    [
-    "Q77",
+    "E39",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3757,11 +3757,11 @@
   "QKV",
   "Monitoring rotary gradients on CPU",
   "2",
-  "lab/Q78/independent.txt",
+  "lab/E40/independent.txt",
   [
    [
-    "Q78",
-    "lab/Q78/independent.txt / lab/Q78/monitor.txt",
+    "E40",
+    "lab/E40/independent.txt / lab/E40/monitor.txt",
     "监控梯度的额外时间"
    ]
   ]
@@ -3773,7 +3773,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q78_RoPE_Gradient_Flow_Analysis",
   [
    [
-    "Q78",
+    "E40",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3781,12 +3781,12 @@
  ],
  "R233": [
   "QKV",
-  "Q78 · Python",
+  "E40 · Python",
   "2",
-  "examples/Q78/",
+  "examples/E40/",
   [
    [
-    "Q78",
+    "E40",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3799,7 +3799,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q79_Multi_Query_Attention_RoPE",
   [
    [
-    "Q79",
+    "E41",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3807,12 +3807,12 @@
  ],
  "R235": [
   "QKV",
-  "Q79 · Python",
+  "E41 · Python",
   "2",
-  "examples/Q79/",
+  "examples/E41/",
   [
    [
-    "Q79",
+    "E41",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3822,11 +3822,11 @@
   "QKV",
   "Rotary cache lookup and recomputation",
   "2",
-  "lab/Q80/independent.txt",
+  "lab/E42/independent.txt",
   [
    [
-    "Q80",
-    "lab/Q80/independent.txt / lab/Q80/measure.txt / lab/Q80/walltime-failure.log",
+    "E42",
+    "lab/E42/independent.txt / lab/E42/measure.txt / lab/E42/walltime-failure.log",
     "查表和重算的时间"
    ]
   ]
@@ -3838,7 +3838,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q80_RoPE_Cache_Precomputation",
   [
    [
-    "Q80",
+    "E42",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3846,12 +3846,12 @@
  ],
  "R238": [
   "QKV",
-  "Q80 · Python",
+  "E42 · Python",
   "2",
-  "examples/Q80/",
+  "examples/E42/",
   [
    [
-    "Q80",
+    "E42",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3861,11 +3861,11 @@
   "QKV",
   "Rotary scaling on the same eight targets",
   "2",
-  "lab/Q82/fixed16.txt",
+  "lab/E43/fixed16.txt",
   [
    [
-    "Q82",
-    "lab/Q82/fixed16.txt / lab/Q82/results.txt",
+    "E43",
+    "lab/E43/fixed16.txt / lab/E43/results.txt",
     "直接外推与四种缩放策略在八个相同目标上的对照"
    ]
   ]
@@ -3877,7 +3877,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q82_RoPE_Interpolation_Extrapolation",
   [
    [
-    "Q82",
+    "E43",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3885,12 +3885,12 @@
  ],
  "R241": [
   "QKV",
-  "Q82 · Python",
+  "E43 · Python",
   "2",
-  "examples/Q82/",
+  "examples/E43/",
   [
    [
-    "Q82",
+    "E43",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3903,7 +3903,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_3_RoPE_Positional_Encoding/Q83_RoPE_Implementation_Efficiency",
   [
    [
-    "Q83",
+    "E44",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3911,12 +3911,12 @@
  ],
  "R243": [
   "QKV",
-  "Q83 · Python",
+  "E44 · Python",
   "2",
-  "examples/Q83/",
+  "examples/E44/",
   [
    [
-    "Q83",
+    "E44",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3929,7 +3929,7 @@
   "https://docs.pytorch.org/docs/2.9/generated/torch.nn.utils.clip_grad_norm_.html",
   [
    [
-    "Q07",
+    "E45",
     "clip_grad_norm_ · total norm",
     "联合范数约束全部参数的梯度"
    ]
@@ -3942,7 +3942,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q07_Accelerate_Training_Loop",
   [
    [
-    "Q07",
+    "E45",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3950,12 +3950,12 @@
  ],
  "R245": [
   "QKV",
-  "Q07 · Python",
+  "E45 · Python",
   "2",
-  "examples/Q07/",
+  "examples/E45/",
   [
    [
-    "Q07",
+    "E45",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -3965,11 +3965,11 @@
   "QKV",
   "Recomputing a checkpointed segment",
   "2",
-  "verification/measurements/Q26-measure.json",
+  "verification/measurements/E46-measure.json",
   [
    [
-    "Q26",
-    "verification/measurements/Q26-measure.json",
+    "E46",
+    "verification/measurements/E46-measure.json",
     "分段重算与直接计算的五步对照"
    ]
   ]
@@ -3981,7 +3981,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_2_Attention_Transformer_Core/Q26_Activation_Checkpointing",
   [
    [
-    "Q26",
+    "E46",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -3989,12 +3989,12 @@
  ],
  "R248": [
   "QKV",
-  "Q26 · Python",
+  "E46 · Python",
   "2",
-  "examples/Q26/",
+  "examples/E46/",
   [
    [
-    "Q26",
+    "E46",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4007,7 +4007,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q43_AMP_Training_Loop",
   [
    [
-    "Q43",
+    "E47",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4015,12 +4015,12 @@
  ],
  "R250": [
   "QKV",
-  "Q43 · Python",
+  "E47 · Python",
   "2",
-  "examples/Q43/",
+  "examples/E47/",
   [
    [
-    "Q43",
+    "E47",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4033,7 +4033,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_9_Debugging_Consistency/Q74_Mixed_Precision_NaN",
   [
    [
-    "Q74",
+    "E48",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4041,12 +4041,12 @@
  ],
  "R252": [
   "QKV",
-  "Q74 · Python",
+  "E48 · Python",
   "2",
-  "examples/Q74/",
+  "examples/E48/",
   [
    [
-    "Q74",
+    "E48",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4059,7 +4059,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q45_ZeRO2_Optimizer_Sharding",
   [
    [
-    "Q45",
+    "E49",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4067,12 +4067,12 @@
  ],
  "R254": [
   "QKV",
-  "Q45 · Python",
+  "E49 · Python",
   "2",
-  "examples/Q45/",
+  "examples/E49/",
   [
    [
-    "Q45",
+    "E49",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4085,7 +4085,7 @@
   "https://docs.pytorch.org/docs/2.9/fsdp.html",
   [
    [
-    "Q46",
+    "E50",
     "ShardingStrategy.FULL_SHARD",
     "前向前聚合分片，前向后重新分片"
    ]
@@ -4098,7 +4098,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q46_FSDP_DP_Wrapper",
   [
    [
-    "Q46",
+    "E50",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4106,12 +4106,12 @@
  ],
  "R256": [
   "QKV",
-  "Q46 · Python",
+  "E50 · Python",
   "2",
-  "examples/Q46/",
+  "examples/E50/",
   [
    [
-    "Q46",
+    "E50",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4124,7 +4124,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_9_Debugging_Consistency/Q73_Multi_GPU_Deadlock",
   [
    [
-    "Q73",
+    "E51",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4132,12 +4132,12 @@
  ],
  "R258": [
   "QKV",
-  "Q73 · Python",
+  "E51 · Python",
   "2",
-  "examples/Q73/",
+  "examples/E51/",
   [
    [
-    "Q73",
+    "E51",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4150,7 +4150,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q50_Multi_Rank_Metrics_Aggregation",
   [
    [
-    "Q50",
+    "E52",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4158,12 +4158,12 @@
  ],
  "R260": [
   "QKV",
-  "Q50 · Python",
+  "E52 · Python",
   "2",
-  "examples/Q50/",
+  "examples/E52/",
   [
    [
-    "Q50",
+    "E52",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4176,7 +4176,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q08_Monitoring_Callback",
   [
    [
-    "Q08",
+    "E53",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4184,12 +4184,12 @@
  ],
  "R262": [
   "QKV",
-  "Q08 · Python",
+  "E53 · Python",
   "2",
-  "examples/Q08/",
+  "examples/E53/",
   [
    [
-    "Q08",
+    "E53",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4202,7 +4202,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q44_Gradient_Accumulation_Resume",
   [
    [
-    "Q44",
+    "E54",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4210,12 +4210,12 @@
  ],
  "R264": [
   "QKV",
-  "Q44 · Python",
+  "E54 · Python",
   "2",
-  "examples/Q44/",
+  "examples/E54/",
   [
    [
-    "Q44",
+    "E54",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4228,7 +4228,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q47_Atomic_Checkpoint_Writing",
   [
    [
-    "Q47",
+    "E55",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4236,12 +4236,12 @@
  ],
  "R266": [
   "QKV",
-  "Q47 · Python",
+  "E55 · Python",
   "2",
-  "examples/Q47/",
+  "examples/E55/",
   [
    [
-    "Q47",
+    "E55",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4254,7 +4254,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q48_Training_Consistency_Checkpoint",
   [
    [
-    "Q48",
+    "E56",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4262,12 +4262,12 @@
  ],
  "R268": [
   "QKV",
-  "Q48 · Python",
+  "E56 · Python",
   "2",
-  "examples/Q48/",
+  "examples/E56/",
   [
    [
-    "Q48",
+    "E56",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4280,7 +4280,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_6_Training_Engineering/Q49_Automatic_Checkpoint_Recovery",
   [
    [
-    "Q49",
+    "E57",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4288,12 +4288,12 @@
  ],
  "R270": [
   "QKV",
-  "Q49 · Python",
+  "E57 · Python",
   "2",
-  "examples/Q49/",
+  "examples/E57/",
   [
    [
-    "Q49",
+    "E57",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4306,7 +4306,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_9_Debugging_Consistency/Q72_Dataloader_Resume_Bug",
   [
    [
-    "Q72",
+    "E58",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4314,12 +4314,12 @@
  ],
  "R272": [
   "QKV",
-  "Q72 · Python",
+  "E58 · Python",
   "2",
-  "examples/Q72/",
+  "examples/E58/",
   [
    [
-    "Q72",
+    "E58",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4332,12 +4332,12 @@
   "https://huggingface.co/docs/transformers/v4.57.3/en/main_classes/text_generation",
   [
    [
-    "Q01",
+    "E59",
     "GenerationConfig · num_beams, num_return_sequences, max_new_tokens",
     "生成时新词预算不含提示长度，返回序列数按单个输入计算"
    ],
    [
-    "Q11",
+    "E61",
     "GenerationConfig · num_beams, num_return_sequences, max_new_tokens",
     "延伸阅读。具体的输入、边界与结论见随书实现和对照。"
    ]
@@ -4345,12 +4345,12 @@
  ],
  "R274": [
   "QKV",
-  "Q01 · Python",
+  "E59 · Python",
   "2",
-  "examples/Q01/",
+  "examples/E59/",
   [
    [
-    "Q01",
+    "E59",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4363,7 +4363,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q12_Smart_Dynamic_Batching",
   [
    [
-    "Q12",
+    "E60",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4371,12 +4371,12 @@
  ],
  "R276": [
   "QKV",
-  "Q12 · Python",
+  "E60 · Python",
   "2",
-  "examples/Q12/",
+  "examples/E60/",
   [
    [
-    "Q12",
+    "E60",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4389,7 +4389,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q11_Advanced_Generate_Wrapper",
   [
    [
-    "Q11",
+    "E61",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4397,12 +4397,12 @@
  ],
  "R278": [
   "QKV",
-  "Q11 · Python",
+  "E61 · Python",
   "2",
-  "examples/Q11/",
+  "examples/E61/",
   [
    [
-    "Q11",
+    "E61",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4412,11 +4412,11 @@
   "QKV",
   "Reusing a conversation history",
   "2",
-  "verification/measurements/Q13-measure.json",
+  "verification/measurements/E62-measure.json",
   [
    [
-    "Q13",
-    "verification/measurements/Q13-measure.json",
+    "E62",
+    "verification/measurements/E62-measure.json",
     "四轮对话的输入长度与耗时"
    ]
   ]
@@ -4428,7 +4428,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q13_Multi_Turn_KV_Cache_Dialogue",
   [
    [
-    "Q13",
+    "E62",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4436,12 +4436,12 @@
  ],
  "R281": [
   "QKV",
-  "Q13 · Python",
+  "E62 · Python",
   "2",
-  "examples/Q13/",
+  "examples/E62/",
   [
    [
-    "Q13",
+    "E62",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4454,7 +4454,7 @@
   "https://docs.pytorch.org/docs/2.9/notes/randomness.html",
   [
    [
-    "Q14",
+    "E63",
     "Reproducibility · introductory note",
     "不同版本、平台和设备不保证完全复现"
    ]
@@ -4467,7 +4467,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_1_HuggingFace_Transformers_Engineering/Q14_Reproducible_Generation",
   [
    [
-    "Q14",
+    "E63",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4475,12 +4475,12 @@
  ],
  "R283": [
   "QKV",
-  "Q14 · Python",
+  "E63 · Python",
   "2",
-  "examples/Q14/",
+  "examples/E63/",
   [
    [
-    "Q14",
+    "E63",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4493,7 +4493,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q38_Top_K_Top_P_Sampling",
   [
    [
-    "Q38",
+    "E64",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4501,12 +4501,12 @@
  ],
  "R285": [
   "QKV",
-  "Q38 · Python",
+  "E64 · Python",
   "2",
-  "examples/Q38/",
+  "examples/E64/",
   [
    [
-    "Q38",
+    "E64",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4519,7 +4519,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q39_Repetition_Penalty",
   [
    [
-    "Q39",
+    "E65",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4527,12 +4527,12 @@
  ],
  "R287": [
   "QKV",
-  "Q39 · Python",
+  "E65 · Python",
   "2",
-  "examples/Q39/",
+  "examples/E65/",
   [
    [
-    "Q39",
+    "E65",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4545,7 +4545,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q40_Beam_Search_Length_Penalty",
   [
    [
-    "Q40",
+    "E66",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4553,12 +4553,12 @@
  ],
  "R289": [
   "QKV",
-  "Q40 · Python",
+  "E66 · Python",
   "2",
-  "examples/Q40/",
+  "examples/E66/",
   [
    [
-    "Q40",
+    "E66",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4571,7 +4571,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q90_Diverse_Beam_Search",
   [
    [
-    "Q90",
+    "E67",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4579,12 +4579,12 @@
  ],
  "R291": [
   "QKV",
-  "Q90 · Python",
+  "E67 · Python",
   "2",
-  "examples/Q90/",
+  "examples/E67/",
   [
    [
-    "Q90",
+    "E67",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4597,7 +4597,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q41_Constrained_Decoding",
   [
    [
-    "Q41",
+    "E68",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4605,12 +4605,12 @@
  ],
  "R293": [
   "QKV",
-  "Q41 · Python",
+  "E68 · Python",
   "2",
-  "examples/Q41/",
+  "examples/E68/",
   [
    [
-    "Q41",
+    "E68",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4623,7 +4623,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q93_Token_Healing",
   [
    [
-    "Q93",
+    "E69",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4631,12 +4631,12 @@
  ],
  "R295": [
   "QKV",
-  "Q93 · Python",
+  "E69 · Python",
   "2",
-  "examples/Q93/",
+  "examples/E69/",
   [
    [
-    "Q93",
+    "E69",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4649,7 +4649,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q91_Speculative_Sampling",
   [
    [
-    "Q91",
+    "E70",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4657,12 +4657,12 @@
  ],
  "R297": [
   "QKV",
-  "Q91 · Python",
+  "E70 · Python",
   "2",
-  "examples/Q91/",
+  "examples/E70/",
   [
    [
-    "Q91",
+    "E70",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4675,7 +4675,7 @@
   "https://arxiv.org/pdf/2306.17806",
   [
    [
-    "Q92",
+    "E71",
     "§2.2, Classifier-Free Guidance of Language Models",
     "在语言模型输出分数空间施加有条件和无条件引导"
    ]
@@ -4688,7 +4688,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q92_Classifier_Free_Guidance_Sampling",
   [
    [
-    "Q92",
+    "E71",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4696,12 +4696,12 @@
  ],
  "R299": [
   "QKV",
-  "Q92 · Python",
+  "E71 · Python",
   "2",
-  "examples/Q92/",
+  "examples/E71/",
   [
    [
-    "Q92",
+    "E71",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4714,7 +4714,7 @@
   "https://arxiv.org/pdf/2007.14966",
   [
    [
-    "Q94",
+    "E72",
     "Algorithm 2, p. 21",
     "删除高于阈值的候选，初始上限为两倍目标交叉熵，使用反馈调整"
    ]
@@ -4727,7 +4727,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_5_Sampling_Decoding_Evaluation/Q94_Mirostat_Sampling",
   [
    [
-    "Q94",
+    "E72",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4735,12 +4735,12 @@
  ],
  "R302": [
   "QKV",
-  "Q94 · Python",
+  "E72 · Python",
   "2",
-  "examples/Q94/",
+  "examples/E72/",
   [
    [
-    "Q94",
+    "E72",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4748,12 +4748,12 @@
  ],
  "R303": [
   "QKV",
-  "K02 · Python",
+  "E73 · Python",
   "2",
-  "examples/K02/",
+  "examples/E73/",
   [
    [
-    "K02",
+    "E73",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4761,12 +4761,12 @@
  ],
  "R304": [
   "QKV",
-  "K01 · Python",
+  "E74 · Python",
   "2",
-  "examples/K01/",
+  "examples/E74/",
   [
    [
-    "K01",
+    "E74",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4774,12 +4774,12 @@
  ],
  "R305": [
   "QKV",
-  "K03 · Python",
+  "E75 · Python",
   "2",
-  "examples/K03/",
+  "examples/E75/",
   [
    [
-    "K03",
+    "E75",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4792,7 +4792,7 @@
   "https://arxiv.org/pdf/2310.06825",
   [
    [
-    "K04",
+    "E76",
     "§2, Rolling Buffer Cache, Fig. 2",
     "滚动缓冲区以绝对位置模窗口宽度选择物理槽位"
    ]
@@ -4800,12 +4800,12 @@
  ],
  "R307": [
   "QKV",
-  "K04 · Python",
+  "E76 · Python",
   "2",
-  "examples/K04/",
+  "examples/E76/",
   [
    [
-    "K04",
+    "E76",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4818,7 +4818,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q36_Paged_Attention_Simplified",
   [
    [
-    "Q36",
+    "E77",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4826,12 +4826,12 @@
  ],
  "R309": [
   "QKV",
-  "Q36 · Python",
+  "E77 · Python",
   "2",
-  "examples/Q36/",
+  "examples/E77/",
   [
    [
-    "Q36",
+    "E77",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4844,7 +4844,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q37_KV_Cache_Memory_Estimator",
   [
    [
-    "Q37",
+    "E78",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4852,12 +4852,12 @@
  ],
  "R311": [
   "QKV",
-  "Q37 · Python",
+  "E78 · Python",
   "2",
-  "examples/Q37/",
+  "examples/E78/",
   [
    [
-    "Q37",
+    "E78",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4870,7 +4870,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q84_kv_cache_quantization",
   [
    [
-    "Q84",
+    "E79",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4878,12 +4878,12 @@
  ],
  "R313": [
   "QKV",
-  "Q84 · Python",
+  "E79 · Python",
   "2",
-  "examples/Q84/",
+  "examples/E79/",
   [
    [
-    "Q84",
+    "E79",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4896,7 +4896,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q85_multi_layer_kv_cache_manager",
   [
    [
-    "Q85",
+    "E80",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4904,12 +4904,12 @@
  ],
  "R315": [
   "QKV",
-  "Q85 · Python",
+  "E80 · Python",
   "2",
-  "examples/Q85/",
+  "examples/E80/",
   [
    [
-    "Q85",
+    "E80",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4922,7 +4922,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q86_kv_cache_streaming",
   [
    [
-    "Q86",
+    "E81",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4930,12 +4930,12 @@
  ],
  "R317": [
   "QKV",
-  "Q86 · Python",
+  "E81 · Python",
   "2",
-  "examples/Q86/",
+  "examples/E81/",
   [
    [
-    "Q86",
+    "E81",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4948,7 +4948,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q87_cross_sequence_kv_cache_sharing",
   [
    [
-    "Q87",
+    "E82",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4956,12 +4956,12 @@
  ],
  "R319": [
   "QKV",
-  "Q87 · Python",
+  "E82 · Python",
   "2",
-  "examples/Q87/",
+  "examples/E82/",
   [
    [
-    "Q87",
+    "E82",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -4974,7 +4974,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q88_kv_cache_compression",
   [
    [
-    "Q88",
+    "E83",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -4982,12 +4982,12 @@
  ],
  "R321": [
   "QKV",
-  "Q88 · Python",
+  "E83 · Python",
   "2",
-  "examples/Q88/",
+  "examples/E83/",
   [
    [
-    "Q88",
+    "E83",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5000,7 +5000,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_4_KV_Cache_Inference_Optimization/Q89_sparse_kv_cache",
   [
    [
-    "Q89",
+    "E84",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5008,12 +5008,12 @@
  ],
  "R323": [
   "QKV",
-  "Q89 · Python",
+  "E84 · Python",
   "2",
-  "examples/Q89/",
+  "examples/E84/",
   [
    [
-    "Q89",
+    "E84",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5026,7 +5026,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q52_CLIP_Contrastive_Loss",
   [
    [
-    "Q52",
+    "E85",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5034,12 +5034,12 @@
  ],
  "R325": [
   "QKV",
-  "Q52 · Python",
+  "E85 · Python",
   "2",
-  "examples/Q52/",
+  "examples/E85/",
   [
    [
-    "Q52",
+    "E85",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5052,7 +5052,7 @@
   "https://arxiv.org/pdf/2303.15343",
   [
    [
-    "Q55",
+    "E86",
     "Algorithm 1",
     "逐对 sigmoid 目标，算法示例为 n×n 配对，矩形推广是本书约定"
    ]
@@ -5065,7 +5065,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q55_SigLIP_Similarity_Loss",
   [
    [
-    "Q55",
+    "E86",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5073,12 +5073,12 @@
  ],
  "R328": [
   "QKV",
-  "Q55 · Python",
+  "E86 · Python",
   "2",
-  "examples/Q55/",
+  "examples/E86/",
   [
    [
-    "Q55",
+    "E86",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5091,7 +5091,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q97_Vision_Language_Alignment_Loss",
   [
    [
-    "Q97",
+    "E87",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5099,12 +5099,12 @@
  ],
  "R330": [
   "QKV",
-  "Q97 · Python",
+  "E87 · Python",
   "2",
-  "examples/Q97/",
+  "examples/E87/",
   [
    [
-    "Q97",
+    "E87",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5117,7 +5117,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q103_Cross_Modal_Retrieval",
   [
    [
-    "Q103",
+    "E88",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5125,12 +5125,12 @@
  ],
  "R332": [
   "QKV",
-  "Q103 · Python",
+  "E88 · Python",
   "2",
-  "examples/Q103/",
+  "examples/E88/",
   [
    [
-    "Q103",
+    "E88",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5143,7 +5143,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q51_ViT_Patch_Embedding",
   [
    [
-    "Q51",
+    "E89",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5151,12 +5151,12 @@
  ],
  "R334": [
   "QKV",
-  "Q51 · Python",
+  "E89 · Python",
   "2",
-  "examples/Q51/",
+  "examples/E89/",
   [
    [
-    "Q51",
+    "E89",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5169,7 +5169,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q53_Vision_Projector",
   [
    [
-    "Q53",
+    "E90",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5177,12 +5177,12 @@
  ],
  "R336": [
   "QKV",
-  "Q53 · Python",
+  "E90 · Python",
   "2",
-  "examples/Q53/",
+  "examples/E90/",
   [
    [
-    "Q53",
+    "E90",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5195,7 +5195,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q54_Image_Token_Inserter",
   [
    [
-    "Q54",
+    "E91",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5203,12 +5203,12 @@
  ],
  "R338": [
   "QKV",
-  "Q54 · Python",
+  "E91 · Python",
   "2",
-  "examples/Q54/",
+  "examples/E91/",
   [
    [
-    "Q54",
+    "E91",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5221,7 +5221,7 @@
   "https://docs.python.org/3.12/library/functions.html#zip",
   [
    [
-    "V01",
+    "E92",
     "zip · default behavior",
     "普通 zip 在较短输入耗尽时停止"
    ]
@@ -5229,12 +5229,12 @@
  ],
  "R339": [
   "QKV",
-  "V01 · Python",
+  "E92 · Python",
   "2",
-  "examples/V01/",
+  "examples/E92/",
   [
    [
-    "V01",
+    "E92",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5247,7 +5247,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q95_Interleaved_Image_Text_Sequences",
   [
    [
-    "Q95",
+    "E93",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5255,12 +5255,12 @@
  ],
  "R341": [
   "QKV",
-  "Q95 · Python",
+  "E93 · Python",
   "2",
-  "examples/Q95/",
+  "examples/E93/",
   [
    [
-    "Q95",
+    "E93",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5273,7 +5273,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q96_Multi_Resolution_Vision_Encoder",
   [
    [
-    "Q96",
+    "E94",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5281,12 +5281,12 @@
  ],
  "R343": [
   "QKV",
-  "Q96 · Python",
+  "E94 · Python",
   "2",
-  "examples/Q96/",
+  "examples/E94/",
   [
    [
-    "Q96",
+    "E94",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5294,12 +5294,12 @@
  ],
  "R344": [
   "QKV",
-  "Q98 · Python",
+  "E95 · Python",
   "2",
-  "examples/Q98/",
+  "examples/E95/",
   [
    [
-    "Q98",
+    "E95",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5312,7 +5312,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q100_3D_Point_Cloud_Encoder",
   [
    [
-    "Q100",
+    "E96",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5320,12 +5320,12 @@
  ],
  "R346": [
   "QKV",
-  "Q100 · Python",
+  "E96 · Python",
   "2",
-  "examples/Q100/",
+  "examples/E96/",
   [
    [
-    "Q100",
+    "E96",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5338,7 +5338,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q56_LLaVA_Fusion",
   [
    [
-    "Q56",
+    "E97",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5346,12 +5346,12 @@
  ],
  "R348": [
   "QKV",
-  "Q56 · Python",
+  "E97 · Python",
   "2",
-  "examples/Q56/",
+  "examples/E97/",
   [
    [
-    "Q56",
+    "E97",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5364,7 +5364,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q57_Cross_Attention_Adapter",
   [
    [
-    "Q57",
+    "E98",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5372,12 +5372,12 @@
  ],
  "R350": [
   "QKV",
-  "Q57 · Python",
+  "E98 · Python",
   "2",
-  "examples/Q57/",
+  "examples/E98/",
   [
    [
-    "Q57",
+    "E98",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5390,7 +5390,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q58_Q_Former_Simplified",
   [
    [
-    "Q58",
+    "E99",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5398,12 +5398,12 @@
  ],
  "R352": [
   "QKV",
-  "Q58 · Python",
+  "E99 · Python",
   "2",
-  "examples/Q58/",
+  "examples/E99/",
   [
    [
-    "Q58",
+    "E99",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5416,7 +5416,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q59_Perceiver_Resampler",
   [
    [
-    "Q59",
+    "E100",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5424,12 +5424,12 @@
  ],
  "R354": [
   "QKV",
-  "Q59 · Python",
+  "E100 · Python",
   "2",
-  "examples/Q59/",
+  "examples/E100/",
   [
    [
-    "Q59",
+    "E100",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5442,7 +5442,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q60_Multi_Image_Input",
   [
    [
-    "Q60",
+    "E101",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5450,12 +5450,12 @@
  ],
  "R356": [
   "QKV",
-  "Q60 · Python",
+  "E101 · Python",
   "2",
-  "examples/Q60/",
+  "examples/E101/",
   [
    [
-    "Q60",
+    "E101",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5468,7 +5468,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q102_Multimodal_Token_Budget_Allocation",
   [
    [
-    "Q102",
+    "E102",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5476,12 +5476,12 @@
  ],
  "R358": [
   "QKV",
-  "Q102 · Python",
+  "E102 · Python",
   "2",
-  "examples/Q102/",
+  "examples/E102/",
   [
    [
-    "Q102",
+    "E102",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5494,7 +5494,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q104_Modality_Specific_Adapters",
   [
    [
-    "Q104",
+    "E103",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5502,12 +5502,12 @@
  ],
  "R360": [
   "QKV",
-  "Q104 · Python",
+  "E103 · Python",
   "2",
-  "examples/Q104/",
+  "examples/E103/",
   [
    [
-    "Q104",
+    "E103",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5520,7 +5520,7 @@
   "https://numpy.org/doc/2.3/user/basics.indexing.html",
   [
    [
-    "Q61",
+    "E104",
     "Single element indexing",
     "NumPy 负下标从末尾开始"
    ]
@@ -5533,7 +5533,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q61_Video_Frame_Sampler",
   [
    [
-    "Q61",
+    "E104",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5541,12 +5541,12 @@
  ],
  "R362": [
   "QKV",
-  "Q61 · Python",
+  "E104 · Python",
   "2",
-  "examples/Q61/",
+  "examples/E104/",
   [
    [
-    "Q61",
+    "E104",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5559,7 +5559,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q62_Video_Token_Packing",
   [
    [
-    "Q62",
+    "E105",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5567,12 +5567,12 @@
  ],
  "R364": [
   "QKV",
-  "Q62 · Python",
+  "E105 · Python",
   "2",
-  "examples/Q62/",
+  "examples/E105/",
   [
    [
-    "Q62",
+    "E105",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5585,7 +5585,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q63_Audio_Feature_Alignment",
   [
    [
-    "Q63",
+    "E106",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5593,12 +5593,12 @@
  ],
  "R366": [
   "QKV",
-  "Q63 · Python",
+  "E106 · Python",
   "2",
-  "examples/Q63/",
+  "examples/E106/",
   [
    [
-    "Q63",
+    "E106",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5611,7 +5611,7 @@
   "https://docs.python.org/3/library/multiprocessing.html",
   [
    [
-    "Q64",
+    "E107",
     "Process.join, Process.terminate, Process.kill",
     "等待超时和终止进程接口的语义；重试与状态码是本书设定"
    ]
@@ -5624,7 +5624,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q64_Corrupted_Media_Tolerance",
   [
    [
-    "Q64",
+    "E107",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5632,12 +5632,12 @@
  ],
  "R369": [
   "QKV",
-  "Q64 · Python",
+  "E107 · Python",
   "2",
-  "examples/Q64/",
+  "examples/E107/",
   [
    [
-    "Q64",
+    "E107",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5650,7 +5650,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q99_Audio_Visual_Fusion",
   [
    [
-    "Q99",
+    "E108",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5658,12 +5658,12 @@
  ],
  "R371": [
   "QKV",
-  "Q99 · Python",
+  "E108 · Python",
   "2",
-  "examples/Q99/",
+  "examples/E108/",
   [
    [
-    "Q99",
+    "E108",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]
@@ -5676,7 +5676,7 @@
   "https://github.com/JonnesLin/mle-leetcode/tree/490385044b103e4dd599150183e14b05d00c9ab3/questions/Module_7_Multimodal_Modeling/Q101_Temporal_Video_Modeling",
   [
    [
-    "Q101",
+    "E109",
     "CC BY-SA 4.0",
     "工程题的题意、部分实现或测试来源与许可"
    ]
@@ -5684,12 +5684,12 @@
  ],
  "R373": [
   "QKV",
-  "Q101 · Python",
+  "E109 · Python",
   "2",
-  "examples/Q101/",
+  "examples/E109/",
   [
    [
-    "Q101",
+    "E109",
     "",
     "随书实现及测试，保留署名与运行记录"
    ]

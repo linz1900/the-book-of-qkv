@@ -103,7 +103,7 @@ const registry = Object.create(null)
     },
     t('第 13.2、13.7 节。固定第二行，把第三个值从 4 改为 10。不遮挡时输出从 4 变为 6，先遮挡时始终为 4。斜纹格为不可见位置。','Sections 13.2 and 13.7. For query two, move the last value from 4 to 10. With no mask the output changes from 4 to 6. Masking first keeps it at 4. Hatching marks hidden positions.')
   ]);
-  diagram('Q15',t=>[
+  diagram('E14',t=>[
     t('分别检查被遮住的键和值','Test the hidden key and value separately'),
     {v:99,k:0,m:0},
     range('v','v₃',0,120)+range('k',t('第三项分数','Third score'),-5,5)+
@@ -121,7 +121,7 @@ const registry = Object.create(null)
       t('整行无可见键。A 先标记空行，再清零该行全部权重。直接对三个负无穷做归一化会遇到未定义的减法。','With no visible keys, A marks the empty row before clearing all weights. Normalizing three negative infinities directly would subtract negative infinity from itself.'),
       t('第三列现在可见。键和值都可以改变输出。','Column three is visible. Its key and value can both affect the result.')][m],m===0);
     },
-    t('Q15。固定前两个分数为零，关闭丢弃。Σ 表示系数之和。第三个分数也为零时，先遮挡得到 4，后清零得到 8/3。','Q15. The first two scores are zero and dropout is off. Σ denotes the coefficient sum. With a third score of zero, masking first gives 4 and zeroing last gives 8/3.')
+    t('E14。固定前两个分数为零，关闭丢弃。Σ 表示系数之和。第三个分数也为零时，先遮挡得到 4，后清零得到 8/3。','E14. The first two scores are zero and dropout is off. Σ denotes the coefficient sum. With a third score of zero, masking first gives 4 and zeroing last gives 8/3.')
   ]);
   diagram('T24',t=>[
     t('冻结主路，沿旁路加入低秩更新','A low-rank update alongside a frozen projection'),
@@ -315,8 +315,8 @@ const registry = Object.create(null)
     },
     caption:t('按窗口内均匀分布计算。移除中间帧，再把音频推迟 10 毫秒，观察覆盖率。','Assume a uniform feature within the window. Remove the middle frame and delay audio by 10 ms. Check the coverage.')
   }));
-  // Q22 · QKᵀ=0, V=I₅. Each entry of the output is a weight.
-  lab('Q22',{mode:1,block:0},t=>({
+  // E23 · QKᵀ=0, V=I₅. Each entry of the output is a weight.
+  lab('E23',{mode:1,block:0},t=>({
     title:t('因果掩码从哪一列开始？','Where does the causal mask start?'),
     controls:()=>group('mode',t('可见范围','Visibility'),[t('左上','Upper left'),t('缓存末尾','Cache tail'),t('取交集','Intersection')])+group('block',t('首行','First row'),[t('不变','Keep'),t('全遮','Block all')]),
     plot({mode,block}){
@@ -331,7 +331,7 @@ const registry = Object.create(null)
     caption:t('点积均为零，可见位置等权。叉号表示该键被排除。这里只计算可见范围，不测后端速度。','All dot products are zero, so visible keys share the mass equally. A cross excludes a key. This calculation gives no backend timings.')
   }));
 
-  // Q34 · first pair belongs to the row, two others to the column.
+  // E34 · first pair belongs to the row, two others to the column.
   function compass(angle,base){
     const x=40*Math.cos(angle),y=-40*Math.sin(angle);
     return `<svg viewBox="-50 -50 100 100" aria-hidden="true" fill="none" stroke="currentColor">
@@ -341,7 +341,7 @@ const registry = Object.create(null)
       <path d="M0 0L${x} ${y}" stroke-width="2.4"/><circle cx="${x}" cy="${y}" r="3.7" fill="currentColor"/><circle r="2" fill="currentColor"/>
       </svg>`;
   }
-  lab('Q34',{pos:6,source:0},t=>({
+  lab('E34',{pos:6,source:0},t=>({
     title:t('六个通道，三个独立旋转平面','Six channels in three rotation planes'),
     controls:()=>group('source',t('输入','Input'),[t('查询 (1, 0)','Query (1, 0)'),t('键 (2, 0)','Key (2, 0)')]),
     plot({pos,source}){
@@ -361,7 +361,7 @@ const registry = Object.create(null)
     caption:t('底数 10000，行与列分别分 2 和 4 个通道。圆中只示方向，数对保留向量长度。','Base 10000. Row and column receive two and four channels respectively. The circles show direction only. The pairs retain the magnitude.')
   }));
 
-  // Q35 · successful predictions out of 256; first and median warm milliseconds
+  // E35 · successful predictions out of 256; first and median warm milliseconds
   // taken from the four approved CPU records, in the manuscript's method order.
   const bench=[
     [[229,.785,.243],[205,2.527,1.017],[30,8.355,8.060]],
@@ -369,7 +369,7 @@ const registry = Object.create(null)
     [[256,.754,.410],[256,1.840,2.135],[158,8.838,7.160]],
     [[172,.344,.246],[180,2.684,.901],[171,10.186,6.331]]
   ];
-  lab('Q35',{length:1,metric:0},t=>({
+  lab('E35',{length:1,metric:0},t=>({
     title:t('找回前一个符号','Recovering the previous symbol'),
     controls:()=>group('length',t('长度','Length'),[64,128,256])+group('metric',t('记录','Measure'),[t('准确率','Accuracy'),t('耗时 (ms)','Time (ms)')]),
     plot({length,metric}){
@@ -392,8 +392,8 @@ const registry = Object.create(null)
     caption:t('读取正文的单线程 CPU 记录。每种长度只测一个批次，同一个训练种子。切换选项不会重新训练。','Recorded single-thread CPU runs from this problem. One test batch per length and one training seed. Changing the view does not retrain a model.')
   }));
 
-  // Q38 · work in descending score order and scatter back by original ID.
-  lab('Q38',{k:0,p:.65,tau:1},t=>({
+  // E64 · work in descending score order and scatter back by original ID.
+  lab('E64',{k:0,p:.65,tau:1},t=>({
     title:t('越过阈值的第一项','The first token to reach the threshold'),
     controls:()=>group('k','Top-k',[t('不限制','Off'),1,2,3,4])+range('p','Top-p',.01,1,.01)+range('tau',t('温度','Temperature'),.25,3,.05),
     plot({k,p,tau}){
@@ -421,8 +421,8 @@ const registry = Object.create(null)
     caption:t('原分数依次为 ln 1、ln 6、ln 3。橙线标出阈值。比较 k 为 2 和 4 的结果，阈值计算发生在截断之后。','The logits are ln 1, ln 6 and ln 3. The orange line marks the threshold. Compare k of 2 and 4. The nucleus uses mass after the top-k cut.')
   }));
 
-  // Q85 · quotas and allocation are distinct. Show one row per layer.
-  lab('Q85',{case:0,step:0},t=>({
+  // E80 · quotas and allocation are distinct. Show one row per layer.
+  lab('E80',{case:0,step:0},t=>({
     title:t('第 100 次访问前后','On the hundredth access'),
     controls:({case:c})=>group('case',t('预算','Budget'),[t('两层 · 8 格','2 layers · 8 slots'),t('四层 · 12 格','4 layers · 12 slots')])+
       group('step',t('步骤','Step'),c?[t('第 99 次','Access 99'),t('第 100 次','Access 100'),t('写入 20、21','Append 20, 21')]:[t('第 99 次','Access 99'),t('先写入','Write'),t('再分配','Rebalance')]),
@@ -451,8 +451,8 @@ const registry = Object.create(null)
     caption:t('每层先保留一格，余量按访问次数分配，份额向下取整。每行从左端起画出该层配额，空白处不计入容量。','Reserve one slot per layer, then round down each share of the remainder. Each row starts at the left. Blank space outside a quota adds no capacity.')
   }));
 
-  // Q98 · fixed, approved permutation and the coordinate-only masked decoder.
-  lab('Q98',{ratio:.5,delta:0},t=>({
+  // E95 · fixed, approved permutation and the coordinate-only masked decoder.
+  lab('E95',{ratio:.5,delta:0},t=>({
     title:t('将图块放回原坐标','Put each patch back in place'),
     controls:()=>range('ratio',t('遮挡比例','Mask ratio'),0,1,.05)+group('delta',t('可见区预测','Visible prediction'),[t('原值','Original'),'+1']),
     plot({ratio,delta}){
@@ -477,8 +477,8 @@ const registry = Object.create(null)
     caption:t('每个 16 × 16 图块为常量。遮挡位置预测为 1 加行、列下标。改变可见区的预测，检查损失是否变化。','Each 16 × 16 patch is constant. A hidden patch is predicted as one plus its row and column indices. Change visible predictions and check the loss.')
   }));
 
-  // Q100 · one-dimensional cross-section of three-dimensional points (x,0,0).
-  lab('Q100',{copy:1,permute:0,transform:0},t=>({
+  // E96 · one-dimensional cross-section of three-dimensional points (x,0,0).
+  lab('E96',{copy:1,permute:0,transform:0},t=>({
     title:t('重复点会移动质心吗？','Does a duplicate move the centroid?'),
     controls:()=>group('copy',t('副本','Copy'),[t('不添加','Omit'),t('计入','Count'),t('屏蔽','Mask')])+
       group('permute',t('行序','Order'),[t('原顺序','Original'),t('末行移到最前','Last row first')])+
@@ -821,7 +821,7 @@ Object.assign(registry,labs)
       render()
     }
   }
-  panel('Q04',{reply:0,hash:0},t=>({
+  panel('E01',{reply:0,hash:0},t=>({
     title:t('从偏移 4 接着写，还是重写？','Resume at offset 4 or start again?'),
     controls:group('reply',t('响应','Response'),['206 · 4–9','206 · 5–9','200','416'])+group('hash',t('完整文件摘要','Full digest'),[t('吻合','Match'),t('不吻合','Mismatch')]),
     draw:({reply,hash})=>{
@@ -841,7 +841,7 @@ Object.assign(registry,labs)
     },
     caption:t('固定请求 bytes=4-，总长为 10。绿色表示已有数据，紫色表示收到的数据。只有凑齐了整份内容才检查摘要。','The request is fixed at bytes=4- for a ten-byte object. Green marks stored bytes and violet marks incoming bytes. Check the digest only on a complete candidate.')
   }))
-  panel('Q20',{groups:1,rule:0},t=>({
+  panel('E21',{groups:1,rule:0},t=>({
     title:t('六个查询头各自读哪一组值？','Which values do the six query heads read?'),
     controls:group('groups',t('键值组数','KV groups'),['1','2','3','6'])+group('rule',t('分配','Assignment'),[t('连续分组','Contiguous'),t('取余对照','Modulo check')]),
     draw:({groups,rule})=>{
@@ -859,7 +859,7 @@ Object.assign(registry,labs)
     },
     caption:t('查询头从零编号。每组的值为常数，且每行至少有一个可见键。下排给出组号和常数值。','Heads start at zero. Each group has constant values and each row has at least one visible key. The lower boxes show group IDs and values.')
   }))
-  panel('Q29',{angle:90,adj:0},t=>({
+  panel('E28',{angle:90,adj:0},t=>({
     title:t('单位向量旋转后，哪个通道变化？','Where does the rotated basis vector land?'),
     controls:slider('angle',t('转角（度）','Angle in degrees'),0,360,15)+group('adj',t('配对','Pairing'),[t('前后半区','Split halves'),t('相邻对照','Adjacent check')]),
     draw:({angle,adj})=>{
@@ -879,7 +879,7 @@ Object.assign(registry,labs)
     },
     caption:t('给第一对直接指定角度，图中使用从零开始的通道下标。末两项不参与旋转。','The first pair receives the specified angle directly. Channel indices start at zero. The last two coordinates bypass rotation.')
   }))
-  panel('Q01',{cut:0,stop:0},t=>({
+  panel('E59',{cut:0,stop:0},t=>({
     title:t('续写从哪一列开始？','Where does the continuation start?'),
     controls:group('cut',t('截取起点','Slice at'),[t('整批宽度','Batch width'),t('有效长度','Valid length')])+group('stop',t('计算掩码','Build mask'),[t('按原长度','From lengths'),t('按编号对照','From IDs')]),
     draw:({cut,stop})=>{
@@ -894,7 +894,7 @@ Object.assign(registry,labs)
     },
     caption:t('表中 m 是输入掩码。斜纹表示左填充，橙线标出截取起点。固定两行各生成一个 7。','Here m is the input mask. Hatching denotes left padding. The orange edge marks the slice boundary. Both rows append a fixed 7.')
   }))
-  panel('K04',{count:5,capacity:3},t=>({
+  panel('E76',{count:5,capacity:3},t=>({
     title:t('沿绝对位置读出环形缓存','Reading a ring by absolute position'),
     controls:slider('count',t('累计写入','Writes'),0,9)+slider('capacity',t('容量','Capacity'),1,5),
     draw:({count,capacity})=>{
@@ -916,7 +916,7 @@ Object.assign(registry,labs)
     },
     caption:t('从 10 起每次加 10。调节容量会从头重放这组写入。读取不会增加计数。','Values increase by 10 from 10. Changing capacity replays the writes from the beginning. Reading never advances the counter.')
   }))
-  panel('Q37',{a:2,b:6,kv:1},t=>({
+  panel('E78',{a:2,b:6,kv:1},t=>({
     title:t('同一批请求需要多少缓存？','How much memory does this batch need?'),
     controls:slider('a',t('长度 A','Length A'),0,8)+slider('b',t('长度 B','Length B'),0,8)+group('kv',t('键值头数','KV heads'),['1','8','32']),
     draw:({a,b,kv})=>{
@@ -929,7 +929,7 @@ Object.assign(registry,labs)
     },
     caption:t('每格一个位置，× 表示已分配的填充槽，斜纹表示未分配。固定 32 层、32 个查询头、宽度 128 和半精度。','One cell per position. × marks allocated padding and hatching marks unallocated space. Hold 32 layers, 32 query heads, width 128 and half precision fixed.')
   }))
-  panel('Q51',{i:1,order:0,side:0},t=>({
+  panel('E89',{i:1,order:0,side:0},t=>({
     title:t('第二个图块的左上角在哪里？','Which pixel starts the second patch?'),
     controls:slider('i',t('序列下标','Sequence index'),0,5)+group('order',t('遍历','Order'),[t('行优先','Row first'),t('列优先对照','Column first')])+group('side',t('图像宽度','Width'),['6','5']),
     draw:({i,order,side})=>{
@@ -950,7 +950,7 @@ Object.assign(registry,labs)
     },
     caption:t('按行填入从 1 开始的整数。每块边长和步幅均为 2，偏置和位置向量全为零。','Fill rows with consecutive integers starting at 1. Patch side and stride are both 2. Bias and position vectors are zero.')
   }))
-  panel('V01',{mask:0,rule:0},t=>({
+  panel('E92',{mask:0,rule:0},t=>({
     title:t('真零和缺测分别落在哪一组？','Where do a real zero and a missing entry land?'),
     controls:group('mask',t('有效位','Flags'),['10111','00111','00110','00000'])+
       group('rule',t('分组','Grouping'),[t('按原位','By position'),t('先删除','Drop first'),t('忽略真零','Drop real zeros')]),
@@ -973,7 +973,7 @@ Object.assign(registry,labs)
     },
     caption:t('下标从零开始。斜纹格不计入分母。“先删除”和“忽略真零”用于复现错误。','Indices start at zero. Hatched cells do not count toward a denominator. The two discard rules reproduce errors.')
   }))
-  panel('Q09',{swap:0,wrong:0},t=>({
+  panel('E10',{swap:0,wrong:0},t=>({
     title:t('损失都相同，梯度落在哪一格？','Equal losses, different gradient locations'),
     controls:group('swap',t('行顺序','Row order'),['A / B','B / A',t('只留 B','B alone')])+group('wrong',t('监督','Supervision'),[t('只按标签','By labels'),t('误加 A','Also train A'),t('剔除 0','Exclude 0')]),
     draw:({swap,wrong})=>{
@@ -993,7 +993,7 @@ Object.assign(registry,labs)
     },
     caption:t('A 为 [1, 2]，B 为 [0]，填充值为 0。按位置做二分类，不移位。两类分数都为零，按有效目标取均值。','A is [1, 2], B is [0] and padding is zero. Classify at each position without shifting. Both logits are zero. Average over valid targets.')
   }))
-  panel('Q17',{pad:0,block:0},t=>({
+  panel('E16',{pad:0,block:0},t=>({
     title:t('屏蔽一列和屏蔽一行有什么差别？','Blocking a column versus blocking a row'),
     controls:group('pad',t('填充标记','Padding'),['101','100','001','000','111'])+group('block',t('填充查询','Padded queries'),[t('保留','Keep'),t('屏蔽','Block')]),
     draw:({pad,block})=>{
@@ -1011,7 +1011,7 @@ Object.assign(registry,labs)
     },
     caption:t('行对应查询，列对应键。1 表示禁止，0 表示可见。上三角、键填充与可选查询填充按逻辑或合并。','Rows are queries and columns are keys. One means blocked, zero visible. Combine future positions, padded keys and optional padded queries using OR.')
   }))
-  panel('Q26',{k:3,mode:0},t=>({
+  panel('E46',{k:3,mode:0},t=>({
     title:t('七层网络在哪里切开？','Where should seven layers be split?'),
     controls:slider('k',t('请求段数','Requested segments'),1,9)+group('mode',t('检查对象','Inspect'),[t('激活量','Activations'),t('状态副作用','State changes')]),
     draw:({k,mode})=>{
@@ -1037,7 +1037,7 @@ Object.assign(registry,labs)
     },
     caption:t('假设每层激活量相近，柱高仅用于比较分段选择。状态分支采用批输入 1、3，更新系数为 0.5。','The bars estimate relative costs for similar activation sizes. The state example uses inputs 1 and 3 and an update coefficient of 0.5.')
   }))
-  panel('Q42',{n:3,a:4},t=>({
+  panel('E13',{n:3,a:4},t=>({
     title:t('为什么两份困惑度不能直接平均？','Why do the two perplexities not average?'),
     controls:slider('n',t('文档 B 的目标数','Targets in B'),0,7)+slider('a',t('文档 A 的信息量（比特）','Bits in A'),0,6),
     draw:({n,a})=>{
@@ -1052,7 +1052,7 @@ Object.assign(registry,labs)
     },
     caption:t('A 只有一个目标。B 的每项信息量为零。按有效目标平均负对数概率，再取指数。','A has one target. Each target in B contributes zero bits. Average the negative log probabilities over valid targets, then exponentiate.')
   }))
-  panel('Q88',{q:10,budget:0},t=>({
+  panel('E83',{q:10,budget:0},t=>({
     title:t('一次通过校准，换个查询还成立吗？','Does pruning pass on a different query?'),
     controls:slider('q',t('查询 q','Query q'),-10,10)+group('budget',t('误差上限','Error limit'),['0.01','1','1.01','2']),
     draw:({q,budget})=>{
@@ -1305,7 +1305,7 @@ T44:(root,en)=>{
  }
  root.querySelector('button').onclick=()=>{g.checked=start.checked=true;draw()};g.onchange=start.onchange=draw;draw()
 },
-Q23:(root,en)=>{
+E26:(root,en)=>{
  const {t,fmt,$,row,tile,ctl,ck,mount,note}=experimentKit(root,en)
 mount(t('前缀会跟着末词变吗？','Can a suffix change the prefix?'),ck('flip',t('翻转最后一行','Flip final row'),true)+ck('unsafe',t('用全允许表替换因果表','Replace causal mask with all ones')),({flip,unsafe})=>{
   const z=1/Math.sqrt(1.00001), x=[1,1,flip?-1:1], v=x.map(a=>a*z);
@@ -1317,7 +1317,7 @@ mount(t('前缀会跟着末词变吗？','Can a suffix change the prefix?'),ck('
    note(t('前两行相对未翻转时的最大变化','Largest prefix change from unflipped input')+'　<strong>'+fmt(delta)+'</strong> · '+(delta>1e-5?t('第三列分到了权重。','Column 3 received weight.'):t('保持翻转，切换许可规则。','Keep the last row flipped and switch the rule.')),delta>1e-5)
 })
 },
-Q30:(root,en)=>{
+E29:(root,en)=>{
  const {t,fmt,$,row,tile,ctl,ck,mount,note}=experimentKit(root,en)
 mount(t('续写时的两个起点','Two offsets for continuation'),ctl('a',t('请求 A','Request A'),0,9,3)+ctl('b',t('请求 B','Request B'),0,9,7)+ck('again',t('错误地再转一次','Rotate twice by mistake')),({a,b,again})=>{
   const bars=(start,name)=>row(name,Array.from({length:9},(_,j)=>tile(j,j===start||j===start+1?1:0)));
@@ -1333,7 +1333,7 @@ mount(t('续写时的两个起点','Two offsets for continuation'),ctl('a',t('�
     note(t('每条请求的第一个新词。金色为正确角度，紫色为实际角度。','First new token per request. Gold shows the expected angle, purple the applied angle.')+' A = ['+fmt(Math.cos(a*(again?2:1)))+', '+fmt(Math.sin(a*(again?2:1)))+']',again))
 })
 },
-Q32:(root,en)=>{
+E32:(root,en)=>{
  const {t,fmt,$,row,tile,ctl,ck,mount,note}=experimentKit(root,en)
 mount(t('第 4 行读取六个键','Row 4 reads six keys'),ctl('h',t('头编号 h','Head h'),0,3,0)+ctl('boost',t('第 0 列内容优势','Content boost at 0'),0,2,0,.25)+ck('old',t('旧式符号','Legacy sign'))+ck('future',t('关闭因果遮罩','Remove causality')),({h,boost,old,future})=>{
   const m=2**(-2*(h+1)), bias=[0,1,2,3,4,5].map(j=>-m*(old?j-4:Math.abs(j-4)));
@@ -1344,7 +1344,7 @@ mount(t('第 4 行读取六个键','Row 4 reads six keys'),ctl('h',t('头编号 
    note('m = '+m+' · '+(future?t('未来列的分数 1000 压倒了其他列。','The future score of 1000 dominates.'):('P(0) / P(4) = <strong>'+fmt(Math.exp(z[0]-z[4]))+'</strong>')),old||future)
 })
 },
-Q57:(root,en)=>{
+E98:(root,en)=>{
  const {t,fmt,$,row,tile,ctl,ck,mount,note}=experimentKit(root,en)
 mount(t('图块能改写哪一行？','Which rows can the patches change?'),ctl('gate',t('门值','Gate'),-.5,1,.2,.1)+ck('a',t('样本 A 首块可见','A can read patch 1'),true)+ck('b',t('样本 B 首块可见','B can read patch 1')),({gate,a,b})=>{
   const show=(ok,n)=>row((n?'B':'A')+t(' · 图块',' · Patches'),[0,1,2,3,4].map(j=>tile(ok&&j===0?'2':'×',ok&&j===0?1:0,!ok||j>0)))+
@@ -1353,7 +1353,7 @@ mount(t('图块能改写哪一行？','Which rows can the patches change?'),ctl(
   return show(a,0)+show(b,1)+note(t('每词增量','Increment per token')+'　A = <strong>'+fmt(a?2*gate:0)+'</strong>　B = <strong>'+fmt(b?2*gate:0)+'</strong> · '+(gate===0?t('零门会掩盖无效的遮罩。','A zero gate can hide a mask error.'):t('每个样本只有一份图块许可表。','All tokens in a sample share patch permissions.')))
 })
 },
-Q84:(root,en)=>{
+E79:(root,en)=>{
  const {t,fmt,$,row,tile,ctl,ck,mount,note}=experimentKit(root,en)
 mount(t('两个半字节拼成一个字节','Pack two nibbles per byte'),ctl('v',t('第 3 个值','Third value'),-7,7,4.2,.1)+ck('old',t('写入偏移改成 +7','Write with a +7 offset'))+ck('readOld',t('读取偏移改成 −7','Read with a −7 offset')),({v,old,readOld})=>{
   const rounded=v%1===0.5||v%1===-.5?2*Math.round(v/2):Math.round(v);
@@ -1366,7 +1366,7 @@ mount(t('两个半字节拼成一个字节','Pack two nibbles per byte'),ctl('v'
     note(old===readOld?t('编解码约定相同。阴影通道为补位，不进入输出。','Offsets agree. Discard the shaded padding channel.'):t('偏移不一致。三个通道的误差都是 ','Offsets disagree. Each channel is off by ')+(dec[0]-q[0]),old!==readOld)
 })
 },
-Q94:(root,en)=>{
+E72:(root,en)=>{
  const {t,fmt,$,row,tile,ctl,ck,mount,note}=experimentKit(root,en)
 let mu=3, trace=[];
 mount(t('点选一个允许抽取的词','Choose an eligible token'),'',()=>{

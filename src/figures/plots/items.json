@@ -595,610 +595,610 @@
   "en": "Weight by valid shifted targets"
  },
  {
-  "id": "K01",
-  "key": "K01",
+  "id": "E74",
+  "key": "E74",
   "section": null,
   "zh": "回退后交换两行",
   "en": "Swap both rows after rollback"
  },
  {
-  "id": "K02",
-  "key": "K02",
+  "id": "E73",
+  "key": "E73",
   "section": null,
   "zh": "投影次数比较",
   "en": "Projection count"
  },
  {
-  "id": "K03",
-  "key": "K03",
+  "id": "E75",
+  "key": "E75",
   "section": null,
   "zh": "请求和缓存使用同一个索引",
   "en": "Reorder requests and KV together"
  },
  {
-  "id": "Q02",
-  "key": "Q02",
+  "id": "E04",
+  "key": "E04",
   "section": null,
   "zh": "旧编号不能移动",
   "en": "Preserve all old IDs"
  },
  {
-  "id": "Q03",
-  "key": "Q03",
+  "id": "E02",
+  "key": "E02",
   "section": null,
   "zh": "按张量计算纯权重大小",
   "en": "Raw parameter storage"
  },
  {
-  "id": "Q05",
-  "key": "Q05",
+  "id": "E03",
+  "key": "E03",
   "section": null,
   "zh": "对齐两端后做线性插值",
   "en": "Interpolate with fixed endpoints"
  },
  {
-  "id": "Q06",
-  "key": "Q06",
+  "id": "E12",
+  "key": "E12",
   "section": null,
   "zh": "第一项回答由谁预测？",
   "en": "Who predicts the first answer token?"
  },
  {
-  "id": "Q07",
-  "key": "Q07",
+  "id": "E45",
+  "key": "E45",
   "section": null,
   "zh": "先累积，再按范数裁剪",
   "en": "Clip the averaged gradient"
  },
  {
-  "id": "Q08",
-  "key": "Q08",
+  "id": "E53",
+  "key": "E53",
   "section": null,
   "zh": "每秒处理多少个有效词元？",
   "en": "Useful throughput"
  },
  {
-  "id": "Q09",
-  "key": "Q09",
+  "id": "E10",
+  "key": "E10",
   "section": null,
   "zh": "词元为零，标签需要屏蔽吗？",
   "en": "Does token zero need a mask?"
  },
  {
-  "id": "Q10",
-  "key": "Q10",
+  "id": "E11",
+  "key": "E11",
   "section": null,
   "zh": "每块能放多少实际内容？",
   "en": "How much of each block is content?"
  },
  {
-  "id": "Q101",
-  "key": "Q101",
+  "id": "E109",
+  "key": "E109",
   "section": null,
   "zh": "倒放会改变运动方向",
   "en": "Reversing the clip changes motion"
  },
  {
-  "id": "Q102",
-  "key": "Q102",
+  "id": "E102",
+  "key": "E102",
   "section": null,
   "zh": "每个非空模态先分一个位置",
   "en": "Reserve one slot per active modality"
  },
  {
-  "id": "Q103",
-  "key": "Q103",
+  "id": "E88",
+  "key": "E88",
   "section": null,
   "zh": "两条正确图注都排在第二名",
   "en": "Both positives rank second"
  },
  {
-  "id": "Q104",
-  "key": "Q104",
+  "id": "E103",
+  "key": "E103",
   "section": null,
   "zh": "混合两条低秩分支",
   "en": "Mix the adapter outputs"
  },
  {
-  "id": "Q11",
-  "key": "Q11",
+  "id": "E61",
+  "key": "E61",
   "section": null,
   "zh": "等待停止序列的后半段",
   "en": "Hold back a possible stop prefix"
  },
  {
-  "id": "Q12",
-  "key": "Q12",
+  "id": "E60",
+  "key": "E60",
   "section": null,
   "zh": "先按长度组批，再还原顺序",
   "en": "Batch by length and restore request order"
  },
  {
-  "id": "Q13",
-  "key": "Q13",
+  "id": "E62",
+  "key": "E62",
   "section": null,
   "zh": "截短上下文时为什么要重建？",
   "en": "Why rebuild after truncation?"
  },
  {
-  "id": "Q14",
-  "key": "Q14",
+  "id": "E63",
+  "key": "E63",
   "section": null,
   "zh": "相同种子重放同一串抽样",
   "en": "Repeat a seeded draw"
  },
  {
-  "id": "Q16",
-  "key": "Q16",
+  "id": "E18",
+  "key": "E18",
   "section": null,
   "zh": "各头分别计算，沿特征轴拼接",
   "en": "Compute separately, concatenate features"
  },
  {
-  "id": "Q17",
-  "key": "Q17",
+  "id": "E16",
+  "key": "E16",
   "section": null,
   "zh": "因果约束与填充约束取并集",
   "en": "Combine causal and padding exclusions"
  },
  {
-  "id": "Q18",
-  "key": "Q18",
+  "id": "E15",
+  "key": "E15",
   "section": null,
   "zh": "同时平移两项，概率会变吗？",
   "en": "Does a shared offset change softmax?"
  },
  {
-  "id": "Q19",
-  "key": "Q19",
+  "id": "E20",
+  "key": "E20",
   "section": null,
   "zh": "同一组键值，不同的查询",
   "en": "Two queries share the same keys and values"
  },
  {
-  "id": "Q21",
-  "key": "Q21",
+  "id": "E22",
+  "key": "E22",
   "section": null,
   "zh": "两次丢弃的保留率均为一半",
   "en": "Two independent masks at p = 0.5"
  },
  {
-  "id": "Q24",
-  "key": "Q24",
+  "id": "E27",
+  "key": "E27",
   "section": null,
   "zh": "原文和译文各有一张可见表",
   "en": "Source and target use different masks"
  },
  {
-  "id": "Q25",
-  "key": "Q25",
+  "id": "E24",
+  "key": "E24",
   "section": null,
   "zh": "均方根与增益分开看",
   "en": "Separate RMS and gain"
  },
  {
-  "id": "Q26",
-  "key": "Q26",
+  "id": "E46",
+  "key": "E46",
   "section": null,
   "zh": "四次连续平方",
   "en": "Four successive squarings"
  },
  {
-  "id": "Q27",
-  "key": "Q27",
+  "id": "E19",
+  "key": "E19",
   "section": null,
   "zh": "拼接后需要多宽的输出投影？",
   "en": "How wide is the output projection?"
  },
  {
-  "id": "Q28",
-  "key": "Q28",
+  "id": "E25",
+  "key": "E25",
   "section": null,
   "zh": "在三种位置插入归一化",
   "en": "Move normalization around the residual"
  },
  {
-  "id": "Q31",
-  "key": "Q31",
+  "id": "E31",
+  "key": "E31",
   "section": null,
   "zh": "越过训练窗口后，频率如何变？",
   "en": "Frequencies beyond the training window"
  },
  {
-  "id": "Q33",
-  "key": "Q33",
+  "id": "E33",
+  "key": "E33",
   "section": null,
   "zh": "位置表如何广播到两个头？",
   "en": "Broadcast angles to two heads"
  },
  {
-  "id": "Q36",
-  "key": "Q36",
+  "id": "E77",
+  "key": "E77",
   "section": null,
   "zh": "从逻辑位置找到物理页和槽位",
   "en": "Translate a logical position"
  },
  {
-  "id": "Q39",
-  "key": "Q39",
+  "id": "E65",
+  "key": "E65",
   "section": null,
   "zh": "三个策略独立应用",
   "en": "Three alternative penalties"
  },
  {
-  "id": "Q40",
-  "key": "Q40",
+  "id": "E66",
+  "key": "E66",
   "section": null,
   "zh": "比较长度归一化后的分数",
   "en": "Length-normalized path scores"
  },
  {
-  "id": "Q41",
-  "key": "Q41",
+  "id": "E68",
+  "key": "E68",
   "section": null,
   "zh": "先按格式屏蔽，再选最大值",
   "en": "Mask before taking the maximum"
  },
  {
-  "id": "Q42",
-  "key": "Q42",
+  "id": "E13",
+  "key": "E13",
   "section": null,
   "zh": "忽略项如何影响困惑度？",
   "en": "Which tokens count toward perplexity?"
  },
  {
-  "id": "Q43",
-  "key": "Q43",
+  "id": "E47",
+  "key": "E47",
   "section": null,
   "zh": "反缩放和裁剪的顺序",
   "en": "Unscale before clipping"
  },
  {
-  "id": "Q44",
-  "key": "Q44",
+  "id": "E54",
+  "key": "E54",
   "section": null,
   "zh": "中断后能否凑齐四批梯度？",
   "en": "Can the restored accumulator finish its group?"
  },
  {
-  "id": "Q45",
-  "key": "Q45",
+  "id": "E49",
+  "key": "E49",
   "section": null,
   "zh": "先归约，再做第一次 Adam 更新",
   "en": "Average before the first Adam step"
  },
  {
-  "id": "Q46",
-  "key": "Q46",
+  "id": "E50",
+  "key": "E50",
   "section": null,
   "zh": "拼回矩阵后再投影",
   "en": "Gather the rows before projection"
  },
  {
-  "id": "Q47",
-  "key": "Q47",
+  "id": "E55",
+  "key": "E55",
   "section": null,
   "zh": "未发布的候选版本不可见",
   "en": "A staged file is not a committed version"
  },
  {
-  "id": "Q48",
-  "key": "Q48",
+  "id": "E56",
+  "key": "E56",
   "section": null,
   "zh": "哪些状态属于同一次更新？",
   "en": "Which states share one update?"
  },
  {
-  "id": "Q49",
-  "key": "Q49",
+  "id": "E57",
+  "key": "E57",
   "section": null,
   "zh": "从最近的兼容版本恢复",
   "en": "Recover the newest compatible checkpoint"
  },
  {
-  "id": "Q50",
-  "key": "Q50",
+  "id": "E52",
+  "key": "E52",
   "section": null,
   "zh": "样本数分别为 1 和 9",
   "en": "Uneven batches of 1 and 9"
  },
  {
-  "id": "Q52",
-  "key": "Q52",
+  "id": "E85",
+  "key": "E85",
   "section": null,
   "zh": "正例的列号从哪里开始？",
   "en": "Where do the positive columns begin?"
  },
  {
-  "id": "Q53",
-  "key": "Q53",
+  "id": "E90",
+  "key": "E90",
   "section": null,
   "zh": "门控改变投影强度",
   "en": "Gates scale the projection"
  },
  {
-  "id": "Q54",
-  "key": "Q54",
+  "id": "E91",
+  "key": "E91",
   "section": null,
   "zh": "图块不计损失，仍可被读取",
   "en": "Ignored for loss, visible in attention"
  },
  {
-  "id": "Q55",
-  "key": "Q55",
+  "id": "E86",
+  "key": "E86",
   "section": null,
   "zh": "同一张图有几条正确图注？",
   "en": "How many captions match the image?"
  },
  {
-  "id": "Q56",
-  "key": "Q56",
+  "id": "E97",
+  "key": "E97",
   "section": null,
   "zh": "把视觉向量插入文本",
   "en": "Insert the visual vector"
  },
  {
-  "id": "Q58",
-  "key": "Q58",
+  "id": "E99",
+  "key": "E99",
   "section": null,
   "zh": "同一张图，两条查询各读到什么？",
   "en": "Two queries over the same patches"
  },
  {
-  "id": "Q59",
-  "key": "Q59",
+  "id": "E100",
+  "key": "E100",
   "section": null,
   "zh": "潜向量如何逐轮更新？",
   "en": "How do latent states evolve?"
  },
  {
-  "id": "Q60",
-  "key": "Q60",
+  "id": "E101",
+  "key": "E101",
   "section": null,
   "zh": "两张图各有一对起止标记",
   "en": "Two images and their delimiters"
  },
  {
-  "id": "Q61",
-  "key": "Q61",
+  "id": "E104",
+  "key": "E104",
   "section": null,
   "zh": "短视频中哪些帧是补位？",
   "en": "Which frames are padding?"
  },
  {
-  "id": "Q62",
-  "key": "Q62",
+  "id": "E105",
+  "key": "E105",
   "section": null,
   "zh": "按原顺序装入完整帧",
   "en": "Keep frames intact"
  },
  {
-  "id": "Q63",
-  "key": "Q63",
+  "id": "E106",
+  "key": "E106",
   "section": null,
   "zh": "五帧不能整除时怎么分组？",
   "en": "Pool five frames without dropping the tail"
  },
  {
-  "id": "Q64",
-  "key": "Q64",
+  "id": "E107",
+  "key": "E107",
   "section": null,
   "zh": "保留占位行以免错配",
   "en": "Preserve row alignment"
  },
  {
-  "id": "Q65",
-  "key": "Q65",
+  "id": "E05",
+  "key": "E05",
   "section": null,
   "zh": "按累计权重选择数据源",
   "en": "Choose by cumulative mass"
  },
  {
-  "id": "Q66",
-  "key": "Q66",
+  "id": "E06",
+  "key": "E06",
   "section": null,
   "zh": "保留第一批的历史",
   "en": "Retain batch history"
  },
  {
-  "id": "Q67",
-  "key": "Q67",
+  "id": "E07",
+  "key": "E07",
   "section": null,
   "zh": "阈值包含等号",
   "en": "Inclusive threshold"
  },
  {
-  "id": "Q68",
-  "key": "Q68",
+  "id": "E09",
+  "key": "E09",
   "section": null,
   "zh": "拼接文档后谁能看见谁？",
   "en": "Visibility across a document boundary"
  },
  {
-  "id": "Q69",
-  "key": "Q69",
+  "id": "E08",
+  "key": "E08",
   "section": null,
   "zh": "优先处理隔离规则",
   "en": "Quarantine has priority"
  },
  {
-  "id": "Q70",
-  "key": "Q70",
+  "id": "E17",
+  "key": "E17",
   "section": null,
   "zh": "改变未来，检查前两行",
   "en": "Change the future and watch the first two rows"
  },
  {
-  "id": "Q71",
-  "key": "Q71",
+  "id": "E30",
+  "key": "E30",
   "section": null,
   "zh": "接缝处的方向能否对齐？",
   "en": "Do the rotations agree across the split?"
  },
  {
-  "id": "Q72",
-  "key": "Q72",
+  "id": "E58",
+  "key": "E58",
   "section": null,
   "zh": "恢复从提交游标开始",
   "en": "Restart at the committed cursor"
  },
  {
-  "id": "Q73",
-  "key": "Q73",
+  "id": "E51",
+  "key": "E51",
   "section": null,
   "zh": "找出首个分歧",
   "en": "First mismatched collective"
  },
  {
-  "id": "Q74",
-  "key": "Q74",
+  "id": "E48",
+  "key": "E48",
   "section": null,
   "zh": "这一轮能否安全更新？",
   "en": "Can this step update the weight?"
  },
  {
-  "id": "Q75",
-  "key": "Q75",
+  "id": "E37",
+  "key": "E37",
   "section": null,
   "zh": "哪些通道会改变？",
   "en": "Which channels rotate?"
  },
  {
-  "id": "Q76",
-  "key": "Q76",
+  "id": "E38",
+  "key": "E38",
   "section": null,
   "zh": "半精度会把两个角度合并吗？",
   "en": "Can FP16 merge neighboring angles?"
  },
  {
-  "id": "Q77",
-  "key": "Q77",
+  "id": "E39",
+  "key": "E39",
   "section": null,
   "zh": "位置命中和按需扩容",
   "en": "Cache hits and table growth"
  },
  {
-  "id": "Q78",
-  "key": "Q78",
+  "id": "E40",
+  "key": "E40",
   "section": null,
   "zh": "反向传播把梯度转回去",
   "en": "Rotate the gradient back"
  },
  {
-  "id": "Q79",
-  "key": "Q79",
+  "id": "E41",
+  "key": "E41",
   "section": null,
   "zh": "旋转后，每两个头仍共用一个键",
   "en": "A rotated key is still shared by two heads"
  },
  {
-  "id": "Q80",
-  "key": "Q80",
+  "id": "E42",
+  "key": "E42",
   "section": null,
   "zh": "重复编号也要按原序返回",
   "en": "Preserve repeated indices and order"
  },
  {
-  "id": "Q81",
-  "key": "Q81",
+  "id": "E36",
+  "key": "E36",
   "section": null,
   "zh": "前缀边界只改变可见性",
   "en": "Only visibility changes at the prefix boundary"
  },
  {
-  "id": "Q82",
-  "key": "Q82",
+  "id": "E43",
+  "key": "E43",
   "section": null,
   "zh": "缩放对两组角度的影响",
   "en": "Scaling changes the two angles differently"
  },
  {
-  "id": "Q83",
-  "key": "Q83",
+  "id": "E44",
+  "key": "E44",
   "section": null,
   "zh": "先核对输出，再计算吞吐量",
   "en": "Check the output before measuring throughput"
  },
  {
-  "id": "Q86",
-  "key": "Q86",
+  "id": "E81",
+  "key": "E81",
   "section": null,
   "zh": "同一份日志，三种淘汰选择",
   "en": "Three eviction policies on one trace"
  },
  {
-  "id": "Q87",
-  "key": "Q87",
+  "id": "E82",
+  "key": "E82",
   "section": null,
   "zh": "最后一个引用消失前保留公共前缀",
   "en": "Retain a prefix while referenced"
  },
  {
-  "id": "Q88",
-  "key": "Q88",
+  "id": "E83",
+  "key": "E83",
   "section": null,
   "zh": "小权重也可能有很大贡献",
   "en": "A small weight can still matter"
  },
  {
-  "id": "Q89",
-  "key": "Q89",
+  "id": "E84",
+  "key": "E84",
   "section": null,
   "zh": "保留前两个位置并合并窗口与步长",
   "en": "Keep two global slots, a window and strided keys"
  },
  {
-  "id": "Q90",
-  "key": "Q90",
+  "id": "E67",
+  "key": "E67",
   "section": null,
   "zh": "第一组选中 0，第二组会改选吗？",
   "en": "Does the second group change its pick?"
  },
  {
-  "id": "Q91",
-  "key": "Q91",
+  "id": "E70",
+  "key": "E70",
   "section": null,
   "zh": "草稿给出候选 0",
   "en": "Draft proposes token 0"
  },
  {
-  "id": "Q92",
-  "key": "Q92",
+  "id": "E71",
+  "key": "E71",
   "section": null,
   "zh": "改变条件引导强度",
   "en": "Change guidance strength"
  },
  {
-  "id": "Q93",
-  "key": "Q93",
+  "id": "E69",
+  "key": "E69",
   "section": null,
   "zh": "空格也属于前缀",
   "en": "Leading space belongs to the prefix"
  },
  {
-  "id": "Q95",
-  "key": "Q95",
+  "id": "E93",
+  "key": "E93",
   "section": null,
   "zh": "零号词也占一个位置",
   "en": "Token zero occupies a real slot"
  },
  {
-  "id": "Q96",
-  "key": "Q96",
+  "id": "E94",
+  "key": "E94",
   "section": null,
   "zh": "同一位置在不同尺度上如何对齐？",
   "en": "Align and fuse matching regions"
  },
  {
-  "id": "Q97",
-  "key": "Q97",
+  "id": "E87",
+  "key": "E87",
   "section": null,
   "zh": "固定每词损失，改变分母",
   "en": "Change the denominator at fixed token loss"
  },
  {
-  "id": "Q99",
-  "key": "Q99",
+  "id": "E108",
+  "key": "E108",
   "section": null,
   "zh": "把最后一帧推迟一毫秒",
   "en": "Delay the last frame by one millisecond"
