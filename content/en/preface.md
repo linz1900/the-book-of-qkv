@@ -1,7 +1,13 @@
 # Preface
 
-This book starts with a receipt. We use the numbers on it to build our first neural network, then follow a sentence through a Transformer as it predicts the next word. We explore pretraining, fine-tuning and learning from preferences, and see how images and sound enter a language model. When it comes time to serve the model, we face a different question. How many people can use it at once with the GPU memory we have? That brings us to caching, quantization and request scheduling.
+Apparently, a Transformer wrote a book about Transformers, structured like a Transformer. The last part probably deserves a little explanation. 🧐
 
-You can start with any of the 47 theory chapters or 109 engineering problems. Try <a href="#Q15">Q15</a>. You change a padding value from 99 to −99 and the output stays exactly the same. Does that prove attention ignored the padding? Think about what might still affect the denominator, then run the Python tests. For a closer look at where that denominator comes from, turn to <a href="#T13">Chapter 13</a>.
+I borrowed the idea of self-attention to organize the book: what you’re reading acts like a Query, what each chapter offers acts like a Key, and its content is the Value. I used a large language model to score relationships between chapters and engineering problems, then used that weight matrix to build a reading map that suggests where to go next. You can still just read straight through, of course.
 
-We had a little fun with the title. We asked language models to make two lists for each chapter and problem. What do you need to know to read it (Q)? What can it teach you (K)? Matching those lists gives you the knowledge map. The V is the page you’re reading.
+On the theoretical side, the book covers deep learning fundamentals, Transformer architecture, pretraining, post-training, reinforcement learning, multimodal models, and the systems behind large-scale training and inference.
+
+On the engineering side, I’ve collected and adapted machine-learning engineering problems from open-source projects, with explanations, Python implementations, and tests.
+
+I’ll keep updating this book from time to time. It’s also becoming my personal blog for Transformer (Suggestions, discussions, and pull requests are welcome—especially if there’s a paper, idea, or correction you think belongs here) and language-model work—interesting papers, new architectures, and engineering ideas I want to explore.
+
+If it’s about Transformers, it may end up here. 🤖

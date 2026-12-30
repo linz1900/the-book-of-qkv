@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import assert from 'node:assert/strict'
 import {gunzipSync} from 'node:zlib'
+import {publish} from './pages.mjs'
 import vm from 'node:vm'
 const page=fs.readFileSync('dist/index.html','utf8')
 assert(!/<(?:script|iframe|img)\b[^>]*\bsrc=["'](?!data:)|<link[^>]*href=["'](?!data:)|url\(["']?https?:/i.test(page),'The standalone reader has a remote dependency')
@@ -16,4 +17,5 @@ for(const id of Object.keys(db.ranked)){
 }
 fs.mkdirSync('output',{recursive:true})
 fs.copyFileSync('dist/index.html','output/The-Book-of-QKV.html')
+publish(page,db,encoded)
 console.log('Verified offline export:',db.catalog.length,'nodes,',db.gallery.en.length,'figures')

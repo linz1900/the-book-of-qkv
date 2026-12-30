@@ -4,7 +4,7 @@ An interactive guide to language models, from a first neural network to training
 
 ## 阅读和构建
 
-直接打开 `dist/index.html` 即可离线阅读。正文、公式、字形、程序、图形和检索数据都在同一份 HTML 中。外部参考资料的原站需要联网。交互图使用本地 JavaScript 计算或读取注明来源的运行记录。完整 Python 程序和测试可下载后在自己的环境执行。
+直接打开 `output/The-Book-of-QKV.html` 即可离线阅读。正文、公式、字形、程序、图形和检索数据都在同一份 HTML 中。外部参考资料的原站需要联网。交互图使用本地 JavaScript 计算或读取注明来源的运行记录。完整 Python 程序和测试可下载后在自己的环境执行。
 
 使用 Node.js 24 和 npm，从本目录执行以下命令。
 
@@ -14,7 +14,7 @@ npm run build
 npm test
 ```
 
-构建同时写出 `dist/index.html` 和 `output/The-Book-of-QKV.html`，两者逐字节相同。`npm run dev` 启动本地开发，修改正文、数据、图解或静态脚本后重新运行开发命令或构建。仓库不需要提交 node_modules、dist 和 output。
+线上版需通过 HTTP 提供整个 `dist/` 目录。首页内含前言和第一章，后续章节按需加载，首次全文检索读取全书数据。`npm run dev` 启动本地开发，修改正文、数据、图解或静态脚本后重新运行开发命令或构建。仓库不需要提交 node_modules、dist 和 output。
 
 全书共有 47 章理论和 109 个工程节点。按 / 或 Ctrl+K 检索，按 Esc 退出。目录按教学顺序编排。示例链接为 `#/zh/T12/fig-nine-4`、`#/en/Q15/implementation`。锚点在仓库子路径下仍然有效。每章的配套下载包含代码、测试和适用的署名。浏览器中的实验结果不会修改原始记录。
 
@@ -30,7 +30,7 @@ npm test
 | `src/figures/` | 首章五个定制交互、Transformer 九幅联动图、53 个专题实验和 174 个参数图。 |
 | `src/read.js`、`src/graph.js` | 双语路由、搜索、阅读位置和章节关系图。每次只挂载当前章。 |
 | `tools/pack.mjs`、`tools/offline.mjs` | 资源打包、内容完整性检查、离线导出与关系图连通性验证。 |
-| `verification/` | 验证记录。manuscript-original.sha256 只适用于原书稿，当前文件清单见根目录 SHA256SUMS.txt。 |
+| `verification/` | 验证记录。manuscript-original.sha256 只适用于原书稿，根目录 SHA256SUMS.txt 对应优化前的原始 v4 压缩包。 |
 
 ## 章节之间的关系
 
@@ -61,9 +61,9 @@ python verify.py --all
 
 ## English
 
-Open `dist/index.html` in a JavaScript-enabled browser for the complete bilingual edition. No server or CDN is needed. Only links to external sources require a connection. The figures run locally. Python examples run separately on your machine.
+Open `output/The-Book-of-QKV.html` in a JavaScript-enabled browser for the complete bilingual edition. No server or CDN is needed. Only links to external sources require a connection. The figures run locally. Python examples run separately on your machine.
 
-With Node 24, run `npm ci`, `npm run build` and `npm test`. The build produces an identical single-file copy under `output/`. The reader uses language-aware fragment routes, so deployment under a GitHub Pages project path requires no URL rewrite. Set Pages to GitHub Actions. Pull requests build and validate the book. The main branch deploys to Pages.
+With Node 24, run `npm ci`, `npm run build` and `npm test`. Serve all of `dist/` over HTTP. The web reader loads chapters on demand and fetches the full corpus for search. The standalone file in `output/` embeds all data and fonts. The reader uses language-aware fragment routes, so deployment under a GitHub Pages project path requires no URL rewrite. Set Pages to GitHub Actions. Pull requests build and validate the book. The main branch deploys to Pages.
 
 Open the map and choose **Weights → Download defaults** to save the Q and K vectors. Edit a copy, then choose **Load JSON**. The data stays in this tab until you reset or reload. The map compares whole chapters and problems. It stays fixed as you scroll. Set Top-K to any integer from 1 to 10. The reader shows up to that many qualifying links, defaults to 5, and retains the setting across pages and languages until reload.
 

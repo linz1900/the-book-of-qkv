@@ -87,7 +87,8 @@ for(const lang of ['en','zh']){
  if(lang==='zh')assert.deepEqual(figureKeys,db.gallery.en.map(x=>x.id+'/'+x.anchor),'Check figure pairing')
 }
 assert.deepEqual(metadata.zh,metadata.en)
-for(const lang of ['en','zh'])assert(db.articles[lang].preface.includes('Q15')&&db.articles[lang].preface.includes('T13'))
+assert(db.articles.zh.preface.includes('Q15')&&db.articles.zh.preface.includes('T13'))
+assert(['Apparently, a Transformer','self-attention','Query','Key','Value','🤖'].every(s=>db.articles.en.preface.includes(s)))
 fs.mkdirSync('.book',{recursive:true})
 fs.writeFileSync('.book/db.txt',gzipSync(JSON.stringify(db),{level:9,mtime:0}).toString('base64'))
 const js=await build({stdin:{contents:"import {rankBook,explainLink} from './src/ranking.js';window.rankBook=rankBook;window.explainLink=explainLink;import {gunzipSync,strFromU8,strToU8,zipSync} from 'fflate';window.bin={gunzipSync,strFromU8,strToU8,zipSync}",resolveDir:process.cwd()},bundle:true,minify:true,write:false})

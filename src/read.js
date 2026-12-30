@@ -233,15 +233,41 @@ function resolve(raw){
  if(!['zh','en'].includes(lang))lang='en'
  return {id,lang,anchor:anchor||''}
 }
-function go(raw,write=true){
+const requests=new Map()
+function fetchPart(path){
+ if(!requests.has(path))requests.set(path,fetch(path).then(async response=>{
+  if(!response.ok)throw Error(response.status)
+  return JSON.parse(bin.strFromU8(bin.gunzipSync(new Uint8Array(await response.arrayBuffer()))))
+ }).finally(()=>requests.delete(path)))
+ return requests.get(path)
+}
+let navigation=0
+async function go(raw,write=true){
+ const current=++navigation
  const {id,lang,anchor}=resolve(raw)
  const page=id==='preface'?'T01':id
+ if(db.articles.en[page]===null){
+  try{
+   const part=await fetchPart(db.chunks[page])
+   db.articles.en[page]=part.en
+   db.articles.zh[page]=part.zh
+   Object.assign(db.files,part.files)
+  }catch{
+   if(current===navigation)alert(t('章节加载失败，请重试。','Chapter could not load. Please retry.'))
+   return
+  }
+  if(current!==navigation)return
+ }
  const hash=route(id,anchor,lang)
  if(write&&location.hash!==hash){try{history.pushState(null,'',hash)}catch{location.hash=hash}}
  if(key!==page||lang!==language)render(page,lang)
  scrollToPart(anchor||id);update()
 }
 function changeLang(lang){
+ if(!key){
+  const {id,anchor}=resolve(location.hash.slice(1))
+  return go(route(id,anchor,lang).slice(1))
+ }
  if(lang===language)return
  const back=focusSpot(),panels=all('details',text).map(d=>[d.open,all('[role=tab]',d).findIndex(b=>b.getAttribute('aria-selected')==='true')])
  const {id,anchor}=resolve(location.hash.slice(1))
@@ -257,6 +283,7 @@ by('chinese').onclick=()=>changeLang('zh');by('english').onclick=()=>changeLang(
 
 
 const dialog=by('finder'),query=by('query'),out=by('results')
+let loadingSearch
 let mode='',bucket='',index={}
 function corpus(){
  const decode=document.createElement('textarea')
@@ -312,6 +339,18 @@ function listResults(){
   }
   if(!bucket&&!term)add('credits','·',getTitle('credits'))
   if(term&&mode==='search'){
+   if(db.search){
+    header(t('正在加载全文…','Loading full text…'))
+    if(!loadingSearch)loadingSearch=fetchPart(db.search).then(data=>{
+     Object.assign(db,data)
+     delete db.search
+     if(dialog.open)listResults()
+    }).catch(()=>{
+     loadingSearch=null
+     if(dialog.open&&mode==='search')out.textContent=t('加载失败，请重试。','Load failed. Please retry.')
+    })
+    return
+   }
    index[language]??=corpus()
    const hits=index[language].filter(x=>fits(x.id)&&x.match.includes(term))
    if(hits.length)header(t('正文、问题与代码','Text, questions and code')+' · '+hits.length)
