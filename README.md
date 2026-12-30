@@ -16,7 +16,7 @@ npm test
 
 线上版需通过 HTTP 提供整个 `dist/` 目录。首页内含前言和第一章，后续章节按需加载，首次全文检索读取全书数据。`npm run dev` 启动本地开发，修改正文、数据、图解或静态脚本后重新运行开发命令或构建。仓库不需要提交 node_modules、dist 和 output。
 
-全书共有 47 章理论和 109 个工程节点。按 / 或 Ctrl+K 检索，按 Esc 退出。目录按教学顺序编排。示例链接为 `#/zh/T12/fig-nine-4`、`#/en/Q15/implementation`。锚点在仓库子路径下仍然有效。每章的配套下载包含代码、测试和适用的署名。浏览器中的实验结果不会修改原始记录。
+全书共有 47 章理论和 109 个工程节点。阅读时按 ← / → 翻到上一章或下一章，按 / 或 Ctrl+K 检索，按 Esc 退出。目录按教学顺序编排。示例链接为 `#/zh/T12/fig-nine-4`、`#/en/Q15/implementation`。锚点在仓库子路径下仍然有效。每章的配套下载包含代码、测试和适用的署名。浏览器中的实验结果不会修改原始记录。
 
 ## 项目结构
 
@@ -63,7 +63,7 @@ python verify.py --all
 
 Open `output/The-Book-of-QKV.html` in a JavaScript-enabled browser for the complete bilingual edition. No server or CDN is needed. Only links to external sources require a connection. The figures run locally. Python examples run separately on your machine.
 
-With Node 24, run `npm ci`, `npm run build` and `npm test`. Serve all of `dist/` over HTTP. The web reader loads chapters on demand and fetches the full corpus for search. The standalone file in `output/` embeds all data and fonts. The reader uses language-aware fragment routes, so deployment under a GitHub Pages project path requires no URL rewrite. Set Pages to GitHub Actions. Pull requests build and validate the book. The main branch deploys to Pages.
+With Node 24, run `npm ci`, `npm run build` and `npm test`. Serve all of `dist/` over HTTP. The web reader loads chapters on demand and fetches the full corpus for search. The standalone file in `output/` embeds all data and fonts. Use ← and → to move between chapters while reading. The reader uses language-aware fragment routes, so deployment under a GitHub Pages project path requires no URL rewrite. Set Pages to GitHub Actions. Pull requests build and validate the book. The main branch deploys to Pages.
 
 Open the map and choose **Weights → Download defaults** to save the Q and K vectors. Edit a copy, then choose **Load JSON**. The data stays in this tab until you reset or reload. The map compares whole chapters and problems. It stays fixed as you scroll. Set Top-K to any integer from 1 to 10. The reader shows up to that many qualifying links, defaults to 5, and retains the setting across pages and languages until reload.
 

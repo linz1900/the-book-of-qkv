@@ -386,7 +386,20 @@ by('topsearch').onclick=by('search').onclick=()=>showFinder('search')
 by('figs').onclick=by('figMobile').onclick=()=>showFinder('figs')
 by('closefinder').onclick=()=>dialog.close();query.oninput=listResults
 dialog.onclick=e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}}
+// The preface and T01 share a document. Follow the visible reading position.
+const readingOrder=['preface',...order,'credits']
 document.addEventListener('keydown',e=>{
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+  if(!key||e.defaultPrevented||e.repeat||e.isComposing||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||
+     dialog.open||document.body.classList.contains('drawer')||e.target.isContentEditable||
+     e.target.closest('input,textarea,select,dialog,figure,.panel,pre,.scroll,[role=tablist],[role=slider],[role=spinbutton],[role=radio]')||
+     !window.getSelection()?.isCollapsed)return
+  const forward=e.key==='ArrowRight'
+  const current=track==='preface'?'preface':key
+  const next=current==='guide'?(forward?'T01':'preface'):readingOrder[readingOrder.indexOf(current)+(forward?1:-1)]
+  if(next){e.preventDefault();go(next)}
+  return
+ }
  if(e.key==='Escape'&&!dialog.open)closeDrawers(true)
  if((e.key==='/'||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'))&&!dialog.open&&!e.target.closest('input,textarea')){
    e.preventDefault();showFinder('search')

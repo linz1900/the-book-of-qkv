@@ -87,7 +87,7 @@ for(const lang of ['en','zh']){
  if(lang==='zh')assert.deepEqual(figureKeys,db.gallery.en.map(x=>x.id+'/'+x.anchor),'Check figure pairing')
 }
 assert.deepEqual(metadata.zh,metadata.en)
-assert(db.articles.zh.preface.includes('Q15')&&db.articles.zh.preface.includes('T13'))
+assert(['自注意力','Query','Key','Value','权重矩阵','🤖'].every(s=>db.articles.zh.preface.includes(s)))
 assert(['Apparently, a Transformer','self-attention','Query','Key','Value','🤖'].every(s=>db.articles.en.preface.includes(s)))
 fs.mkdirSync('.book',{recursive:true})
 fs.writeFileSync('.book/db.txt',gzipSync(JSON.stringify(db),{level:9,mtime:0}).toString('base64'))
